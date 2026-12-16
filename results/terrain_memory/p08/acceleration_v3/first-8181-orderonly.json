@@ -1,0 +1,30 @@
+{
+  "seed": 8181,
+  "backend": "orderonly",
+  "steps": 88,
+  "initial_equal": true,
+  "first": {
+    "qfrc_constraint": {
+      "tick": 88,
+      "worlds": 1,
+      "max_abs": 0.00038909912109375
+    },
+    "qacc": {
+      "tick": 88,
+      "worlds": 1,
+      "max_abs": 3.4332275390625e-05
+    },
+    "warm": {
+      "tick": 88,
+      "worlds": 1,
+      "max_abs": 3.4332275390625e-05
+    },
+    "v": {
+      "tick": 88,
+      "worlds": 1,
+      "max_abs": 1.4901161193847656e-08
+    }
+  },
+  "peak_rows": 18,
+  "scope": "Two independently created 512-world systems, same first action. One physical step per graph. Stop at first qvel divergence or after one action."
+}

@@ -1,0 +1,152 @@
+{
+  "id": "P08-20261215",
+  "source": "git HEAD sealed per queue in plan.json and W61 issued files",
+  "hardware": "D57 RTX PRO 6000 97887 MiB, quota 25 cores, 120 GiB",
+  "pool": "W61 unchanged, 3 cores reserved, dynamic admission",
+  "deadline": null,
+  "stop_on_conversation_end": false,
+  "sim_only": true,
+  "old_tickets": "retained",
+  "bench": {
+    "parents": [
+      800,
+      835
+    ],
+    "order": "ascending 18 rigid + 18 soft",
+    "width": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "arms": [
+      "fixed",
+      "i1",
+      "w0",
+      "w1"
+    ],
+    "clock": "W61 issued, started, ended, GitHub SHA-256 receipt; mixed background only",
+    "tolerance": "identical signal arrays, decisions and endpoints in signature; stop ramp on drift",
+    "count_as_science": false
+  },
+  "timing": {
+    "parents": [
+      900,
+      947
+    ],
+    "first_block": 8,
+    "cards_ms": [
+      500,
+      1500
+    ],
+    "follow_ms": 4000,
+    "arms": [
+      "fixed6201",
+      "immediate",
+      "52",
+      "76",
+      "76_stale",
+      "76_bit",
+      "76_stale_bit"
+    ],
+    "policy": "P7 update 03 deterministic mean, realized wait recorded",
+    "weight_source": "792db30258079f79e528f7cbc3c2a3ed061442b0",
+    "comparisons": "fresh-oldz and flag-both, early and 76 vs instant, by card, paired within parent; no model selection",
+    "count": 672
+  },
+  "candidate": {
+    "parents": [
+      900,
+      947
+    ],
+    "first_block": 8,
+    "arms": 6,
+    "replicas_per_card": 1
+  },
+  "rigid": {
+    "blocks": 90,
+    "first_block": 5,
+    "per_block": 320,
+    "replicas_per_block": 64
+  },
+  "disk_hold_GiB": 70,
+  "admission": "per-line isolated on technical errors. All issued jobs run to natural terminal states, scientific negatives retained. Delivery via p04-delivery.",
+  "gpu": {
+    "width": [
+      4,
+      6,
+      8
+    ],
+    "seeds": [
+      8111,
+      8134
+    ],
+    "updates": 8,
+    "validation": "match initial weights, schedule and step counts. Record final actor hash separately. Concurrent with CPU and training. No independent science n."
+  },
+  "learn": {
+    "fresh": [
+      8011,
+      8016
+    ],
+    "arms": [
+      "band",
+      "coupled",
+      "swap",
+      "peak"
+    ],
+    "loss": "peak replaces the mean of ten speed squared endpoints with max in exp shaping only. swap removes both stop terms. No changes to scoring.",
+    "bridge": [
+      7914,
+      7916
+    ],
+    "bridge_arms": [
+      "holdonly",
+      "swaponly",
+      "holdband",
+      "swapband"
+    ],
+    "optimizer_steps": 16384,
+    "panels": [
+      "now",
+      "lag30",
+      "straight"
+    ],
+    "selection": "only iteration 512. now primary, full 320 stops, 64 no stop, three timing panels separately. Development only."
+  },
+  "candidate_menu": "scripts/p08/candidate_math.py RULES, only soft objective changes. Old-foot first four and ten maximum 4ms impulse; all scientific positions retained.",
+  "forecast": {
+    "new_full_fits": 14,
+    "seed": [
+      7661,
+      7662,
+      7663
+    ],
+    "updates": 2048,
+    "paired_large_batch": 1920,
+    "paired_rank_batch": 1152,
+    "only_missing": "7661 actionmix and clean order, 7662 and 7663 all three large and three clean ranking treatments. Already fitted weights excluded. Offline J6 only.",
+    "control": "joint mixed full and corresponding mixed rank under same schedule, seeds, delay draws. Verify complete checkpoints and held-out delayed metrics."
+  },
+  "contrast": {
+    "arms": [
+      "ref",
+      "null",
+      "delta",
+      "joint"
+    ],
+    "seeds": [
+      7661,
+      7662,
+      7663
+    ],
+    "batch": 1536,
+    "updates": 2048,
+    "protocol": "shared full backbone, null-effect control, antisymmetric contrast, symmetric execution gate; labels from logged commands only in supervision. J6, not P08 native external test."
+  },
+  "recover": [
+    "ledger",
+    "plainmix",
+    "rolemix"
+  ]
+}

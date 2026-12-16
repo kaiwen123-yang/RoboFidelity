@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "scope": "Standalone D57 engineering after all P08 publication receipts. No production route or formal scientific credit.",
+  "previous_source": "7c32c1ab0850c9de9b275839bfb6b60386df50f3",
+  "dynamics": {
+    "source": "ba9bb6b53a8a971c85bd9c3af0b47e41abb7ad81",
+    "registry": "c09083e9bd298f8683aa37bf7fbdbc7a5571d931dfc2e1571b32e446c87c85a2",
+    "jobs": 90
+  },
+  "final": "0a2ca64c33fccf1f7cc7c7e44bfb75ab3e6b1544",
+  "layouts": {
+    "native": [6, 1, "stock"],
+    "fixed": [6, 1, "fixed"],
+    "A": [1, 4, "fixed"],
+    "B": [2, 4, "fixed"],
+    "C": [3, 4, "fixed"],
+    "D": [4, 4, "fixed"],
+    "E": [2, 8, "fixed"],
+    "F": [3, 8, "fixed"]
+  },
+  "order": ["native", "fixed", "A", "B", "E", "C", "D", "F"],
+  "short": {
+    "seed_first": 8111,
+    "seeds": 24,
+    "repeats": 2,
+    "updates": 8,
+    "decision_clock": 16384,
+    "warmup_updates": 1,
+    "objective": "coupled",
+    "ranking": "Total post-warmup decisions divided by sum of full wave times from joint release after update one to last update. Break ties by inclusive throughput then fewer processes. Reference is fixed 6x1. No cross-solver equality claim."
+  },
+  "long": {
+    "seeds": [8013, 8014, 8015, 8016, 8011, 8012],
+    "arms": ["coupled", "peak", "swap", "band"],
+    "anchor": 8013,
+    "updates": 512,
+    "panels": ["now", "lag30", "straight"],
+    "selection": "Fastest numerically eligible A-D and fastest eligible E-F, plus four separate full-budget fixed-solver controls. Check all common checkpoint states and every update. Score all four anchor objectives at update 512. Reuse identical actor results within the same fixed solver only."
+  },
+  "eight_physics": [8371, 8372, 8373, 8374],
+  "safety": {
+    "gpu_free_reserve_mib": 12288,
+    "disk_min_gib": 70,
+    "wall_deadline_enabled": false,
+    "kill_on_conversation_end": false,
+    "automatic_switch": false
+  }
+}

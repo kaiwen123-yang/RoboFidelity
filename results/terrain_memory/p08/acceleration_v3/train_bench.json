@@ -1,0 +1,2719 @@
+{
+  "seeds": [
+    8129,
+    8130,
+    8131,
+    8132
+  ],
+  "updates_per_actor": 8,
+  "optimizer_steps_per_actor": 256,
+  "train": {
+    "fixed-processes": {
+      "outer_seconds": 108.82787823700005,
+      "training_seconds": 104.86260691999996,
+      "steady_seconds": 89.00242450400015,
+      "samples": [
+        {
+          "graph": {
+            "capture_count": 0,
+            "kind": "native",
+            "replays": 0
+          },
+          "mode": "base",
+          "reserved_mib": 134.0,
+          "rows": [
+            {
+              "actions": 131072,
+              "actor": "85edff50b4108a82dd7d1e7353073756bcd71d8373a382fde9b7d06dcf458a46",
+              "checkpoint": "e24dbf4a600deb73574d03bc4ee144e5b4c5ba7c04089aa4d3e72e512967e50a",
+              "mae": [
+                0.2555334270000458,
+                0.20390863716602325,
+                0.20244532823562622,
+                0.19402840733528137,
+                0.19336646795272827,
+                0.1601586639881134,
+                0.1322704553604126,
+                0.12466786056756973
+              ],
+              "norms": [
+                29.495777130126953,
+                53.59745407104492,
+                69.85070037841797,
+                89.16342163085938,
+                89.1380386352539,
+                111.3994140625,
+                137.29183959960938,
+                132.92066955566406
+              ],
+              "rewards": [
+                1.317505121231079,
+                1.5606963634490967,
+                1.4851713180541992,
+                1.420236587524414,
+                1.2893733978271484,
+                1.4126172065734863,
+                1.5798256397247314,
+                1.6281962394714355
+              ],
+              "seed": 8129,
+              "state": {
+                "cpu": "fb04aa9b9a05a835730e06037f538f32273a03a5148e26ba74ed2e17b61c0e18",
+                "cuda": "db2fee57d92e930f4880b6df8cd18461725b37be4c8c14b7f064ef2961be616e",
+                "initial": "bf2b3a562bb2c9b4d2d2f484c77c2b4bcd4dbbe79e87e86217d236521b24a35a",
+                "optimizer": 17,
+                "schedule": "946d19d9e909c70293dd118788e24532f47eb77e4e0999f15ddcb1c1531c8ffe",
+                "serial": 0,
+                "update": 8
+              },
+              "totals": {
+                "complete": 0,
+                "cue": 1816,
+                "exchange_events": 87,
+                "falls": 0,
+                "joint_limit_events": 0,
+                "left": 39024,
+                "locked_windows": 5,
+                "partial": 0,
+                "recovery": 5382,
+                "right": 39024,
+                "stop": 19622,
+                "supported": 568,
+                "warn_any": 0,
+                "warn_linesearch": 0,
+                "warn_other": 0,
+                "warn_solver": 0
+              },
+              "warnings": null
+            }
+          ],
+          "seeds": [
+            8129
+          ],
+          "steady_s": 88.9404623060002,
+          "wall_s": 104.72865011099998
+        },
+        {
+          "graph": {
+            "capture_count": 0,
+            "kind": "native",
+            "replays": 0
+          },
+          "mode": "base",
+          "reserved_mib": 134.0,
+          "rows": [
+            {
+              "actions": 131072,
+              "actor": "2bfefd600c510a1c5879e81811011d7cae012c57b01e40cb3c6376f771130fa3",
+              "checkpoint": "0bc2924d0eeb557575010208152c4fc1b6150d5c583228049889bed4885031dc",
+              "mae": [
+                0.24987971782684326,
+                0.19522172212600708,
+                0.19697698950767517,
+                0.1951020061969757,
+                0.19386343657970428,
+                0.16071075201034546,
+                0.12700769305229187,
+                0.1224108338356018
+              ],
+              "norms": [
+                29.414709091186523,
+                55.07775115966797,
+                72.2872314453125,
+                85.2673568725586,
+                85.77301788330078,
+                112.82798767089844,
+                142.6881561279297,
+                150.24032592773438
+              ],
+              "rewards": [
+                1.3449177742004395,
+                1.6083393096923828,
+                1.5185141563415527,
+                1.4235904216766357,
+                1.2890186309814453,
+                1.422348141670227,
+                1.6112271547317505,
+                1.6496293544769287
+              ],
+              "seed": 8130,
+              "state": {
+                "cpu": "99197cfb0c62bc5314044f8690f9a9c3735fd0fb454067d374485eb1906bffbd",
+                "cuda": "ee8660d32233ebbab65a7dfcc88b81c7d7a4b1196d1a05ae1b20f23b72968fd6",
+                "initial": "01ff2a250255a6283089c197eca7565cfc064002183edf0e329dde8d0e8f8c91",
+                "optimizer": 17,
+                "schedule": "9eb06fb46869834c080e52e1c499c5027fecb7e1bcce6e22eeace86bc391de54",
+                "serial": 0,
+                "update": 8
+              },
+              "totals": {
+                "complete": 0,
+                "cue": 1826,
+                "exchange_events": 85,
+                "falls": 0,
+                "joint_limit_events": 0,
+                "left": 38989,
+                "locked_windows": 5,
+                "partial": 0,
+                "recovery": 5100,
+                "right": 38989,
+                "stop": 19638,
+                "supported": 576,
+                "warn_any": 0,
+                "warn_linesearch": 0,
+                "warn_other": 0,
+                "warn_solver": 0
+              },
+              "warnings": null
+            }
+          ],
+          "seeds": [
+            8130
+          ],
+          "steady_s": 88.0104279420002,
+          "wall_s": 104.72605738700008
+        },
+        {
+          "graph": {
+            "capture_count": 0,
+            "kind": "native",
+            "replays": 0
+          },
+          "mode": "base",
+          "reserved_mib": 134.0,
+          "rows": [
+            {
+              "actions": 131072,
+              "actor": "5717da9a8f7cc1d2c9c56860f648b54fd2bd82036fe25f9f34e1272b597c38f6",
+              "checkpoint": "39130d1b52e122ccc545101421dd313f7f4471c24a811339ead5becef6ca9eaf",
+              "mae": [
+                0.2473079264163971,
+                0.19667448103427887,
+                0.19497227668762207,
+                0.1950661838054657,
+                0.19220086932182312,
+                0.16130782663822174,
+                0.1302780658006668,
+                0.11844111233949661
+              ],
+              "norms": [
+                27.85542106628418,
+                51.298095703125,
+                71.97187042236328,
+                81.72975158691406,
+                85.8652114868164,
+                109.9303207397461,
+                133.4731903076172,
+                135.9197998046875
+              ],
+              "rewards": [
+                1.3595952987670898,
+                1.6008989810943604,
+                1.5348901748657227,
+                1.4320368766784668,
+                1.3267172574996948,
+                1.439649224281311,
+                1.6057870388031006,
+                1.6895475387573242
+              ],
+              "seed": 8131,
+              "state": {
+                "cpu": "58fa9e32bf8ac3209d5aa0c6fc8883accbb6d9743c80ea3d6ddda353c193f7e2",
+                "cuda": "c3d00bc01ee35e8555c88fe2924151b8eebecc5106298b73490fba4962bb484a",
+                "initial": "7cac4a68d6a5554aa5db346a70391dc1947be2759e3d3d465fdf71de7bb787b1",
+                "optimizer": 17,
+                "schedule": "80eb548d6a443db11baf5fed79d698a55cd3cf86b71c9c455dc58e80938f74c1",
+                "serial": 0,
+                "update": 8
+              },
+              "totals": {
+                "complete": 0,
+                "cue": 1624,
+                "exchange_events": 109,
+                "falls": 0,
+                "joint_limit_events": 0,
+                "left": 39274,
+                "locked_windows": 0,
+                "partial": 0,
+                "recovery": 4618,
+                "right": 39274,
+                "stop": 19248,
+                "supported": 613,
+                "warn_any": 0,
+                "warn_linesearch": 0,
+                "warn_other": 0,
+                "warn_solver": 0
+              },
+              "warnings": null
+            }
+          ],
+          "seeds": [
+            8131
+          ],
+          "steady_s": 88.84202555699994,
+          "wall_s": 104.61003237199998
+        },
+        {
+          "graph": {
+            "capture_count": 0,
+            "kind": "native",
+            "replays": 0
+          },
+          "mode": "base",
+          "reserved_mib": 134.0,
+          "rows": [
+            {
+              "actions": 131072,
+              "actor": "1bfe9dca0ebd04ce62549ca6d39b73e5ac8de853c591547c321ecb0ac4f98608",
+              "checkpoint": "22b81befdd4b84fb6bdaab2ac45550e7141d072ab36a5636337530831c80f391",
+              "mae": [
+                0.24849355220794678,
+                0.19526569545269012,
+                0.19515147805213928,
+                0.19858956336975098,
+                0.19040805101394653,
+                0.15703731775283813,
+                0.12830670177936554,
+                0.11614725738763809
+              ],
+              "norms": [
+                29.78274154663086,
+                55.03229522705078,
+                74.61634826660156,
+                83.86568450927734,
+                86.77267456054688,
+                118.42494201660156,
+                141.53004455566406,
+                154.05006408691406
+              ],
+              "rewards": [
+                1.3494625091552734,
+                1.6132826805114746,
+                1.5330116748809814,
+                1.4079017639160156,
+                1.3192633390426636,
+                1.4554637670516968,
+                1.613227128982544,
+                1.7016732692718506
+              ],
+              "seed": 8132,
+              "state": {
+                "cpu": "665730f1ec66bd47972bcef1bd301b6e733a122a865ffef65bff9b561ac7603e",
+                "cuda": "c102e3aa011b07665cfb2139bed754e74a9c95ebfd4fba47adb554cc23bb2952",
+                "initial": "8c2a87bbf90c5f7cc7cc2b4df7c09ec066d673b0a39970ff68dbed0a449c0b19",
+                "optimizer": 17,
+                "schedule": "8cd6521b8b4ce3728602954b35254dd6fb1c7adb3dfeab9c8a1a0c04119522eb",
+                "serial": 0,
+                "update": 8
+              },
+              "totals": {
+                "complete": 0,
+                "cue": 1810,
+                "exchange_events": 87,
+                "falls": 0,
+                "joint_limit_events": 0,
+                "left": 38908,
+                "locked_windows": 1,
+                "partial": 0,
+                "recovery": 5094,
+                "right": 38908,
+                "stop": 19644,
+                "supported": 569,
+                "warn_any": 0,
+                "warn_linesearch": 0,
+                "warn_other": 0,
+                "warn_solver": 0
+              },
+              "warnings": null
+            }
+          ],
+          "seeds": [
+            8132
+          ],
+          "steady_s": 88.15436874599982,
+          "wall_s": 104.86260691999996
+        }
+      ]
+    },
+    "fixed-shared": {
+      "outer_seconds": 36.62634549299992,
+      "training_seconds": 36.4472534649999,
+      "steady_seconds": 29.39096074700001,
+      "samples": [
+        {
+          "mode": "vector",
+          "seeds": [
+            8129,
+            8130,
+            8131,
+            8132
+          ],
+          "wall_s": 36.4472534649999,
+          "graph": null,
+          "steady_s": 30.68383692500015,
+          "reserved_mib": 1134.0,
+          "rows": [
+            {
+              "seed": 8129,
+              "state": {
+                "cpu": "fb04aa9b9a05a835730e06037f538f32273a03a5148e26ba74ed2e17b61c0e18",
+                "cuda": "db2fee57d92e930f4880b6df8cd18461725b37be4c8c14b7f064ef2961be616e",
+                "initial": "bf2b3a562bb2c9b4d2d2f484c77c2b4bcd4dbbe79e87e86217d236521b24a35a",
+                "schedule": "946d19d9e909c70293dd118788e24532f47eb77e4e0999f15ddcb1c1531c8ffe",
+                "update": 8,
+                "optimizer": 17,
+                "serial": 0
+              },
+              "actor": "85edff50b4108a82dd7d1e7353073756bcd71d8373a382fde9b7d06dcf458a46",
+              "totals": {
+                "falls": 0,
+                "joint_limit_events": 0,
+                "complete": 0,
+                "partial": 0,
+                "stop": 19622,
+                "recovery": 5382,
+                "cue": 1816,
+                "left": 39024,
+                "right": 39024,
+                "warn_linesearch": 0,
+                "warn_solver": 0,
+                "warn_other": 0,
+                "warn_any": 0,
+                "exchange_events": 87,
+                "supported": 568,
+                "locked_windows": 5
+              },
+              "rewards": [
+                1.317505121231079,
+                1.5606963634490967,
+                1.4851713180541992,
+                1.420236587524414,
+                1.2893733978271484,
+                1.4126172065734863,
+                1.5798256397247314,
+                1.6281962394714355
+              ],
+              "mae": [
+                0.2555334270000458,
+                0.20390863716602325,
+                0.20244532823562622,
+                0.19402840733528137,
+                0.19336646795272827,
+                0.1601586639881134,
+                0.1322704553604126,
+                0.12466786056756973
+              ],
+              "norms": [
+                29.495777130126953,
+                53.59745407104492,
+                69.85070037841797,
+                89.16342163085938,
+                89.1380386352539,
+                111.3994140625,
+                137.29183959960938,
+                132.92066955566406
+              ],
+              "warnings": null,
+              "checkpoint": "d3756c07c8c3a2eae52a0bfc18716046dc16cfb987f4dc1811ba4ca32f308bd4",
+              "actions": 131072
+            },
+            {
+              "seed": 8130,
+              "state": {
+                "cpu": "99197cfb0c62bc5314044f8690f9a9c3735fd0fb454067d374485eb1906bffbd",
+                "cuda": "ee8660d32233ebbab65a7dfcc88b81c7d7a4b1196d1a05ae1b20f23b72968fd6",
+                "initial": "01ff2a250255a6283089c197eca7565cfc064002183edf0e329dde8d0e8f8c91",
+                "schedule": "9eb06fb46869834c080e52e1c499c5027fecb7e1bcce6e22eeace86bc391de54",
+                "update": 8,
+                "optimizer": 17,
+                "serial": 0
+              },
+              "actor": "2bfefd600c510a1c5879e81811011d7cae012c57b01e40cb3c6376f771130fa3",
+              "totals": {
+                "falls": 0,
+                "joint_limit_events": 0,
+                "complete": 0,
+                "partial": 0,
+                "stop": 19638,
+                "recovery": 5100,
+                "cue": 1826,
+                "left": 38989,
+                "right": 38989,
+                "warn_linesearch": 0,
+                "warn_solver": 0,
+                "warn_other": 0,
+                "warn_any": 0,
+                "exchange_events": 85,
+                "supported": 576,
+                "locked_windows": 5
+              },
+              "rewards": [
+                1.3449177742004395,
+                1.6083393096923828,
+                1.5185141563415527,
+                1.4235904216766357,
+                1.2890186309814453,
+                1.422348141670227,
+                1.6112271547317505,
+                1.6496293544769287
+              ],
+              "mae": [
+                0.24987971782684326,
+                0.19522172212600708,
+                0.19697698950767517,
+                0.1951020061969757,
+                0.19386343657970428,
+                0.16071075201034546,
+                0.12700769305229187,
+                0.1224108338356018
+              ],
+              "norms": [
+                29.414709091186523,
+                55.07775115966797,
+                72.2872314453125,
+                85.2673568725586,
+                85.77301788330078,
+                112.82798767089844,
+                142.6881561279297,
+                150.24032592773438
+              ],
+              "warnings": null,
+              "checkpoint": "eea8239338e2de6ef7f60f1c983ee57ec79e44943892c39ddfcd52f183b7150d",
+              "actions": 131072
+            },
+            {
+              "seed": 8131,
+              "state": {
+                "cpu": "58fa9e32bf8ac3209d5aa0c6fc8883accbb6d9743c80ea3d6ddda353c193f7e2",
+                "cuda": "c3d00bc01ee35e8555c88fe2924151b8eebecc5106298b73490fba4962bb484a",
+                "initial": "7cac4a68d6a5554aa5db346a70391dc1947be2759e3d3d465fdf71de7bb787b1",
+                "schedule": "80eb548d6a443db11baf5fed79d698a55cd3cf86b71c9c455dc58e80938f74c1",
+                "update": 8,
+                "optimizer": 17,
+                "serial": 0
+              },
+              "actor": "5717da9a8f7cc1d2c9c56860f648b54fd2bd82036fe25f9f34e1272b597c38f6",
+              "totals": {
+                "falls": 0,
+                "joint_limit_events": 0,
+                "complete": 0,
+                "partial": 0,
+                "stop": 19248,
+                "recovery": 4618,
+                "cue": 1624,
+                "left": 39274,
+                "right": 39274,
+                "warn_linesearch": 0,
+                "warn_solver": 0,
+                "warn_other": 0,
+                "warn_any": 0,
+                "exchange_events": 109,
+                "supported": 613,
+                "locked_windows": 0
+              },
+              "rewards": [
+                1.3595952987670898,
+                1.6008989810943604,
+                1.5348901748657227,
+                1.4320368766784668,
+                1.3267172574996948,
+                1.439649224281311,
+                1.6057870388031006,
+                1.6895475387573242
+              ],
+              "mae": [
+                0.2473079264163971,
+                0.19667448103427887,
+                0.19497227668762207,
+                0.1950661838054657,
+                0.19220086932182312,
+                0.16130782663822174,
+                0.1302780658006668,
+                0.11844111233949661
+              ],
+              "norms": [
+                27.85542106628418,
+                51.298095703125,
+                71.97187042236328,
+                81.72975158691406,
+                85.8652114868164,
+                109.9303207397461,
+                133.4731903076172,
+                135.9197998046875
+              ],
+              "warnings": null,
+              "checkpoint": "595d5f5b162f615fd7565f2f6876fc62267f09bac07241e7e2ebdf5ea4090891",
+              "actions": 131072
+            },
+            {
+              "seed": 8132,
+              "state": {
+                "cpu": "665730f1ec66bd47972bcef1bd301b6e733a122a865ffef65bff9b561ac7603e",
+                "cuda": "c102e3aa011b07665cfb2139bed754e74a9c95ebfd4fba47adb554cc23bb2952",
+                "initial": "8c2a87bbf90c5f7cc7cc2b4df7c09ec066d673b0a39970ff68dbed0a449c0b19",
+                "schedule": "8cd6521b8b4ce3728602954b35254dd6fb1c7adb3dfeab9c8a1a0c04119522eb",
+                "update": 8,
+                "optimizer": 17,
+                "serial": 0
+              },
+              "actor": "1bfe9dca0ebd04ce62549ca6d39b73e5ac8de853c591547c321ecb0ac4f98608",
+              "totals": {
+                "falls": 0,
+                "joint_limit_events": 0,
+                "complete": 0,
+                "partial": 0,
+                "stop": 19644,
+                "recovery": 5094,
+                "cue": 1810,
+                "left": 38908,
+                "right": 38908,
+                "warn_linesearch": 0,
+                "warn_solver": 0,
+                "warn_other": 0,
+                "warn_any": 0,
+                "exchange_events": 87,
+                "supported": 569,
+                "locked_windows": 1
+              },
+              "rewards": [
+                1.3494625091552734,
+                1.6132826805114746,
+                1.5330116748809814,
+                1.4079017639160156,
+                1.3192633390426636,
+                1.4554637670516968,
+                1.613227128982544,
+                1.7016732692718506
+              ],
+              "mae": [
+                0.24849355220794678,
+                0.19526569545269012,
+                0.19515147805213928,
+                0.19858956336975098,
+                0.19040805101394653,
+                0.15703731775283813,
+                0.12830670177936554,
+                0.11614725738763809
+              ],
+              "norms": [
+                29.78274154663086,
+                55.03229522705078,
+                74.61634826660156,
+                83.86568450927734,
+                86.77267456054688,
+                118.42494201660156,
+                141.53004455566406,
+                154.05006408691406
+              ],
+              "warnings": null,
+              "checkpoint": "bbf62655691fd7c43728a43399437b90bf4f9166f14cc28d5bf9cef1aff8a6f0",
+              "actions": 131072
+            }
+          ]
+        }
+      ],
+      "graphs": {
+        "batch": "06b52a159a78688d799876a4b2abfa59e6eb6b503abda47d6b273e82f80e0c3c",
+        "capture_count": 4,
+        "cpu_fixture": false,
+        "kind": "ppo-minibatch-backward",
+        "lanes": [
+          {
+            "capture_count": 1,
+            "capture_s": 0.006534470999895348,
+            "fixture": false,
+            "inputs_bytes": 4341760,
+            "optimizer_steps": 256,
+            "owner": "fixed-shared-8129",
+            "replays": 252,
+            "updates": 8,
+            "warmup": 4
+          },
+          {
+            "capture_count": 1,
+            "capture_s": 0.006921471999930873,
+            "fixture": false,
+            "inputs_bytes": 4341760,
+            "optimizer_steps": 256,
+            "owner": "fixed-shared-8130",
+            "replays": 252,
+            "updates": 8,
+            "warmup": 4
+          },
+          {
+            "capture_count": 1,
+            "capture_s": 0.006453692000150113,
+            "fixture": false,
+            "inputs_bytes": 4341760,
+            "optimizer_steps": 256,
+            "owner": "fixed-shared-8131",
+            "replays": 252,
+            "updates": 8,
+            "warmup": 4
+          },
+          {
+            "capture_count": 1,
+            "capture_s": 0.006500235999965298,
+            "fixture": false,
+            "inputs_bytes": 4341760,
+            "optimizer_steps": 256,
+            "owner": "fixed-shared-8132",
+            "replays": 252,
+            "updates": 8,
+            "warmup": 4
+          }
+        ],
+        "loss_sha256": "b3a081653e5e12ff1db43aa3a99ac449befc1a812293edec7e6408d63979dc68",
+        "minibatch": "72cb40e524f2ffab28c68b591d3c0735853abcce43ed493f4bf29ba216907dee",
+        "optimizer_steps": 1024,
+        "replays": 1008,
+        "rollout_blocks": [
+          {
+            "calls": 256,
+            "capture_s": 0.002104454999880545,
+            "captured": true,
+            "owner": "fixed-shared-8129",
+            "replays": 252
+          },
+          {
+            "calls": 256,
+            "capture_s": 0.12199567199991179,
+            "captured": true,
+            "owner": "fixed-shared-8129",
+            "replays": 252
+          },
+          {
+            "calls": 256,
+            "capture_s": 0.0011917129997982556,
+            "captured": true,
+            "owner": "fixed-shared-8130",
+            "replays": 252
+          },
+          {
+            "calls": 256,
+            "capture_s": 0.003100313000004462,
+            "captured": true,
+            "owner": "fixed-shared-8130",
+            "replays": 252
+          },
+          {
+            "calls": 256,
+            "capture_s": 0.0010481870001513016,
+            "captured": true,
+            "owner": "fixed-shared-8131",
+            "replays": 252
+          },
+          {
+            "calls": 256,
+            "capture_s": 0.003324485000121058,
+            "captured": true,
+            "owner": "fixed-shared-8131",
+            "replays": 252
+          },
+          {
+            "calls": 256,
+            "capture_s": 0.00119110500008901,
+            "captured": true,
+            "owner": "fixed-shared-8132",
+            "replays": 252
+          },
+          {
+            "calls": 256,
+            "capture_s": 0.0033961420001560327,
+            "captured": true,
+            "owner": "fixed-shared-8132",
+            "replays": 252
+          }
+        ],
+        "rollout_graph": true,
+        "source": "cb0505141638dc40115e503c27a71394ecf21c776002bb2ca2c7291b6fb77e95",
+        "trainer": "9a271e7460b74222a44cda303b55fd90125f2535f77535ccee1c7ed1a7c1621c",
+        "update_graph": true
+      }
+    },
+    "fixed-eager": {
+      "outer_seconds": 40.83230995100007,
+      "training_seconds": 40.58217530600018,
+      "steady_seconds": 35.24776401999998,
+      "samples": [
+        {
+          "mode": "vector",
+          "seeds": [
+            8129,
+            8130,
+            8131,
+            8132
+          ],
+          "wall_s": 40.58217530600018,
+          "graph": null,
+          "steady_s": 35.38525642900004,
+          "reserved_mib": 164.0,
+          "rows": [
+            {
+              "seed": 8129,
+              "state": {
+                "cpu": "fb04aa9b9a05a835730e06037f538f32273a03a5148e26ba74ed2e17b61c0e18",
+                "cuda": "db2fee57d92e930f4880b6df8cd18461725b37be4c8c14b7f064ef2961be616e",
+                "initial": "bf2b3a562bb2c9b4d2d2f484c77c2b4bcd4dbbe79e87e86217d236521b24a35a",
+                "schedule": "946d19d9e909c70293dd118788e24532f47eb77e4e0999f15ddcb1c1531c8ffe",
+                "update": 8,
+                "optimizer": 17,
+                "serial": 0
+              },
+              "actor": "85edff50b4108a82dd7d1e7353073756bcd71d8373a382fde9b7d06dcf458a46",
+              "totals": {
+                "falls": 0,
+                "joint_limit_events": 0,
+                "complete": 0,
+                "partial": 0,
+                "stop": 19622,
+                "recovery": 5382,
+                "cue": 1816,
+                "left": 39024,
+                "right": 39024,
+                "warn_linesearch": 0,
+                "warn_solver": 0,
+                "warn_other": 0,
+                "warn_any": 0,
+                "exchange_events": 87,
+                "supported": 568,
+                "locked_windows": 5
+              },
+              "rewards": [
+                1.317505121231079,
+                1.5606963634490967,
+                1.4851713180541992,
+                1.420236587524414,
+                1.2893733978271484,
+                1.4126172065734863,
+                1.5798256397247314,
+                1.6281962394714355
+              ],
+              "mae": [
+                0.2555334270000458,
+                0.20390863716602325,
+                0.20244532823562622,
+                0.19402840733528137,
+                0.19336646795272827,
+                0.1601586639881134,
+                0.1322704553604126,
+                0.12466786056756973
+              ],
+              "norms": [
+                29.495777130126953,
+                53.59745407104492,
+                69.85070037841797,
+                89.16342163085938,
+                89.1380386352539,
+                111.3994140625,
+                137.29183959960938,
+                132.92066955566406
+              ],
+              "warnings": null,
+              "checkpoint": "d3756c07c8c3a2eae52a0bfc18716046dc16cfb987f4dc1811ba4ca32f308bd4",
+              "actions": 131072
+            },
+            {
+              "seed": 8130,
+              "state": {
+                "cpu": "99197cfb0c62bc5314044f8690f9a9c3735fd0fb454067d374485eb1906bffbd",
+                "cuda": "ee8660d32233ebbab65a7dfcc88b81c7d7a4b1196d1a05ae1b20f23b72968fd6",
+                "initial": "01ff2a250255a6283089c197eca7565cfc064002183edf0e329dde8d0e8f8c91",
+                "schedule": "9eb06fb46869834c080e52e1c499c5027fecb7e1bcce6e22eeace86bc391de54",
+                "update": 8,
+                "optimizer": 17,
+                "serial": 0
+              },
+              "actor": "2bfefd600c510a1c5879e81811011d7cae012c57b01e40cb3c6376f771130fa3",
+              "totals": {
+                "falls": 0,
+                "joint_limit_events": 0,
+                "complete": 0,
+                "partial": 0,
+                "stop": 19638,
+                "recovery": 5100,
+                "cue": 1826,
+                "left": 38989,
+                "right": 38989,
+                "warn_linesearch": 0,
+                "warn_solver": 0,
+                "warn_other": 0,
+                "warn_any": 0,
+                "exchange_events": 85,
+                "supported": 576,
+                "locked_windows": 5
+              },
+              "rewards": [
+                1.3449177742004395,
+                1.6083393096923828,
+                1.5185141563415527,
+                1.4235904216766357,
+                1.2890186309814453,
+                1.422348141670227,
+                1.6112271547317505,
+                1.6496293544769287
+              ],
+              "mae": [
+                0.24987971782684326,
+                0.19522172212600708,
+                0.19697698950767517,
+                0.1951020061969757,
+                0.19386343657970428,
+                0.16071075201034546,
+                0.12700769305229187,
+                0.1224108338356018
+              ],
+              "norms": [
+                29.414709091186523,
+                55.07775115966797,
+                72.2872314453125,
+                85.2673568725586,
+                85.77301788330078,
+                112.82798767089844,
+                142.6881561279297,
+                150.24032592773438
+              ],
+              "warnings": null,
+              "checkpoint": "eea8239338e2de6ef7f60f1c983ee57ec79e44943892c39ddfcd52f183b7150d",
+              "actions": 131072
+            },
+            {
+              "seed": 8131,
+              "state": {
+                "cpu": "58fa9e32bf8ac3209d5aa0c6fc8883accbb6d9743c80ea3d6ddda353c193f7e2",
+                "cuda": "c3d00bc01ee35e8555c88fe2924151b8eebecc5106298b73490fba4962bb484a",
+                "initial": "7cac4a68d6a5554aa5db346a70391dc1947be2759e3d3d465fdf71de7bb787b1",
+                "schedule": "80eb548d6a443db11baf5fed79d698a55cd3cf86b71c9c455dc58e80938f74c1",
+                "update": 8,
+                "optimizer": 17,
+                "serial": 0
+              },
+              "actor": "5717da9a8f7cc1d2c9c56860f648b54fd2bd82036fe25f9f34e1272b597c38f6",
+              "totals": {
+                "falls": 0,
+                "joint_limit_events": 0,
+                "complete": 0,
+                "partial": 0,
+                "stop": 19248,
+                "recovery": 4618,
+                "cue": 1624,
+                "left": 39274,
+                "right": 39274,
+                "warn_linesearch": 0,
+                "warn_solver": 0,
+                "warn_other": 0,
+                "warn_any": 0,
+                "exchange_events": 109,
+                "supported": 613,
+                "locked_windows": 0
+              },
+              "rewards": [
+                1.3595952987670898,
+                1.6008989810943604,
+                1.5348901748657227,
+                1.4320368766784668,
+                1.3267172574996948,
+                1.439649224281311,
+                1.6057870388031006,
+                1.6895475387573242
+              ],
+              "mae": [
+                0.2473079264163971,
+                0.19667448103427887,
+                0.19497227668762207,
+                0.1950661838054657,
+                0.19220086932182312,
+                0.16130782663822174,
+                0.1302780658006668,
+                0.11844111233949661
+              ],
+              "norms": [
+                27.85542106628418,
+                51.298095703125,
+                71.97187042236328,
+                81.72975158691406,
+                85.8652114868164,
+                109.9303207397461,
+                133.4731903076172,
+                135.9197998046875
+              ],
+              "warnings": null,
+              "checkpoint": "595d5f5b162f615fd7565f2f6876fc62267f09bac07241e7e2ebdf5ea4090891",
+              "actions": 131072
+            },
+            {
+              "seed": 8132,
+              "state": {
+                "cpu": "665730f1ec66bd47972bcef1bd301b6e733a122a865ffef65bff9b561ac7603e",
+                "cuda": "c102e3aa011b07665cfb2139bed754e74a9c95ebfd4fba47adb554cc23bb2952",
+                "initial": "8c2a87bbf90c5f7cc7cc2b4df7c09ec066d673b0a39970ff68dbed0a449c0b19",
+                "schedule": "8cd6521b8b4ce3728602954b35254dd6fb1c7adb3dfeab9c8a1a0c04119522eb",
+                "update": 8,
+                "optimizer": 17,
+                "serial": 0
+              },
+              "actor": "1bfe9dca0ebd04ce62549ca6d39b73e5ac8de853c591547c321ecb0ac4f98608",
+              "totals": {
+                "falls": 0,
+                "joint_limit_events": 0,
+                "complete": 0,
+                "partial": 0,
+                "stop": 19644,
+                "recovery": 5094,
+                "cue": 1810,
+                "left": 38908,
+                "right": 38908,
+                "warn_linesearch": 0,
+                "warn_solver": 0,
+                "warn_other": 0,
+                "warn_any": 0,
+                "exchange_events": 87,
+                "supported": 569,
+                "locked_windows": 1
+              },
+              "rewards": [
+                1.3494625091552734,
+                1.6132826805114746,
+                1.5330116748809814,
+                1.4079017639160156,
+                1.3192633390426636,
+                1.4554637670516968,
+                1.613227128982544,
+                1.7016732692718506
+              ],
+              "mae": [
+                0.24849355220794678,
+                0.19526569545269012,
+                0.19515147805213928,
+                0.19858956336975098,
+                0.19040805101394653,
+                0.15703731775283813,
+                0.12830670177936554,
+                0.11614725738763809
+              ],
+              "norms": [
+                29.78274154663086,
+                55.03229522705078,
+                74.61634826660156,
+                83.86568450927734,
+                86.77267456054688,
+                118.42494201660156,
+                141.53004455566406,
+                154.05006408691406
+              ],
+              "warnings": null,
+              "checkpoint": "bbf62655691fd7c43728a43399437b90bf4f9166f14cc28d5bf9cef1aff8a6f0",
+              "actions": 131072
+            }
+          ]
+        }
+      ],
+      "graphs": {
+        "batch": "06b52a159a78688d799876a4b2abfa59e6eb6b503abda47d6b273e82f80e0c3c",
+        "capture_count": 0,
+        "cpu_fixture": false,
+        "kind": "ppo-minibatch-backward",
+        "lanes": [],
+        "loss_sha256": "b3a081653e5e12ff1db43aa3a99ac449befc1a812293edec7e6408d63979dc68",
+        "minibatch": "72cb40e524f2ffab28c68b591d3c0735853abcce43ed493f4bf29ba216907dee",
+        "optimizer_steps": 0,
+        "replays": 0,
+        "rollout_blocks": [],
+        "rollout_graph": false,
+        "source": "cb0505141638dc40115e503c27a71394ecf21c776002bb2ca2c7291b6fb77e95",
+        "trainer": "9a271e7460b74222a44cda303b55fd90125f2535f77535ccee1c7ed1a7c1621c",
+        "update_graph": false
+      }
+    },
+    "stock-processes": {
+      "outer_seconds": 107.41485296700012,
+      "training_seconds": 103.11051871500013,
+      "steady_seconds": 87.64213479500017,
+      "samples": [
+        {
+          "graph": {
+            "capture_count": 0,
+            "kind": "native",
+            "replays": 0
+          },
+          "mode": "base",
+          "reserved_mib": 134.0,
+          "rows": [
+            {
+              "actions": 131072,
+              "actor": "a2beca8fcf73ed82417dc829a0c8139dbda884c1c0aecdc7d3e795ab045c0cfc",
+              "checkpoint": "cff3df57d8f8fe5ab35a95273a4e1a64d6183664afc70a21fa920a6309aa8906",
+              "mae": [
+                0.25554072856903076,
+                0.20385262370109558,
+                0.20246046781539917,
+                0.19404985010623932,
+                0.19341851770877838,
+                0.16014765202999115,
+                0.13228067755699158,
+                0.12467807531356812
+              ],
+              "norms": [
+                29.49138832092285,
+                53.59612274169922,
+                69.82301330566406,
+                89.19620513916016,
+                89.12610626220703,
+                111.4399185180664,
+                137.32504272460938,
+                133.1472930908203
+              ],
+              "rewards": [
+                1.317554235458374,
+                1.560882329940796,
+                1.4844579696655273,
+                1.4211351871490479,
+                1.2893085479736328,
+                1.413455605506897,
+                1.5797051191329956,
+                1.6286754608154297
+              ],
+              "seed": 8129,
+              "state": {
+                "cpu": "fb04aa9b9a05a835730e06037f538f32273a03a5148e26ba74ed2e17b61c0e18",
+                "cuda": "db2fee57d92e930f4880b6df8cd18461725b37be4c8c14b7f064ef2961be616e",
+                "initial": "bf2b3a562bb2c9b4d2d2f484c77c2b4bcd4dbbe79e87e86217d236521b24a35a",
+                "optimizer": 17,
+                "schedule": "946d19d9e909c70293dd118788e24532f47eb77e4e0999f15ddcb1c1531c8ffe",
+                "serial": 0,
+                "update": 8
+              },
+              "totals": {
+                "complete": 0,
+                "cue": 1816,
+                "exchange_events": 99,
+                "falls": 0,
+                "joint_limit_events": 0,
+                "left": 39024,
+                "locked_windows": 5,
+                "partial": 0,
+                "recovery": 5382,
+                "right": 39024,
+                "stop": 19622,
+                "supported": 569,
+                "warn_any": 0,
+                "warn_linesearch": 0,
+                "warn_other": 0,
+                "warn_solver": 0
+              },
+              "warnings": null
+            }
+          ],
+          "seeds": [
+            8129
+          ],
+          "steady_s": 86.85757850600044,
+          "wall_s": 102.86799549300008
+        },
+        {
+          "graph": {
+            "capture_count": 0,
+            "kind": "native",
+            "replays": 0
+          },
+          "mode": "base",
+          "reserved_mib": 134.0,
+          "rows": [
+            {
+              "actions": 131072,
+              "actor": "7ea74f0e7c85ee3f8186c13f55d5cdef50d8333721b66cba37e213018800520d",
+              "checkpoint": "1a7be5844735e658aadd98e210db8a7f225fd3be2ea0772d5244a5a178feb280",
+              "mae": [
+                0.24988970160484314,
+                0.1952463835477829,
+                0.19690097868442535,
+                0.19504177570343018,
+                0.1938706636428833,
+                0.16073870658874512,
+                0.12701550126075745,
+                0.12245135009288788
+              ],
+              "norms": [
+                29.416725158691406,
+                55.07115936279297,
+                72.30855560302734,
+                85.3321304321289,
+                85.8078384399414,
+                112.88414001464844,
+                142.6871337890625,
+                150.30702209472656
+              ],
+              "rewards": [
+                1.3449757099151611,
+                1.6082959175109863,
+                1.5189778804779053,
+                1.4239829778671265,
+                1.2891631126403809,
+                1.4222983121871948,
+                1.6114733219146729,
+                1.649707317352295
+              ],
+              "seed": 8130,
+              "state": {
+                "cpu": "99197cfb0c62bc5314044f8690f9a9c3735fd0fb454067d374485eb1906bffbd",
+                "cuda": "ee8660d32233ebbab65a7dfcc88b81c7d7a4b1196d1a05ae1b20f23b72968fd6",
+                "initial": "01ff2a250255a6283089c197eca7565cfc064002183edf0e329dde8d0e8f8c91",
+                "optimizer": 17,
+                "schedule": "9eb06fb46869834c080e52e1c499c5027fecb7e1bcce6e22eeace86bc391de54",
+                "serial": 0,
+                "update": 8
+              },
+              "totals": {
+                "complete": 0,
+                "cue": 1826,
+                "exchange_events": 98,
+                "falls": 0,
+                "joint_limit_events": 0,
+                "left": 38989,
+                "locked_windows": 5,
+                "partial": 0,
+                "recovery": 5100,
+                "right": 38989,
+                "stop": 19638,
+                "supported": 596,
+                "warn_any": 0,
+                "warn_linesearch": 0,
+                "warn_other": 0,
+                "warn_solver": 0
+              },
+              "warnings": null
+            }
+          ],
+          "seeds": [
+            8130
+          ],
+          "steady_s": 87.55602572799944,
+          "wall_s": 102.90579790400011
+        },
+        {
+          "graph": {
+            "capture_count": 0,
+            "kind": "native",
+            "replays": 0
+          },
+          "mode": "base",
+          "reserved_mib": 134.0,
+          "rows": [
+            {
+              "actions": 131072,
+              "actor": "3ee1a2ae7a81e677bb9788f0ed4ab883013baf669f78be828cc8dd361408416a",
+              "checkpoint": "1361855d04acdb0a79e6de48b5e278ccb858a96ae9192203fa38cb3cabe484cc",
+              "mae": [
+                0.24731364846229553,
+                0.19667886197566986,
+                0.19504886865615845,
+                0.19510769844055176,
+                0.1922300159931183,
+                0.16134512424468994,
+                0.1303023397922516,
+                0.11843948066234589
+              ],
+              "norms": [
+                27.852476119995117,
+                51.30052947998047,
+                71.91217803955078,
+                81.67000579833984,
+                85.82447052001953,
+                109.93960571289062,
+                133.64663696289062,
+                135.95367431640625
+              ],
+              "rewards": [
+                1.3596885204315186,
+                1.6009912490844727,
+                1.533732295036316,
+                1.431570291519165,
+                1.3263136148452759,
+                1.439643383026123,
+                1.6062684059143066,
+                1.6889666318893433
+              ],
+              "seed": 8131,
+              "state": {
+                "cpu": "58fa9e32bf8ac3209d5aa0c6fc8883accbb6d9743c80ea3d6ddda353c193f7e2",
+                "cuda": "c3d00bc01ee35e8555c88fe2924151b8eebecc5106298b73490fba4962bb484a",
+                "initial": "7cac4a68d6a5554aa5db346a70391dc1947be2759e3d3d465fdf71de7bb787b1",
+                "optimizer": 17,
+                "schedule": "80eb548d6a443db11baf5fed79d698a55cd3cf86b71c9c455dc58e80938f74c1",
+                "serial": 0,
+                "update": 8
+              },
+              "totals": {
+                "complete": 0,
+                "cue": 1624,
+                "exchange_events": 103,
+                "falls": 0,
+                "joint_limit_events": 0,
+                "left": 39274,
+                "locked_windows": 0,
+                "partial": 0,
+                "recovery": 4618,
+                "right": 39274,
+                "stop": 19248,
+                "supported": 599,
+                "warn_any": 1,
+                "warn_linesearch": 1,
+                "warn_other": 0,
+                "warn_solver": 0
+              },
+              "warnings": {
+                "bits": 1024,
+                "decision": 29,
+                "update": 2,
+                "world": 162
+              }
+            }
+          ],
+          "seeds": [
+            8131
+          ],
+          "steady_s": 87.1221266089999,
+          "wall_s": 103.11051871500013
+        },
+        {
+          "graph": {
+            "capture_count": 0,
+            "kind": "native",
+            "replays": 0
+          },
+          "mode": "base",
+          "reserved_mib": 134.0,
+          "rows": [
+            {
+              "actions": 131072,
+              "actor": "dc0c534179b7f6a48dc867fc699241e003650ec6437a4c81c9ce1bef08c7f6d7",
+              "checkpoint": "98b7855f6026a99c1684f0f6797ada810c82f46cb0a9c14d7402dfddbeb66a19",
+              "mae": [
+                0.24849405884742737,
+                0.19526153802871704,
+                0.19511307775974274,
+                0.19858454167842865,
+                0.19042599201202393,
+                0.15702325105667114,
+                0.12836509943008423,
+                0.11616627126932144
+              ],
+              "norms": [
+                29.78495979309082,
+                55.051414489746094,
+                74.655517578125,
+                83.89216613769531,
+                86.78348541259766,
+                118.46768188476562,
+                141.47080993652344,
+                154.10255432128906
+              ],
+              "rewards": [
+                1.3494248390197754,
+                1.6137155294418335,
+                1.5334234237670898,
+                1.4084091186523438,
+                1.3195691108703613,
+                1.455523133277893,
+                1.6132830381393433,
+                1.7015326023101807
+              ],
+              "seed": 8132,
+              "state": {
+                "cpu": "665730f1ec66bd47972bcef1bd301b6e733a122a865ffef65bff9b561ac7603e",
+                "cuda": "c102e3aa011b07665cfb2139bed754e74a9c95ebfd4fba47adb554cc23bb2952",
+                "initial": "8c2a87bbf90c5f7cc7cc2b4df7c09ec066d673b0a39970ff68dbed0a449c0b19",
+                "optimizer": 17,
+                "schedule": "8cd6521b8b4ce3728602954b35254dd6fb1c7adb3dfeab9c8a1a0c04119522eb",
+                "serial": 0,
+                "update": 8
+              },
+              "totals": {
+                "complete": 0,
+                "cue": 1810,
+                "exchange_events": 103,
+                "falls": 0,
+                "joint_limit_events": 0,
+                "left": 38908,
+                "locked_windows": 0,
+                "partial": 0,
+                "recovery": 5094,
+                "right": 38908,
+                "stop": 19644,
+                "supported": 620,
+                "warn_any": 0,
+                "warn_linesearch": 0,
+                "warn_other": 0,
+                "warn_solver": 0
+              },
+              "warnings": null
+            }
+          ],
+          "seeds": [
+            8132
+          ],
+          "steady_s": 87.58385063599985,
+          "wall_s": 102.9284300459999
+        }
+      ]
+    }
+  },
+  "tests": {
+    "fixed-shared": [
+      {
+        "exact": true,
+        "checkpoint_differences": [],
+        "log_differences": []
+      },
+      {
+        "exact": true,
+        "checkpoint_differences": [],
+        "log_differences": []
+      },
+      {
+        "exact": true,
+        "checkpoint_differences": [],
+        "log_differences": []
+      },
+      {
+        "exact": true,
+        "checkpoint_differences": [],
+        "log_differences": []
+      }
+    ],
+    "fixed-eager": [
+      {
+        "exact": true,
+        "checkpoint_differences": [],
+        "log_differences": []
+      },
+      {
+        "exact": true,
+        "checkpoint_differences": [],
+        "log_differences": []
+      },
+      {
+        "exact": true,
+        "checkpoint_differences": [],
+        "log_differences": []
+      },
+      {
+        "exact": true,
+        "checkpoint_differences": [],
+        "log_differences": []
+      }
+    ],
+    "stock-processes": [
+      {
+        "exact": false,
+        "checkpoint_differences": [
+          [
+            1,
+            "actor",
+            "actor/0.weight"
+          ],
+          [
+            1,
+            "critic",
+            "critic/0.weight"
+          ],
+          [
+            1,
+            "aux",
+            "aux/0.weight"
+          ],
+          [
+            1,
+            "optimizer",
+            "optimizer/state/0/exp_avg"
+          ],
+          [
+            1,
+            "logstd",
+            "logstd"
+          ],
+          [
+            1,
+            "previous_gyro",
+            "previous_gyro"
+          ],
+          [
+            8,
+            "actor",
+            "actor/0.weight"
+          ],
+          [
+            8,
+            "critic",
+            "critic/0.weight"
+          ],
+          [
+            8,
+            "aux",
+            "aux/0.weight"
+          ],
+          [
+            8,
+            "optimizer",
+            "optimizer/state/0/exp_avg"
+          ],
+          [
+            8,
+            "logstd",
+            "logstd"
+          ],
+          [
+            8,
+            "previous_gyro",
+            "previous_gyro"
+          ]
+        ],
+        "log_differences": [
+          [
+            1,
+            "mean_reward"
+          ],
+          [
+            1,
+            "speed_mae"
+          ],
+          [
+            1,
+            "grad_norm"
+          ],
+          [
+            1,
+            "actor_loss"
+          ],
+          [
+            1,
+            "critic_loss"
+          ],
+          [
+            1,
+            "auxiliary_loss"
+          ],
+          [
+            1,
+            "totals"
+          ],
+          [
+            1,
+            "counts"
+          ],
+          [
+            2,
+            "mean_reward"
+          ],
+          [
+            2,
+            "speed_mae"
+          ],
+          [
+            2,
+            "grad_norm"
+          ],
+          [
+            2,
+            "actor_loss"
+          ],
+          [
+            2,
+            "critic_loss"
+          ],
+          [
+            2,
+            "auxiliary_loss"
+          ],
+          [
+            2,
+            "totals"
+          ],
+          [
+            2,
+            "counts"
+          ],
+          [
+            3,
+            "mean_reward"
+          ],
+          [
+            3,
+            "speed_mae"
+          ],
+          [
+            3,
+            "grad_norm"
+          ],
+          [
+            3,
+            "actor_loss"
+          ],
+          [
+            3,
+            "critic_loss"
+          ],
+          [
+            3,
+            "auxiliary_loss"
+          ],
+          [
+            3,
+            "totals"
+          ],
+          [
+            3,
+            "counts"
+          ],
+          [
+            4,
+            "mean_reward"
+          ],
+          [
+            4,
+            "speed_mae"
+          ],
+          [
+            4,
+            "grad_norm"
+          ],
+          [
+            4,
+            "actor_loss"
+          ],
+          [
+            4,
+            "critic_loss"
+          ],
+          [
+            4,
+            "auxiliary_loss"
+          ],
+          [
+            4,
+            "totals"
+          ],
+          [
+            4,
+            "counts"
+          ],
+          [
+            5,
+            "mean_reward"
+          ],
+          [
+            5,
+            "speed_mae"
+          ],
+          [
+            5,
+            "grad_norm"
+          ],
+          [
+            5,
+            "actor_loss"
+          ],
+          [
+            5,
+            "critic_loss"
+          ],
+          [
+            5,
+            "auxiliary_loss"
+          ],
+          [
+            5,
+            "totals"
+          ],
+          [
+            5,
+            "counts"
+          ],
+          [
+            6,
+            "mean_reward"
+          ],
+          [
+            6,
+            "speed_mae"
+          ],
+          [
+            6,
+            "grad_norm"
+          ],
+          [
+            6,
+            "actor_loss"
+          ],
+          [
+            6,
+            "critic_loss"
+          ],
+          [
+            6,
+            "auxiliary_loss"
+          ],
+          [
+            6,
+            "totals"
+          ],
+          [
+            6,
+            "counts"
+          ],
+          [
+            7,
+            "mean_reward"
+          ],
+          [
+            7,
+            "speed_mae"
+          ],
+          [
+            7,
+            "grad_norm"
+          ],
+          [
+            7,
+            "actor_loss"
+          ],
+          [
+            7,
+            "critic_loss"
+          ],
+          [
+            7,
+            "auxiliary_loss"
+          ],
+          [
+            7,
+            "totals"
+          ],
+          [
+            7,
+            "counts"
+          ],
+          [
+            8,
+            "mean_reward"
+          ],
+          [
+            8,
+            "speed_mae"
+          ],
+          [
+            8,
+            "grad_norm"
+          ],
+          [
+            8,
+            "actor_loss"
+          ],
+          [
+            8,
+            "critic_loss"
+          ],
+          [
+            8,
+            "auxiliary_loss"
+          ],
+          [
+            8,
+            "totals"
+          ],
+          [
+            8,
+            "counts"
+          ]
+        ]
+      },
+      {
+        "exact": false,
+        "checkpoint_differences": [
+          [
+            1,
+            "actor",
+            "actor/0.weight"
+          ],
+          [
+            1,
+            "critic",
+            "critic/0.weight"
+          ],
+          [
+            1,
+            "aux",
+            "aux/0.weight"
+          ],
+          [
+            1,
+            "optimizer",
+            "optimizer/state/0/exp_avg"
+          ],
+          [
+            1,
+            "logstd",
+            "logstd"
+          ],
+          [
+            1,
+            "previous_gyro",
+            "previous_gyro"
+          ],
+          [
+            8,
+            "actor",
+            "actor/0.weight"
+          ],
+          [
+            8,
+            "critic",
+            "critic/0.weight"
+          ],
+          [
+            8,
+            "aux",
+            "aux/0.weight"
+          ],
+          [
+            8,
+            "optimizer",
+            "optimizer/state/0/exp_avg"
+          ],
+          [
+            8,
+            "logstd",
+            "logstd"
+          ],
+          [
+            8,
+            "previous_gyro",
+            "previous_gyro"
+          ]
+        ],
+        "log_differences": [
+          [
+            1,
+            "mean_reward"
+          ],
+          [
+            1,
+            "speed_mae"
+          ],
+          [
+            1,
+            "grad_norm"
+          ],
+          [
+            1,
+            "actor_loss"
+          ],
+          [
+            1,
+            "critic_loss"
+          ],
+          [
+            1,
+            "auxiliary_loss"
+          ],
+          [
+            1,
+            "totals"
+          ],
+          [
+            1,
+            "counts"
+          ],
+          [
+            2,
+            "mean_reward"
+          ],
+          [
+            2,
+            "speed_mae"
+          ],
+          [
+            2,
+            "grad_norm"
+          ],
+          [
+            2,
+            "actor_loss"
+          ],
+          [
+            2,
+            "critic_loss"
+          ],
+          [
+            2,
+            "auxiliary_loss"
+          ],
+          [
+            2,
+            "totals"
+          ],
+          [
+            2,
+            "counts"
+          ],
+          [
+            3,
+            "mean_reward"
+          ],
+          [
+            3,
+            "speed_mae"
+          ],
+          [
+            3,
+            "grad_norm"
+          ],
+          [
+            3,
+            "actor_loss"
+          ],
+          [
+            3,
+            "critic_loss"
+          ],
+          [
+            3,
+            "auxiliary_loss"
+          ],
+          [
+            3,
+            "totals"
+          ],
+          [
+            3,
+            "counts"
+          ],
+          [
+            4,
+            "mean_reward"
+          ],
+          [
+            4,
+            "speed_mae"
+          ],
+          [
+            4,
+            "grad_norm"
+          ],
+          [
+            4,
+            "actor_loss"
+          ],
+          [
+            4,
+            "critic_loss"
+          ],
+          [
+            4,
+            "auxiliary_loss"
+          ],
+          [
+            4,
+            "totals"
+          ],
+          [
+            4,
+            "counts"
+          ],
+          [
+            5,
+            "mean_reward"
+          ],
+          [
+            5,
+            "speed_mae"
+          ],
+          [
+            5,
+            "grad_norm"
+          ],
+          [
+            5,
+            "actor_loss"
+          ],
+          [
+            5,
+            "critic_loss"
+          ],
+          [
+            5,
+            "auxiliary_loss"
+          ],
+          [
+            5,
+            "totals"
+          ],
+          [
+            5,
+            "counts"
+          ],
+          [
+            6,
+            "mean_reward"
+          ],
+          [
+            6,
+            "speed_mae"
+          ],
+          [
+            6,
+            "grad_norm"
+          ],
+          [
+            6,
+            "actor_loss"
+          ],
+          [
+            6,
+            "critic_loss"
+          ],
+          [
+            6,
+            "auxiliary_loss"
+          ],
+          [
+            6,
+            "totals"
+          ],
+          [
+            6,
+            "counts"
+          ],
+          [
+            7,
+            "mean_reward"
+          ],
+          [
+            7,
+            "speed_mae"
+          ],
+          [
+            7,
+            "grad_norm"
+          ],
+          [
+            7,
+            "actor_loss"
+          ],
+          [
+            7,
+            "critic_loss"
+          ],
+          [
+            7,
+            "auxiliary_loss"
+          ],
+          [
+            7,
+            "totals"
+          ],
+          [
+            7,
+            "counts"
+          ],
+          [
+            8,
+            "mean_reward"
+          ],
+          [
+            8,
+            "speed_mae"
+          ],
+          [
+            8,
+            "grad_norm"
+          ],
+          [
+            8,
+            "actor_loss"
+          ],
+          [
+            8,
+            "critic_loss"
+          ],
+          [
+            8,
+            "auxiliary_loss"
+          ],
+          [
+            8,
+            "totals"
+          ],
+          [
+            8,
+            "counts"
+          ]
+        ]
+      },
+      {
+        "exact": false,
+        "checkpoint_differences": [
+          [
+            1,
+            "actor",
+            "actor/0.weight"
+          ],
+          [
+            1,
+            "critic",
+            "critic/0.weight"
+          ],
+          [
+            1,
+            "aux",
+            "aux/0.weight"
+          ],
+          [
+            1,
+            "optimizer",
+            "optimizer/state/0/exp_avg"
+          ],
+          [
+            1,
+            "logstd",
+            "logstd"
+          ],
+          [
+            1,
+            "previous_gyro",
+            "previous_gyro"
+          ],
+          [
+            8,
+            "actor",
+            "actor/0.weight"
+          ],
+          [
+            8,
+            "critic",
+            "critic/0.weight"
+          ],
+          [
+            8,
+            "aux",
+            "aux/0.weight"
+          ],
+          [
+            8,
+            "optimizer",
+            "optimizer/state/0/exp_avg"
+          ],
+          [
+            8,
+            "logstd",
+            "logstd"
+          ],
+          [
+            8,
+            "previous_gyro",
+            "previous_gyro"
+          ]
+        ],
+        "log_differences": [
+          [
+            1,
+            "mean_reward"
+          ],
+          [
+            1,
+            "speed_mae"
+          ],
+          [
+            1,
+            "grad_norm"
+          ],
+          [
+            1,
+            "actor_loss"
+          ],
+          [
+            1,
+            "critic_loss"
+          ],
+          [
+            1,
+            "auxiliary_loss"
+          ],
+          [
+            1,
+            "totals"
+          ],
+          [
+            1,
+            "counts"
+          ],
+          [
+            2,
+            "mean_reward"
+          ],
+          [
+            2,
+            "speed_mae"
+          ],
+          [
+            2,
+            "grad_norm"
+          ],
+          [
+            2,
+            "actor_loss"
+          ],
+          [
+            2,
+            "critic_loss"
+          ],
+          [
+            2,
+            "auxiliary_loss"
+          ],
+          [
+            2,
+            "totals"
+          ],
+          [
+            2,
+            "counts"
+          ],
+          [
+            3,
+            "mean_reward"
+          ],
+          [
+            3,
+            "speed_mae"
+          ],
+          [
+            3,
+            "grad_norm"
+          ],
+          [
+            3,
+            "actor_loss"
+          ],
+          [
+            3,
+            "critic_loss"
+          ],
+          [
+            3,
+            "auxiliary_loss"
+          ],
+          [
+            3,
+            "totals"
+          ],
+          [
+            3,
+            "counts"
+          ],
+          [
+            4,
+            "mean_reward"
+          ],
+          [
+            4,
+            "speed_mae"
+          ],
+          [
+            4,
+            "grad_norm"
+          ],
+          [
+            4,
+            "actor_loss"
+          ],
+          [
+            4,
+            "critic_loss"
+          ],
+          [
+            4,
+            "auxiliary_loss"
+          ],
+          [
+            4,
+            "totals"
+          ],
+          [
+            4,
+            "counts"
+          ],
+          [
+            5,
+            "mean_reward"
+          ],
+          [
+            5,
+            "speed_mae"
+          ],
+          [
+            5,
+            "grad_norm"
+          ],
+          [
+            5,
+            "actor_loss"
+          ],
+          [
+            5,
+            "critic_loss"
+          ],
+          [
+            5,
+            "auxiliary_loss"
+          ],
+          [
+            5,
+            "totals"
+          ],
+          [
+            5,
+            "counts"
+          ],
+          [
+            6,
+            "mean_reward"
+          ],
+          [
+            6,
+            "speed_mae"
+          ],
+          [
+            6,
+            "grad_norm"
+          ],
+          [
+            6,
+            "actor_loss"
+          ],
+          [
+            6,
+            "critic_loss"
+          ],
+          [
+            6,
+            "auxiliary_loss"
+          ],
+          [
+            6,
+            "totals"
+          ],
+          [
+            6,
+            "counts"
+          ],
+          [
+            7,
+            "mean_reward"
+          ],
+          [
+            7,
+            "speed_mae"
+          ],
+          [
+            7,
+            "grad_norm"
+          ],
+          [
+            7,
+            "actor_loss"
+          ],
+          [
+            7,
+            "critic_loss"
+          ],
+          [
+            7,
+            "auxiliary_loss"
+          ],
+          [
+            7,
+            "totals"
+          ],
+          [
+            7,
+            "counts"
+          ],
+          [
+            8,
+            "mean_reward"
+          ],
+          [
+            8,
+            "speed_mae"
+          ],
+          [
+            8,
+            "grad_norm"
+          ],
+          [
+            8,
+            "actor_loss"
+          ],
+          [
+            8,
+            "critic_loss"
+          ],
+          [
+            8,
+            "auxiliary_loss"
+          ],
+          [
+            8,
+            "totals"
+          ],
+          [
+            8,
+            "counts"
+          ]
+        ]
+      },
+      {
+        "exact": false,
+        "checkpoint_differences": [
+          [
+            1,
+            "actor",
+            "actor/0.weight"
+          ],
+          [
+            1,
+            "critic",
+            "critic/0.weight"
+          ],
+          [
+            1,
+            "aux",
+            "aux/0.weight"
+          ],
+          [
+            1,
+            "optimizer",
+            "optimizer/state/0/exp_avg"
+          ],
+          [
+            1,
+            "logstd",
+            "logstd"
+          ],
+          [
+            1,
+            "previous_gyro",
+            "previous_gyro"
+          ],
+          [
+            8,
+            "actor",
+            "actor/0.weight"
+          ],
+          [
+            8,
+            "critic",
+            "critic/0.weight"
+          ],
+          [
+            8,
+            "aux",
+            "aux/0.weight"
+          ],
+          [
+            8,
+            "optimizer",
+            "optimizer/state/0/exp_avg"
+          ],
+          [
+            8,
+            "logstd",
+            "logstd"
+          ],
+          [
+            8,
+            "previous_gyro",
+            "previous_gyro"
+          ]
+        ],
+        "log_differences": [
+          [
+            1,
+            "mean_reward"
+          ],
+          [
+            1,
+            "speed_mae"
+          ],
+          [
+            1,
+            "grad_norm"
+          ],
+          [
+            1,
+            "actor_loss"
+          ],
+          [
+            1,
+            "critic_loss"
+          ],
+          [
+            1,
+            "auxiliary_loss"
+          ],
+          [
+            1,
+            "totals"
+          ],
+          [
+            1,
+            "counts"
+          ],
+          [
+            2,
+            "mean_reward"
+          ],
+          [
+            2,
+            "speed_mae"
+          ],
+          [
+            2,
+            "grad_norm"
+          ],
+          [
+            2,
+            "actor_loss"
+          ],
+          [
+            2,
+            "critic_loss"
+          ],
+          [
+            2,
+            "auxiliary_loss"
+          ],
+          [
+            2,
+            "totals"
+          ],
+          [
+            2,
+            "counts"
+          ],
+          [
+            3,
+            "mean_reward"
+          ],
+          [
+            3,
+            "speed_mae"
+          ],
+          [
+            3,
+            "grad_norm"
+          ],
+          [
+            3,
+            "actor_loss"
+          ],
+          [
+            3,
+            "critic_loss"
+          ],
+          [
+            3,
+            "auxiliary_loss"
+          ],
+          [
+            3,
+            "totals"
+          ],
+          [
+            3,
+            "counts"
+          ],
+          [
+            4,
+            "mean_reward"
+          ],
+          [
+            4,
+            "speed_mae"
+          ],
+          [
+            4,
+            "grad_norm"
+          ],
+          [
+            4,
+            "actor_loss"
+          ],
+          [
+            4,
+            "critic_loss"
+          ],
+          [
+            4,
+            "auxiliary_loss"
+          ],
+          [
+            4,
+            "totals"
+          ],
+          [
+            4,
+            "counts"
+          ],
+          [
+            5,
+            "mean_reward"
+          ],
+          [
+            5,
+            "speed_mae"
+          ],
+          [
+            5,
+            "grad_norm"
+          ],
+          [
+            5,
+            "actor_loss"
+          ],
+          [
+            5,
+            "critic_loss"
+          ],
+          [
+            5,
+            "auxiliary_loss"
+          ],
+          [
+            5,
+            "totals"
+          ],
+          [
+            5,
+            "counts"
+          ],
+          [
+            6,
+            "mean_reward"
+          ],
+          [
+            6,
+            "speed_mae"
+          ],
+          [
+            6,
+            "grad_norm"
+          ],
+          [
+            6,
+            "actor_loss"
+          ],
+          [
+            6,
+            "critic_loss"
+          ],
+          [
+            6,
+            "auxiliary_loss"
+          ],
+          [
+            6,
+            "totals"
+          ],
+          [
+            6,
+            "counts"
+          ],
+          [
+            7,
+            "mean_reward"
+          ],
+          [
+            7,
+            "speed_mae"
+          ],
+          [
+            7,
+            "grad_norm"
+          ],
+          [
+            7,
+            "actor_loss"
+          ],
+          [
+            7,
+            "critic_loss"
+          ],
+          [
+            7,
+            "auxiliary_loss"
+          ],
+          [
+            7,
+            "totals"
+          ],
+          [
+            7,
+            "counts"
+          ],
+          [
+            8,
+            "mean_reward"
+          ],
+          [
+            8,
+            "speed_mae"
+          ],
+          [
+            8,
+            "grad_norm"
+          ],
+          [
+            8,
+            "actor_loss"
+          ],
+          [
+            8,
+            "critic_loss"
+          ],
+          [
+            8,
+            "auxiliary_loss"
+          ],
+          [
+            8,
+            "totals"
+          ],
+          [
+            8,
+            "counts"
+          ]
+        ]
+      }
+    ]
+  },
+  "gains_of_fixed_shared_over": {
+    "fixed-processes": {
+      "training_seconds": 2.8771058708360275,
+      "steady_seconds": 3.0282244010374786,
+      "outer_seconds": 2.9713004879998035
+    },
+    "fixed-eager": {
+      "training_seconds": 1.1134494769261838,
+      "steady_seconds": 1.1992722634491553,
+      "outer_seconds": 1.1148344013410785
+    },
+    "stock-processes": {
+      "training_seconds": 2.8290339850715114,
+      "steady_seconds": 2.9819418136559546,
+      "outer_seconds": 2.932721010550436
+    }
+  },
+  "scope": "Same four seeds and action budgets. Stock is a noisy speed reference. Checkpoint equality compares the same ordered solver. No production measurements."
+}

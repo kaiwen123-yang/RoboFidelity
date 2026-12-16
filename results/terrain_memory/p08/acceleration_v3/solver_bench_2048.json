@@ -1,0 +1,352 @@
+{
+  "worlds": 2048,
+  "steps": 28,
+  "seed": 8421,
+  "input_hash": "a8ef65c275829e81dd5a6e613086df4c9b09d10f2602d964cb49558ecfb9877e",
+  "by_mode": {
+    "fixed": {
+      "exact": true,
+      "rate": [
+        17137.91288699009,
+        16427.351700262305
+      ],
+      "mean": 16782.632293626197,
+      "ratio": 1.0
+    },
+    "stock": {
+      "exact": false,
+      "rate": [
+        16845.82476649226,
+        15570.719716227783
+      ],
+      "mean": 16208.27224136002,
+      "ratio": 0.9657765216911587
+    },
+    "early": {
+      "exact": true,
+      "rate": [
+        16077.987350151847,
+        15405.160990814275
+      ],
+      "mean": 15741.574170483062,
+      "ratio": 0.9379681265174049
+    },
+    "tail": {
+      "exact": true,
+      "rate": [
+        17406.397952287727,
+        16338.18849865623
+      ],
+      "mean": 16872.293225471978,
+      "ratio": 1.005342483245601
+    },
+    "h64": {
+      "exact": true,
+      "rate": [
+        16994.422082026475,
+        16119.885243104505
+      ],
+      "mean": 16557.15366256549,
+      "ratio": 0.986564763672601
+    },
+    "tail64": {
+      "exact": true,
+      "rate": [
+        17678.905729255508,
+        16836.65336883635
+      ],
+      "mean": 17257.77954904593,
+      "ratio": 1.0283118432857632
+    },
+    "fused": {
+      "exact": true,
+      "rate": [
+        16521.152974468565,
+        16106.851366145203
+      ],
+      "mean": 16314.002170306885,
+      "ratio": 0.9720764826923313
+    }
+  },
+  "runs": [
+    {
+      "mode": "fixed",
+      "rate": 17137.91288699009,
+      "steady_s": 3.107029447000059,
+      "hash": "49d8ba189b9c8af48d63d5b557d87b691a2de2131a58a28e07de3a8b697ac7b7",
+      "differences": {},
+      "warnings": 0,
+      "falls": 0
+    },
+    {
+      "mode": "stock",
+      "rate": 16845.82476649226,
+      "steady_s": 3.1609019289999196,
+      "hash": "4328127c9ae518c48348414e6e41ba56ca551a602ce477c55ebd9aa7b132840f",
+      "differences": {
+        "q": {
+          "max_abs": 0.0036253929138183594,
+          "rms": 0.00014516815595428498,
+          "changed": 976262,
+          "first_action": 0
+        },
+        "v": {
+          "max_abs": 1.5033793449401855,
+          "rms": 0.028259290814166636,
+          "changed": 1011708,
+          "first_action": 0
+        },
+        "fz": {
+          "max_abs": 839.9603271484375,
+          "rms": 33.68333179691251,
+          "changed": 1240013,
+          "first_action": 0
+        },
+        "xy": {
+          "max_abs": 0.014879563823342323,
+          "rms": 0.0006405554354850043,
+          "changed": 1102971,
+          "first_action": 0
+        },
+        "up": {
+          "max_abs": 0.00010609626770019531,
+          "rms": 5.836721387224244e-06,
+          "changed": 42272,
+          "first_action": 1
+        },
+        "label": {
+          "max_abs": 1.041203260421753,
+          "rms": 0.10048966815195365,
+          "changed": 175702,
+          "first_action": 0
+        },
+        "quality": {
+          "max_abs": 1.0,
+          "rms": 0.09701060123093774,
+          "changed": 22714,
+          "first_action": 0
+        },
+        "swap": {
+          "max_abs": 1.0,
+          "rms": 0.004175956904881631,
+          "changed": 1,
+          "first_action": 19
+        },
+        "support": {
+          "max_abs": 1.0,
+          "rms": 0.038273277230987154,
+          "changed": 84,
+          "first_action": 4
+        },
+        "bonus": {
+          "max_abs": 1.600000023841858,
+          "rms": 0.006725832629496939,
+          "changed": 26980,
+          "first_action": 0
+        },
+        "held": {
+          "max_abs": 40.0,
+          "rms": 0.5294250429627139,
+          "changed": 313,
+          "first_action": 2
+        },
+        "contact": {
+          "changed": 223879
+        },
+        "unloaded": {
+          "changed": 222879
+        },
+        "quiet": {
+          "changed": 1046
+        }
+      },
+      "warnings": 0,
+      "falls": 0
+    },
+    {
+      "mode": "early",
+      "rate": 16077.987350151847,
+      "steady_s": 3.311857314000008,
+      "hash": "49d8ba189b9c8af48d63d5b557d87b691a2de2131a58a28e07de3a8b697ac7b7",
+      "differences": {},
+      "warnings": 0,
+      "falls": 0
+    },
+    {
+      "mode": "tail",
+      "rate": 17406.397952287727,
+      "steady_s": 3.0591050570001244,
+      "hash": "49d8ba189b9c8af48d63d5b557d87b691a2de2131a58a28e07de3a8b697ac7b7",
+      "differences": {},
+      "warnings": 0,
+      "falls": 0
+    },
+    {
+      "mode": "h64",
+      "rate": 16994.422082026475,
+      "steady_s": 3.133263358000022,
+      "hash": "49d8ba189b9c8af48d63d5b557d87b691a2de2131a58a28e07de3a8b697ac7b7",
+      "differences": {},
+      "warnings": 0,
+      "falls": 0
+    },
+    {
+      "mode": "tail64",
+      "rate": 17678.905729255508,
+      "steady_s": 3.011951124999996,
+      "hash": "49d8ba189b9c8af48d63d5b557d87b691a2de2131a58a28e07de3a8b697ac7b7",
+      "differences": {},
+      "warnings": 0,
+      "falls": 0
+    },
+    {
+      "mode": "fused",
+      "rate": 16521.152974468565,
+      "steady_s": 3.223019608999948,
+      "hash": "49d8ba189b9c8af48d63d5b557d87b691a2de2131a58a28e07de3a8b697ac7b7",
+      "differences": {},
+      "warnings": 0,
+      "falls": 0
+    },
+    {
+      "mode": "fused",
+      "rate": 16106.851366145203,
+      "steady_s": 3.3059223549998933,
+      "hash": "49d8ba189b9c8af48d63d5b557d87b691a2de2131a58a28e07de3a8b697ac7b7",
+      "differences": {},
+      "warnings": 0,
+      "falls": 0
+    },
+    {
+      "mode": "tail64",
+      "rate": 16836.65336883635,
+      "steady_s": 3.1626237609998498,
+      "hash": "49d8ba189b9c8af48d63d5b557d87b691a2de2131a58a28e07de3a8b697ac7b7",
+      "differences": {},
+      "warnings": 0,
+      "falls": 0
+    },
+    {
+      "mode": "h64",
+      "rate": 16119.885243104505,
+      "steady_s": 3.3032493219998287,
+      "hash": "49d8ba189b9c8af48d63d5b557d87b691a2de2131a58a28e07de3a8b697ac7b7",
+      "differences": {},
+      "warnings": 0,
+      "falls": 0
+    },
+    {
+      "mode": "tail",
+      "rate": 16338.18849865623,
+      "steady_s": 3.2591128449998905,
+      "hash": "49d8ba189b9c8af48d63d5b557d87b691a2de2131a58a28e07de3a8b697ac7b7",
+      "differences": {},
+      "warnings": 0,
+      "falls": 0
+    },
+    {
+      "mode": "early",
+      "rate": 15405.160990814275,
+      "steady_s": 3.45650396200017,
+      "hash": "49d8ba189b9c8af48d63d5b557d87b691a2de2131a58a28e07de3a8b697ac7b7",
+      "differences": {},
+      "warnings": 0,
+      "falls": 0
+    },
+    {
+      "mode": "stock",
+      "rate": 15570.719716227783,
+      "steady_s": 3.4197520069997154,
+      "hash": "3791b4358298b137eef3dd70762120ec3c712ffa1b83e341ee937b63457dcf26",
+      "differences": {
+        "q": {
+          "max_abs": 0.0036235451698303223,
+          "rms": 0.0001445017055747418,
+          "changed": 976474,
+          "first_action": 0
+        },
+        "v": {
+          "max_abs": 1.3321815729141235,
+          "rms": 0.02827111670780914,
+          "changed": 1012108,
+          "first_action": 0
+        },
+        "fz": {
+          "max_abs": 850.5864868164062,
+          "rms": 33.70443972343576,
+          "changed": 1240573,
+          "first_action": 0
+        },
+        "xy": {
+          "max_abs": 0.015508532524108887,
+          "rms": 0.0006391518160262799,
+          "changed": 1103215,
+          "first_action": 0
+        },
+        "up": {
+          "max_abs": 7.778406143188477e-05,
+          "rms": 5.62450819406615e-06,
+          "changed": 42340,
+          "first_action": 1
+        },
+        "label": {
+          "max_abs": 1.0212777853012085,
+          "rms": 0.10023952917373168,
+          "changed": 175791,
+          "first_action": 0
+        },
+        "quality": {
+          "max_abs": 1.0,
+          "rms": 0.09428825022276427,
+          "changed": 22695,
+          "first_action": 0
+        },
+        "swap": {
+          "max_abs": 1.0,
+          "rms": 0.004175956904881631,
+          "changed": 1,
+          "first_action": 19
+        },
+        "support": {
+          "max_abs": 1.0,
+          "rms": 0.0373508940416998,
+          "changed": 80,
+          "first_action": 4
+        },
+        "bonus": {
+          "max_abs": 1.600000023841858,
+          "rms": 0.006727886614314854,
+          "changed": 26964,
+          "first_action": 0
+        },
+        "held": {
+          "max_abs": 40.0,
+          "rms": 0.591955700487195,
+          "changed": 340,
+          "first_action": 2
+        },
+        "contact": {
+          "changed": 224174
+        },
+        "unloaded": {
+          "changed": 223110
+        },
+        "quiet": {
+          "changed": 986
+        }
+      },
+      "warnings": 0,
+      "falls": 0
+    },
+    {
+      "mode": "fixed",
+      "rate": 16427.351700262305,
+      "steady_s": 3.241423266000311,
+      "hash": "49d8ba189b9c8af48d63d5b557d87b691a2de2131a58a28e07de3a8b697ac7b7",
+      "differences": {},
+      "warnings": 0,
+      "falls": 0
+    }
+  ],
+  "scope": "Tanh-normal open-loop targets. First 2 actions excluded from rates. Two orders. Fixed is the reference for numerical equality. Not end-to-end training."
+}

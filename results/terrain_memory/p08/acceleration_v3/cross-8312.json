@@ -1,0 +1,65 @@
+{
+  "seed": 8312,
+  "steps": 24,
+  "lanes": 4,
+  "mode": "fixed",
+  "inputs": "9b1d33f13f903ed9d99c8272872d4d8e30ee8e327a3ea0526d6e7cab864bd494",
+  "fields": [
+    "q",
+    "v",
+    "u",
+    "tick",
+    "fz",
+    "xy",
+    "warn",
+    "fall",
+    "bad",
+    "up",
+    "label",
+    "quality",
+    "swap",
+    "support",
+    "bonus",
+    "locked",
+    "held"
+  ],
+  "warnings": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "results": [
+    {
+      "solo": "a1ebd8da93503ed566a556a2032e09437fbeca4edb4d30020732eb5fe3fe2e52",
+      "batch": "a1ebd8da93503ed566a556a2032e09437fbeca4edb4d30020732eb5fe3fe2e52",
+      "differences": {},
+      "reversed_batch": "a1ebd8da93503ed566a556a2032e09437fbeca4edb4d30020732eb5fe3fe2e52",
+      "exact": true
+    },
+    {
+      "solo": "1a0c2f582f85231aaa929185c25df5812921a3e073d389101abd7b8d3cf43fb7",
+      "batch": "1a0c2f582f85231aaa929185c25df5812921a3e073d389101abd7b8d3cf43fb7",
+      "differences": {},
+      "reversed_batch": "1a0c2f582f85231aaa929185c25df5812921a3e073d389101abd7b8d3cf43fb7",
+      "exact": true
+    },
+    {
+      "solo": "5826554303d11086f6688ef79decfcb2696c2f7f494a2fab82ac748778a7e2c6",
+      "batch": "5826554303d11086f6688ef79decfcb2696c2f7f494a2fab82ac748778a7e2c6",
+      "differences": {},
+      "reversed_batch": "5826554303d11086f6688ef79decfcb2696c2f7f494a2fab82ac748778a7e2c6",
+      "exact": true
+    },
+    {
+      "solo": "36a0c664f2b86d12cbcf7118c6fa05cae5abf4930c4fb4e4460c570b2e00a15e",
+      "batch": "36a0c664f2b86d12cbcf7118c6fa05cae5abf4930c4fb4e4460c570b2e00a15e",
+      "differences": {},
+      "reversed_batch": "36a0c664f2b86d12cbcf7118c6fa05cae5abf4930c4fb4e4460c570b2e00a15e",
+      "exact": true
+    }
+  ],
+  "exact": true
+}

@@ -1,0 +1,50 @@
+{
+  "base_rev": "cb492185223528d1cd6bb95f3f61f1c129f7e9f2",
+  "eligible": [
+    "vector"
+  ],
+  "tested_files": {
+    "scripts/p08/fast_vector.py": "9a271e7460b74222a44cda303b55fd90125f2535f77535ccee1c7ed1a7c1621c",
+    "scripts/p08/fast_graph.py": "cdf11c661b4ecfa05aba723cb3795b9910abcdf6131ba88ecc13c294714ee4f6",
+    "scripts/p08/fast_equiv.py": "f4ac6c36041485be579812dedd096a2cfa034e05be83f953919d0ecd69e447de",
+    "scripts/p08/fast_graph_test.py": "81b1daa909bf45e47e9373aaa588e276c91de999b3fef15d512a6120a84ad7c6",
+    "scripts/p08/fast_probe.py": "4930465ba170cb7cf303887db496a849f0504c99d8b6d0acbb1d44acdcb87cfa",
+    "scripts/p08/fast_parallel.py": "0a711c7ea0aaa94b06a61ffe9fe22fad96ae3008035f226f8a15c5f75694744c"
+  },
+  "pinned": [
+    "scripts/p03/cmd_common.py",
+    "scripts/p02x/gpu.py",
+    "scripts/p07/gait.py",
+    "scripts/p07/objectives.py",
+    "scripts/p06/train.py",
+    "scripts/p06/support.py",
+    "scripts/p08/train.py",
+    "scripts/p04/e12_eval.py",
+    "scripts/p04/e12_score.py",
+    "scripts/p02x/rigid_train.py"
+  ],
+  "local_evidence": {
+    "parallel.json": "5cf4f044542c150428bea60119420e3c2ce178c97267be01bbf5103c3ff29a6e",
+    "physics.json": "b1e2c3c4e337dc652bc038de4e3e7b68edb3680f3955238b10b05fe1c5a68d40",
+    "training.json": "ea6669d40558a3bcaf85ffed375e1b62be22449b0c541eedc3d49a597e685335"
+  },
+  "target_physics": [
+    8181,
+    8182
+  ],
+  "target_seeds": [
+    8127,
+    8128
+  ],
+  "thresholds": "physical tests per mode and lane in fast_equiv; stable speed ratio mean >=1.10 and worse comparison >=1.05; mean wall ratio >=1.05 vs two concurrent references. Strict budgets, policy arithmetic and counters plus closed-loop tolerances in fast_rules.",
+  "policy": "Only phase-1 fits. Existing commands, all evaluation endpoints, seeds and 512 update budget unchanged. No other mode allowed; retain native on failure.",
+  "protect_at": "2026-12-15T19:28:09+08:00",
+  "protect_jobs": [
+    "P04-dev-P8-contrast-ref-7661",
+    "P04-dev-P8-wide-actionmix-7661",
+    "P04-dev-P8-fit-band-8011",
+    "P04-dev-P8-fit-swap-8011",
+    "P04-dev-P8-fit-coupled-8011",
+    "P04-dev-P8-fit-peak-8011"
+  ]
+}

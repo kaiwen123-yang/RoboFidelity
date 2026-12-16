@@ -1,0 +1,6 @@
+# Linux or WSL. Use Python 3.13 for the recorded CPU session.
+# Select the matching PyTorch CPU build / package index for your system.
+# No package is needed by tools/check.py.
+numpy==2.5.5
+mujoco-core==4.0.0
+torch==2.13.0

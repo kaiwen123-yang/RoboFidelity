@@ -1,0 +1,187 @@
+{
+  "passed": true,
+  "device": "cpu",
+  "warp": "1.20.0",
+  "mujoco": "4.0.0",
+  "mjwarp": "4.0.0",
+  "source_sha256": {
+    "v3_solver_test.py": "3e7b93ccf2da2b66f57a90ebf9bbebe95ac9a373ac54346401a921e1eff5a61d",
+    "v3_solver.py": "57636a624e793444878ab9e1e47879de7b582d4da530ca673033b83affdee5cc",
+    "v3_reduce.py": "1bfe9f5258395313c7ceb18202231a36ac21fcb609fea1722c2955b81319a173",
+    "solver.py": "2c0c526b07cdd287f40c41e959728a032a99b7d89d079991d51ee3120ca0d761"
+  },
+  "xml_sha256": "31bb3a501d6bbf0e282088317cbda94cf6426f5b651a9cfa82320eaf951c446a",
+  "trajectory_sha256": "ef2137533ab002806982ed6564bbab17bc5b627d9bda13af5e536021d317ab32",
+  "input_sha256": "a0da9a3d650e85ce5852cdcfcdfa41a83a97539db33d314ff4cf52bf0367d42c",
+  "worlds": 6,
+  "steps_per_world": 210,
+  "commands_per_world": 21,
+  "input_scope": "Recorded initial state with fixed per-world perturbations and recorded joint targets.",
+  "timestep_s": 0.0002,
+  "solver_limit": 100,
+  "ls_limit": 50,
+  "tolerance": 1e-08,
+  "nconmax": 32,
+  "njmax": 160,
+  "observed_condim": [
+    3
+  ],
+  "fields": [
+    "solver_niter",
+    "overflow",
+    "qpos",
+    "qvel",
+    "qacc",
+    "qacc_warmstart",
+    "qfrc_constraint",
+    "nefc",
+    "efc.Ma",
+    "efc.force",
+    "efc.state"
+  ],
+  "reference_sha256": "496b6fee00fa934fb52f390f029193042b65d32f0574995235c0f492791425ce",
+  "min_nefc": 12,
+  "max_nefc": 24,
+  "overflow_events": 0,
+  "max_niter": 13,
+  "solver_loop_calls": 918,
+  "world_iterations": 2100,
+  "solver_hooks_restored": true,
+  "cases": [
+    {
+      "reduction": "native",
+      "mode": "stock",
+      "iteration_calls": 0,
+      "gate_calls": 0,
+      "tile_calls": 0,
+      "sha256": "496b6fee00fa934fb52f390f029193042b65d32f0574995235c0f492791425ce",
+      "changed_fields": {},
+      "bytes_equal": true
+    },
+    {
+      "reduction": "native",
+      "mode": "early",
+      "iteration_calls": 918,
+      "gate_calls": 918,
+      "tile_calls": 0,
+      "sha256": "496b6fee00fa934fb52f390f029193042b65d32f0574995235c0f492791425ce",
+      "changed_fields": {},
+      "bytes_equal": true
+    },
+    {
+      "reduction": "native",
+      "mode": "tail",
+      "iteration_calls": 918,
+      "gate_calls": 918,
+      "tile_calls": 0,
+      "sha256": "496b6fee00fa934fb52f390f029193042b65d32f0574995235c0f492791425ce",
+      "changed_fields": {},
+      "bytes_equal": true
+    },
+    {
+      "reduction": "native",
+      "mode": "h64",
+      "iteration_calls": 918,
+      "gate_calls": 0,
+      "tile_calls": 1128,
+      "sha256": "496b6fee00fa934fb52f390f029193042b65d32f0574995235c0f492791425ce",
+      "changed_fields": {},
+      "bytes_equal": true
+    },
+    {
+      "reduction": "native",
+      "mode": "tail64",
+      "iteration_calls": 918,
+      "gate_calls": 918,
+      "tile_calls": 1128,
+      "sha256": "496b6fee00fa934fb52f390f029193042b65d32f0574995235c0f492791425ce",
+      "changed_fields": {},
+      "bytes_equal": true
+    },
+    {
+      "reduction": "cone",
+      "mode": "stock",
+      "iteration_calls": 0,
+      "gate_calls": 0,
+      "tile_calls": 0,
+      "sha256": "496b6fee00fa934fb52f390f029193042b65d32f0574995235c0f492791425ce",
+      "changed_fields": {},
+      "bytes_equal": true
+    },
+    {
+      "reduction": "grad",
+      "mode": "stock",
+      "iteration_calls": 0,
+      "gate_calls": 0,
+      "tile_calls": 0,
+      "sha256": "496b6fee00fa934fb52f390f029193042b65d32f0574995235c0f492791425ce",
+      "changed_fields": {},
+      "bytes_equal": true
+    },
+    {
+      "reduction": "both",
+      "mode": "stock",
+      "iteration_calls": 0,
+      "gate_calls": 0,
+      "tile_calls": 0,
+      "sha256": "496b6fee00fa934fb52f390f029193042b65d32f0574995235c0f492791425ce",
+      "changed_fields": {},
+      "bytes_equal": true
+    },
+    {
+      "reduction": "both",
+      "mode": "early",
+      "iteration_calls": 918,
+      "gate_calls": 918,
+      "tile_calls": 0,
+      "sha256": "496b6fee00fa934fb52f390f029193042b65d32f0574995235c0f492791425ce",
+      "changed_fields": {},
+      "bytes_equal": true
+    },
+    {
+      "reduction": "both",
+      "mode": "tail",
+      "iteration_calls": 918,
+      "gate_calls": 918,
+      "tile_calls": 0,
+      "sha256": "496b6fee00fa934fb52f390f029193042b65d32f0574995235c0f492791425ce",
+      "changed_fields": {},
+      "bytes_equal": true
+    },
+    {
+      "reduction": "both",
+      "mode": "h64",
+      "iteration_calls": 918,
+      "gate_calls": 0,
+      "tile_calls": 1128,
+      "sha256": "496b6fee00fa934fb52f390f029193042b65d32f0574995235c0f492791425ce",
+      "changed_fields": {},
+      "bytes_equal": true
+    },
+    {
+      "reduction": "both",
+      "mode": "tail64",
+      "iteration_calls": 918,
+      "gate_calls": 918,
+      "tile_calls": 1128,
+      "sha256": "496b6fee00fa934fb52f390f029193042b65d32f0574995235c0f492791425ce",
+      "changed_fields": {},
+      "bytes_equal": true
+    }
+  ],
+  "mixed_condim": {
+    "geom": "FL",
+    "priority": 20,
+    "max_condim": 3,
+    "observed": [
+      1,
+      3
+    ],
+    "rejected": true,
+    "reason": "mixed contact dimensions"
+  },
+  "excluded": {
+    "fused": "CPU block_dim=1. The fused kernel assigns one lane to each of 18 DOFs and requires a 32-thread block."
+  },
+  "scope": "Open-loop CPU engineering regression. No GPU timing, parallel reduction, CUDA graph, closed-loop policy, or training-equivalence verdict."
+}

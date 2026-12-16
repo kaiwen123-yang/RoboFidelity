@@ -1,0 +1,107 @@
+{
+  "scope": "Local WSL rehearsal, first wave only. No D57 performance claims. The WSL GPU process list is empty so occupancy is not certified.",
+  "layouts": {
+    "A": {
+      "actions": 524288,
+      "checkpoint_readback": true,
+      "common_s": 30.362369298999965,
+      "cpu_cores": 4.517515743517786,
+      "exact_occupancy": false,
+      "index": 0,
+      "lanes": 4,
+      "mean_gpu_pct": 89.5,
+      "peak_gpu_mib": 3964,
+      "processes": 1,
+      "stage": "rate-A",
+      "steady_actions": 458752,
+      "steady_gpu_samples": 8,
+      "steady_s": 30.362369298999965,
+      "wall_s": 41.307482115999846,
+      "workers": [
+        120232
+      ],
+      "worlds": 2048,
+      "signature": {
+        "8111": "76e11e80a600e75d586e924e28098a9b30d2712360e9a173191e77593cffed7f",
+        "8112": "0911b51949f4ff113d0ca30660e7c8df5a54e63ea551d91a8f640a470f7b3494",
+        "8113": "f3624d42245814e4174a525e6f50f10c28cb7c3031195be8947eba8ccdf52027",
+        "8114": "8df1453cd69527fe673fc2a492d19fb0c9aaf56cc1508e64b1cb23a258c55957"
+      }
+    },
+    "fixed": {
+      "actions": 786432,
+      "checkpoint_readback": true,
+      "common_s": 150.50986903600005,
+      "cpu_cores": 10.277722951984966,
+      "exact_occupancy": false,
+      "index": 0,
+      "lanes": 1,
+      "mean_gpu_pct": 98.72972972972973,
+      "peak_gpu_mib": 5815,
+      "processes": 6,
+      "stage": "rate-fixed",
+      "steady_actions": 688128,
+      "steady_gpu_samples": 37,
+      "steady_s": 150.73369190300036,
+      "wall_s": 180.25078346200007,
+      "workers": [
+        120381,
+        120382,
+        120383,
+        120384,
+        120385,
+        120386
+      ],
+      "worlds": 3072,
+      "signature": {
+        "8111": "76e11e80a600e75d586e924e28098a9b30d2712360e9a173191e77593cffed7f",
+        "8112": "0911b51949f4ff113d0ca30660e7c8df5a54e63ea551d91a8f640a470f7b3494",
+        "8113": "f3624d42245814e4174a525e6f50f10c28cb7c3031195be8947eba8ccdf52027",
+        "8114": "8df1453cd69527fe673fc2a492d19fb0c9aaf56cc1508e64b1cb23a258c55957",
+        "8115": "54e01404327823ea7ae074dd5697186ef5a2c39166274da4c3ced510ad8cb85e",
+        "8116": "f7e5df35091e0ab5993db120235b7e82fbcc6c2485a667da088574d0e6331aeb"
+      }
+    },
+    "E": {
+      "actions": 2097152,
+      "checkpoint_readback": true,
+      "common_s": 134.24523411300015,
+      "cpu_cores": 4.287262232124173,
+      "exact_occupancy": false,
+      "index": 0,
+      "lanes": 8,
+      "mean_gpu_pct": 99.03030303030303,
+      "peak_gpu_mib": 8877,
+      "processes": 2,
+      "stage": "rate-E",
+      "steady_actions": 1835008,
+      "steady_gpu_samples": 33,
+      "steady_s": 134.75821653599996,
+      "wall_s": 161.88949773900003,
+      "workers": [
+        121076,
+        121077
+      ],
+      "worlds": 8192,
+      "signature": {
+        "8111": "76e11e80a600e75d586e924e28098a9b30d2712360e9a173191e77593cffed7f",
+        "8112": "0911b51949f4ff113d0ca30660e7c8df5a54e63ea551d91a8f640a470f7b3494",
+        "8113": "f3624d42245814e4174a525e6f50f10c28cb7c3031195be8947eba8ccdf52027",
+        "8114": "8df1453cd69527fe673fc2a492d19fb0c9aaf56cc1508e64b1cb23a258c55957",
+        "8115": "54e01404327823ea7ae074dd5697186ef5a2c39166274da4c3ced510ad8cb85e",
+        "8116": "f7e5df35091e0ab5993db120235b7e82fbcc6c2485a667da088574d0e6331aeb",
+        "8117": "344057d8d038774fdc758b378a18f01cb2d086edf52345e0f7b3e518b8befe72",
+        "8118": "b4583d7939655ec048173dd06b78cc6b8737c7e8466d44b43f2c51b01591a512",
+        "8119": "16bc4f15527db851dea28d180c023dd3d723327479f1f25bc79b034eaad7755e",
+        "8120": "74e35df2c27c3d02e04a3d7ffe19f39d0e53411068b9e7c7f61903a78dbb611a",
+        "8121": "a9f620b0ee1ecdd4833d6f652e915e9a60276d8879d13ffec59b1d4ad9271149",
+        "8122": "4394a6aaee747eeaa848df39995cb625a920c37131b72fcdba8fdd12c5a84b72",
+        "8123": "9e261fe2a6fab46b5ef28a390760e9db78790a94c158c7ed10b06c054e59e2ee",
+        "8124": "dd01f0d7de39e9a4fdead91b77ea88e167594a4e43d167c33fa028b22c6c5136",
+        "8125": "f65be2b75b860ae6456ee6e018e75c09fa6c54b92660eafce06dd26ac4addf6d",
+        "8126": "832c2e5cbb095652965d71fc54c84dce87a6b3d04aecced2136974b4ed05e6bb"
+      }
+    }
+  },
+  "all_overlapping_match": true
+}

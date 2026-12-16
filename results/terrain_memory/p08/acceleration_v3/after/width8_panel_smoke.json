@@ -1,0 +1,84 @@
+{
+  "status": "scored",
+  "arm": "coupled",
+  "panel": "now",
+  "seed": 8011,
+  "scores": {
+    "reference": {
+      "strict": 275,
+      "stops": {
+        "full": 288,
+        "fall": 32,
+        "joint_limit": 0,
+        "nonfinite": 0,
+        "before": 288,
+        "settled": 276,
+        "dense_settled": 275,
+        "speed": 288,
+        "progress": 288,
+        "joint": 276,
+        "dense_joint": 275,
+        "position_ok": 288,
+        "directed_joint": 276,
+        "directed_dense_joint": 275,
+        "exchange_joint": 275,
+        "fall_pre": 0,
+        "fall_wait": 0,
+        "fall_early": 0,
+        "fall_late": 32,
+        "n": 320,
+        "valid_post": 320,
+        "post_switch": 320,
+        "post_switch_full": 288,
+        "post_m": [
+          0.1263899041478935,
+          0.17789506908337124,
+          0.23444074723464417
+        ],
+        "post_J": [
+          11.977152127627566,
+          15.732433497579478,
+          21.7216620361006
+        ],
+        "post_J_per_m": [
+          75.73270672349162,
+          89.73757502585768,
+          105.46088841313296
+        ],
+        "fall_from_release_s": [
+          3.491,
+          3.59,
+          3.709
+        ]
+      },
+      "all384": {
+        "n": 384,
+        "completed": 352,
+        "failed": 32,
+        "fall": 32,
+        "joint_limit": 0,
+        "nonfinite": 0,
+        "warnings": 0
+      },
+      "matrix": "af203ed1ed877a450510f9926897603ae85f1204a80b83e0033002e5384e1d8c"
+    }
+  },
+  "bindings": {
+    "reference": {
+      "actor_source": "reference",
+      "checkpoint": "4eee09d183298b89e9e1b0068e19bbb6e7c44fe2e7aaad146e7706684fb6bd78"
+    },
+    "A": {
+      "actor_source": "reference",
+      "checkpoint": "4eee09d183298b89e9e1b0068e19bbb6e7c44fe2e7aaad146e7706684fb6bd78"
+    },
+    "E": {
+      "actor_source": "reference",
+      "checkpoint": "4eee09d183298b89e9e1b0068e19bbb6e7c44fe2e7aaad146e7706684fb6bd78"
+    }
+  },
+  "executions": 1,
+  "solver": "fixed",
+  "engineering_only": true,
+  "fixture_note": "Offline WSL wiring check with existing 8011 coupled weights. Same checkpoint in all three slots. Only the identical-actor branch, no 8013 result. Mesh paths remapped to local Go2 assets."
+}

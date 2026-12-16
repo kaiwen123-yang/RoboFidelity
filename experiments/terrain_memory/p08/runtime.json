@@ -1,0 +1,65 @@
+{
+  "contrast": {
+    "source": "2aaa54f9ab4de69757c7001eddfdeb29bd842f70",
+    "registry": "a8c6cc4afcb962770598e1c40bb1329f91bda2e32bac2b787e8fa0aca9df417d",
+    "jobs": 12,
+    "started": "2026-12-15T17:45:16+08:00",
+    "positions": 0
+  },
+  "rigid": {
+    "source": "569d3f8ca149d1efc8bfcde997c48bd9b6455fb7",
+    "registry": "1cb9f1751bb3294416bcd1ea525652189034748908defd929b31adb26a7f1144",
+    "jobs": 90,
+    "started": "2026-12-15T17:37:42+08:00",
+    "positions": 28800
+  },
+  "recover": {
+    "source": "759f54b8b45eeae81d4bc2a728f70f5c4c55328f",
+    "registry": "25f02d40d182614abb44616c970a9968f5b36446cfb856b061dbb70705aa0931",
+    "jobs": 3,
+    "started": "2026-12-15T17:43:10+08:00",
+    "positions": 0
+  },
+  "bench": {
+    "source": "b0d509a99f07b98ccd5b8a9730858100f26c2a8c",
+    "registry": "52775939442b3e5d0df9ea8a9f669332ca70460b9d326332c606796d38a84db6",
+    "jobs": 144,
+    "started": "2026-12-15T17:32:57+08:00",
+    "positions": 1152
+  },
+  "timing": {
+    "source": "b0d509a99f07b98ccd5b8a9730858100f26c2a8c",
+    "registry": "c87bdd5c7dd84b96b4ad3b06651094b0c869e0a4d1a35458b8c04077cb611f3a",
+    "jobs": 48,
+    "started": "2026-12-15T17:32:57+08:00",
+    "positions": 672
+  },
+  "forecast": {
+    "source": "c6c4089bb73d6d11df554ab00cdc0a251d1a3ada",
+    "registry": "5379f16a7e110c8bd5895ae4a18972487a07e0baef0caee141ad87665e835f77",
+    "jobs": 14,
+    "started": "2026-12-15T17:40:19+08:00",
+    "positions": 0
+  },
+  "candidate": {
+    "source": "cb492185223528d1cd6bb95f3f61f1c129f7e9f2",
+    "registry": "bfdbc95aee4784ce6d454ab014d00bf5b8b64783e13572fd2dd6718432a8c030",
+    "jobs": 48,
+    "started": "2026-12-15T17:35:24+08:00",
+    "positions": 576
+  },
+  "gpu": {
+    "source": "cb492185223528d1cd6bb95f3f61f1c129f7e9f2",
+    "registry": "dfd61e5330270d61e3c8185f7a953d0e9d796857dcb0951a5c9e33ab6ac7067a",
+    "jobs": 72,
+    "started": "2026-12-15T17:35:24+08:00",
+    "positions": 0
+  },
+  "learn": {
+    "source": "cb492185223528d1cd6bb95f3f61f1c129f7e9f2",
+    "registry": "4a2573fc4f345aab669de6d4682b9e3ab4693344a9f677d9a7eeef0ea9ca600b",
+    "jobs": 144,
+    "started": "2026-12-15T17:35:24+08:00",
+    "positions": 41472
+  }
+}

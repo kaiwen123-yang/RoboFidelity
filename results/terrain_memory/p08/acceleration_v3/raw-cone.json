@@ -1,0 +1,510 @@
+{
+  "8181": {
+    "aa": {
+      "q": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "v": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "u": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "tick": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "fz": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "xy": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "warn": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "fall": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "bad": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "up": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "label": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "quality": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "swap": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "support": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "bonus": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "locked": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "held": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "contact": {
+        "changed": 0
+      },
+      "unloaded": {
+        "changed": 0
+      },
+      "quiet": {
+        "changed": 0
+      }
+    },
+    "ab": {
+      "q": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "v": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "u": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "tick": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "fz": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "xy": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "warn": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "fall": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "bad": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "up": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "label": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "quality": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "swap": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "support": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "bonus": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "locked": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "held": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "contact": {
+        "changed": 0
+      },
+      "unloaded": {
+        "changed": 0
+      },
+      "quiet": {
+        "changed": 0
+      }
+    },
+    "timing": [
+      {
+        "init_s": 0.1928710019999471,
+        "cold_s": 0.47230097100009516,
+        "steady_s": 0.37799852900002406,
+        "decisions_s": 13545.026255908191,
+        "ticks": 120,
+        "graph": null
+      },
+      {
+        "init_s": 0.20091087900004823,
+        "cold_s": 0.47057047700013754,
+        "steady_s": 0.37649400700001934,
+        "decisions_s": 13599.154049747562,
+        "ticks": 120,
+        "graph": null
+      },
+      {
+        "init_s": 0.20485944100005327,
+        "cold_s": 0.5741230450000785,
+        "steady_s": 0.45371739699999125,
+        "decisions_s": 22569.11475669115,
+        "ticks": 120,
+        "graph": null
+      }
+    ]
+  },
+  "8182": {
+    "aa": {
+      "q": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "v": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "u": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "tick": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "fz": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "xy": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "warn": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "fall": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "bad": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "up": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "label": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "quality": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "swap": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "support": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "bonus": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "locked": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "held": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "contact": {
+        "changed": 0
+      },
+      "unloaded": {
+        "changed": 0
+      },
+      "quiet": {
+        "changed": 0
+      }
+    },
+    "ab": {
+      "q": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "v": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "u": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "tick": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "fz": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "xy": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "warn": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "fall": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "bad": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "up": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "label": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "quality": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "swap": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "support": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "bonus": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "locked": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "held": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "contact": {
+        "changed": 0
+      },
+      "unloaded": {
+        "changed": 0
+      },
+      "quiet": {
+        "changed": 0
+      }
+    },
+    "timing": [
+      {
+        "init_s": 0.23169534100020428,
+        "cold_s": 0.46425984999996217,
+        "steady_s": 0.37136952099990594,
+        "decisions_s": 13786.807237746623,
+        "ticks": 120,
+        "graph": null
+      },
+      {
+        "init_s": 0.24741334299983464,
+        "cold_s": 0.4765232409999953,
+        "steady_s": 0.38175455700002203,
+        "decisions_s": 13411.75869709318,
+        "ticks": 120,
+        "graph": null
+      },
+      {
+        "init_s": 0.2179044330000579,
+        "cold_s": 0.5685918439999114,
+        "steady_s": 0.4566648049999458,
+        "decisions_s": 22423.44907661806,
+        "ticks": 120,
+        "graph": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "base_rev": "cb492185223528d1cd6bb95f3f61f1c129f7e9f2",
+  "eligible": [
+    "vector",
+    "graph"
+  ],
+  "pinned": [
+    "scripts/p03/cmd_common.py",
+    "scripts/p02x/gpu.py",
+    "scripts/p07/gait.py",
+    "scripts/p07/objectives.py",
+    "scripts/p06/train.py",
+    "scripts/p06/support.py",
+    "scripts/p08/train.py",
+    "scripts/p04/e12_eval.py",
+    "scripts/p04/e12_score.py",
+    "scripts/p02x/rigid_train.py",
+    "scripts/p03/e11_signal.py",
+    "scripts/p07/common.py",
+    "scripts/p04/launch.sh",
+    "scripts/w61/lease.py"
+  ],
+  "tested_files": {
+    "scripts/p08/fast_equiv.py": "f4ac6c36041485be579812dedd096a2cfa034e05be83f953919d0ecd69e447de",
+    "scripts/p08/fast_gate.py": "ccadc5e9a4ad069678930958f4b043317cb0466eea44857cfd3a0b3820920632",
+    "scripts/p08/fast_graph.py": "cdf11c661b4ecfa05aba723cb3795b9910abcdf6131ba88ecc13c294714ee4f6",
+    "scripts/p08/fast_graph_test.py": "81b1daa909bf45e47e9373aaa588e276c91de999b3fef15d512a6120a84ad7c6",
+    "scripts/p08/fast_handoff_test.py": "1df21db1e6fecfc67213ad5fe2e70f64e9d8ff1d39c08a261d2a13202e86b728",
+    "scripts/p08/fast_launch.sh": "360fffc17fb8fe444aa35e6ed5eb9e5a5311dc746405430a3ca2ae58993bd480",
+    "scripts/p08/fast_lease.py": "908003b609ba4f280ec42618b0eb8dc5969dea96d6de0035a330a4cdc00170a7",
+    "scripts/p08/fast_manager.py": "feaf1a9e221e72f0aef7b163b66fd2ccab7152e4f2959b45cf9287be8a07c1b7",
+    "scripts/p08/fast_parallel.py": "0a711c7ea0aaa94b06a61ffe9fe22fad96ae3008035f226f8a15c5f75694744c",
+    "scripts/p08/fast_probe.py": "1f4124f300ea621c65492c3d9a864d9f38192efbe161db2232d0074ed01b9c26",
+    "scripts/p08/fast_rules.py": "65dd92aa5817fcad725ae52fc273ebfd13d43256462042194c394fa055c59e0b",
+    "scripts/p08/fast_switch.py": "4f84e20397044758ac6c560a48e466e3f8e7a8131ba2095753e5df285769d04c",
+    "scripts/p08/fast_vector.py": "9a271e7460b74222a44cda303b55fd90125f2535f77535ccee1c7ed1a7c1621c",
+    "scripts/p08/fast_vector_test.py": "dddcaaf3e4ce75a64cd4b5335c4a39c59bed985c4554398545676949536bf69a",
+    "scripts/p08/fast_worker.py": "1e2e52dbc9947f0df16d818799c7396661963d41ebacd6a7cf22df70271ab131",
+    "scripts/p08/fast_worker_test.py": "b9c02655b1df901dbbc17e24d427bb7fe97d50cc7fdfb656094d890e01903505",
+    "scripts/p08/v2_batch.py": "06b52a159a78688d799876a4b2abfa59e6eb6b503abda47d6b273e82f80e0c3c",
+    "scripts/p08/v2_closed.py": "abe2adda7b30cfbc887f3de3f1c0f091364c6fd21084a35b78beb7f1ebc1df85",
+    "scripts/p08/v2_gate.py": "46f7aa0b4a6dc2a7ad1eda4f439f1f37f53a8946ffd5a9342d7e50ac6e44053a",
+    "scripts/p08/v2_gate_test.py": "0d659e7ea7d1a11abde297e1f28eb0591dedea67bf3383608e4d6a8733f2585b",
+    "scripts/p08/v2_graph.py": "72cb40e524f2ffab28c68b591d3c0735853abcce43ed493f4bf29ba216907dee",
+    "scripts/p08/v2_graph_bench.py": "db4ea3388bd4c436e317812013f74e67350d83632036e068ea2343c0fb480aac",
+    "scripts/p08/v2_graph_test.py": "78f6c4c605339feacbb347c7be6c10e4dbdebdd3a0a3fd5805c7c44b6e8ce559",
+    "scripts/p08/v2_handoff_test.py": "dd99ed9f1de74d06a484832948f527e6c281da47d74e66e8561be5e7a2bce239",
+    "scripts/p08/v2_limits.py": "bda56bb85f560e352c6c6b45d26ea82d0670d778ac611fda7e4f24eaf0dbb297",
+    "scripts/p08/v2_manager.py": "34f69f8c0b2d07cd37643fe5aa0b2feb5b2c1753baf395ab764e40973a9228a0",
+    "scripts/p08/v2_margin.py": "6a7415a1471ad34c13ea53eb755110541b1e446d5b999840c17507a95f6728c2",
+    "scripts/p08/v2_micro.py": "449b9e1df1afaee458202b3038545572a4e83a8637a0b61fd6d8f7b7f41d79c1",
+    "scripts/p08/v2_physics.py": "adbfcf8f727f1cb1d4737215ae7a0ea4b2edd8f27d1d95f1b72b22390a80322b",
+    "scripts/p08/v2_schedule.py": "57b88282b183fea0580c26d95ee4f7514799d1c3d7d23cf9269ada85a74b619e",
+    "scripts/p08/v2_single.py": "80ecb76ad99c2e7ea475cf03040229af0f6d6ff7553801f98121c28e1953440b",
+    "scripts/p08/v2_switch.py": "c6bb51f00f53d24850562fe32775af3a80d2989f09242c11dcafa46e2b76aeb7",
+    "scripts/p08/v2_train.py": "a1fd1286b9b1de58925792db35b549a40752ba3db9dd6e909a280b1fac746d64",
+    "scripts/p08/queue.py": "ff70f3ee5e7805fcd94359d82306cb34f90c0f9767c58190bdcabb1d5b879f91",
+    "scripts/p08/training_plan.py": "01c6dccbb76f6c9855859b4108ccdc28c60a66209ec6ac898534c7c67fd4c03e"
+  },
+  "target_physics": [
+    8201,
+    8202,
+    8203,
+    8204,
+    8205,
+    8206
+  ],
+  "target_seeds": [
+    8125,
+    8126
+  ],
+  "single_seeds": [
+    8129,
+    8130
+  ],
+  "target_closed": [
+    {
+      "seed": 8011,
+      "order": [
+        "coupled",
+        "peak"
+      ]
+    },
+    {
+      "seed": 8012,
+      "order": [
+        "peak",
+        "coupled"
+      ]
+    }
+  ],
+  "source_evidence": {
+    "calibration/8191.json": "02ddf1d28c6becc54afe061a2d8f3259f3123479d634ba28bbdad15bb3ed98e3",
+    "calibration/8192.json": "df491950cbab8acc48f9dc0ba1491051c15f5af136997fe1c92bedc2580d933a",
+    "calibration/8193.json": "17625f560ad71853ec27236180545567fb4878716d6e1c3c2044a3bc89015c1b",
+    "calibration/8194.json": "d7d0da85775c31f968127ff7a93501900879f38ede9cdd6c767ce2de27159b5f",
+    "calibration/8195.json": "78c1c0cb63fcfc3fba236cb582803b29f456d8d2d534b5b91b2e3d61cc2cbd5f",
+    "calibration/8196.json": "d0d729d4320d711a759dd3fb21eb47edb7e6dead64caf1d8db45d67e9ec99120",
+    "calibration/result.json": "f4d42985b88d43637f3f1bc34f4b3671ad2566c135284617ce60377538e1de66",
+    "closed.json": "7557da4cb2a1038d73d1cbff8ba5b9ce36f2a057732a4ddd8d39c987add0f1f4",
+    "diagnostic/stock-8181.json": "a7d9071c65e81938fd5cc767ba6b415190e0342ebcf07919acba19d5c94252a2",
+    "diagnostic/stock-8182.json": "c214909d6cd1358b5f6ee0b726e350f4cef05757c2d85752182e49fc9fcd044c",
+    "diagnostic/tolerance-8181.json": "3ddd0abd1441abdb074a0dfd6b8337e59dc34ed32693340f002bbefc5946eb1f",
+    "diagnostic/tolerance-8182.json": "d28b165b8175639c23292d9070cba843c6b106aff6c77df0ec3a71504c2762a0",
+    "final-bench/comparison.json": "eb9b6168acbc5b951115aa95cb3d1f4fe5c9c93e915d1871f745aa17a0d13abd",
+    "final-bench/graph.json": "1415b20ec10b817eb4aa4e837b3666ea110b0f759d8aed0bce39b420a856b2c0",
+    "final-bench/paired.json": "073e00126ad553049cdc93dc669ab08e26362852bcc53c8bd0b602ea936b7558",
+    "final-bench/runs.json": "aaa336da82cce512e553eb0b6235ae956c59d905cd07879421b1df52032c8aa8",
+    "graph_checked.json": "6bda9536da6590929b2daa1a708204621121e7f6fcd7016f7fbdbd4a39f8408f",
+    "graph_final.json": "12a1ccbbb95dc9a87af5d7978b955d72fe6e36b963a47882cd93de5c3a5c4a4a",
+    "independent/comparison.json": "09f60b0858812e49ab89b27afa16a9099e7d559d8482dbf08bceefb548d930f2",
+    "independent/paired.json": "c459509359744b50d60616101aa0d79c48b86ca2557580ebe25560ab8685a8a0",
+    "independent/runs.json": "362a8f3cd10e576931166d6daca1436fb0601eddda2c282abd7ceb001784cd23",
+    "margins.json": "9cd1adcac4fbb863a94ba8453ac37c6b49b48465e3d18f4d6c12963e3bebb874",
+    "micro/micro-8181.json": "5a27a4b039a6467813c06fc7236234e714c4cda9836156ab0b212532ded74ddc",
+    "micro/micro-8182.json": "cb481a413544d3e3c7bc05a8b57d705018c157c612e580d4b7b7320bc68d8088",
+    "physics_summary.json": "c45e8a8232d2948765747aa46270d9e37354f773db4dd2b709e2430991e84282",
+    "reproduce-8181.json": "d74e023f2e8c4de846ea822618324270556529c8036eeb5f74518baa4d64f7b6",
+    "reproduce-8182.json": "1971d8970012c508b7eda48f757fef86fc50f7daee90c0338f1404ecaeb3e862",
+    "weights.json": "ca610c158af9dd9aeebacca340ba8e6cb73091d85d3001d47425c0b547763cc2"
+  },
+  "local_status": {
+    "open_loop_v2": true,
+    "closed_loop_v2": false,
+    "vector_performance": true,
+    "graph_arithmetic": true,
+    "standalone_performance": false,
+    "authorized": false
+  },
+  "rules": [
+    "One D57-specific qualification on the registered target stack. No local result grants execution. Gate 01 remains failed. No trial repeats to hunt for a pass.",
+    "Require exact policy, optimizer, RNG, isolation and fixed clocks. Original solver, 512 worlds per lane, 512 production updates and independent scientific panels.",
+    "Paired mode requires six untouched open-loop controls per v2_limits plus both 8011 and fresh 8012 cohorts per v2_closed, zero warnings, strict and restart agreement on 8011 peak world 338, equal-work controls, steady mean >=1.10 and worst >=1.05, wall mean >=1.05, both baseline process times beaten.",
+    "Graph adds exact ABBA signatures, >=1.05 update ratio and >=1.05 additional gain in wall and steady versus vector. Standalone fallback requires independent ABBA wall >=1.05, steady aggregate >=1.10, both steady >=1.05 and startup-inclusive aggregate >1.",
+    "Record negative outcomes and use native on technical exceptions. No controller change before current workers exit. Only unissued fits can change. No deadlines."
+  ]
+}

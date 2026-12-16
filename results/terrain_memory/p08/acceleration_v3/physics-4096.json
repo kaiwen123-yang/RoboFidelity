@@ -1,0 +1,20 @@
+{
+  "n": 4096,
+  "actions": 44,
+  "steady_actions": 40,
+  "steady_s": 3.4038095840001006,
+  "total_s": 3.7922659109999586,
+  "decisions_s": 48134.302450449635,
+  "action_s": 0.08509523960000251,
+  "taps": [],
+  "taps_note": "CUPTI instruments the first cell of selected actions on a separate run.",
+  "endpoint_columns": [
+    "mean_niter",
+    "max_niter",
+    "mean_constraints",
+    "max_constraints",
+    "contacts_per_world",
+    "warnings"
+  ],
+  "endpoints": []
+}

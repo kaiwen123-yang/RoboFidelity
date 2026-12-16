@@ -1,0 +1,217 @@
+{
+  "schema": "robofidelity.study.v1",
+  "as_of": "2026-12-16",
+  "status": "design_only",
+  "submitted": false,
+  "scope": "one independent RTX PRO 6000; none of the inherited queue scripts are launchers for this study",
+  "references": {
+    "campaign": "3ae68421af29ebf2884a30bfa7b9813e993b8c2c",
+    "audit": "7fbcb3a48727e69b28033416f4b096cb395d8304",
+    "mjwarp_main": "8748ed3e449fb3b8541b706fe42b5a438f8e7902",
+    "warp": "1.20.0"
+  },
+  "primary": "GPU seconds per independent policy reaching the same external evaluation threshold, including overheads; report all censored jobs",
+  "hypotheses": {
+    "H1": "deterministic contact path at low cost",
+    "H2": "learning-sensitive allocation per world",
+    "H3": "private precision quotas, shared execution and exact scheduling replay"
+  },
+  "go2": {
+    "worlds_per_policy": 512,
+    "decisions_per_update": 16384,
+    "rollout": 32,
+    "epochs": 4,
+    "minibatch": 2048,
+    "adam_steps_per_update": 32,
+    "action_ms": 20,
+    "feedback_ms": 2,
+    "physics_ms": 0.2,
+    "njmax": 160,
+    "nconmax": 32,
+    "nv": 18,
+    "solver": "dense Newton / elliptic",
+    "iterations": 100,
+    "ls_iterations": 50
+  },
+  "stages": [
+    {
+      "id": "RF-01",
+      "name": "dispatch and equal accuracy baselines",
+      "hours": [
+        0,
+        4
+      ],
+      "axes": [
+        "H1"
+      ],
+      "variants": {
+        "A": "MJWarp 4.0.0 NONE",
+        "B": "MJWarp 4.0.0 + project V3 fixed",
+        "C": "MJWarp 4.1.0 CONSTRAINT",
+        "D": "MJWarp 4.1.0 ALL",
+        "E": "pinned main NONE",
+        "F": "pinned main CONSTRAINT",
+        "G": "pinned main ALL",
+        "H": "candidate: eligible on-chip path only, other deterministic guards retained; not implemented"
+      },
+      "extra_masks": [
+        3,
+        4
+      ],
+      "world_counts": [
+        512,
+        2048,
+        4096
+      ],
+      "measured_nefc_edges": [
+        40,
+        92
+      ],
+      "njmax_edges": [
+        368,
+        369
+      ]
+    },
+    {
+      "id": "RF-02",
+      "name": "critical path and resource profiling",
+      "hours": [
+        4,
+        8
+      ],
+      "axes": [
+        "H1",
+        "H3"
+      ],
+      "paired_timing_blocks": 8
+    },
+    {
+      "id": "RF-03",
+      "name": "numerical isolation and first difference",
+      "hours": [
+        8,
+        14
+      ],
+      "axes": [
+        "H1",
+        "H3"
+      ],
+      "interventions": [
+        "solo repeat",
+        "slot",
+        "partner",
+        "world count",
+        "co-tenant process",
+        "reset",
+        "graph recapture",
+        "restore"
+      ]
+    },
+    {
+      "id": "RF-04",
+      "name": "learning-aware solver budgets",
+      "hours": [
+        14,
+        24
+      ],
+      "axes": [
+        "H2"
+      ],
+      "newton_tolerance": [
+        1e-8,
+        1e-7,
+        0.000001
+      ],
+      "fine_quota_fractions": [
+        0,
+        0.125,
+        0.25,
+        0.5,
+        1
+      ],
+      "first_quota": 0.25,
+      "secondary_timestep_ms": [
+        0.4,
+        0.2,
+        0.1,
+        0.05
+      ]
+    },
+    {
+      "id": "RF-05",
+      "name": "shared execution and update-boundary regrouping",
+      "hours": [
+        24,
+        40
+      ],
+      "axes": [
+        "H2",
+        "H3"
+      ],
+      "short_updates": [
+        12,
+        32,
+        64
+      ],
+      "regroup": [
+        [
+          1,
+          4,
+          8
+        ],
+        [
+          8,
+          4,
+          1
+        ]
+      ],
+      "controls": [
+        "global ranking",
+        "private quota",
+        "fixed layout",
+        "private quota with regrouping"
+      ]
+    },
+    {
+      "id": "RF-06",
+      "name": "cross-robot independent evaluation and capacity-limited confirmation",
+      "hours": [
+        40,
+        72
+      ],
+      "axes": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "screen_by_hour": 48,
+      "task_families": [
+        "Go2 locomotion",
+        "G1 or Humanoid balance",
+        "Franka grasp or insertion"
+      ],
+      "future": [
+        "dexterous hand",
+        "deformable terrain"
+      ],
+      "methods": [
+        "fixed qualified high",
+        "best fixed cheaper",
+        "random matched quota",
+        "physical heuristic matched quota",
+        "learning-sensitive matched quota"
+      ],
+      "candidate_seeds": [
+        6,
+        8
+      ],
+      "candidate_updates": 512
+    }
+  ],
+  "illustrative_only": {
+    "extra_determinism_cost_pct_max": 15,
+    "incremental_time_saving_pct_min": 15,
+    "success_loss_pp_max": 2
+  },
+  "acceptance_locked": false
+}

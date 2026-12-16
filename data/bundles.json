@@ -1,0 +1,166 @@
+{
+  "release": "rf-basis-20261216",
+  "repository": "kaiwen123-yang/RoboFidelity",
+  "bundles": {
+    "go2-inputs.zip": {
+      "size": 7606577,
+      "sha256": "b70cf226209f1c0cb7ebf9f2d4741617df7f62693375428a4d03b14f08d7d550",
+      "members": {
+        "MCP-RL-p01-runtime/work/w63/jobs/p01-v1-m630801-s63091-A/support/trajectory.npz": [
+          1023420,
+          "ef2137533ab002806982ed6564bbab17bc5b627d9bda13af5e536021d317ab32"
+        ],
+        "MCP-RL-p02x-a6abc1fd87f6/work/p02x/L6_R1.json": [
+          161,
+          "6c980eb03bda520f998ba5882265813b407f3084f9314c8b75db8c5af2077cb0"
+        ],
+        "MCP-RL-p02x-a6abc1fd87f6/work/p02x/L6_cpu.json": [
+          596,
+          "74635fcedb266c6905f290ed8b7d31d9508016cc93dc9f1e024837948e30a35e"
+        ],
+        "MCP-RL-p02x-a6abc1fd87f6/work/p02x/L6_feedback.json": [
+          464,
+          "0e4d333a466f217b042c22e83242013c1b85f0eea6a6ee0b4f806dd778b5c196"
+        ],
+        "MCP-RL-p02x-a6abc1fd87f6/work/p02x/L6_multi.json": [
+          459,
+          "4f421dff4c08b1b2d38c772d6bfef362457e1129cfd07315e0621f6bd3be25e1"
+        ],
+        "MCP-RL-p02x-a6abc1fd87f6/work/p02x/L6_replay.json": [
+          747,
+          "ea70a0cb2410797d3c83d557dd358ef3740a340b2751edc2023674d0ce2833ca"
+        ],
+        "MCP-RL-p02x-a6abc1fd87f6/work/p02x/L6_single.json": [
+          456,
+          "1e3834b3cb0221e3457a7e5d02b819145fd6584c762dc20f79b6802c646587d1"
+        ],
+        "MCP-RL-p02x-a6abc1fd87f6/work/p02x/graph.json": [
+          27147,
+          "96ca8fc1d3f5e27d3bbfc5d25a2256167498ea177cf0f2f971417be385e1c907"
+        ],
+        "MCP-RL-p02x-a6abc1fd87f6/work/p02x/state.json": [
+          36221,
+          "1b420e265b27040b29d9ace234601d746f810bec104c993e5691f6dba4860ee2"
+        ],
+        "MCP-RL-p02x-develop/work/p02x/coupled-r1-v1/issued.json": [
+          417,
+          "9dcb353380e11b8af43fe5214a2da085a3205271b291f3f54019f51d2a55bf5a"
+        ],
+        "MCP-RL-p02x-develop/work/p02x/coupled-r1-v1/native.npz": [
+          379894,
+          "c31bcc026de9619ea511f2f7e5c6ff51f8d3bcc95b2283e60ab6644f27883d05"
+        ],
+        "MCP-RL-p02x-develop/work/p02x/coupled-r1-v1/receipt.json": [
+          1027,
+          "300fffbf3efc0bc1003c2c4d1f35155f7a27ae4d0d9c0fc17eb60a6bcfe4ce7c"
+        ],
+        "MCP-RL-p02x-develop/work/p02x/coupled-r1-v1/warp.npz": [
+          156339,
+          "4306c030c37476dd60fd11679bac0410adfb4ca57454498fb1f22722923c2e68"
+        ],
+        "MCP-RL-w59/outputs/terrain_memory/simulation/tm-s1-go2-local-readiness-r12/w59-b3-a-original-e30-a01/model/G1-project-go2.xml": [
+          23135,
+          "31bb3a501d6bbf0e282088317cbda94cf6426f5b651a9cfa82320eaf951c446a"
+        ],
+        "MCP-RL/work/assets/go2/assets/base_0.obj": [
+          1330465,
+          "8cdc53719002a5ee737d867904e534a6d6fa930b616bdcc1b3131e577d4e46c0"
+        ],
+        "MCP-RL/work/assets/go2/assets/base_1.obj": [
+          811791,
+          "39d2f4724ff64dd5a0640c308fd98902a2946660a8d033ec8dbf368fd5af0dd6"
+        ],
+        "MCP-RL/work/assets/go2/assets/base_2.obj": [
+          294090,
+          "29cae463f95d678e4ede863c36c9b19b0d356b8340412add10670d70bdcc3095"
+        ],
+        "MCP-RL/work/assets/go2/assets/base_3.obj": [
+          379093,
+          "f51ba43bf300e68957a0c1aa83eaf3e4926f4ac7e64a0d6c33ae5d21fcbcf5f6"
+        ],
+        "MCP-RL/work/assets/go2/assets/base_4.obj": [
+          7776234,
+          "49ddec0129546e5dd2075d5beacf7f207baa2860aeff7626818e64d2efbf3821"
+        ],
+        "MCP-RL/work/assets/go2/assets/calf_0.obj": [
+          877174,
+          "4a818cd563c5b7e2a271504442d05fd777d38cbaa028d4a10ad29c9f87bb355e"
+        ],
+        "MCP-RL/work/assets/go2/assets/calf_1.obj": [
+          326865,
+          "51950c3a153ae3208592df86ea11c9d6756f8f645ebca5caf6910c61aeb03817"
+        ],
+        "MCP-RL/work/assets/go2/assets/calf_mirror_0.obj": [
+          876538,
+          "6dc0406207a1c08a5953fd5962aca1a270fd06593d30d100205e05c1b32d4af2"
+        ],
+        "MCP-RL/work/assets/go2/assets/calf_mirror_1.obj": [
+          327261,
+          "f84f5af90b914633165beb3a5493ee499169144c5797dcf04c6eb5842f74b31a"
+        ],
+        "MCP-RL/work/assets/go2/assets/foot.obj": [
+          1144729,
+          "df9e78a7c0110d02557439010f2a5f11f0ec4fd907b32704145dbd6aa7affc0b"
+        ],
+        "MCP-RL/work/assets/go2/assets/hip_0.obj": [
+          2863864,
+          "cc29932ab4d251ce3f72389ec4c1f757e44eee138b87e772b648c2bc76b506cd"
+        ],
+        "MCP-RL/work/assets/go2/assets/hip_1.obj": [
+          2767918,
+          "3fd5bd9b2ef6abe622c0739d3c67eaa1679b19b47132951972c4892a779ea7cf"
+        ],
+        "MCP-RL/work/assets/go2/assets/thigh_0.obj": [
+          2841868,
+          "bb3edfe6a7b04f4f4dff1ce7b05d426ddce941e276cc6372fb542055893c71ec"
+        ],
+        "MCP-RL/work/assets/go2/assets/thigh_1.obj": [
+          1491320,
+          "3a631822f9f7d2114b1b79dcdff5abf95103630abb7d91d1f3b8b18117132ed2"
+        ],
+        "MCP-RL/work/assets/go2/assets/thigh_mirror_0.obj": [
+          2817674,
+          "07abaedce761f1dd48647384ac14ba1959276bc78d5a2a62051e8f1c6093933b"
+        ],
+        "MCP-RL/work/assets/go2/assets/thigh_mirror_1.obj": [
+          1482261,
+          "db984a3e983eabbc9b38183427cca9ab0bb3bdb049f9eab030e06edda36579d6"
+        ],
+        "review2/coupled.pt": [
+          764875,
+          "4eee09d183298b89e9e1b0068e19bbb6e7c44fe2e7aaad146e7706684fb6bd78"
+        ],
+        "review2/peak.pt": [
+          764875,
+          "2fc29f0b93d88a031514fbee7531c829f3b7e0ebf81f0dcd529f7432a7addd0f"
+        ],
+        "third-party/MODEL-NOTICE.txt": [
+          493,
+          "c15306931e28c515a0e37c46673f821c95f7c62689485001bb380e6d90738f97"
+        ],
+        "third-party/unitree-LICENCE.txt": [
+          11362,
+          "ff28cacaef7b9919a0fb905136cf4ccffba5191522bf5d024c4339932c0edc28"
+        ]
+      }
+    },
+    "learning-panels.zip": {
+      "size": 34431282,
+      "sha256": "eb5847d452ceb3eec3b3705b189fa4cfb12c2fcd220190a47895b5302bc1e0f0",
+      "members": {
+        "sensitivity_check.npz": [
+          14624896,
+          "627a48bdcb9fdf1a77bf70375068e6bc5db20da2a0f1f754e24643b143f87bad"
+        ],
+        "sensitivity_sync.npz": [
+          18252250,
+          "87b934f3c9699eeb47ff027635b9b2731255c8b1732564e5e28895e9eecf123d"
+        ],
+        "sensitivity_v1.npz": [
+          14624896,
+          "bd2eb7e71dd45c15e0c914eb50653425ff375c4d6ff502240f66f34f6d7ba60d"
+        ]
+      }
+    }
+  }
+}

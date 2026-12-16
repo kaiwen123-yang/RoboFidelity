@@ -1,0 +1,76 @@
+{
+  "at": "2026-12-15T19:32:25+08:00",
+  "root": "/root/autodl-tmp/MCP-RL-p04-101c92a4f024",
+  "session": "p08-fast-switch",
+  "registration": {
+    "at": "2026-12-15T19:31:13+08:00",
+    "tickets": [
+      "P04-dev-P8-contrast-ref-7661.json",
+      "P04-dev-P8-wide-actionmix-7661.json",
+      "P04-dev-P8-fit-band-8011.json",
+      "P04-dev-P8-fit-swap-8011.json",
+      "P04-dev-P8-fit-coupled-8011.json",
+      "P04-dev-P8-fit-peak-8011.json"
+    ],
+    "owner": [
+      764314,
+      "1338469143"
+    ],
+    "rev": "101c92a4f024f760f579c97ff300b5124cb82695",
+    "plan": "ac888513e4ad98a97b36a3b2928af00690557969153defd11b269d0e857e4410"
+  },
+  "latest": {
+    "at": "2026-12-15T19:32:13+08:00",
+    "phase": "protect",
+    "protected": [
+      "P04-dev-P8-contrast-ref-7661.json",
+      "P04-dev-P8-fit-band-8011.json",
+      "P04-dev-P8-fit-swap-8011.json",
+      "P04-dev-P8-fit-coupled-8011.json",
+      "P04-dev-P8-fit-peak-8011.json"
+    ],
+    "phase0_unissued": 12,
+    "phase0_done": 0,
+    "later_new": 128,
+    "qualified": false,
+    "trial_started": false,
+    "hold": false
+  },
+  "config": "ac888513e4ad98a97b36a3b2928af00690557969153defd11b269d0e857e4410",
+  "tasks": {
+    "running": 4,
+    "new": 140
+  },
+  "held": false,
+  "issues": {},
+  "active": {
+    "P04-dev-P8-fit-coupled-8011": {
+      "at": "2026-12-15T19:32:24+08:00",
+      "update": 222,
+      "optimizer_steps": 7104,
+      "last_update_s": 19.010374495759606
+    },
+    "P04-dev-P8-fit-peak-8011": {
+      "at": "2026-12-15T19:32:10+08:00",
+      "update": 216,
+      "optimizer_steps": 6912,
+      "last_update_s": 18.346504744142294
+    },
+    "P04-dev-P8-fit-swap-8011": {
+      "at": "2026-12-15T19:32:22+08:00",
+      "update": 220,
+      "optimizer_steps": 7040,
+      "last_update_s": 18.361412474885583
+    },
+    "P04-dev-P8-fit-band-8011": {
+      "at": "2026-12-15T19:32:18+08:00",
+      "update": 230,
+      "optimizer_steps": 7360,
+      "last_update_s": 17.352023918181658
+    }
+  },
+  "after_pending_fits": 32,
+  "manager_lock": "764314",
+  "controller": "791327",
+  "remote_verified_files": 24
+}

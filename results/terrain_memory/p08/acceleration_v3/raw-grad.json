@@ -1,0 +1,510 @@
+{
+  "8181": {
+    "aa": {
+      "q": {
+        "max_abs": 3.2186508178710938e-06,
+        "rms": 1.1223866446617883e-07,
+        "changed": 75774,
+        "first_action": 0
+      },
+      "v": {
+        "max_abs": 0.004022389650344849,
+        "rms": 1.9056722043630874e-05,
+        "changed": 104143,
+        "first_action": 0
+      },
+      "u": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "tick": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "fz": {
+        "max_abs": 31.812183380126953,
+        "rms": 0.12956545544522186,
+        "changed": 211588,
+        "first_action": 0
+      },
+      "xy": {
+        "max_abs": 0.0002312585711479187,
+        "rms": 1.390101451115447e-06,
+        "changed": 105174,
+        "first_action": 0
+      },
+      "warn": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "fall": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "bad": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "up": {
+        "max_abs": 5.960464477539063e-08,
+        "rms": 5.322951885400416e-09,
+        "changed": 49,
+        "first_action": 3
+      },
+      "label": {
+        "max_abs": 1.0,
+        "rms": 0.005213731563450215,
+        "changed": 21386,
+        "first_action": 0
+      },
+      "quality": {
+        "max_abs": 0.0008889548480510712,
+        "rms": 1.3105062488893294e-05,
+        "changed": 2896,
+        "first_action": 0
+      },
+      "swap": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "support": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "bonus": {
+        "max_abs": 2.232193946838379e-05,
+        "rms": 7.579075759753415e-07,
+        "changed": 2462,
+        "first_action": 0
+      },
+      "locked": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "held": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "contact": {
+        "changed": 5
+      },
+      "unloaded": {
+        "changed": 5
+      },
+      "quiet": {
+        "changed": 0
+      }
+    },
+    "ab": {
+      "q": {
+        "max_abs": 6.079673767089844e-06,
+        "rms": 1.1529455950094021e-07,
+        "changed": 75549,
+        "first_action": 0
+      },
+      "v": {
+        "max_abs": 0.015617545694112778,
+        "rms": 6.335278705318398e-05,
+        "changed": 104126,
+        "first_action": 0
+      },
+      "u": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "tick": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "fz": {
+        "max_abs": 26.10595703125,
+        "rms": 0.0889977461283179,
+        "changed": 211444,
+        "first_action": 0
+      },
+      "xy": {
+        "max_abs": 0.00017513707280158997,
+        "rms": 1.0129305206490136e-06,
+        "changed": 105101,
+        "first_action": 0
+      },
+      "warn": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "fall": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "bad": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "up": {
+        "max_abs": 5.960464477539063e-08,
+        "rms": 5.157430881583489e-09,
+        "changed": 46,
+        "first_action": 3
+      },
+      "label": {
+        "max_abs": 0.018345177173614502,
+        "rms": 9.711635392870198e-05,
+        "changed": 21268,
+        "first_action": 0
+      },
+      "quality": {
+        "max_abs": 6.926804780960083e-05,
+        "rms": 6.49800610866684e-06,
+        "changed": 2890,
+        "first_action": 0
+      },
+      "swap": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "support": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "bonus": {
+        "max_abs": 6.854534149169922e-06,
+        "rms": 6.976552423390722e-07,
+        "changed": 2449,
+        "first_action": 0
+      },
+      "locked": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "held": {
+        "max_abs": 1.0,
+        "rms": 0.018042195912175804,
+        "changed": 2,
+        "first_action": 10
+      },
+      "contact": {
+        "changed": 3
+      },
+      "unloaded": {
+        "changed": 3
+      },
+      "quiet": {
+        "changed": 1
+      }
+    },
+    "timing": [
+      {
+        "init_s": 0.21797739999988153,
+        "cold_s": 0.4814297610000722,
+        "steady_s": 0.38049201800004084,
+        "decisions_s": 13456.26125591799,
+        "ticks": 120,
+        "graph": null
+      },
+      {
+        "init_s": 0.1800309320001361,
+        "cold_s": 0.4633448430001863,
+        "steady_s": 0.3694786580001619,
+        "decisions_s": 13857.363312166617,
+        "ticks": 120,
+        "graph": null
+      },
+      {
+        "init_s": 0.1824050840000382,
+        "cold_s": 0.57116175200008,
+        "steady_s": 0.4555417920000764,
+        "decisions_s": 22478.727923163377,
+        "ticks": 120,
+        "graph": null
+      }
+    ]
+  },
+  "8182": {
+    "aa": {
+      "q": {
+        "max_abs": 1.578102819621563e-05,
+        "rms": 1.3048439938052556e-07,
+        "changed": 75625,
+        "first_action": 0
+      },
+      "v": {
+        "max_abs": 0.01793348789215088,
+        "rms": 0.00010646863441244505,
+        "changed": 103863,
+        "first_action": 0
+      },
+      "u": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "tick": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "fz": {
+        "max_abs": 32.29733657836914,
+        "rms": 0.17064715333054858,
+        "changed": 211475,
+        "first_action": 0
+      },
+      "xy": {
+        "max_abs": 0.00022076163440942764,
+        "rms": 1.7062571314119489e-06,
+        "changed": 104957,
+        "first_action": 0
+      },
+      "warn": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "fall": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "bad": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "up": {
+        "max_abs": 1.1920928955078125e-07,
+        "rms": 4.869074604585184e-09,
+        "changed": 38,
+        "first_action": 2
+      },
+      "label": {
+        "max_abs": 1.0,
+        "rms": 0.005229638757469723,
+        "changed": 21403,
+        "first_action": 0
+      },
+      "quality": {
+        "max_abs": 0.00024587661027908325,
+        "rms": 7.6259733961522186e-06,
+        "changed": 2907,
+        "first_action": 0
+      },
+      "swap": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "support": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "bonus": {
+        "max_abs": 1.4021992683410645e-05,
+        "rms": 7.499886210687064e-07,
+        "changed": 2457,
+        "first_action": 0
+      },
+      "locked": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "held": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "contact": {
+        "changed": 8
+      },
+      "unloaded": {
+        "changed": 8
+      },
+      "quiet": {
+        "changed": 0
+      }
+    },
+    "ab": {
+      "q": {
+        "max_abs": 8.211005479097366e-06,
+        "rms": 1.1722687973529062e-07,
+        "changed": 75796,
+        "first_action": 0
+      },
+      "v": {
+        "max_abs": 0.016745761036872864,
+        "rms": 7.933395373591229e-05,
+        "changed": 103869,
+        "first_action": 0
+      },
+      "u": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "tick": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "fz": {
+        "max_abs": 32.56637191772461,
+        "rms": 0.16482132138755676,
+        "changed": 211266,
+        "first_action": 0
+      },
+      "xy": {
+        "max_abs": 0.00019720010459423065,
+        "rms": 1.0148830024767105e-06,
+        "changed": 105007,
+        "first_action": 0
+      },
+      "warn": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "fall": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "bad": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "up": {
+        "max_abs": 5.960464477539063e-08,
+        "rms": 4.687554162784634e-09,
+        "changed": 38,
+        "first_action": 2
+      },
+      "label": {
+        "max_abs": 1.0,
+        "rms": 0.007390902915111887,
+        "changed": 21267,
+        "first_action": 0
+      },
+      "quality": {
+        "max_abs": 0.00017567723989486694,
+        "rms": 7.24489010848412e-06,
+        "changed": 2910,
+        "first_action": 0
+      },
+      "swap": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "support": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "bonus": {
+        "max_abs": 9.5367431640625e-06,
+        "rms": 7.124909251255488e-07,
+        "changed": 2447,
+        "first_action": 0
+      },
+      "locked": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "held": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "changed": 0,
+        "first_action": null
+      },
+      "contact": {
+        "changed": 7
+      },
+      "unloaded": {
+        "changed": 7
+      },
+      "quiet": {
+        "changed": 0
+      }
+    },
+    "timing": [
+      {
+        "init_s": 0.19134188099997118,
+        "cold_s": 0.4628170000000864,
+        "steady_s": 0.3675483389999954,
+        "decisions_s": 13930.140492350489,
+        "ticks": 120,
+        "graph": null
+      },
+      {
+        "init_s": 0.1950470399999631,
+        "cold_s": 0.4662071380000725,
+        "steady_s": 0.3703924599999482,
+        "decisions_s": 13823.175558165294,
+        "ticks": 120,
+        "graph": null
+      },
+      {
+        "init_s": 0.19744184099999984,
+        "cold_s": 0.5725257939998301,
+        "steady_s": 0.4599698439999429,
+        "decisions_s": 22262.329006075604,
+        "ticks": 120,
+        "graph": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "reference_runtime": "MCP-RL-p02x-a6abc1fd87f6",
+  "base": "a6abc1fd87f685b2194be23a9af4804468299da6",
+  "graph": "104c61e91e66bab25671804ca5289f49146af947db58327bd056d189ef357b93",
+  "coupled_path": "MCP-RL-p02x-develop/work/p02x/coupled-r1-v1",
+  "coupled_sha256": "300fffbf3efc0bc1003c2c4d1f35155f7a27ae4d0d9c0fc17eb60a6bcfe4ce7c",
+  "xml_sha256": "31bb3a501d6bbf0e282088317cbda94cf6426f5b651a9cfa82320eaf951c446a",
+  "rollout": 32,
+  "epochs": 4,
+  "minibatch": 2048,
+  "lr": 0.0003,
+  "action_scale": [
+    0.18,
+    0.32,
+    0.4,
+    0.18,
+    0.32,
+    0.4,
+    0.18,
+    0.32,
+    0.4,
+    0.18,
+    0.32,
+    0.4
+  ],
+  "episode_decisions": 600,
+  "feedback_hz": 500,
+  "policy_hz": 50,
+  "physics_hz": 5000,
+  "runs": {
+    "integration": {
+      "seed": 6217,
+      "worlds": 128,
+      "updates": 24,
+      "save_every": 8
+    },
+    "baseline": {
+      "seed": 630917,
+      "worlds": 512,
+      "updates": 2048,
+      "save_every": 64
+    },
+    "restore": {
+      "seed": 6218,
+      "worlds": 128,
+      "updates": 2,
+      "save_every": 2
+    }
+  },
+  "purpose": "P02 stand and forward-speed rigid PPO development regression only",
+  "deadline": null,
+  "wall_deadline_enabled": false,
+  "kill_on_conversation_end": false,
+  "integration_checkpoint": "543ea4bba5692e1a2957a86feab097a59acf9fb497e61ec17aadc00ea2994aab"
+}

@@ -1,0 +1,344 @@
+{
+  "seed": 8013,
+  "updates": 12,
+  "training": {
+    "a": {
+      "coupled": {
+        "seed": 8013,
+        "actor_hash": "d44a0821375b33063143a73ddd5ba3face3389988bf5cde86d6899c36282799b",
+        "totals": {
+          "falls": 0,
+          "joint_limit_events": 0,
+          "complete": 0,
+          "partial": 150,
+          "stop": 29066,
+          "recovery": 15146,
+          "cue": 4060,
+          "left": 61110,
+          "right": 61110,
+          "warn_linesearch": 1,
+          "warn_solver": 0,
+          "warn_other": 0,
+          "warn_any": 1,
+          "exchange_events": 137,
+          "supported": 942,
+          "locked_windows": 8
+        },
+        "policy_decisions": 196608,
+        "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+        "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7"
+      },
+      "peak": {
+        "seed": 8013,
+        "actor_hash": "c6a7f87b61594fcc69c42500530e7ad71d30e913928ce7416df02b10b288be35",
+        "totals": {
+          "falls": 0,
+          "joint_limit_events": 0,
+          "complete": 0,
+          "partial": 150,
+          "stop": 29066,
+          "recovery": 15146,
+          "cue": 4060,
+          "left": 61110,
+          "right": 61110,
+          "warn_linesearch": 1,
+          "warn_solver": 0,
+          "warn_other": 0,
+          "warn_any": 1,
+          "exchange_events": 125,
+          "supported": 923,
+          "locked_windows": 8
+        },
+        "policy_decisions": 196608,
+        "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+        "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7"
+      }
+    },
+    "b": {
+      "swap": {
+        "seed": 8013,
+        "actor_hash": "c8941234ffcf09bfcd6100094638a504de0ed7abeb437adbf50be6551fbecdfc",
+        "totals": {
+          "falls": 0,
+          "joint_limit_events": 0,
+          "complete": 0,
+          "partial": 150,
+          "stop": 29066,
+          "recovery": 15146,
+          "cue": 4060,
+          "left": 61110,
+          "right": 61110,
+          "warn_linesearch": 2,
+          "warn_solver": 0,
+          "warn_other": 0,
+          "warn_any": 2,
+          "exchange_events": 147,
+          "supported": 919,
+          "locked_windows": 7
+        },
+        "policy_decisions": 196608,
+        "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+        "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7"
+      },
+      "band": {
+        "seed": 8013,
+        "actor_hash": "6cc0e4a9759fc574f41c746ef973b2a7961fdf3a7ad8b3d14a1ecd4c976d9331",
+        "totals": {
+          "falls": 0,
+          "joint_limit_events": 0,
+          "complete": 0,
+          "partial": 150,
+          "stop": 29066,
+          "recovery": 15146,
+          "cue": 4060,
+          "left": 61110,
+          "right": 61110,
+          "warn_linesearch": 0,
+          "warn_solver": 0,
+          "warn_other": 0,
+          "warn_any": 0,
+          "exchange_events": 145,
+          "supported": 922,
+          "locked_windows": 7
+        },
+        "policy_decisions": 196608,
+        "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+        "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7"
+      }
+    },
+    "combined": {
+      "band": {
+        "seed": 8013,
+        "actor_hash": "6cc0e4a9759fc574f41c746ef973b2a7961fdf3a7ad8b3d14a1ecd4c976d9331",
+        "totals": {
+          "falls": 0,
+          "joint_limit_events": 0,
+          "complete": 0,
+          "partial": 150,
+          "stop": 29066,
+          "recovery": 15146,
+          "cue": 4060,
+          "left": 61110,
+          "right": 61110,
+          "warn_linesearch": 0,
+          "warn_solver": 0,
+          "warn_other": 0,
+          "warn_any": 0,
+          "exchange_events": 145,
+          "supported": 922,
+          "locked_windows": 7
+        },
+        "policy_decisions": 196608,
+        "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+        "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7"
+      },
+      "coupled": {
+        "seed": 8013,
+        "actor_hash": "d44a0821375b33063143a73ddd5ba3face3389988bf5cde86d6899c36282799b",
+        "totals": {
+          "falls": 0,
+          "joint_limit_events": 0,
+          "complete": 0,
+          "partial": 150,
+          "stop": 29066,
+          "recovery": 15146,
+          "cue": 4060,
+          "left": 61110,
+          "right": 61110,
+          "warn_linesearch": 1,
+          "warn_solver": 0,
+          "warn_other": 0,
+          "warn_any": 1,
+          "exchange_events": 137,
+          "supported": 942,
+          "locked_windows": 8
+        },
+        "policy_decisions": 196608,
+        "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+        "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7"
+      },
+      "peak": {
+        "seed": 8013,
+        "actor_hash": "c6a7f87b61594fcc69c42500530e7ad71d30e913928ce7416df02b10b288be35",
+        "totals": {
+          "falls": 0,
+          "joint_limit_events": 0,
+          "complete": 0,
+          "partial": 150,
+          "stop": 29066,
+          "recovery": 15146,
+          "cue": 4060,
+          "left": 61110,
+          "right": 61110,
+          "warn_linesearch": 1,
+          "warn_solver": 0,
+          "warn_other": 0,
+          "warn_any": 1,
+          "exchange_events": 125,
+          "supported": 923,
+          "locked_windows": 8
+        },
+        "policy_decisions": 196608,
+        "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+        "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7"
+      },
+      "swap": {
+        "seed": 8013,
+        "actor_hash": "c8941234ffcf09bfcd6100094638a504de0ed7abeb437adbf50be6551fbecdfc",
+        "totals": {
+          "falls": 0,
+          "joint_limit_events": 0,
+          "complete": 0,
+          "partial": 150,
+          "stop": 29066,
+          "recovery": 15146,
+          "cue": 4060,
+          "left": 61110,
+          "right": 61110,
+          "warn_linesearch": 2,
+          "warn_solver": 0,
+          "warn_other": 0,
+          "warn_any": 2,
+          "exchange_events": 147,
+          "supported": 919,
+          "locked_windows": 7
+        },
+        "policy_decisions": 196608,
+        "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+        "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7"
+      }
+    }
+  },
+  "wall_s": {
+    "a": 43.34650054899976,
+    "b": 41.17146437700012,
+    "combined": 48.785593743999925
+  },
+  "differences": {
+    "band": [],
+    "coupled": [],
+    "peak": [],
+    "swap": []
+  },
+  "distinct": 4,
+  "exact": true,
+  "graph": {
+    "batch": "06b52a159a78688d799876a4b2abfa59e6eb6b503abda47d6b273e82f80e0c3c",
+    "capture_count": 4,
+    "cpu_fixture": false,
+    "kind": "ppo-minibatch-backward",
+    "lanes": [
+      {
+        "capture_count": 1,
+        "capture_s": 0.008886372000233678,
+        "fixture": false,
+        "inputs_bytes": 4341760,
+        "optimizer_steps": 384,
+        "owner": "combined-band",
+        "replays": 380,
+        "updates": 12,
+        "warmup": 4
+      },
+      {
+        "capture_count": 1,
+        "capture_s": 0.007798496999839699,
+        "fixture": false,
+        "inputs_bytes": 4341760,
+        "optimizer_steps": 384,
+        "owner": "combined-coupled",
+        "replays": 380,
+        "updates": 12,
+        "warmup": 4
+      },
+      {
+        "capture_count": 1,
+        "capture_s": 0.005737297999985458,
+        "fixture": false,
+        "inputs_bytes": 4341760,
+        "optimizer_steps": 384,
+        "owner": "combined-peak",
+        "replays": 380,
+        "updates": 12,
+        "warmup": 4
+      },
+      {
+        "capture_count": 1,
+        "capture_s": 0.005654476000017894,
+        "fixture": false,
+        "inputs_bytes": 4341760,
+        "optimizer_steps": 384,
+        "owner": "combined-swap",
+        "replays": 380,
+        "updates": 12,
+        "warmup": 4
+      }
+    ],
+    "loss_sha256": "b3a081653e5e12ff1db43aa3a99ac449befc1a812293edec7e6408d63979dc68",
+    "minibatch": "72cb40e524f2ffab28c68b591d3c0735853abcce43ed493f4bf29ba216907dee",
+    "optimizer_steps": 1536,
+    "replays": 1520,
+    "rollout_blocks": [
+      {
+        "calls": 384,
+        "capture_s": 0.0025551969997650303,
+        "captured": true,
+        "owner": "combined-band",
+        "replays": 380
+      },
+      {
+        "calls": 384,
+        "capture_s": 0.11106163300019034,
+        "captured": true,
+        "owner": "combined-band",
+        "replays": 380
+      },
+      {
+        "calls": 384,
+        "capture_s": 0.0016059989998211677,
+        "captured": true,
+        "owner": "combined-coupled",
+        "replays": 380
+      },
+      {
+        "calls": 384,
+        "capture_s": 0.0032461460000376974,
+        "captured": true,
+        "owner": "combined-coupled",
+        "replays": 380
+      },
+      {
+        "calls": 384,
+        "capture_s": 0.0011506400001053407,
+        "captured": true,
+        "owner": "combined-peak",
+        "replays": 380
+      },
+      {
+        "calls": 384,
+        "capture_s": 0.004402743000355258,
+        "captured": true,
+        "owner": "combined-peak",
+        "replays": 380
+      },
+      {
+        "calls": 384,
+        "capture_s": 0.001168965000033495,
+        "captured": true,
+        "owner": "combined-swap",
+        "replays": 380
+      },
+      {
+        "calls": 384,
+        "capture_s": 0.0038734489999114885,
+        "captured": true,
+        "owner": "combined-swap",
+        "replays": 380
+      }
+    ],
+    "rollout_graph": true,
+    "source": "cb0505141638dc40115e503c27a71394ecf21c776002bb2ca2c7291b6fb77e95",
+    "trainer": "9a271e7460b74222a44cda303b55fd90125f2535f77535ccee1c7ed1a7c1621c",
+    "update_graph": true
+  },
+  "scope": "Twelve updates x 32 decisions x 512 worlds per policy. Same seed, four different objectives, two separate pairs and one permuted batch. Local development only."
+}

@@ -1,0 +1,10 @@
+{
+  "coupled": {
+    "job": "P04-dev-P8-fit-coupled-8011",
+    "sha256": "4eee09d183298b89e9e1b0068e19bbb6e7c44fe2e7aaad146e7706684fb6bd78"
+  },
+  "peak": {
+    "job": "P04-dev-P8-fit-peak-8011",
+    "sha256": "2fc29f0b93d88a031514fbee7531c829f3b7e0ebf81f0dcd529f7432a7addd0f"
+  }
+}

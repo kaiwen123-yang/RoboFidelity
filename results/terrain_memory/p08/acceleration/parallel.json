@@ -1,0 +1,592 @@
+{
+  "sequence": [
+    {
+      "elapsed_including_processes": 57.654867212,
+      "mode": "parallel",
+      "steady_s": 44.899037177999844,
+      "wall_s": 54.79075782699988
+    },
+    {
+      "elapsed_including_processes": 31.397972269999855,
+      "mode": "vector",
+      "steady_s": 26.22560815099996,
+      "wall_s": 31.170034915000087
+    },
+    {
+      "elapsed_including_processes": 55.37919728199995,
+      "mode": "parallel",
+      "steady_s": 43.092702899000415,
+      "wall_s": 52.32697019000011
+    }
+  ],
+  "runs": [
+    {
+      "graph": {
+        "capture_count": 0,
+        "kind": "native",
+        "replays": 0
+      },
+      "mode": "base",
+      "reserved_mib": 134.0,
+      "rows": [
+        {
+          "actions": 131072,
+          "actor": "6f4af13ad8ebb74056c8c375f7ae8edaff8142f2b883517982090a5875143816",
+          "checkpoint": "504a961e7db059a2e31e912e9b8e6cf98f9d674fd3cad948b0e75a59e82e33f2",
+          "mae": [
+            0.25118061900138855,
+            0.19762326776981354,
+            0.19741865992546082,
+            0.19561560451984406,
+            0.1924155354499817,
+            0.1552138328552246,
+            0.12858770787715912,
+            0.12267891317605972
+          ],
+          "norms": [
+            28.863065719604492,
+            52.96561050415039,
+            68.80675506591797,
+            81.68557739257812,
+            85.95813751220703,
+            111.34822845458984,
+            144.697021484375,
+            146.44154357910156
+          ],
+          "rewards": [
+            1.3411469459533691,
+            1.5966691970825195,
+            1.516281247138977,
+            1.422537922859192,
+            1.3091225624084473,
+            1.4690563678741455,
+            1.6136155128479004,
+            1.6579387187957764
+          ],
+          "seed": 8115,
+          "state": {
+            "cpu": "c7ba762e4b51f4109536bec41d1304d63f63ab5cf0241d023b0ee0068b48ab64",
+            "cuda": "fa0e38430a372c6f638495815c9ad3c6e84212fcecc65410b3b5aba3a26a6c88",
+            "initial": "3e571bd717f89062d31a5952375e6f55880ff344203da9b033efeec237736774",
+            "optimizer": 17,
+            "schedule": "da00618acc19bcc39fca18f2bf78156acb08003802c6783a3f8a6d2b4bc83b14",
+            "serial": 0,
+            "update": 8
+          },
+          "totals": {
+            "complete": 0,
+            "cue": 1798,
+            "exchange_events": 82,
+            "falls": 0,
+            "joint_limit_events": 0,
+            "left": 39003,
+            "locked_windows": 4,
+            "partial": 0,
+            "recovery": 5242,
+            "right": 39003,
+            "stop": 19434,
+            "supported": 592,
+            "warn_any": 0,
+            "warn_linesearch": 0,
+            "warn_other": 0,
+            "warn_solver": 0
+          },
+          "warnings": null
+        }
+      ],
+      "seeds": [
+        8115
+      ],
+      "steady_s": 44.899037177999844,
+      "wall_s": 54.79075782699988
+    },
+    {
+      "graph": {
+        "capture_count": 0,
+        "kind": "native",
+        "replays": 0
+      },
+      "mode": "base",
+      "reserved_mib": 134.0,
+      "rows": [
+        {
+          "actions": 131072,
+          "actor": "daa7547166585094e810f89e0a3681279d2846072806810c5b5e8492ec9f3ec5",
+          "checkpoint": "9e12f1aaca18cb79df0b053e4de8ab2a5351f7b5a2be8a8c9555b2ded9811ec1",
+          "mae": [
+            0.25309422612190247,
+            0.19778235256671906,
+            0.201742023229599,
+            0.19551436603069305,
+            0.19372956454753876,
+            0.1632786989212036,
+            0.13715067505836487,
+            0.12245675176382065
+          ],
+          "norms": [
+            29.410451889038086,
+            55.15147018432617,
+            70.99980926513672,
+            84.86188507080078,
+            82.01262664794922,
+            103.30156707763672,
+            124.96969604492188,
+            144.1719970703125
+          ],
+          "rewards": [
+            1.3293251991271973,
+            1.5926716327667236,
+            1.4946060180664062,
+            1.42539644241333,
+            1.2940044403076172,
+            1.3937950134277344,
+            1.5323598384857178,
+            1.6385599374771118
+          ],
+          "seed": 8116,
+          "state": {
+            "cpu": "c89f8eed3085876a47090b01c76a78a861c358ac44d28023561aed631eb1a285",
+            "cuda": "82fdaa66b03334dd14e4e946fcf639b7a17ab3d02f041c9187517fb38926e4b9",
+            "initial": "dd002ddd7eaaddf3ecb420b9e8e2cc15033b6a0dadf241eb46d5786da6eafb6b",
+            "optimizer": 17,
+            "schedule": "996dda81a09085211ddb4cb37b4f276870adf5502c4314ef0e8d583c1866cb96",
+            "serial": 0,
+            "update": 8
+          },
+          "totals": {
+            "complete": 0,
+            "cue": 1648,
+            "exchange_events": 89,
+            "falls": 0,
+            "joint_limit_events": 0,
+            "left": 39982,
+            "locked_windows": 0,
+            "partial": 0,
+            "recovery": 4618,
+            "right": 39982,
+            "stop": 17812,
+            "supported": 576,
+            "warn_any": 1,
+            "warn_linesearch": 1,
+            "warn_other": 0,
+            "warn_solver": 0
+          },
+          "warnings": {
+            "bits": 1024,
+            "decision": 10,
+            "update": 5,
+            "world": 409
+          }
+        }
+      ],
+      "seeds": [
+        8116
+      ],
+      "steady_s": 44.8611309649998,
+      "wall_s": 54.75608053600013
+    },
+    {
+      "graph": null,
+      "mode": "vector",
+      "reserved_mib": 146.0,
+      "rows": [
+        {
+          "actions": 131072,
+          "actor": "a74bb959a8ef5c561d22a863cc6a8611b7aabf9cfebb7dfcb6209a216ce6a753",
+          "checkpoint": "296ef761d1e842c2376a93076cbc8614c4c16a8c269cf54fdf386b4b3249b648",
+          "mae": [
+            0.25117847323417664,
+            0.19762708246707916,
+            0.1974569857120514,
+            0.1956484317779541,
+            0.1924404501914978,
+            0.1552029848098755,
+            0.1285949945449829,
+            0.12267427146434784
+          ],
+          "norms": [
+            28.86137580871582,
+            52.96522521972656,
+            68.80156707763672,
+            81.78327941894531,
+            85.9122543334961,
+            111.4367446899414,
+            144.62362670898438,
+            146.494873046875
+          ],
+          "rewards": [
+            1.341158151626587,
+            1.5965861082077026,
+            1.5160791873931885,
+            1.422912359237671,
+            1.3091341257095337,
+            1.4690529108047485,
+            1.613052487373352,
+            1.657920241355896
+          ],
+          "seed": 8115,
+          "state": {
+            "cpu": "c7ba762e4b51f4109536bec41d1304d63f63ab5cf0241d023b0ee0068b48ab64",
+            "cuda": "fa0e38430a372c6f638495815c9ad3c6e84212fcecc65410b3b5aba3a26a6c88",
+            "initial": "3e571bd717f89062d31a5952375e6f55880ff344203da9b033efeec237736774",
+            "optimizer": 17,
+            "schedule": "da00618acc19bcc39fca18f2bf78156acb08003802c6783a3f8a6d2b4bc83b14",
+            "serial": 0,
+            "update": 8
+          },
+          "totals": {
+            "complete": 0,
+            "cue": 1798,
+            "exchange_events": 81,
+            "falls": 0,
+            "joint_limit_events": 0,
+            "left": 39003,
+            "locked_windows": 4,
+            "partial": 0,
+            "recovery": 5242,
+            "right": 39003,
+            "stop": 19434,
+            "supported": 552,
+            "warn_any": 0,
+            "warn_linesearch": 0,
+            "warn_other": 0,
+            "warn_solver": 0
+          },
+          "warnings": null
+        },
+        {
+          "actions": 131072,
+          "actor": "971befc511e651fc787d1a1f04e3b5980686e1c676c1b75f5a0bf483c292f134",
+          "checkpoint": "d33bdbe84471c1a442b22fae4351e55a1ed934aacf6b38e14fef5277fd0c8482",
+          "mae": [
+            0.25308626890182495,
+            0.19774894416332245,
+            0.20173752307891846,
+            0.1955280601978302,
+            0.19370287656784058,
+            0.1633034497499466,
+            0.13714656233787537,
+            0.12247321754693985
+          ],
+          "norms": [
+            29.412517547607422,
+            55.153865814208984,
+            71.01679229736328,
+            84.83209228515625,
+            82.03964233398438,
+            103.23729705810547,
+            124.97395324707031,
+            144.0874786376953
+          ],
+          "rewards": [
+            1.3294707536697388,
+            1.5928086042404175,
+            1.4948210716247559,
+            1.4250394105911255,
+            1.2938694953918457,
+            1.3932448625564575,
+            1.532314419746399,
+            1.638361930847168
+          ],
+          "seed": 8116,
+          "state": {
+            "cpu": "c89f8eed3085876a47090b01c76a78a861c358ac44d28023561aed631eb1a285",
+            "cuda": "82fdaa66b03334dd14e4e946fcf639b7a17ab3d02f041c9187517fb38926e4b9",
+            "initial": "dd002ddd7eaaddf3ecb420b9e8e2cc15033b6a0dadf241eb46d5786da6eafb6b",
+            "optimizer": 17,
+            "schedule": "996dda81a09085211ddb4cb37b4f276870adf5502c4314ef0e8d583c1866cb96",
+            "serial": 0,
+            "update": 8
+          },
+          "totals": {
+            "complete": 0,
+            "cue": 1648,
+            "exchange_events": 81,
+            "falls": 0,
+            "joint_limit_events": 0,
+            "left": 39982,
+            "locked_windows": 0,
+            "partial": 0,
+            "recovery": 4618,
+            "right": 39982,
+            "stop": 17812,
+            "supported": 568,
+            "warn_any": 0,
+            "warn_linesearch": 0,
+            "warn_other": 0,
+            "warn_solver": 0
+          },
+          "warnings": null
+        }
+      ],
+      "seeds": [
+        8115,
+        8116
+      ],
+      "steady_s": 26.22560815099996,
+      "wall_s": 31.170034915000087
+    },
+    {
+      "graph": {
+        "capture_count": 0,
+        "kind": "native",
+        "replays": 0
+      },
+      "mode": "base",
+      "reserved_mib": 134.0,
+      "rows": [
+        {
+          "actions": 131072,
+          "actor": "fda09c2bb7925708813cf50251ae990ee87c2d02db281c66fff21dba133b06ba",
+          "checkpoint": "29e796c445438e5c2d222a046db832f7f0ca2f56d5d02d433bfa1ac15e34d2dc",
+          "mae": [
+            0.2511608600616455,
+            0.19761580228805542,
+            0.1974647492170334,
+            0.19562095403671265,
+            0.19245199859142303,
+            0.15518230199813843,
+            0.12860548496246338,
+            0.1226576641201973
+          ],
+          "norms": [
+            28.869911193847656,
+            52.95986557006836,
+            68.85037994384766,
+            81.75149536132812,
+            85.83454132080078,
+            111.57241821289062,
+            144.57139587402344,
+            146.50433349609375
+          ],
+          "rewards": [
+            1.3414424657821655,
+            1.5966618061065674,
+            1.5164861679077148,
+            1.423150658607483,
+            1.3083187341690063,
+            1.470154881477356,
+            1.612870693206787,
+            1.6582759618759155
+          ],
+          "seed": 8115,
+          "state": {
+            "cpu": "c7ba762e4b51f4109536bec41d1304d63f63ab5cf0241d023b0ee0068b48ab64",
+            "cuda": "fa0e38430a372c6f638495815c9ad3c6e84212fcecc65410b3b5aba3a26a6c88",
+            "initial": "3e571bd717f89062d31a5952375e6f55880ff344203da9b033efeec237736774",
+            "optimizer": 17,
+            "schedule": "da00618acc19bcc39fca18f2bf78156acb08003802c6783a3f8a6d2b4bc83b14",
+            "serial": 0,
+            "update": 8
+          },
+          "totals": {
+            "complete": 0,
+            "cue": 1798,
+            "exchange_events": 92,
+            "falls": 0,
+            "joint_limit_events": 0,
+            "left": 39003,
+            "locked_windows": 5,
+            "partial": 0,
+            "recovery": 5242,
+            "right": 39003,
+            "stop": 19434,
+            "supported": 581,
+            "warn_any": 0,
+            "warn_linesearch": 0,
+            "warn_other": 0,
+            "warn_solver": 0
+          },
+          "warnings": null
+        }
+      ],
+      "seeds": [
+        8115
+      ],
+      "steady_s": 43.092702899000415,
+      "wall_s": 52.32697019000011
+    },
+    {
+      "graph": {
+        "capture_count": 0,
+        "kind": "native",
+        "replays": 0
+      },
+      "mode": "base",
+      "reserved_mib": 134.0,
+      "rows": [
+        {
+          "actions": 131072,
+          "actor": "8b671b829d9edc152bf9962199c52e497321af8185588b86a043e3a4e7fff1bd",
+          "checkpoint": "91a342062f39c7cb0822fd8f3498277c3c2c234e3c5448184d6ab61101077f6b",
+          "mae": [
+            0.25308263301849365,
+            0.197783425450325,
+            0.2017596960067749,
+            0.19554635882377625,
+            0.19371432065963745,
+            0.1633155792951584,
+            0.13713249564170837,
+            0.12249774485826492
+          ],
+          "norms": [
+            29.415246963500977,
+            55.170875549316406,
+            71.04032135009766,
+            84.85706329345703,
+            82.06237030029297,
+            103.29890441894531,
+            124.99475860595703,
+            144.15211486816406
+          ],
+          "rewards": [
+            1.3294812440872192,
+            1.5928618907928467,
+            1.4950685501098633,
+            1.4247486591339111,
+            1.2941824197769165,
+            1.3935625553131104,
+            1.532499074935913,
+            1.6382032632827759
+          ],
+          "seed": 8116,
+          "state": {
+            "cpu": "c89f8eed3085876a47090b01c76a78a861c358ac44d28023561aed631eb1a285",
+            "cuda": "82fdaa66b03334dd14e4e946fcf639b7a17ab3d02f041c9187517fb38926e4b9",
+            "initial": "dd002ddd7eaaddf3ecb420b9e8e2cc15033b6a0dadf241eb46d5786da6eafb6b",
+            "optimizer": 17,
+            "schedule": "996dda81a09085211ddb4cb37b4f276870adf5502c4314ef0e8d583c1866cb96",
+            "serial": 0,
+            "update": 8
+          },
+          "totals": {
+            "complete": 0,
+            "cue": 1648,
+            "exchange_events": 97,
+            "falls": 0,
+            "joint_limit_events": 0,
+            "left": 39982,
+            "locked_windows": 0,
+            "partial": 0,
+            "recovery": 4618,
+            "right": 39982,
+            "stop": 17812,
+            "supported": 575,
+            "warn_any": 0,
+            "warn_linesearch": 0,
+            "warn_other": 0,
+            "warn_solver": 0
+          },
+          "warnings": null
+        }
+      ],
+      "seeds": [
+        8116
+      ],
+      "steady_s": 43.06759804999933,
+      "wall_s": 52.248767946000044
+    }
+  ],
+  "checks": {
+    "training_ok": true,
+    "problems": [],
+    "summary": {
+      "8115": {
+        "exchange_events": [
+          82,
+          92,
+          81
+        ],
+        "supported": [
+          592,
+          581,
+          552
+        ],
+        "locked_windows": [
+          4,
+          5,
+          4
+        ],
+        "warn_linesearch": [
+          0,
+          0,
+          0
+        ],
+        "mae": [
+          0.1800917675718665,
+          0.18009497690945864,
+          0.18010295927524567
+        ],
+        "rewards": [
+          1.490796059370041,
+          1.4909201711416245,
+          1.490736946463585
+        ],
+        "norms": [
+          90.09574246406555,
+          90.11429262161255,
+          90.10986828804016
+        ]
+      },
+      "8116": {
+        "exchange_events": [
+          89,
+          97,
+          81
+        ],
+        "supported": [
+          576,
+          575,
+          568
+        ],
+        "locked_windows": [
+          0,
+          0,
+          0
+        ],
+        "warn_linesearch": [
+          1,
+          0,
+          0
+        ],
+        "mae": [
+          0.18309358227998018,
+          0.18310403171926737,
+          0.1830908628180623
+        ],
+        "rewards": [
+          1.4625898152589798,
+          1.4625759571790695,
+          1.4624913185834885
+        ],
+        "norms": [
+          86.85993790626526,
+          86.87395691871643,
+          86.84420490264893
+        ]
+      }
+    },
+    "speed": {
+      "steady_s": {
+        "native": [
+          89.76016814299965,
+          86.16030094899975
+        ],
+        "candidate": 26.22560815099996,
+        "mean_ratio": 3.3539826432069164,
+        "min_ratio": 3.2853499698810427
+      },
+      "wall_s": {
+        "native": [
+          109.546838363,
+          104.57573813600015
+        ],
+        "candidate": 31.170034915000087,
+        "mean_ratio": 3.434750347295201,
+        "min_ratio": 3.3550086941248414
+      }
+    },
+    "speed_ok": true
+  },
+  "reference": "two simultaneous original processes. Wall and steady use the slower actor in each baseline pair. End-to-end elapsed including launch recorded separately; vector was invoked within the parent process."
+}

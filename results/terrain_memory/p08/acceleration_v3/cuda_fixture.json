@@ -1,0 +1,201 @@
+{
+  "device": "cuda",
+  "rollout_graph": true,
+  "update_graph": true,
+  "synthetic_only": true,
+  "comparisons": {
+    "1": {
+      "lanes": 1,
+      "updates": 8,
+      "optimizer_steps_per_lane": 256,
+      "audit_fields": 24,
+      "actor_hashes": [
+        "c81e36d8925d1ced36db99527e6ceec0e7617671d589a550c01311efa3351239"
+      ]
+    },
+    "2": {
+      "lanes": 2,
+      "updates": 8,
+      "optimizer_steps_per_lane": 256,
+      "audit_fields": 24,
+      "actor_hashes": [
+        "c81e36d8925d1ced36db99527e6ceec0e7617671d589a550c01311efa3351239",
+        "de451d6553d2570fe077f5a6f0e5d081bf28d06863a2a16b86018e4c3192f8f2"
+      ]
+    },
+    "4": {
+      "lanes": 4,
+      "updates": 8,
+      "optimizer_steps_per_lane": 256,
+      "audit_fields": 24,
+      "actor_hashes": [
+        "c81e36d8925d1ced36db99527e6ceec0e7617671d589a550c01311efa3351239",
+        "de451d6553d2570fe077f5a6f0e5d081bf28d06863a2a16b86018e4c3192f8f2",
+        "6a0115601e7b96d7c57f8f2b48cd117cb044b513bbe1aaf831148dd13b767800",
+        "ec0e7e889087f67908f454d1d6808aab83ceb5b8e53a2df5f9759d912967262c"
+      ]
+    }
+  },
+  "references": {
+    "peak": {
+      "seed": 8012,
+      "actor_hash": "c81e36d8925d1ced36db99527e6ceec0e7617671d589a550c01311efa3351239",
+      "totals": {
+        "falls": 475,
+        "joint_limit_events": 316,
+        "complete": 0,
+        "partial": 0,
+        "stop": 5890,
+        "recovery": 1108,
+        "cue": 455,
+        "left": 29932,
+        "right": 31033,
+        "warn_linesearch": 0,
+        "warn_solver": 256,
+        "warn_other": 0,
+        "warn_any": 256,
+        "exchange_events": 23653,
+        "supported": 73398,
+        "locked_windows": 2402
+      },
+      "stopped_bonus": [
+        [
+          5,
+          0.2887272834777832
+        ],
+        [
+          6,
+          0.3393460512161255
+        ],
+        [
+          7,
+          0.30896681547164917
+        ],
+        [
+          8,
+          0.30985110998153687
+        ]
+      ]
+    },
+    "swap": {
+      "seed": 8012,
+      "actor_hash": "de451d6553d2570fe077f5a6f0e5d081bf28d06863a2a16b86018e4c3192f8f2",
+      "totals": {
+        "falls": 474,
+        "joint_limit_events": 316,
+        "complete": 0,
+        "partial": 0,
+        "stop": 5917,
+        "recovery": 1126,
+        "cue": 463,
+        "left": 29932,
+        "right": 31033,
+        "warn_linesearch": 0,
+        "warn_solver": 256,
+        "warn_other": 0,
+        "warn_any": 256,
+        "exchange_events": 23648,
+        "supported": 73383,
+        "locked_windows": 2429
+      },
+      "stopped_bonus": [
+        [
+          5,
+          0.287109375
+        ],
+        [
+          6,
+          0.3057616949081421
+        ],
+        [
+          7,
+          0.24921876192092896
+        ],
+        [
+          8,
+          0.24589844048023224
+        ]
+      ]
+    },
+    "coupled": {
+      "seed": 8012,
+      "actor_hash": "6a0115601e7b96d7c57f8f2b48cd117cb044b513bbe1aaf831148dd13b767800",
+      "totals": {
+        "falls": 474,
+        "joint_limit_events": 316,
+        "complete": 0,
+        "partial": 0,
+        "stop": 5917,
+        "recovery": 1126,
+        "cue": 463,
+        "left": 29932,
+        "right": 31033,
+        "warn_linesearch": 0,
+        "warn_solver": 256,
+        "warn_other": 0,
+        "warn_any": 256,
+        "exchange_events": 23648,
+        "supported": 73383,
+        "locked_windows": 2429
+      },
+      "stopped_bonus": [
+        [
+          5,
+          0.28887611627578735
+        ],
+        [
+          6,
+          0.34567150473594666
+        ],
+        [
+          7,
+          0.3185769319534302
+        ],
+        [
+          8,
+          0.318723201751709
+        ]
+      ]
+    },
+    "band": {
+      "seed": 8012,
+      "actor_hash": "ec0e7e889087f67908f454d1d6808aab83ceb5b8e53a2df5f9759d912967262c",
+      "totals": {
+        "falls": 480,
+        "joint_limit_events": 311,
+        "complete": 0,
+        "partial": 0,
+        "stop": 5947,
+        "recovery": 1108,
+        "cue": 455,
+        "left": 30007,
+        "right": 30956,
+        "warn_linesearch": 0,
+        "warn_solver": 256,
+        "warn_other": 0,
+        "warn_any": 256,
+        "exchange_events": 23643,
+        "supported": 73362,
+        "locked_windows": 2356
+      },
+      "stopped_bonus": [
+        [
+          5,
+          0.0
+        ],
+        [
+          6,
+          0.0
+        ],
+        [
+          7,
+          0.0
+        ],
+        [
+          8,
+          0.0
+        ]
+      ]
+    }
+  }
+}

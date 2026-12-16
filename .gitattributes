@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.png binary
+*.zip binary
+*.pt binary
+*.npz binary
+*.npy binary
+*.obj binary
+docs/history/initial-design.txt -text
+studies/v3/independent_counts.json -text whitespace=cr-at-eol
+scripts/p02x/rigid_train.py whitespace=-blank-at-eof

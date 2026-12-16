@@ -1,0 +1,7 @@
+{
+  "device": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "torch": "2.13.0+cu130",
+  "mjwarp": "4.0.0",
+  "warp": "1.20.0",
+  "xml": "31bb3a501d6bbf0e282088317cbda94cf6426f5b651a9cfa82320eaf951c446a"
+}

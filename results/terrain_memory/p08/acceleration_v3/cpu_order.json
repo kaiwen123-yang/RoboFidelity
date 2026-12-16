@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "device": "cpu",
+  "xml_sha256": "31bb3a501d6bbf0e282088317cbda94cf6426f5b651a9cfa82320eaf951c446a",
+  "warp": "1.20.0",
+  "mjwarp": "4.0.0",
+  "real": {
+    "worlds": 32,
+    "contacts": 170,
+    "limits": 26,
+    "physical_rows": 920,
+    "exact_permutations": 3,
+    "restored": true
+  },
+  "synthetic": {
+    "worlds": 256,
+    "friction": 3072,
+    "limits": 1601,
+    "contacts": 3126,
+    "switch_combinations": 4,
+    "idempotent": true,
+    "overflow_unchanged": true
+  }
+}

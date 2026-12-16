@@ -1,0 +1,541 @@
+{
+  "n": 512,
+  "actions": 44,
+  "steady_actions": 40,
+  "steady_s": 1.1205213219998313,
+  "total_s": 1.2577109149999615,
+  "decisions_s": 18277.206866040415,
+  "action_s": 0.028013033049995785,
+  "taps": [
+    {
+      "phase_action": 1
+    },
+    {
+      "phase_action": 6
+    },
+    {
+      "phase_action": 12
+    },
+    {
+      "phase_action": 17
+    },
+    {
+      "phase_action": 24
+    },
+    {
+      "phase_action": 29
+    },
+    {
+      "phase_action": 34
+    },
+    {
+      "phase_action": 39
+    }
+  ],
+  "taps_note": "CUPTI instruments the first cell of selected actions on a separate run.",
+  "endpoint_columns": [
+    "mean_niter",
+    "max_niter",
+    "mean_constraints",
+    "max_constraints",
+    "contacts_per_world",
+    "warnings"
+  ],
+  "endpoints": [
+    [
+      6.2578125,
+      12.0,
+      22.142578125,
+      24.0,
+      3.380859375,
+      0.0
+    ],
+    [
+      1.06640625,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.0234375,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.0078125,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.0078125,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.001953125,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.005859375,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.0078125,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.00390625,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.0078125,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.01171875,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.009765625,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.01171875,
+      3.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.01953125,
+      4.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.03125,
+      5.0,
+      23.994140625,
+      24.0,
+      3.998046875,
+      0.0
+    ],
+    [
+      1.01171875,
+      3.0,
+      23.994140625,
+      24.0,
+      3.998046875,
+      0.0
+    ],
+    [
+      1.015625,
+      3.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.01953125,
+      3.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.017578125,
+      3.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.009765625,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.021484375,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.017578125,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.01171875,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.0234375,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.009765625,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.01171875,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.0234375,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.0234375,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.015625,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.009765625,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.01171875,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.01953125,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.017578125,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.017578125,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.021484375,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.021484375,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.025390625,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.013671875,
+      3.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.009765625,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.01953125,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.025390625,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.025390625,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.01171875,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ],
+    [
+      1.017578125,
+      2.0,
+      24.0,
+      24.0,
+      4.0,
+      0.0
+    ]
+  ],
+  "note": "CUPTI node counts and sums from torch.profiler do not include every pass through the captured conditional loop. For solver time use clock.json external GPU events.",
+  "visible_kernel_microseconds": {
+    "_kinematics_branch": 1063.9699999999984,
+    "_tile_cholesky_factorize_solve_block": 936.6190000000051,
+    "_update_gradient_JTCJ_dense": 902.5570000000027,
+    "_update_gradient_JTDAJ_dense_tiled": 892.328,
+    "_update_gradient_cholesky": 748.8100000000026,
+    "_primitive_narrowphase": 638.082999999997,
+    "_efc_contact_jac_dense": 548.6050000000004,
+    "_comvel_branch": 510.8500000000025,
+    "_geom_local_to_global": 500.16900000000123,
+    "_linesearch_iterative_kernel": 468.2850000000011,
+    "_update_constraint_efc": 416.0430000000008,
+    "mul_m_kernel": 388.2979999999952,
+    "_cacc_branch": 383.4360000000029,
+    "_nxn_broadphase": 374.917000000003,
+    "_friction_dof": 337.6360000000018,
+    "memset32": 332.1710000000021,
+    "_update_constraint_init_qfrc_constraint_dense": 329.8450000000016,
+    "_efc_contact_update": 299.42999999999984,
+    "_apply_ft": 297.535000000002,
+    "_crb_subtree": 290.9430000000035,
+    "_inertia_scale": 276.38400000000513,
+    "_actuator_force": 256.5589999999962,
+    "_limit_slide_hinge": 255.96800000000496,
+    "_M": 253.87899999999968,
+    "_compute_body_inertial_frames": 228.93399999999315,
+    "_site_local_to_global": 225.29099999999846,
+    "_update_gradient_grad": 218.6749999999936,
+    "_spring_damper_dof_passive": 199.0269999999981,
+    "Memset (Unknown)": 196.67299999998613,
+    "_subtree_com": 195.74900000000105,
+    "_cfrc_subtree": 192.1099999999958,
+    "_compute_body_matrices": 184.61000000000047,
+    "_efc_contact_init": 183.20000000000175,
+    "_gravity_force": 181.84899999999777,
+    "_light_local_to_global": 175.38100000000304,
+    "_cinert": 175.02200000000494,
+    "_subtree_com_world": 173.95799999999747,
+    "_cdof": 159.79500000000587,
+    "_solve_init_jaref_kernel": 157.77799999999604,
+    "_update_gradient_zero_grad_dot": 155.6299999999984,
+    "_cfrc_world": 147.39500000000203,
+    "_next_position": 147.0999999999989,
+    "_transmission": 134.75500000000045,
+    "_cfrc": 127.06200000000308,
+    "set_conditional_if_handle_kernel": 125.1950000000063,
+    "_solve_done": 115.53300000000047,
+    "_next_time_builder": 114.6020000000018,
+    "_qfrc_actuator_gravcomp_limits": 112.42599999999675,
+    "_qfrc_actuator": 110.18300000000147,
+    "_euler_damp_qfrc": 107.71900000000358,
+    "_cacc_world": 102.71799999999939,
+    "memcpy32_post": 102.2410000000001,
+    "_next_activation": 101.00199999999802,
+    "_qfrc_passive_kernel": 99.74399999999673,
+    "_compute_damping_deriv": 91.01599999999837,
+    "_qfrc_bias": 89.87100000000248,
+    "_actuator_velocity": 85.71899999999675,
+    "ccd_kernel_builder": 83.84900000000107,
+    "_qfrc_smooth": 82.16800000000194,
+    "_next_velocity": 80.84599999999614,
+    "_zero_constraint_counts": 71.70000000000005,
+    "_solve_init_dof": 64.14400000000103,
+    "_solve_init_efc": 63.453000000001,
+    "_comvel_root": 61.9250000000028,
+    "void memtile_value_kernel<int>(int*, int, unsigned long)": 53.76399999999762
+  },
+  "visible_calls": {
+    "_kinematics_branch": 80,
+    "_compute_body_matrices": 80,
+    "_compute_body_inertial_frames": 80,
+    "_geom_local_to_global": 80,
+    "_site_local_to_global": 80,
+    "_subtree_com": 80,
+    "_subtree_com_world": 80,
+    "_cinert": 80,
+    "_cdof": 80,
+    "_light_local_to_global": 80,
+    "_crb_subtree": 80,
+    "memset32": 480,
+    "_M": 80,
+    "Memset (Unknown)": 480,
+    "_nxn_broadphase": 80,
+    "ccd_kernel_builder": 80,
+    "_primitive_narrowphase": 80,
+    "_zero_constraint_counts": 80,
+    "_friction_dof": 80,
+    "_limit_slide_hinge": 80,
+    "_efc_contact_init": 80,
+    "_efc_contact_jac_dense": 80,
+    "_efc_contact_update": 80,
+    "_transmission": 80,
+    "_actuator_velocity": 80,
+    "_comvel_root": 80,
+    "_comvel_branch": 80,
+    "_spring_damper_dof_passive": 80,
+    "_gravity_force": 80,
+    "_qfrc_passive_kernel": 80,
+    "_cacc_world": 80,
+    "_cacc_branch": 80,
+    "_cfrc": 80,
+    "_cfrc_subtree": 80,
+    "_cfrc_world": 80,
+    "_qfrc_bias": 80,
+    "_actuator_force": 80,
+    "_qfrc_actuator": 80,
+    "_qfrc_actuator_gravcomp_limits": 80,
+    "_qfrc_smooth": 80,
+    "_apply_ft": 80,
+    "_tile_cholesky_factorize_solve_block": 160,
+    "_solve_init_dof": 80,
+    "_inertia_scale": 80,
+    "_solve_init_efc": 80,
+    "_solve_init_jaref_kernel": 80,
+    "mul_m_kernel": 160,
+    "_update_constraint_efc": 160,
+    "_update_constraint_init_qfrc_constraint_dense": 160,
+    "_update_gradient_zero_grad_dot": 160,
+    "_update_gradient_grad": 160,
+    "_update_gradient_JTDAJ_dense_tiled": 160,
+    "_update_gradient_JTCJ_dense": 160,
+    "_update_gradient_cholesky": 160,
+    "void memtile_value_kernel<int>(int*, int, unsigned long)": 80,
+    "set_conditional_if_handle_kernel": 160,
+    "_linesearch_iterative_kernel": 80,
+    "_solve_done": 80,
+    "_compute_damping_deriv": 80,
+    "memcpy32_post": 160,
+    "_euler_damp_qfrc": 80,
+    "_next_activation": 80,
+    "_next_velocity": 80,
+    "_next_position": 80,
+    "_next_time_builder": 80
+  },
+  "visible_stages_us": {
+    "position": 3721.130000000002,
+    "collision": 1117.5810000000015,
+    "assembly": 1784.150000000008,
+    "smooth": 3971.1069999999936,
+    "solver": 5376.722000000003,
+    "integration": 1212.442000000001
+  }
+}

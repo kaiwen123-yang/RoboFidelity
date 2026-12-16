@@ -1,0 +1,39 @@
+{
+  "steps": 320,
+  "worlds_per_policy": 16,
+  "private_quota": 4,
+  "global_quota": 8,
+  "policies": [
+    "8011 coupled",
+    "8011 peak"
+  ],
+  "shared_model": "Go2",
+  "private_identity_disagreements": 0,
+  "global_target_set_changes": 236,
+  "peer_rotation_steps": 32,
+  "paired_global_changes": 179,
+  "paired_global_tier_flips": 234,
+  "paired_private_changes": 0,
+  "global_missed_swap_events": [
+    1,
+    1
+  ],
+  "global_target_slot_histogram": {
+    "0": 0,
+    "1": 1,
+    "2": 11,
+    "3": 44,
+    "4": 84,
+    "5": 106,
+    "6": 56,
+    "7": 15,
+    "8": 3
+  },
+  "missed_swap_events": [
+    1,
+    1
+  ],
+  "budget_metadata_restores": 10,
+  "target_choices_sha256": "b306eca6388b82dc5eb783f5f137a6d7019313debdfbb5619fe709d6412e3493",
+  "scope": "Conditional on precomputed scores. Equal total quota. No GPU, solver, PPO update or speed claim."
+}

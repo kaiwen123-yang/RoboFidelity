@@ -1,0 +1,586 @@
+{
+ "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+ "mw": "4.0.0",
+ "mode": "v3",
+ "flag": 0,
+ "torch": "2.13.0+cu130",
+ "scope": "12 rounds, 8015 coupled solo vs slot 3 with 8013 peak, 8014 swap, 8016 band, gradients only round 1",
+ "columns": [
+  "first differing leading index (one-based)",
+  "changed scalar count",
+  "max absolute",
+  "max absolute at leading index 1"
+ ],
+ "rows": [
+  {
+   "seeds": [
+    8015
+   ],
+   "qv": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+   "start": "c9c9dc00adb62ddbe298c077b643887242bc7044a337d89afafdb4dfbe1d9b83",
+   "plan": "d36c743af9fa08509474b351ad12e9c55c012c822d9f8ebac985493366738998",
+   "state": {
+    "actor": "bce75b2329257867c3298a82ebd46c51eef9cf888a627a553b783e0bb40d5849",
+    "critic": "2957914ebed50a58dcd61cc0b27f1a96c8fdac540344e98ab4e59fdd2827bb34",
+    "aux": "af98f1c245f0070fddde0fa19c8fe38ab2eaa414fa1e1638ca1c42c7eacb0f44",
+    "logstd": "70bed17c765147f42ab90d84d0f949433125f7daa84003668828d96ca1b5c9a1",
+    "optimizer": "08f7276a566c99b63fe9d2bdb920d951cbb2675364c15931fcb8735d36f3d33f",
+    "rng": "2094c532c49855316b99a9d792fbf0632ea3ecd61c8431aa395d82b14d05b9b9",
+    "cuda_rng": "bb2f2c895197005742cae06f246ecd20e2e574d80f58806cf862548080603194",
+    "episode_serial": "6bb8252f39f5d06fbde6efd2af7186f35bfa485f88395223be6630f3de4bdd4c",
+    "previous_gyro": "fe83b72e8c82655610fa51bd6193d8bc1bf9beaa2c3c0ad06c5512b30553a5e2"
+   },
+   "record_sha": "7fbad70196866ce92bef398c2b3aab88e7b4cb6e94673fd7e65bc5681ed969b0",
+   "actor_hash": "66e0a8aaf1a339d2abc89fd893f755ff0b3a0f5e8aa3892693e007134d42647b",
+   "totals": {
+    "falls": 0,
+    "joint_limit_events": 0,
+    "complete": 0,
+    "partial": 144,
+    "stop": 28122,
+    "recovery": 15062,
+    "cue": 4048,
+    "left": 61433,
+    "right": 61433,
+    "warn_linesearch": 0,
+    "warn_solver": 0,
+    "warn_other": 0,
+    "warn_any": 0,
+    "exchange_events": 131,
+    "supported": 948,
+    "locked_windows": 5
+   },
+   "training_s_instrumented": 31.148305779999873,
+   "certified": "12176457d1159681a47bb8e5eb6bc8549365a9c67c5dee7f7ee3718ff7214bf7",
+   "log": "d0ae6a489f1732f3626bade8752ebe3906ec9dd513ffcbae871d6f49e81386fa",
+   "first_cp": {
+    "actor": "eebe89dbe565e5dd2fff9ecd3deef38422d68e4d9e28fa69acfddae021de33db",
+    "critic": "7fba826a662cf297b25fbcd89554a1ebcd4ece08f9cfc2535227fddc75ab40b0",
+    "aux": "5109f0e167dc4faa4b24acccf50731e3de0448e07eb83af88bb880ccb4825264",
+    "logstd": "9626c496f635ae66cfd95b8120cbedbac8016b24044d2229ebe2dee2aa4d8deb",
+    "optimizer": "07fa286e6eadb5e5a4c359a9d97e59555946af67d7ac3b10b54057b51962e44f",
+    "rng": "2094c532c49855316b99a9d792fbf0632ea3ecd61c8431aa395d82b14d05b9b9",
+    "cuda_rng": "55a37c9f8d2a0767d20da4e7db672834e8704e7b26fe74d62de97e60637c9919",
+    "episode_serial": "5c0286cf763f5b47c72177bf21957dfe06d11e7085580cf4cf5a94e36255ec6d",
+    "previous_gyro": "878080daee2b08245ac9b7db3e810701e012b92d967600767925006a306b3514"
+   },
+   "serial_curve": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    38,
+    96,
+    144
+   ],
+   "parameters_by_round": [
+    "b8a94e0c280aacb6280925e67423fc7c3b131c030b4418cfc683d193b33a17b2",
+    "f52fbe747d187b9f9ff28ccabfc20d73aebf622522dfe864dc8f504f6ffe66cd",
+    "eb9b5a45be03aa5878fcc7d2a3b6a0b02ec7e10d641243b8731aee07686e2ca1",
+    "47b4ddddd501fe88997f12503ac973bfa37446abeebb643fd9bf116e6a909ab6",
+    "24d3ef679cc003a239b90effcfed4b6c1b28ff68df68acfb00fce1814c162bdb",
+    "294140aaec915e43884750192d2dd2e3b5cbab4f6b24f705d8d80356f7e7cee6",
+    "f14c3ec9a8bf8d71ac22be5fe53d42669bee6e2374eb2a07c9f57ed30182e805",
+    "24f835d26cee7cd72715ef4121656d1f9fdb2e2b47be686c2f708ae267ce7258",
+    "f0aacf174fa6827d4268436eb3c3b6989120d1531a38ded7be95c1cfef9a37e1",
+    "a3689dc0b941ac9721483b9dd9e59dccc31fb0a33b2fa9de1aa7492c619dfbb9",
+    "70d29fc0241837a9201388bee50ef70877038e2552d3bd810b3fd7ad1eb1a696",
+    "40a7b5019d780971f0955e8ec2019235db1be9524250c71a12b17478febefaf6"
+   ],
+   "versus_first": {
+    "obs": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "logits": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "raw": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "q": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "v": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "ctrl": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "force": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "xy": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "warning": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "labels": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "swap": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "locked": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "done": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "terminal": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "reward": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "adv": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "values": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "perm": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "gradient": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "grad_norm": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "parameters": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "serial": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "plan": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "cuda_rng": [
+     null,
+     0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "seeds": [
+    8013,
+    8014,
+    8016,
+    8015
+   ],
+   "qv": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+   "start": "c9c9dc00adb62ddbe298c077b643887242bc7044a337d89afafdb4dfbe1d9b83",
+   "plan": "d36c743af9fa08509474b351ad12e9c55c012c822d9f8ebac985493366738998",
+   "state": {
+    "actor": "bce75b2329257867c3298a82ebd46c51eef9cf888a627a553b783e0bb40d5849",
+    "critic": "2957914ebed50a58dcd61cc0b27f1a96c8fdac540344e98ab4e59fdd2827bb34",
+    "aux": "af98f1c245f0070fddde0fa19c8fe38ab2eaa414fa1e1638ca1c42c7eacb0f44",
+    "logstd": "70bed17c765147f42ab90d84d0f949433125f7daa84003668828d96ca1b5c9a1",
+    "optimizer": "08f7276a566c99b63fe9d2bdb920d951cbb2675364c15931fcb8735d36f3d33f",
+    "rng": "2094c532c49855316b99a9d792fbf0632ea3ecd61c8431aa395d82b14d05b9b9",
+    "cuda_rng": "bb2f2c895197005742cae06f246ecd20e2e574d80f58806cf862548080603194",
+    "episode_serial": "6bb8252f39f5d06fbde6efd2af7186f35bfa485f88395223be6630f3de4bdd4c",
+    "previous_gyro": "fe83b72e8c82655610fa51bd6193d8bc1bf9beaa2c3c0ad06c5512b30553a5e2"
+   },
+   "record_sha": "7fbad70196866ce92bef398c2b3aab88e7b4cb6e94673fd7e65bc5681ed969b0",
+   "actor_hash": "66e0a8aaf1a339d2abc89fd893f755ff0b3a0f5e8aa3892693e007134d42647b",
+   "totals": {
+    "falls": 0,
+    "joint_limit_events": 0,
+    "complete": 0,
+    "partial": 144,
+    "stop": 28122,
+    "recovery": 15062,
+    "cue": 4048,
+    "left": 61433,
+    "right": 61433,
+    "warn_linesearch": 0,
+    "warn_solver": 0,
+    "warn_other": 0,
+    "warn_any": 0,
+    "exchange_events": 131,
+    "supported": 948,
+    "locked_windows": 5
+   },
+   "training_s_instrumented": 50.84870372099999,
+   "certified": "12176457d1159681a47bb8e5eb6bc8549365a9c67c5dee7f7ee3718ff7214bf7",
+   "log": "d0ae6a489f1732f3626bade8752ebe3906ec9dd513ffcbae871d6f49e81386fa",
+   "first_cp": {
+    "actor": "eebe89dbe565e5dd2fff9ecd3deef38422d68e4d9e28fa69acfddae021de33db",
+    "critic": "7fba826a662cf297b25fbcd89554a1ebcd4ece08f9cfc2535227fddc75ab40b0",
+    "aux": "5109f0e167dc4faa4b24acccf50731e3de0448e07eb83af88bb880ccb4825264",
+    "logstd": "9626c496f635ae66cfd95b8120cbedbac8016b24044d2229ebe2dee2aa4d8deb",
+    "optimizer": "07fa286e6eadb5e5a4c359a9d97e59555946af67d7ac3b10b54057b51962e44f",
+    "rng": "2094c532c49855316b99a9d792fbf0632ea3ecd61c8431aa395d82b14d05b9b9",
+    "cuda_rng": "55a37c9f8d2a0767d20da4e7db672834e8704e7b26fe74d62de97e60637c9919",
+    "episode_serial": "5c0286cf763f5b47c72177bf21957dfe06d11e7085580cf4cf5a94e36255ec6d",
+    "previous_gyro": "878080daee2b08245ac9b7db3e810701e012b92d967600767925006a306b3514"
+   },
+   "serial_curve": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    38,
+    96,
+    144
+   ],
+   "parameters_by_round": [
+    "b8a94e0c280aacb6280925e67423fc7c3b131c030b4418cfc683d193b33a17b2",
+    "f52fbe747d187b9f9ff28ccabfc20d73aebf622522dfe864dc8f504f6ffe66cd",
+    "eb9b5a45be03aa5878fcc7d2a3b6a0b02ec7e10d641243b8731aee07686e2ca1",
+    "47b4ddddd501fe88997f12503ac973bfa37446abeebb643fd9bf116e6a909ab6",
+    "24d3ef679cc003a239b90effcfed4b6c1b28ff68df68acfb00fce1814c162bdb",
+    "294140aaec915e43884750192d2dd2e3b5cbab4f6b24f705d8d80356f7e7cee6",
+    "f14c3ec9a8bf8d71ac22be5fe53d42669bee6e2374eb2a07c9f57ed30182e805",
+    "24f835d26cee7cd72715ef4121656d1f9fdb2e2b47be686c2f708ae267ce7258",
+    "f0aacf174fa6827d4268436eb3c3b6989120d1531a38ded7be95c1cfef9a37e1",
+    "a3689dc0b941ac9721483b9dd9e59dccc31fb0a33b2fa9de1aa7492c619dfbb9",
+    "70d29fc0241837a9201388bee50ef70877038e2552d3bd810b3fd7ad1eb1a696",
+    "40a7b5019d780971f0955e8ec2019235db1be9524250c71a12b17478febefaf6"
+   ],
+   "versus_first": {
+    "obs": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "logits": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "raw": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "q": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "v": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "ctrl": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "force": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "xy": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "warning": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "labels": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "swap": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "locked": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "done": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "terminal": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "reward": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "adv": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "values": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "perm": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "gradient": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "grad_norm": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "parameters": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "serial": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "plan": [
+     null,
+     0,
+     0.0,
+     0.0
+    ],
+    "cuda_rng": [
+     null,
+     0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ ],
+ "shapes": {
+  "obs": [
+   32,
+   512,
+   45
+  ],
+  "logits": [
+   32,
+   512,
+   12
+  ],
+  "raw": [
+   32,
+   512,
+   12
+  ],
+  "q": [
+   32,
+   512,
+   19
+  ],
+  "v": [
+   32,
+   512,
+   18
+  ],
+  "ctrl": [
+   32,
+   512,
+   12
+  ],
+  "force": [
+   32,
+   10,
+   512,
+   4
+  ],
+  "xy": [
+   32,
+   10,
+   512,
+   2
+  ],
+  "warning": [
+   32,
+   512
+  ],
+  "labels": [
+   32,
+   512,
+   6
+  ],
+  "swap": [
+   32,
+   512
+  ],
+  "locked": [
+   32,
+   512
+  ],
+  "done": [
+   32,
+   512
+  ],
+  "terminal": [
+   32,
+   512
+  ],
+  "reward": [
+   32,
+   512
+  ],
+  "adv": [
+   1,
+   16384
+  ],
+  "values": [
+   1,
+   16384
+  ],
+  "perm": [
+   32,
+   2048
+  ],
+  "gradient": [
+   32,
+   60607
+  ],
+  "grad_norm": [
+   32
+  ],
+  "parameters": [
+   12,
+   60607
+  ],
+  "serial": [
+   12,
+   512
+  ],
+  "plan": [
+   12,
+   512,
+   10
+  ],
+  "cuda_rng": [
+   12,
+   16
+  ]
+ },
+ "widths": [
+  512,
+  2048
+ ]
+}

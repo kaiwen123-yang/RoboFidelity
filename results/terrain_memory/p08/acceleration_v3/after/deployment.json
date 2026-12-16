@@ -1,0 +1,287 @@
+{
+  "source": "3ae68421af29ebf2884a30bfa7b9813e993b8c2c",
+  "protocol": "4ead98631b4dcd3e487ff673232cf1fb035ec1bef0d11714e1e2919a1bff5246",
+  "at": "2026-12-16T12:21:35+08:00",
+  "started": "2026-12-16T12:20:16+08:00",
+  "tmux": "p08-v3-after",
+  "pid": 878659,
+  "previous_owner": 764314,
+  "old_queues": {
+    "bench": {
+      "active": [],
+      "done": 144,
+      "held": false,
+      "issues": {},
+      "ready": true,
+      "receipts": 144,
+      "total": 144
+    },
+    "candidate": {
+      "active": [],
+      "done": 48,
+      "held": false,
+      "issues": {},
+      "ready": true,
+      "receipts": 48,
+      "total": 48
+    },
+    "contrast": {
+      "active": [],
+      "done": 12,
+      "held": false,
+      "issues": {},
+      "ready": true,
+      "receipts": 12,
+      "total": 12
+    },
+    "dynamics": {
+      "active": [],
+      "done": 90,
+      "held": false,
+      "issues": {},
+      "ready": true,
+      "receipts": 90,
+      "total": 90
+    },
+    "forecast": {
+      "active": [],
+      "done": 14,
+      "held": false,
+      "issues": {},
+      "ready": true,
+      "receipts": 14,
+      "total": 14
+    },
+    "gpu": {
+      "active": [],
+      "done": 72,
+      "held": false,
+      "issues": {},
+      "ready": true,
+      "receipts": 72,
+      "total": 72
+    },
+    "learn": {
+      "active": [
+        "P04-dev-P8-fit-holdband-7916",
+        "P04-dev-P8-fit-swapband-7916",
+        "P04-dev-P8-fit-coupled-8014",
+        "P04-dev-P8-fit-peak-8014",
+        "P04-dev-P8-fit-swap-8014",
+        "P04-dev-P8-fit-band-8014"
+      ],
+      "done": 88,
+      "held": false,
+      "issues": {},
+      "ready": false,
+      "receipts": 88,
+      "total": 144
+    },
+    "recover": {
+      "active": [],
+      "done": 3,
+      "held": false,
+      "issues": {},
+      "ready": true,
+      "receipts": 3,
+      "total": 3
+    },
+    "rigid": {
+      "active": [],
+      "done": 90,
+      "held": false,
+      "issues": {},
+      "ready": true,
+      "receipts": 90,
+      "total": 90
+    },
+    "timing": {
+      "active": [],
+      "done": 48,
+      "held": false,
+      "issues": {},
+      "ready": true,
+      "receipts": 48,
+      "total": 48
+    }
+  },
+  "old_status_at": "2026-12-16T12:21:01+08:00",
+  "done": 609,
+  "published": 609,
+  "previous_final": false,
+  "old_extra_receipts": true,
+  "deadline": null,
+  "phase": "waiting_for_P08",
+  "fits": {
+    "P04-dev-P8-fit-holdband-7916": {
+      "pid": 869268,
+      "at": "2026-12-16T12:21:20+08:00",
+      "update": 488,
+      "checkpoint": "update-000448.pt"
+    },
+    "P04-dev-P8-fit-swapband-7916": {
+      "pid": 871020,
+      "at": "2026-12-16T12:21:31+08:00",
+      "update": 450,
+      "checkpoint": "update-000448.pt"
+    },
+    "P04-dev-P8-fit-coupled-8014": {
+      "pid": 871970,
+      "at": "2026-12-16T12:21:34+08:00",
+      "update": 404,
+      "checkpoint": "update-000384.pt"
+    },
+    "P04-dev-P8-fit-peak-8014": {
+      "pid": 872099,
+      "at": "2026-12-16T12:21:18+08:00",
+      "update": 393,
+      "checkpoint": "update-000384.pt"
+    },
+    "P04-dev-P8-fit-swap-8014": {
+      "pid": 872250,
+      "at": "2026-12-16T12:21:32+08:00",
+      "update": 387,
+      "checkpoint": "update-000384.pt"
+    },
+    "P04-dev-P8-fit-band-8014": {
+      "pid": 872365,
+      "at": "2026-12-16T12:21:34+08:00",
+      "update": 384,
+      "checkpoint": "update-000384.pt"
+    }
+  },
+  "study_issued": 0,
+  "gpu_reserved": false,
+  "old_held": false,
+  "stage_commands": {
+    "gate": [
+      "P04-dev-P8-speed-check-03",
+      [
+        6,
+        28,
+        32768,
+        4
+      ],
+      [
+        "p08.v3_target"
+      ]
+    ],
+    "eight": [
+      "P04-dev-P8-v3-eight",
+      [
+        3,
+        24,
+        32768,
+        3
+      ],
+      [
+        "p08.v3_stage",
+        "eight"
+      ]
+    ],
+    "rate-native": [
+      "P04-dev-P8-v3-rate-native",
+      [
+        6,
+        38,
+        26400,
+        5
+      ],
+      [
+        "p08.v3_stage",
+        "rate-native"
+      ]
+    ],
+    "rate-fixed": [
+      "P04-dev-P8-v3-rate-fixed",
+      [
+        6,
+        38,
+        26400,
+        5
+      ],
+      [
+        "p08.v3_stage",
+        "rate-fixed"
+      ]
+    ],
+    "rate-A": [
+      "P04-dev-P8-v3-rate-A",
+      [
+        3,
+        16,
+        11264,
+        5
+      ],
+      [
+        "p08.v3_stage",
+        "rate-A"
+      ]
+    ],
+    "rate-B": [
+      "P04-dev-P8-v3-rate-B",
+      [
+        3,
+        24,
+        22528,
+        5
+      ],
+      [
+        "p08.v3_stage",
+        "rate-B"
+      ]
+    ],
+    "rate-E": [
+      "P04-dev-P8-v3-rate-E",
+      [
+        3,
+        32,
+        38912,
+        5
+      ],
+      [
+        "p08.v3_stage",
+        "rate-E"
+      ]
+    ],
+    "rate-C": [
+      "P04-dev-P8-v3-rate-C",
+      [
+        3,
+        32,
+        33792,
+        5
+      ],
+      [
+        "p08.v3_stage",
+        "rate-C"
+      ]
+    ],
+    "rate-D": [
+      "P04-dev-P8-v3-rate-D",
+      [
+        4,
+        40,
+        45056,
+        5
+      ],
+      [
+        "p08.v3_stage",
+        "rate-D"
+      ]
+    ],
+    "rate-F": [
+      "P04-dev-P8-v3-rate-F",
+      [
+        3,
+        44,
+        58368,
+        5
+      ],
+      [
+        "p08.v3_stage",
+        "rate-F"
+      ]
+    ]
+  }
+}

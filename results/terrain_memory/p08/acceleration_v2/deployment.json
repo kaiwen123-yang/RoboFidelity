@@ -1,0 +1,243 @@
+{
+  "at": "2026-12-15T22:58:22+08:00",
+  "backend": "5ff77da41988b8c0bbac117766c53a0b8be719ab",
+  "base": "cb492185223528d1cd6bb95f3f61f1c129f7e9f2",
+  "registry": "4a2573fc4f345aab669de6d4682b9e3ab4693344a9f677d9a7eeef0ea9ca600b",
+  "guard_pid": 824306,
+  "tmux": "p08-speed2-check",
+  "manager_pid": 764314,
+  "observer_started": "2026-12-15T22:57:25+08:00",
+  "deadline": null,
+  "latest": {
+    "at": "2026-12-15T22:58:10+08:00",
+    "phase": "protected_wait",
+    "active": [
+      "P04-dev-P8-contrast-delta-7661",
+      "P04-dev-P8-fit-coupled-8012",
+      "P04-dev-P8-fit-holdband-7914",
+      "P04-dev-P8-fit-holdonly-7914",
+      "P04-dev-P8-fit-peak-8012",
+      "P04-dev-P8-fit-swapband-7914",
+      "P04-dev-P8-fit-swaponly-7914",
+      "P04-dev-P8-r-45",
+      "P04-dev-P8-r-46",
+      "P04-dev-P8-r-47",
+      "P04-dev-P8-r-48",
+      "P04-dev-P8-r-49",
+      "P04-dev-P8-rank-gain-7662",
+      "P04-dev-P8-rank-match-7662"
+    ],
+    "owner": [
+      764314,
+      "1338469143"
+    ],
+    "eligible": 26,
+    "held": false,
+    "gpu_reserved": false,
+    "ticket_issued": false
+  },
+  "protocol": "d0b28d0a23e455ca2e78a109ab03afcc44243a0f78cd808d5785aee574eea6dd",
+  "qualification": "P04-dev-P8-speed-check-02",
+  "training": {
+    "P04-dev-P8-fit-holdonly-7914": {
+      "pid": 811285,
+      "at": "2026-12-15T22:57:46+08:00",
+      "update": 117,
+      "target": 512,
+      "latest_checkpoint": "update-000064.pt",
+      "physics_steps": 191692800,
+      "optimizer_steps": 3744,
+      "median_last15_s": 39.807,
+      "remaining_training_hours_if_unchanged": 4.37
+    },
+    "P04-dev-P8-fit-swaponly-7914": {
+      "pid": 811647,
+      "at": "2026-12-15T22:57:50+08:00",
+      "update": 114,
+      "target": 512,
+      "latest_checkpoint": "update-000064.pt",
+      "physics_steps": 186777600,
+      "optimizer_steps": 3648,
+      "median_last15_s": 39.656,
+      "remaining_training_hours_if_unchanged": 4.38
+    },
+    "P04-dev-P8-fit-holdband-7914": {
+      "pid": 811145,
+      "at": "2026-12-15T22:57:52+08:00",
+      "update": 119,
+      "target": 512,
+      "latest_checkpoint": "update-000064.pt",
+      "physics_steps": 194969600,
+      "optimizer_steps": 3808,
+      "median_last15_s": 36.449,
+      "remaining_training_hours_if_unchanged": 3.98
+    },
+    "P04-dev-P8-fit-swapband-7914": {
+      "pid": 811450,
+      "at": "2026-12-15T22:58:11+08:00",
+      "update": 117,
+      "target": 512,
+      "latest_checkpoint": "update-000064.pt",
+      "physics_steps": 191692800,
+      "optimizer_steps": 3744,
+      "median_last15_s": 38.682,
+      "remaining_training_hours_if_unchanged": 4.24
+    },
+    "P04-dev-P8-fit-coupled-8012": {
+      "pid": 811020,
+      "at": "2026-12-15T22:57:40+08:00",
+      "update": 120,
+      "target": 512,
+      "latest_checkpoint": "update-000064.pt",
+      "physics_steps": 196608000,
+      "optimizer_steps": 3840,
+      "median_last15_s": 36.156,
+      "remaining_training_hours_if_unchanged": 3.94
+    },
+    "P04-dev-P8-fit-peak-8012": {
+      "pid": 811760,
+      "at": "2026-12-15T22:57:41+08:00",
+      "update": 113,
+      "target": 512,
+      "latest_checkpoint": "update-000064.pt",
+      "physics_steps": 185139200,
+      "optimizer_steps": 3616,
+      "median_last15_s": 37.652,
+      "remaining_training_hours_if_unchanged": 4.17
+    }
+  },
+  "lines": {
+    "P08-forecast": {
+      "counts": {
+        "done": 6,
+        "running": 2,
+        "new": 6
+      },
+      "delivered": 6,
+      "held": false,
+      "issues": {}
+    },
+    "P08-recover": {
+      "counts": {
+        "done": 3
+      },
+      "delivered": 3,
+      "held": false,
+      "issues": {}
+    },
+    "P08-contrast": {
+      "counts": {
+        "done": 2,
+        "running": 1,
+        "new": 9
+      },
+      "delivered": 2,
+      "held": false,
+      "issues": {}
+    },
+    "P08-dynamics": {
+      "counts": {
+        "done": 38,
+        "waiting": 2,
+        "new": 50
+      },
+      "delivered": 38,
+      "held": false,
+      "issues": {}
+    },
+    "P08-bench": {
+      "counts": {
+        "done": 57,
+        "running": 4,
+        "waiting": 1,
+        "issued": 1,
+        "new": 81
+      },
+      "delivered": 54,
+      "held": false,
+      "issues": {}
+    },
+    "P08-timing": {
+      "counts": {
+        "done": 47,
+        "running": 1
+      },
+      "delivered": 47,
+      "held": false,
+      "issues": {}
+    },
+    "P08-gpu": {
+      "counts": {
+        "done": 72
+      },
+      "delivered": 72,
+      "held": false,
+      "issues": {}
+    },
+    "P08-learn": {
+      "counts": {
+        "done": 16,
+        "running": 6,
+        "new": 122
+      },
+      "delivered": 16,
+      "held": false,
+      "issues": {}
+    },
+    "P08-candidate": {
+      "counts": {
+        "done": 44,
+        "running": 4
+      },
+      "delivered": 41,
+      "held": false,
+      "issues": {}
+    },
+    "P08-rigid": {
+      "counts": {
+        "done": 45,
+        "running": 5,
+        "new": 40
+      },
+      "delivered": 40,
+      "held": false,
+      "issues": {}
+    }
+  },
+  "counts": {
+    "done": 330,
+    "running": 23,
+    "new": 308,
+    "waiting": 3,
+    "issued": 1
+  },
+  "delivered": 319,
+  "free_gib": 254.46,
+  "cpu_cores_sample": 23.3,
+  "gpu_used_mib_free_mib_util_pct_power_w": [
+    "91548, 5705, 100, 201.10",
+    "91548, 5705, 100, 210.18",
+    "91548, 5705, 100, 202.25"
+  ],
+  "projections": [
+    {
+      "future_update_s": 32,
+      "eval_s": 274,
+      "compute_hours_remaining": 27.92,
+      "compute_finish": "2026-12-17T02:53+08:00"
+    },
+    {
+      "future_update_s": 38,
+      "eval_s": 337,
+      "compute_hours_remaining": 32.32,
+      "compute_finish": "2026-12-17T07:17+08:00"
+    },
+    {
+      "future_update_s": 43,
+      "eval_s": 548,
+      "compute_hours_remaining": 37.09,
+      "compute_finish": "2026-12-17T12:03+08:00"
+    }
+  ],
+  "assumptions": "Six-slot P08 learn list scheduling with original plans. Current 6 use medians over last 15 updates. Future fits use constant per-update scenarios. 96 independent assessments. No credit for unqualified speedups. No lease, handoff, verification or publication delay included."
+}
