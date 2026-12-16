@@ -8,6 +8,7 @@
 |---|---|---|---|
 | 独立参考 | [结果](reference.json) · [独立复核](reference.audit.json) | [36 个文件](reference.weights.json) | [参考 tar，34,129,920 字节](https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-3ae68421af29/P04-dev-P8-v3-reference-0000.tar) |
 | F | [结果](long-F.json) · [独立复核](long-F.audit.json) | [36 个文件](long-F.weights.json) | [F tar，204,339,200 字节](https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-3ae68421af29/P04-dev-P8-v3-long-F-0000.tar) |
+| A | [结果](long-A.json) · [独立复核](long-A.audit.json) | [36 个文件](long-A.weights.json) | [A tar，34,068,480 字节](https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-3ae68421af29/P04-dev-P8-v3-long-A-0000.tar) |
 
 ## 文件与核查层次
 
@@ -28,11 +29,12 @@ python -B tools/long_plot.py
 
 只有显式使用 --export 才刷新对应派生文件。原始计算见 [v3_worker](../../scripts/p08/v3_worker.py)、[v3_wave](../../scripts/p08/v3_wave.py)、[v3_selection](../../scripts/p08/v3_selection.py) 和 [独立复算](../../tools/long_results.py)。
 
-如果已经取得上表的原始 tar，可在 Linux/WSL 使用 CPU 版 PyTorch 重读。脚本先按包 SHA-256 核对，再只解析 8013 的 checkpoint，不落盘解包。用 Windows 历史驱动 SSH 流式读回的可选入口需要显式配置受控的旧主机，普通复算无需该入口。
+如果已经取得上表的原始 tar，可在 Linux/WSL 使用 CPU 版 PyTorch 重读。脚本先按包 SHA-256 核对，再重算包中各份训练的 512 轮日志摘要，只反序列化 8013 的 checkpoint，不落盘解包。用 Windows 历史驱动 SSH 流式读回的可选入口需要显式配置受控的旧主机，普通复算无需该入口。此次实测采用 SSH 直接读回原训练目录、在本机验算，没有重新下载已发布的归档。
 
 ~~~bash
 python -B tools/verify_long_checkpoints.py reference --tar-dir /path/to/published-archives
 python -B tools/verify_long_checkpoints.py long-F --tar-dir /path/to/published-archives
+python -B tools/verify_long_checkpoints.py long-A --tar-dir /path/to/published-archives
 ~~~
 
 离线脚本还会重新计算最终 Actor 指纹，并验证每个优化器状态的步数和所有已记录字段的类型化签名。加载方式为 weights_only 和 CPU 映射。默认不保存权重，--save 只能新建检查证据文件。

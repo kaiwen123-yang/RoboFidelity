@@ -12,20 +12,28 @@
 <rect x="158" y="153" width="261.00" height="17" rx="4" fill="#edf2f6"/>
 <rect x="158" y="153" width="51.06" height="17" rx="4" fill="#62758a"/>
 <text x="497" y="169" fill="#62758a" font-size="17" font-weight="700" text-anchor="end">5,282</text>
-<text x="32" y="208" fill="#173649" font-size="16" font-weight="400" text-anchor="start">F 3×8</text>
+<text x="32" y="208" fill="#173649" font-size="16" font-weight="400" text-anchor="start">A 1×4</text>
 <rect x="158" y="192" width="261.00" height="17" rx="4" fill="#edf2f6"/>
-<rect x="158" y="192" width="241.89" height="17" rx="4" fill="#007560"/>
-<text x="497" y="208" fill="#007560" font-size="17" font-weight="700" text-anchor="end">25,023</text>
+<rect x="158" y="192" width="157.98" height="17" rx="4" fill="#275bbb"/>
+<text x="497" y="208" fill="#275bbb" font-size="17" font-weight="700" text-anchor="end">16,343</text>
+<text x="32" y="247" fill="#173649" font-size="16" font-weight="400" text-anchor="start">F 3×8</text>
+<rect x="158" y="231" width="261.00" height="17" rx="4" fill="#edf2f6"/>
+<rect x="158" y="231" width="241.89" height="17" rx="4" fill="#007560"/>
+<text x="497" y="247" fill="#007560" font-size="17" font-weight="700" text-anchor="end">25,023</text>
 <text x="538" y="111" fill="#173649" font-size="20" font-weight="700" text-anchor="start">Full wave duration   ↓</text>
 <text x="538" y="135" fill="#52687a" font-size="15" font-weight="400" text-anchor="start">minutes</text>
 <text x="538" y="169" fill="#173649" font-size="16" font-weight="400" text-anchor="start">Reference 4×1</text>
 <rect x="664" y="153" width="261.00" height="17" rx="4" fill="#edf2f6"/>
 <rect x="664" y="153" width="193.07" height="17" rx="4" fill="#62758a"/>
 <text x="1003" y="169" fill="#62758a" font-size="17" font-weight="700" text-anchor="end">106.03</text>
-<text x="538" y="208" fill="#173649" font-size="16" font-weight="400" text-anchor="start">F 3×8</text>
+<text x="538" y="208" fill="#173649" font-size="16" font-weight="400" text-anchor="start">A 1×4</text>
 <rect x="664" y="192" width="261.00" height="17" rx="4" fill="#edf2f6"/>
-<rect x="664" y="192" width="244.48" height="17" rx="4" fill="#007560"/>
-<text x="1003" y="208" fill="#007560" font-size="17" font-weight="700" text-anchor="end">134.26</text>
+<rect x="664" y="192" width="62.56" height="17" rx="4" fill="#275bbb"/>
+<text x="1003" y="208" fill="#275bbb" font-size="17" font-weight="700" text-anchor="end">34.36</text>
+<text x="538" y="247" fill="#173649" font-size="16" font-weight="400" text-anchor="start">F 3×8</text>
+<rect x="664" y="231" width="261.00" height="17" rx="4" fill="#edf2f6"/>
+<rect x="664" y="231" width="244.48" height="17" rx="4" fill="#007560"/>
+<text x="1003" y="247" fill="#007560" font-size="17" font-weight="700" text-anchor="end">134.26</text>
 <rect x="32" y="274" width="976.00" height="55" rx="4" fill="#eaf6f3"/>
 <text x="50" y="308" fill="#00534a" font-size="19" font-weight="700" text-anchor="start">F / reference    4.74× throughput      •      1.27× wave duration      •      4 paired policies</text>
 <text x="32" y="368" fill="#173649" font-size="20" font-weight="700" text-anchor="start">Mean speed tracking error (mm/s)     ↓</text>

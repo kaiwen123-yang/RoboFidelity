@@ -55,8 +55,9 @@ def stdin_blocks(paths):
         raise ValueError("unexpected trailing data")
 
 
-def archive_blocks(paths, folder, info):
+def archive_blocks(paths, folder, info, results):
     remaining=set(paths)
+    progress={r["path"]+"/progress.jsonl":r for r in results["records"]}
     for asset in info["assets"]:
         p=folder/asset["name"]
         h=hashlib.sha256()
@@ -67,11 +68,18 @@ def archive_blocks(paths, folder, info):
         with tarfile.open(p, mode="r:*") as arc:
             for member in arc:
                 short="/".join(member.name.split("/")[-4:])
+                if short in progress:
+                    assert member.isfile() and 0<member.size<5_000_000
+                    log=arc.extractfile(member).read()
+                    assert audit.sha(log)==results["files"][short]
+                    rows=[json.loads(line) for line in log.splitlines()]
+                    assert len(rows)==512 and audit.loghash(rows)==progress[short]["state"]["log"]
+                    del progress[short]
                 if short in paths:
                     assert short in remaining and member.isfile() and 0<member.size<10_000_000
                     remaining.remove(short)
                     yield short,arc.extractfile(member).read()
-    assert not remaining
+    assert not remaining and not progress
 
 
 def main():
@@ -96,7 +104,7 @@ def main():
     sys.path.insert(0,str(ROOT/"scripts"))
     from p08.v3_worker import digest
     torch.set_num_threads(1)
-    data=stdin_blocks(paths) if args.stdin else archive_blocks(paths,args.tar_dir,info)
+    data=stdin_blocks(paths) if args.stdin else archive_blocks(paths,args.tar_dir,info,results)
     proofs={}
     nbytes=0
     meta=set()

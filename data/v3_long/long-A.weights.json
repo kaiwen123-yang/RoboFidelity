@@ -1,0 +1,229 @@
+{
+  "bytes": 27540108,
+  "checkpoint_steps": [
+    1,
+    64,
+    128,
+    192,
+    256,
+    320,
+    384,
+    448,
+    512
+  ],
+  "device": "cpu",
+  "driver_hashes": [
+    "9a271e7460b74222a44cda303b55fd90125f2535f77535ccee1c7ed1a7c1621c"
+  ],
+  "fields": 324,
+  "files": 36,
+  "other_keys": [
+    "arm",
+    "boundary",
+    "driver",
+    "initial_sha256",
+    "protocol",
+    "schedule_sha256",
+    "seed",
+    "source_files",
+    "treatment",
+    "update"
+  ],
+  "reader_torch": "2.13.0+cu130",
+  "seed": 8013,
+  "sources": {
+    "wave-00/worker-0/lane-0-coupled-8013/update-000001.pt": {
+      "bytes": 765003,
+      "file_sha256": "9dfeeed63d3649fd30d40413cd133c3e6f2ac19bd6d58d280e06e925b131eac8",
+      "typed_group_digest": "b9abbf5c7320c520954f1ec20dce02712faf9e69ad41f0684f8e8aa546d81ef0"
+    },
+    "wave-00/worker-0/lane-0-coupled-8013/update-000064.pt": {
+      "bytes": 765003,
+      "file_sha256": "a300c9280386c12b61db0c04db3ee0b9d8db563d1c20f90ee9a3dfb1f2308022",
+      "typed_group_digest": "7d168a2b907335965f2e734a7ce17fee07000528b681e689fee4e860b88b8a9b"
+    },
+    "wave-00/worker-0/lane-0-coupled-8013/update-000128.pt": {
+      "bytes": 765003,
+      "file_sha256": "0e3bbb89ddda8cd88bb9620c03ddd9773a8d6c62286f17ae0749b60dc9226f7d",
+      "typed_group_digest": "c94d3b843064a763c95d47538daac307669d44a02c224473591e4e1b3a181cb4"
+    },
+    "wave-00/worker-0/lane-0-coupled-8013/update-000192.pt": {
+      "bytes": 765003,
+      "file_sha256": "ca17e859433600746f433edd14db771db61147212b672d91ead813efe7257965",
+      "typed_group_digest": "50c26f37b4e3c0b631392081d18b0cad5878352f3c58a4005d54a7d15b21a55d"
+    },
+    "wave-00/worker-0/lane-0-coupled-8013/update-000256.pt": {
+      "bytes": 765003,
+      "file_sha256": "3e404e87df46d4d80fb86cb5838f1d6e6515f303d44a426da4c3ae5bad6a7a96",
+      "typed_group_digest": "3f3cfb8cb154c5f68aed4174383df927cb174ba6aed17934948c634a7ee9418c"
+    },
+    "wave-00/worker-0/lane-0-coupled-8013/update-000320.pt": {
+      "bytes": 765003,
+      "file_sha256": "f2e0bb5bfd3d388d4ab1cd1c31804591e15a178e00436c4a97e0142d0996773d",
+      "typed_group_digest": "5c0497a7de64d87d31d0364932f1f0e6cfe946f734bcc6fe1345d49d88c01eb4"
+    },
+    "wave-00/worker-0/lane-0-coupled-8013/update-000384.pt": {
+      "bytes": 765003,
+      "file_sha256": "da73f69d3763c78986b3475bc93a990b645b273a7de1fd69ef6c551582fdd799",
+      "typed_group_digest": "3413405675e354e9e932b130281fdbe48229a7a85075dd631b0e34d3912980d8"
+    },
+    "wave-00/worker-0/lane-0-coupled-8013/update-000448.pt": {
+      "bytes": 765003,
+      "file_sha256": "8fb8d988fcb39c33a6982b06bd1778dfe93c8916a8a4aee6392cb5510df73364",
+      "typed_group_digest": "6cba49516b39b5a2dc835379cbccda60db29833d5eb62aa0637897d1f3c8a003"
+    },
+    "wave-00/worker-0/lane-0-coupled-8013/update-000512.pt": {
+      "bytes": 765003,
+      "file_sha256": "9ffb8c593431301e4e9e4023811fb585ab28877a495e8d06dcccf9e919bbd9e3",
+      "typed_group_digest": "ac3092271732402efa7faea6afa144aa92420e48a6907947e49fcbd8dd726a92"
+    },
+    "wave-00/worker-0/lane-1-peak-8013/update-000001.pt": {
+      "bytes": 765003,
+      "file_sha256": "2d19ced464a07dc9c2ccdc7a91cc7cec116facef97c990ab4af7d58506dc0282",
+      "typed_group_digest": "b9abbf5c7320c520954f1ec20dce02712faf9e69ad41f0684f8e8aa546d81ef0"
+    },
+    "wave-00/worker-0/lane-1-peak-8013/update-000064.pt": {
+      "bytes": 765003,
+      "file_sha256": "eb54a31e9bae5794ab8f2abbaa4da92aacfb7385616a11c0f56d844d8764ae37",
+      "typed_group_digest": "fd660d828420bd38d72e1391a1909396ec5cc766f8a56461b1f7591e83212d82"
+    },
+    "wave-00/worker-0/lane-1-peak-8013/update-000128.pt": {
+      "bytes": 765003,
+      "file_sha256": "d329ed68d331e17ab8c2c3db9fc8e7a2c659a9344dd602a59af4b2ce7ed6dd76",
+      "typed_group_digest": "708fcb28806aaf2e05a6cdd3c58e8c230ed19fe71e19018e5c464f13d9ccfa51"
+    },
+    "wave-00/worker-0/lane-1-peak-8013/update-000192.pt": {
+      "bytes": 765003,
+      "file_sha256": "3c22801f9b2e889fa6fc3cd7ca213f76f7595e6ebe4fd3d99780807645890c7e",
+      "typed_group_digest": "cda8c71daa9d6ae016da59ef659f246cce5f587eb23804978278fdf1f226500c"
+    },
+    "wave-00/worker-0/lane-1-peak-8013/update-000256.pt": {
+      "bytes": 765003,
+      "file_sha256": "26d477d34084a25cf677a512b33a6842e34e1607c4d35b64330b9a24ffc1cca6",
+      "typed_group_digest": "25824a0cad8b86eeb4a201683add9bf7c1e52980d9f92fc347a6690e6b2b2173"
+    },
+    "wave-00/worker-0/lane-1-peak-8013/update-000320.pt": {
+      "bytes": 765003,
+      "file_sha256": "13cdb0e14d0bf0da7e5a95039bb311ea331e7688de7adbd19f3bc0a4c30c2b96",
+      "typed_group_digest": "de3304660eefe03015575514d20b3afc663a5fd24dca83c2c131d3f835baa50e"
+    },
+    "wave-00/worker-0/lane-1-peak-8013/update-000384.pt": {
+      "bytes": 765003,
+      "file_sha256": "15157d1e40ef65fb88cf4cfbec012d042e0fed31658701928d27597fb8159b41",
+      "typed_group_digest": "8b71ee05abc981330409e317862bd830faeaeb33fce7bf97ec5d06178aac987d"
+    },
+    "wave-00/worker-0/lane-1-peak-8013/update-000448.pt": {
+      "bytes": 765003,
+      "file_sha256": "371eb771191f37018ab8916cf720e8a77f6a8880f476e18985af6925d1b9eb21",
+      "typed_group_digest": "58068ef58b4989a16e3dbb71423bd4bacd8f226f7ce7aea1bc83cd8fa897cb43"
+    },
+    "wave-00/worker-0/lane-1-peak-8013/update-000512.pt": {
+      "bytes": 765003,
+      "file_sha256": "176bb45ca0ba2c87df08866fc8e4c79a6ce3dcb3ec6196604f3bf4bffb6fa69c",
+      "typed_group_digest": "395da19bcc5ef4bf57f610d5766eefd8fc2a0b79b662e4248fa6fd57b2d2db24"
+    },
+    "wave-00/worker-0/lane-2-swap-8013/update-000001.pt": {
+      "bytes": 765003,
+      "file_sha256": "88c57d616b495b72ff62c9af8869493d88d5c893aff5a3260d7f4447e7fdde6c",
+      "typed_group_digest": "b9abbf5c7320c520954f1ec20dce02712faf9e69ad41f0684f8e8aa546d81ef0"
+    },
+    "wave-00/worker-0/lane-2-swap-8013/update-000064.pt": {
+      "bytes": 765003,
+      "file_sha256": "a5274df6215a09cfa903fa4e8b457909fc99ec4cede8817c5f224762301e3917",
+      "typed_group_digest": "0ab2aa141ff6d84266f509da9892eb2291568293adc275eee71067cb6b322901"
+    },
+    "wave-00/worker-0/lane-2-swap-8013/update-000128.pt": {
+      "bytes": 765003,
+      "file_sha256": "a7b43e8428fc44f8398ddd40b827a343485b4d61278161845fdc8c443e876339",
+      "typed_group_digest": "e21738a1dd499cfec84992081e738e12aa801c25d0c6f516e7d6280bdd6f0932"
+    },
+    "wave-00/worker-0/lane-2-swap-8013/update-000192.pt": {
+      "bytes": 765003,
+      "file_sha256": "b9fbaf935c65c1481714e59997f6ba904fc8d890934e1e0bc30f26f715723869",
+      "typed_group_digest": "172473d7e4fffaa032fc4b9945586a1d80791b44f1dda7b1aef54492ff3b8235"
+    },
+    "wave-00/worker-0/lane-2-swap-8013/update-000256.pt": {
+      "bytes": 765003,
+      "file_sha256": "c6080fc09108f3a9f78fe1f7a0d711ce6b524898844ab6726e4882b781500a59",
+      "typed_group_digest": "a6960d145f248d7bf4ef9ee5c83e3269a2bdede1048978e21984f50be0c7dfe8"
+    },
+    "wave-00/worker-0/lane-2-swap-8013/update-000320.pt": {
+      "bytes": 765003,
+      "file_sha256": "8247288053e3b326665c59da7332e08ff7c0ab2c0781f9c58c5471937f77cf20",
+      "typed_group_digest": "c9fdeee06a33514138de4d894ff9e86a352aaeb0ee2bf2d5bcdac44dba7ff3ca"
+    },
+    "wave-00/worker-0/lane-2-swap-8013/update-000384.pt": {
+      "bytes": 765003,
+      "file_sha256": "6b90f24aa0ebec08e41e8e66a06d50e2b0a94e6fd02b4261b7155e04ed908fda",
+      "typed_group_digest": "e3564c567020a1d04dbabcee39b1c69532f57ed8e04ddaa07eecf44d4836297b"
+    },
+    "wave-00/worker-0/lane-2-swap-8013/update-000448.pt": {
+      "bytes": 765003,
+      "file_sha256": "553bafabc7a2e261b5201ab2973a9b7672d561287b4628add7a28688ec4eecff",
+      "typed_group_digest": "a3f0a2cf64dff0b476289fe75923cf2b740eb51dcb3837d611b1754bbf45f213"
+    },
+    "wave-00/worker-0/lane-2-swap-8013/update-000512.pt": {
+      "bytes": 765003,
+      "file_sha256": "55a2a69ad3df03e53549e06e8955a8cac94edb55302bc80d3ddc68e2dece5573",
+      "typed_group_digest": "5403ded28e2bc7c133990a0a6521f4c7a955e9eaa78f07a7350b4005559ed049"
+    },
+    "wave-00/worker-0/lane-3-band-8013/update-000001.pt": {
+      "bytes": 765003,
+      "file_sha256": "72e6c53dee800e9fb983c023f0c22c3ba82697282b4a116d7809663b6101d3bd",
+      "typed_group_digest": "f9f08c15a04163184e9471636c8a01a1b92372615ccf6b4157077f577d3fa33f"
+    },
+    "wave-00/worker-0/lane-3-band-8013/update-000064.pt": {
+      "bytes": 765003,
+      "file_sha256": "53001248715e6e4f544ae9d5c27f937f7216b1aead43da5062bfb5fbf5d4a503",
+      "typed_group_digest": "1bdd634e647f8d2c91ad8ffad75ab1df7b66183a2c2486f6cf67b0b993728a1a"
+    },
+    "wave-00/worker-0/lane-3-band-8013/update-000128.pt": {
+      "bytes": 765003,
+      "file_sha256": "a71cd363cfa47b857c5e2e4a1e2f5d4f6af13b2a61d0dce1101db83bd8a9e941",
+      "typed_group_digest": "292fab5c15f7c46facd40cc12fd55e4c886c8cd89604310c5ef0bb60706b8370"
+    },
+    "wave-00/worker-0/lane-3-band-8013/update-000192.pt": {
+      "bytes": 765003,
+      "file_sha256": "63f4d5e20c1f4497d7714aad73ac9caaf47507357045b0992c49440230d1cae6",
+      "typed_group_digest": "145a9278d5f08de643eb874c6c6ede051ef9e4ea9648e0d85ec1f4db0e3c697a"
+    },
+    "wave-00/worker-0/lane-3-band-8013/update-000256.pt": {
+      "bytes": 765003,
+      "file_sha256": "755f1feab359e7c70c7878383f2047c248610e2c3ceee7bbf2e769a3b7dc4390",
+      "typed_group_digest": "fc8f8375f976634384b1da6d047d8ef6c651fbf4ec99d4de2b7277e80f13e37d"
+    },
+    "wave-00/worker-0/lane-3-band-8013/update-000320.pt": {
+      "bytes": 765003,
+      "file_sha256": "c141ddcfa739d86da6b68d6773e1cdab49877a964727973ac763c7655b94eb22",
+      "typed_group_digest": "28dac566d1bddc982b7b6f976b847ba53ce4cefec1a992d8c551e0ba70ba730e"
+    },
+    "wave-00/worker-0/lane-3-band-8013/update-000384.pt": {
+      "bytes": 765003,
+      "file_sha256": "2287cfa5545b6c8dbf4bd237d1bad5895be6056d39c3891c1a5d3473c46a2a94",
+      "typed_group_digest": "ea7aad770ae02e18866a3b85f85047ee568510486f68c2e5dc6fcf7084dde31c"
+    },
+    "wave-00/worker-0/lane-3-band-8013/update-000448.pt": {
+      "bytes": 765003,
+      "file_sha256": "053ca9294fb73904c50ac89fba0ee1af7ac77c870ad7a6a1d26dcf3d9249ba27",
+      "typed_group_digest": "f0111a394eb3cfd1c8de079b91c33e36deffb886d7cf8695220056c6a66ef658"
+    },
+    "wave-00/worker-0/lane-3-band-8013/update-000512.pt": {
+      "bytes": 765003,
+      "file_sha256": "9056e51056301aa401bc4e1161a72ae5d6de8eba716d7d08f1c243e8e84ec345",
+      "typed_group_digest": "9bc6a435be92a86e2b8fd84f5399fc8041d9ccef1520f215f096dd78950f8056"
+    }
+  },
+  "stage": "long-A",
+  "verified_fields": [
+    "actor",
+    "critic",
+    "aux",
+    "logstd",
+    "optimizer",
+    "rng",
+    "cuda_rng",
+    "episode_serial",
+    "previous_gyro"
+  ],
+  "weights_only": true
+}

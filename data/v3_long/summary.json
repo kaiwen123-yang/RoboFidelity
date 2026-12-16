@@ -1,4 +1,20 @@
 {
+  "long-A": {
+    "card_s_per_policy": 515.3570210286416,
+    "identical_archives": 0,
+    "inclusive_gain": 3.086137702931798,
+    "inclusive_rate": 16277.275088358198,
+    "matched_checkpoint_pairs": 36,
+    "matched_fields": 324,
+    "matched_log_pairs": 2048,
+    "policies": 4,
+    "saved_card_fraction": 0.6759703887969708,
+    "steady_gain": 3.094067650301415,
+    "steady_rate": 16342.585398801306,
+    "steady_rate_per_policy": 4085.6463497003265,
+    "wall_s": 2061.4280841145664,
+    "wave_wall_ratio": 0.32402961120302914
+  },
   "long-F": {
     "card_s_per_policy": 335.6495805425414,
     "identical_archives": 0,

@@ -6,6 +6,9 @@
   "inherited_long_run": {
     "summary": "data/v3_long/summary.json",
     "stage": "long-F",
+    "matched_four_stage": "long-A",
+    "priority_four": "1x4",
+    "priority_full_queue": "3x8",
     "role": "bulk fixed-layout throughput baseline only",
     "baseline": "reference",
     "paired_seed": 8013,

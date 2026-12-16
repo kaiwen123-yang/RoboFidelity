@@ -1,0 +1,26 @@
+{
+  "publications": [
+    {
+      "at": "2026-12-16T23:15:49+08:00",
+      "id": 891048774,
+      "members": 13,
+      "name": "P04-dev-P8-v3-panel-coupled-now-0000.tar",
+      "rid": 484516064,
+      "route": "direct",
+      "sha256": "a76762413a7984c6fee70bbc3f7d04bf06fe82592bc69091208f92593e801465",
+      "size": 462110720,
+      "source": "3ae68421af29ebf2884a30bfa7b9813e993b8c2c",
+      "state": "uploaded",
+      "tag": "p04-dev-3ae68421af29",
+      "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-3ae68421af29/P04-dev-P8-v3-panel-coupled-now-0000.tar",
+      "verification": "GitHub asset id, name, size and SHA256; no download"
+    }
+  ],
+  "receipt": {
+    "id": "P04-dev-P8-v3-panel-coupled-now",
+    "lease": "78271a7bb119dc6108f446c55bd8af7781451ba80ada656d40ad118af49caf1f",
+    "result": "a2dd1c69a88e4f3f08f00d29d7aeae2ce041ca72ad1c4b777beff7a6f530f147",
+    "source": "3ae68421af29ebf2884a30bfa7b9813e993b8c2c",
+    "status": "scored"
+  }
+}
