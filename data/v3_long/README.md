@@ -1,5 +1,7 @@
 # V3 512 轮证据包
 
+**最终控制评测**　[结论与分析](../../docs/control.md) · [逐项结果](control/tables.md) · [逐例证据与校验](control/README.md) · [十二项计算签收](control/receipts.json)
+
 [实验解释](../../docs/v3-long.md) · [逐个策略的结果](runs.csv) · [学习曲线窗口](windows_8013.csv) · [整卡效率](summary.json)
 
 冻结训练源 [3ae68421af29](https://github.com/kaiwen123-yang/MCP-RL/commit/3ae68421af29ebf2884a30bfa7b9813e993b8c2c)，[计划](../../experiments/terrain_memory/p08/v3_campaign.json)的 SHA-256 为 `4ead98631b4dcd3e487ff673232cf1fb035ec1bef0d11714e1e2919a1bff5246`。这是原系统已执行的工程实验。新的 RF-01–06 没有启动。

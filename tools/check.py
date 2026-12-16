@@ -71,16 +71,8 @@ def verify():
     assert sustained[inherited["matched_four_stage"]]["policies"]==len(inherited["paired_arms"])
     run("tools/long_plot.py")
     print("PASS matched 512-update logs, linked CPU checkpoint evidence, tables and figure")
-    panel_path=ROOT/"data/v3_long/panel-coupled-now.json"
-    panel=read(panel_path)
-    receipt=read("data/v3_long/panel-coupled-now.audit.json")["receipt"]
-    assert hashlib.sha256(panel_path.read_bytes()).hexdigest()==receipt["result"]
-    assert panel["source"]==receipt["source"]==src["frozen"] and panel["executions"]==1
-    assert (panel["arm"],panel["panel"],panel["seed"])==("coupled","now",8013)
-    assert (panel["scores"]["reference"]["strict"],panel["scores"]["reference"]["stops"]["n"])==(303,320)
-    for label,stage in (("reference","reference"),("F","long-F"),("A","long-A")):
-        row=next(x for x in read("data/v3_long/"+stage+".json")["records"] if (x["seed"],x["arm"])==(8013,"coupled"))
-        assert panel["bindings"][label]=={"actor_source":"reference","checkpoint":row["final_sha"]}
+    run("tools/control_results.py")
+    print("PASS evaluation receipts, all 36 bindings, 3840 matched stop cases and control tables")
     run("studies/adaptive/verify.py")
     bundles=read("data/bundles.json")["bundles"]
     for tag,filename in [('v1','pilot'),('sync','aligned'),('check','peak')]:

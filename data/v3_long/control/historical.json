@@ -1,0 +1,869 @@
+{
+  "csv_sha256": "fcce52382eadc438de840032c9be3615332db29cb8fdb55b9e88d4d588e0af3b",
+  "results": {
+    "band-lag30": {
+      "actor_hash": "9dde7b942e4a3d77340a0a544f3432c1ed8fa3c3af30cd81c9bc46c4efa82619",
+      "all384": {
+        "completed": 384,
+        "failed": 0,
+        "fall": 0,
+        "joint_limit": 0,
+        "n": 384,
+        "nonfinite": 0,
+        "warnings": 0
+      },
+      "asset_id": 888186590,
+      "at": "2026-12-16T10:00:47+08:00",
+      "checkpoint": "03f4a6810a377279ab1cf8fdcc78b7d0785933c5dae39982b32460feb86d484e",
+      "id": "P04-dev-P8-e-band-8013-lag30",
+      "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+      "matrix": "61d8220be7795f0be2332cfd05c01f2b9e2e2588b5a707401ae4c5206312ef70",
+      "members": {
+        "result.json": "e784e69332abbdca019ce9673da558f807b6d4d198c287329182c451dbedabd7",
+        "score/cases.npz": "e8af732935c3bc8ea4d4de01e19570bf227f095860a3ea3f10605a2942deeb4c",
+        "score/e11_signal_cases.npz": "2a7680091c850e32c7fe3dba75332a08672f1a8ad98cda5d23d7897b3115e487",
+        "summary.json": "d322816788cdbe536d3b8374bc4e7c3a06612ced0cd6d7f129e95b10077b00db"
+      },
+      "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7",
+      "sha256": "3277e9122fce91bb0039e53221f728101cb6a2ebed24087add72d1eee869f7b0",
+      "signature": "b626fa4352e4bd54187b7f80881ffcbfe9907f2886eebb7e7920386c42d60972",
+      "size": 516485120,
+      "source": "cb492185223528d1cd6bb95f3f61f1c129f7e9f2",
+      "stops": {
+        "before": 320,
+        "dense_joint": 301,
+        "dense_settled": 301,
+        "directed_dense_joint": 301,
+        "directed_joint": 301,
+        "exchange_joint": 0,
+        "fall": 0,
+        "fall_early": 0,
+        "fall_from_release_s": null,
+        "fall_late": 0,
+        "fall_pre": 0,
+        "fall_wait": 0,
+        "full": 320,
+        "joint": 301,
+        "joint_limit": 0,
+        "n": 320,
+        "nonfinite": 0,
+        "position_ok": 320,
+        "post_J": [
+          36.261719169352915,
+          41.32476832545527,
+          45.422593601638226
+        ],
+        "post_J_per_m": [
+          185.22408540117385,
+          217.632740681845,
+          262.5798351943388
+        ],
+        "post_m": [
+          0.1412343751376427,
+          0.18782122595786876,
+          0.2414513361134168
+        ],
+        "post_switch": 0,
+        "post_switch_full": 0,
+        "progress": 320,
+        "settled": 301,
+        "speed": 320,
+        "valid_post": 320
+      },
+      "training_record": "b37d34033bc675f6a5d4ecdd076f1f665af5458c5a2033321323677af59b8349",
+      "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-cb4921852235/P04-dev-P8-e-band-8013-lag30-0000.tar"
+    },
+    "band-now": {
+      "actor_hash": "9dde7b942e4a3d77340a0a544f3432c1ed8fa3c3af30cd81c9bc46c4efa82619",
+      "all384": {
+        "completed": 384,
+        "failed": 0,
+        "fall": 0,
+        "joint_limit": 0,
+        "n": 384,
+        "nonfinite": 0,
+        "warnings": 0
+      },
+      "asset_id": 888182474,
+      "at": "2026-12-16T09:59:23+08:00",
+      "checkpoint": "03f4a6810a377279ab1cf8fdcc78b7d0785933c5dae39982b32460feb86d484e",
+      "id": "P04-dev-P8-e-band-8013-now",
+      "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+      "matrix": "af203ed1ed877a450510f9926897603ae85f1204a80b83e0033002e5384e1d8c",
+      "members": {
+        "result.json": "f884bcbec8783f29e75a85bd380c676da945144dd14030ed6b471aabe362121e",
+        "score/cases.npz": "3fa1ac48e9bb088137052bf3d81a6f601064e99af7cf9c58aa1ec2980bec9181",
+        "score/e11_signal_cases.npz": "7f8fdc4259c7c45afaf59fd04e505245057cd76371dfbbf5957c00473443ea49",
+        "summary.json": "c5cf3505e9de7cc741291d4f259e830fafa3547586ddb5198c9b21aa2b1d58f8"
+      },
+      "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7",
+      "sha256": "0a15c9be013f0bfc4c9dbbac09f046932f64624440b547d35e9186895bae3844",
+      "signature": "b626fa4352e4bd54187b7f80881ffcbfe9907f2886eebb7e7920386c42d60972",
+      "size": 516433920,
+      "source": "cb492185223528d1cd6bb95f3f61f1c129f7e9f2",
+      "stops": {
+        "before": 320,
+        "dense_joint": 301,
+        "dense_settled": 301,
+        "directed_dense_joint": 301,
+        "directed_joint": 301,
+        "exchange_joint": 0,
+        "fall": 0,
+        "fall_early": 0,
+        "fall_from_release_s": null,
+        "fall_late": 0,
+        "fall_pre": 0,
+        "fall_wait": 0,
+        "full": 320,
+        "joint": 301,
+        "joint_limit": 0,
+        "n": 320,
+        "nonfinite": 0,
+        "position_ok": 320,
+        "post_J": [
+          35.879812729572826,
+          41.05671991555624,
+          45.93771182369634
+        ],
+        "post_J_per_m": [
+          168.19490331180174,
+          215.563665356361,
+          268.4897622196992
+        ],
+        "post_m": [
+          0.14690649430264296,
+          0.19021114304366601,
+          0.23806993829052533
+        ],
+        "post_switch": 0,
+        "post_switch_full": 0,
+        "progress": 320,
+        "settled": 301,
+        "speed": 320,
+        "valid_post": 320
+      },
+      "training_record": "b37d34033bc675f6a5d4ecdd076f1f665af5458c5a2033321323677af59b8349",
+      "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-cb4921852235/P04-dev-P8-e-band-8013-now-0000.tar"
+    },
+    "band-straight": {
+      "actor_hash": "9dde7b942e4a3d77340a0a544f3432c1ed8fa3c3af30cd81c9bc46c4efa82619",
+      "all384": {
+        "completed": 384,
+        "failed": 0,
+        "fall": 0,
+        "joint_limit": 0,
+        "n": 384,
+        "nonfinite": 0,
+        "warnings": 0
+      },
+      "asset_id": 888201537,
+      "at": "2026-12-16T10:06:48+08:00",
+      "checkpoint": "03f4a6810a377279ab1cf8fdcc78b7d0785933c5dae39982b32460feb86d484e",
+      "id": "P04-dev-P8-e-band-8013-straight",
+      "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+      "matrix": "20646db1f5c6269ce1ff2f764c038b471f80f05320bc6a671e37ba0a41de41c2",
+      "members": {
+        "result.json": "7425063e4c8efc7957aca3ffb50eef772bcc9cf668a8bf09ec42e8a83fb13495",
+        "score/cases.npz": "973c02f7cd73da8afb48744ab8da2756d49a5f333a191e8d118eacf539dde111",
+        "score/e11_signal_cases.npz": "050bb0edd419449fa4d45e91de08396562bd62556fd8c5c622e92bdf129b55f4",
+        "summary.json": "445c3864b79ef4d7bedb85309a18cb975c2f1e9673c03710b457c11e44f190cc"
+      },
+      "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7",
+      "sha256": "f57fdb55011748d3994de34063a98c66ae3403ce0ce06be4ec151574fd8fa2f7",
+      "signature": "b626fa4352e4bd54187b7f80881ffcbfe9907f2886eebb7e7920386c42d60972",
+      "size": 515891200,
+      "source": "cb492185223528d1cd6bb95f3f61f1c129f7e9f2",
+      "stops": {
+        "before": 320,
+        "dense_joint": 302,
+        "dense_settled": 302,
+        "directed_dense_joint": 302,
+        "directed_joint": 302,
+        "exchange_joint": 0,
+        "fall": 0,
+        "fall_early": 0,
+        "fall_from_release_s": null,
+        "fall_late": 0,
+        "fall_pre": 0,
+        "fall_wait": 0,
+        "full": 320,
+        "joint": 302,
+        "joint_limit": 0,
+        "n": 320,
+        "nonfinite": 0,
+        "position_ok": 320,
+        "post_J": [
+          35.56747762595095,
+          41.33930567414553,
+          45.95791262596928
+        ],
+        "post_J_per_m": [
+          181.8475455738655,
+          216.6515753571373,
+          260.7926089877087
+        ],
+        "post_m": [
+          0.14121439654843507,
+          0.18874744287216658,
+          0.2403549133036642
+        ],
+        "post_switch": 0,
+        "post_switch_full": 0,
+        "progress": 320,
+        "settled": 302,
+        "speed": 320,
+        "valid_post": 320
+      },
+      "training_record": "b37d34033bc675f6a5d4ecdd076f1f665af5458c5a2033321323677af59b8349",
+      "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-cb4921852235/P04-dev-P8-e-band-8013-straight-0000.tar"
+    },
+    "coupled-lag30": {
+      "actor_hash": "26d72049556838f7b8d7a827b12ae5d86f57cc614024a59f917fbe0490d8d692",
+      "all384": {
+        "completed": 384,
+        "failed": 0,
+        "fall": 0,
+        "joint_limit": 0,
+        "n": 384,
+        "nonfinite": 0,
+        "warnings": 0
+      },
+      "asset_id": 888166308,
+      "at": "2026-12-16T09:54:59+08:00",
+      "checkpoint": "7e48cd93d3a69d062fe8a1560642733d78e9981c29839e2d03530b22a15d2b6f",
+      "id": "P04-dev-P8-e-coupled-8013-lag30",
+      "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+      "matrix": "61d8220be7795f0be2332cfd05c01f2b9e2e2588b5a707401ae4c5206312ef70",
+      "members": {
+        "result.json": "103125a57130b9b3e9737f6a1f6873358732d141261a40fa596faa1b65853c93",
+        "score/cases.npz": "220e1fa3d97d92f9ff4e418683bd87ef30961266c3ffa1b8828d17b766676788",
+        "score/e11_signal_cases.npz": "cada5b004cb90482c4a34cf4c2e724a5c0f534c72573457b8e59bbd17e1d16ad",
+        "summary.json": "a2207e1995b129dcb345376bc07082edc9ba4b4aa4cb21b876b82ed8b84d439d"
+      },
+      "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7",
+      "sha256": "cdd146ae5d8aec56f129006e5c196433a5e8ddf74a598b5c4032884f1ce15440",
+      "signature": "b626fa4352e4bd54187b7f80881ffcbfe9907f2886eebb7e7920386c42d60972",
+      "size": 516689920,
+      "source": "cb492185223528d1cd6bb95f3f61f1c129f7e9f2",
+      "stops": {
+        "before": 320,
+        "dense_joint": 314,
+        "dense_settled": 316,
+        "directed_dense_joint": 314,
+        "directed_joint": 314,
+        "exchange_joint": 314,
+        "fall": 0,
+        "fall_early": 0,
+        "fall_from_release_s": null,
+        "fall_late": 0,
+        "fall_pre": 0,
+        "fall_wait": 0,
+        "full": 320,
+        "joint": 314,
+        "joint_limit": 0,
+        "n": 320,
+        "nonfinite": 0,
+        "position_ok": 320,
+        "post_J": [
+          22.954341487382198,
+          31.50842258929179,
+          40.01971059437249
+        ],
+        "post_J_per_m": [
+          148.22081056605182,
+          158.20794679710275,
+          180.079198063288
+        ],
+        "post_m": [
+          0.13999262568250825,
+          0.1924934224408172,
+          0.26092106223290024
+        ],
+        "post_switch": 320,
+        "post_switch_full": 320,
+        "progress": 320,
+        "settled": 316,
+        "speed": 318,
+        "valid_post": 320
+      },
+      "training_record": "5e41d2ccf42da149a3f5b54b029291e0c5d336d7a8ce3685ee85e10aea0ec694",
+      "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-cb4921852235/P04-dev-P8-e-coupled-8013-lag30-0000.tar"
+    },
+    "coupled-now": {
+      "actor_hash": "26d72049556838f7b8d7a827b12ae5d86f57cc614024a59f917fbe0490d8d692",
+      "all384": {
+        "completed": 384,
+        "failed": 0,
+        "fall": 0,
+        "joint_limit": 0,
+        "n": 384,
+        "nonfinite": 0,
+        "warnings": 0
+      },
+      "asset_id": 888148763,
+      "at": "2026-12-16T09:48:58+08:00",
+      "checkpoint": "7e48cd93d3a69d062fe8a1560642733d78e9981c29839e2d03530b22a15d2b6f",
+      "id": "P04-dev-P8-e-coupled-8013-now",
+      "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+      "matrix": "af203ed1ed877a450510f9926897603ae85f1204a80b83e0033002e5384e1d8c",
+      "members": {
+        "result.json": "cba855d96684cdee2887c15d4a6ad88cd8b2680ec9c96a30601b2e7e865f61e7",
+        "score/cases.npz": "f3bf54b335663b432102c3b3fcc06017a2fe5b00c112547ca28ae0ec105b2936",
+        "score/e11_signal_cases.npz": "7a2385c3a38bd536d4694e458110b67d2af706762b1a9da2ace078abc16aba6f",
+        "summary.json": "b94b73a2b03987709a36b6c4f973589fd6cca7b6d765c64fed16456b745a45b5"
+      },
+      "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7",
+      "sha256": "dac49c79df1e18a71440db717ff3f1e27ac055f2648440c3df55591d16d6e550",
+      "signature": "b626fa4352e4bd54187b7f80881ffcbfe9907f2886eebb7e7920386c42d60972",
+      "size": 516761600,
+      "source": "cb492185223528d1cd6bb95f3f61f1c129f7e9f2",
+      "stops": {
+        "before": 320,
+        "dense_joint": 313,
+        "dense_settled": 314,
+        "directed_dense_joint": 313,
+        "directed_joint": 313,
+        "exchange_joint": 313,
+        "fall": 0,
+        "fall_early": 0,
+        "fall_from_release_s": null,
+        "fall_late": 0,
+        "fall_pre": 0,
+        "fall_wait": 0,
+        "full": 320,
+        "joint": 313,
+        "joint_limit": 0,
+        "n": 320,
+        "nonfinite": 0,
+        "position_ok": 319,
+        "post_J": [
+          22.11719372799469,
+          31.841559522345563,
+          41.343016206318694
+        ],
+        "post_J_per_m": [
+          152.06436608479518,
+          167.4691482382813,
+          195.70728861817693
+        ],
+        "post_m": [
+          0.1336257025371464,
+          0.19217085488714414,
+          0.2461216610548378
+        ],
+        "post_switch": 320,
+        "post_switch_full": 320,
+        "progress": 319,
+        "settled": 314,
+        "speed": 319,
+        "valid_post": 320
+      },
+      "training_record": "5e41d2ccf42da149a3f5b54b029291e0c5d336d7a8ce3685ee85e10aea0ec694",
+      "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-cb4921852235/P04-dev-P8-e-coupled-8013-now-0000.tar"
+    },
+    "coupled-straight": {
+      "actor_hash": "26d72049556838f7b8d7a827b12ae5d86f57cc614024a59f917fbe0490d8d692",
+      "all384": {
+        "completed": 384,
+        "failed": 0,
+        "fall": 0,
+        "joint_limit": 0,
+        "n": 384,
+        "nonfinite": 0,
+        "warnings": 0
+      },
+      "asset_id": 888189346,
+      "at": "2026-12-16T10:01:59+08:00",
+      "checkpoint": "7e48cd93d3a69d062fe8a1560642733d78e9981c29839e2d03530b22a15d2b6f",
+      "id": "P04-dev-P8-e-coupled-8013-straight",
+      "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+      "matrix": "20646db1f5c6269ce1ff2f764c038b471f80f05320bc6a671e37ba0a41de41c2",
+      "members": {
+        "result.json": "c51412670d924ea124497c61a4921b91a4bab83abcf55d6c4cffabf5792b2ac5",
+        "score/cases.npz": "5153874a5642c9119a701eaa0ca51f80f49ee77cf601399fd25394eba44895a6",
+        "score/e11_signal_cases.npz": "0aeb3b00b94e9e735671a53e1ca4ba2ff1d7b89a6d3af8b28170cbefb1479144",
+        "summary.json": "0f245df949652c6d1468238d306bd98fb0761d3e8cef48a9af181e20935292f5"
+      },
+      "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7",
+      "sha256": "12c952dd8690c5f964982084db8ba05f5fe4894306bc0c92f61c12baf95592cd",
+      "signature": "b626fa4352e4bd54187b7f80881ffcbfe9907f2886eebb7e7920386c42d60972",
+      "size": 516587520,
+      "source": "cb492185223528d1cd6bb95f3f61f1c129f7e9f2",
+      "stops": {
+        "before": 320,
+        "dense_joint": 315,
+        "dense_settled": 315,
+        "directed_dense_joint": 315,
+        "directed_joint": 316,
+        "exchange_joint": 315,
+        "fall": 0,
+        "fall_early": 0,
+        "fall_from_release_s": null,
+        "fall_late": 0,
+        "fall_pre": 0,
+        "fall_wait": 0,
+        "full": 320,
+        "joint": 316,
+        "joint_limit": 0,
+        "n": 320,
+        "nonfinite": 0,
+        "position_ok": 320,
+        "post_J": [
+          22.83717293364837,
+          31.16141759915004,
+          39.655417882251555
+        ],
+        "post_J_per_m": [
+          145.57776070611234,
+          155.99335842102562,
+          175.67661540864586
+        ],
+        "post_m": [
+          0.14137649246144376,
+          0.1946865227164143,
+          0.2658695304788397
+        ],
+        "post_switch": 320,
+        "post_switch_full": 320,
+        "progress": 320,
+        "settled": 316,
+        "speed": 320,
+        "valid_post": 320
+      },
+      "training_record": "5e41d2ccf42da149a3f5b54b029291e0c5d336d7a8ce3685ee85e10aea0ec694",
+      "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-cb4921852235/P04-dev-P8-e-coupled-8013-straight-0000.tar"
+    },
+    "peak-lag30": {
+      "actor_hash": "2b4fad1adf9a5a93a61ce1ee8da9d92253233b405b7fa05a154aeef3b2b7d823",
+      "all384": {
+        "completed": 384,
+        "failed": 0,
+        "fall": 0,
+        "joint_limit": 0,
+        "n": 384,
+        "nonfinite": 0,
+        "warnings": 0
+      },
+      "asset_id": 888170343,
+      "at": "2026-12-16T09:55:59+08:00",
+      "checkpoint": "7e6559217ce0cf607dd213008c0bf30312e484f82f4eb4142a9cde4451fe12cc",
+      "id": "P04-dev-P8-e-peak-8013-lag30",
+      "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+      "matrix": "61d8220be7795f0be2332cfd05c01f2b9e2e2588b5a707401ae4c5206312ef70",
+      "members": {
+        "result.json": "f889e2cea063eb1045c93bd1f23fd1648edc5a1f5c519b127f828b8387ab9218",
+        "score/cases.npz": "31f0f33c1fd20bf897ef94feb92b1d0d3ce6ee3db525af2dc496dd265c6455d2",
+        "score/e11_signal_cases.npz": "2490bd80112d48e8b70f9a0a84800bd281f70375840b86cd93783cb2dbc98528",
+        "summary.json": "2f476718f90f22d5850db0957e5147772e9d06e5526b8582e549fb9ae4f59d0d"
+      },
+      "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7",
+      "sha256": "83798a86d3ef2bea0ea237f2cb59672176082b1570f0d4efa62f0c6357774e45",
+      "signature": "b626fa4352e4bd54187b7f80881ffcbfe9907f2886eebb7e7920386c42d60972",
+      "size": 517324800,
+      "source": "cb492185223528d1cd6bb95f3f61f1c129f7e9f2",
+      "stops": {
+        "before": 320,
+        "dense_joint": 319,
+        "dense_settled": 319,
+        "directed_dense_joint": 319,
+        "directed_joint": 319,
+        "exchange_joint": 319,
+        "fall": 0,
+        "fall_early": 0,
+        "fall_from_release_s": null,
+        "fall_late": 0,
+        "fall_pre": 0,
+        "fall_wait": 0,
+        "full": 320,
+        "joint": 319,
+        "joint_limit": 0,
+        "n": 320,
+        "nonfinite": 0,
+        "position_ok": 320,
+        "post_J": [
+          18.30650418521265,
+          28.60957822349993,
+          37.758058441695496
+        ],
+        "post_J_per_m": [
+          138.51224018273672,
+          147.5189867612534,
+          160.7313763729228
+        ],
+        "post_m": [
+          0.13010655152358944,
+          0.18989472617913022,
+          0.2603961235444509
+        ],
+        "post_switch": 320,
+        "post_switch_full": 320,
+        "progress": 320,
+        "settled": 319,
+        "speed": 320,
+        "valid_post": 320
+      },
+      "training_record": "336b91b37a5ae9045c12c939f4a559ba4275eefb8fb061e30c658b49045e2a37",
+      "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-cb4921852235/P04-dev-P8-e-peak-8013-lag30-0000.tar"
+    },
+    "peak-now": {
+      "actor_hash": "2b4fad1adf9a5a93a61ce1ee8da9d92253233b405b7fa05a154aeef3b2b7d823",
+      "all384": {
+        "completed": 384,
+        "failed": 0,
+        "fall": 0,
+        "joint_limit": 0,
+        "n": 384,
+        "nonfinite": 0,
+        "warnings": 0
+      },
+      "asset_id": 888151142,
+      "at": "2026-12-16T09:49:58+08:00",
+      "checkpoint": "7e6559217ce0cf607dd213008c0bf30312e484f82f4eb4142a9cde4451fe12cc",
+      "id": "P04-dev-P8-e-peak-8013-now",
+      "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+      "matrix": "af203ed1ed877a450510f9926897603ae85f1204a80b83e0033002e5384e1d8c",
+      "members": {
+        "result.json": "e5f29cbd10e0857cdfc8967a39478de4eaed9cc21d9da102ab65be6106aeb02a",
+        "score/cases.npz": "2aa63e1098dd4935a05b010ca26c8bc04b056e02027790269d9aa2d5bcb0a902",
+        "score/e11_signal_cases.npz": "8e174676f9f506d8da91bf35a6018d4d4681a8b1fb2431e1db2bf24e51c55397",
+        "summary.json": "7be41cd0f774c6a09cd46094854e41affca94367fb2d63778f9c17f4ce736afd"
+      },
+      "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7",
+      "sha256": "f110d97d9b3800a31518766c7f46103bf61a2e3b3949b9d35d72140ab924acbc",
+      "signature": "b626fa4352e4bd54187b7f80881ffcbfe9907f2886eebb7e7920386c42d60972",
+      "size": 517335040,
+      "source": "cb492185223528d1cd6bb95f3f61f1c129f7e9f2",
+      "stops": {
+        "before": 320,
+        "dense_joint": 318,
+        "dense_settled": 319,
+        "directed_dense_joint": 318,
+        "directed_joint": 318,
+        "exchange_joint": 318,
+        "fall": 0,
+        "fall_early": 0,
+        "fall_from_release_s": null,
+        "fall_late": 0,
+        "fall_pre": 0,
+        "fall_wait": 0,
+        "full": 320,
+        "joint": 318,
+        "joint_limit": 0,
+        "n": 320,
+        "nonfinite": 0,
+        "position_ok": 319,
+        "post_J": [
+          19.805370092082196,
+          28.91981775464798,
+          39.31364417685815
+        ],
+        "post_J_per_m": [
+          144.04693881265524,
+          155.90711988952148,
+          171.69848060296584
+        ],
+        "post_m": [
+          0.1245840228438846,
+          0.1868793525773524,
+          0.2500194080514523
+        ],
+        "post_switch": 319,
+        "post_switch_full": 319,
+        "progress": 319,
+        "settled": 319,
+        "speed": 320,
+        "valid_post": 320
+      },
+      "training_record": "336b91b37a5ae9045c12c939f4a559ba4275eefb8fb061e30c658b49045e2a37",
+      "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-cb4921852235/P04-dev-P8-e-peak-8013-now-0000.tar"
+    },
+    "peak-straight": {
+      "actor_hash": "2b4fad1adf9a5a93a61ce1ee8da9d92253233b405b7fa05a154aeef3b2b7d823",
+      "all384": {
+        "completed": 384,
+        "failed": 0,
+        "fall": 0,
+        "joint_limit": 0,
+        "n": 384,
+        "nonfinite": 0,
+        "warnings": 0
+      },
+      "asset_id": 888192281,
+      "at": "2026-12-16T10:03:23+08:00",
+      "checkpoint": "7e6559217ce0cf607dd213008c0bf30312e484f82f4eb4142a9cde4451fe12cc",
+      "id": "P04-dev-P8-e-peak-8013-straight",
+      "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+      "matrix": "20646db1f5c6269ce1ff2f764c038b471f80f05320bc6a671e37ba0a41de41c2",
+      "members": {
+        "result.json": "34764ffc3ee3a2a2ab3bb9e9ac169da7b6bfcc0f7ab806e417fb82697744171e",
+        "score/cases.npz": "ba2864ffcb2116ff021cebd22f8eb9e525650adb4d7dd15abd7e9c50b46adbb2",
+        "score/e11_signal_cases.npz": "6fa2e77ed219f5813a5cfee17bf4372fb098b7bff0b0e8cbf9270663556645cd",
+        "summary.json": "a9eda829d3666a033d026a0aa690117d8b4544485a3a40d3af7c2db737093157"
+      },
+      "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7",
+      "sha256": "19263865756ec9ebf6f33510bfa597aafd6cfbc79986e6a78a5556ca01133e24",
+      "signature": "b626fa4352e4bd54187b7f80881ffcbfe9907f2886eebb7e7920386c42d60972",
+      "size": 517273600,
+      "source": "cb492185223528d1cd6bb95f3f61f1c129f7e9f2",
+      "stops": {
+        "before": 320,
+        "dense_joint": 320,
+        "dense_settled": 320,
+        "directed_dense_joint": 320,
+        "directed_joint": 320,
+        "exchange_joint": 320,
+        "fall": 0,
+        "fall_early": 0,
+        "fall_from_release_s": null,
+        "fall_late": 0,
+        "fall_pre": 0,
+        "fall_wait": 0,
+        "full": 320,
+        "joint": 320,
+        "joint_limit": 0,
+        "n": 320,
+        "nonfinite": 0,
+        "position_ok": 320,
+        "post_J": [
+          18.237245987933562,
+          28.119105211591318,
+          37.398124789733835
+        ],
+        "post_J_per_m": [
+          137.22690145739745,
+          143.71946138034406,
+          157.42945003917984
+        ],
+        "post_m": [
+          0.12987745818507165,
+          0.19012650722978758,
+          0.2650047864888803
+        ],
+        "post_switch": 320,
+        "post_switch_full": 320,
+        "progress": 320,
+        "settled": 320,
+        "speed": 320,
+        "valid_post": 320
+      },
+      "training_record": "336b91b37a5ae9045c12c939f4a559ba4275eefb8fb061e30c658b49045e2a37",
+      "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-cb4921852235/P04-dev-P8-e-peak-8013-straight-0000.tar"
+    },
+    "swap-lag30": {
+      "actor_hash": "044451714289489132f36f9074083d1d30b590f3c9fa42d26389670829bb2107",
+      "all384": {
+        "completed": 384,
+        "failed": 0,
+        "fall": 0,
+        "joint_limit": 0,
+        "n": 384,
+        "nonfinite": 0,
+        "warnings": 0
+      },
+      "asset_id": 888175150,
+      "at": "2026-12-16T09:57:47+08:00",
+      "checkpoint": "db48b92b0c3b330ac56f3d0af9f3d2c058727faa61c2a2c50d01bb4b1e8f260d",
+      "id": "P04-dev-P8-e-swap-8013-lag30",
+      "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+      "matrix": "61d8220be7795f0be2332cfd05c01f2b9e2e2588b5a707401ae4c5206312ef70",
+      "members": {
+        "result.json": "6a33fdc70c5d8eefb1b05c4b5d4ef90099c56d85e62b3c7f8c8ddff13383f5fc",
+        "score/cases.npz": "43a84f8227e51f3957c183b19013fe9ad0ebe7550dee109fc5b7e76a17c723f3",
+        "score/e11_signal_cases.npz": "b9dade1720d0d7664758c78c13303d39fcba366d5a3851a4317afe9635e525ff",
+        "summary.json": "f765ce1ab30b92fa6cadafba1177dc5efde601a5471dfb4c77d13919e663abdf"
+      },
+      "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7",
+      "sha256": "bed72f95f443f0664839823926998de095f93349375cd6b9690a5e2e6cd1812b",
+      "signature": "b626fa4352e4bd54187b7f80881ffcbfe9907f2886eebb7e7920386c42d60972",
+      "size": 516177920,
+      "source": "cb492185223528d1cd6bb95f3f61f1c129f7e9f2",
+      "stops": {
+        "before": 320,
+        "dense_joint": 27,
+        "dense_settled": 27,
+        "directed_dense_joint": 27,
+        "directed_joint": 81,
+        "exchange_joint": 27,
+        "fall": 0,
+        "fall_early": 0,
+        "fall_from_release_s": null,
+        "fall_late": 0,
+        "fall_pre": 0,
+        "fall_wait": 0,
+        "full": 320,
+        "joint": 81,
+        "joint_limit": 0,
+        "n": 320,
+        "nonfinite": 0,
+        "position_ok": 320,
+        "post_J": [
+          28.443647824680543,
+          33.3570439129303,
+          39.611937347904004
+        ],
+        "post_J_per_m": [
+          145.72977347554695,
+          170.4130906426842,
+          202.45577357659855
+        ],
+        "post_m": [
+          0.14496842965150297,
+          0.1947604991126135,
+          0.26257075738830815
+        ],
+        "post_switch": 320,
+        "post_switch_full": 320,
+        "progress": 320,
+        "settled": 81,
+        "speed": 320,
+        "valid_post": 320
+      },
+      "training_record": "8af2be527811c87c505401422de6338b7b4ccf242820daae57932290a99a6233",
+      "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-cb4921852235/P04-dev-P8-e-swap-8013-lag30-0000.tar"
+    },
+    "swap-now": {
+      "actor_hash": "044451714289489132f36f9074083d1d30b590f3c9fa42d26389670829bb2107",
+      "all384": {
+        "completed": 384,
+        "failed": 0,
+        "fall": 0,
+        "joint_limit": 0,
+        "n": 384,
+        "nonfinite": 0,
+        "warnings": 0
+      },
+      "asset_id": 888156689,
+      "at": "2026-12-16T09:52:23+08:00",
+      "checkpoint": "db48b92b0c3b330ac56f3d0af9f3d2c058727faa61c2a2c50d01bb4b1e8f260d",
+      "id": "P04-dev-P8-e-swap-8013-now",
+      "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+      "matrix": "af203ed1ed877a450510f9926897603ae85f1204a80b83e0033002e5384e1d8c",
+      "members": {
+        "result.json": "3bea22722aa3f077c5fc1aba2d6d175960b93e31b199277df75946944f9006f8",
+        "score/cases.npz": "34e147965925ad64f87abccc31f9af993609b2ae142014fc75c72f8d00a00540",
+        "score/e11_signal_cases.npz": "79fc5ba1f82979f588cfafe446e08b0bf3a069c215dc263e2327ad0719505463",
+        "summary.json": "05bef591c5e781886f214e47eb22a3c94eaf03b03b31132297104636c8c762e0"
+      },
+      "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7",
+      "sha256": "bea4e71940ab0046d54be86e57c4e92de65bb9c8cb88bd1527ab9d069a5a8323",
+      "signature": "b626fa4352e4bd54187b7f80881ffcbfe9907f2886eebb7e7920386c42d60972",
+      "size": 516177920,
+      "source": "cb492185223528d1cd6bb95f3f61f1c129f7e9f2",
+      "stops": {
+        "before": 320,
+        "dense_joint": 28,
+        "dense_settled": 28,
+        "directed_dense_joint": 28,
+        "directed_joint": 72,
+        "exchange_joint": 28,
+        "fall": 0,
+        "fall_early": 0,
+        "fall_from_release_s": null,
+        "fall_late": 0,
+        "fall_pre": 0,
+        "fall_wait": 0,
+        "full": 320,
+        "joint": 72,
+        "joint_limit": 0,
+        "n": 320,
+        "nonfinite": 0,
+        "position_ok": 320,
+        "post_J": [
+          28.274063441701067,
+          34.22354972758684,
+          42.75478636342458
+        ],
+        "post_J_per_m": [
+          152.46225312600163,
+          177.0278488152336,
+          227.00596062891165
+        ],
+        "post_m": [
+          0.1397804993712908,
+          0.19475097573352335,
+          0.25087959117251957
+        ],
+        "post_switch": 320,
+        "post_switch_full": 320,
+        "progress": 320,
+        "settled": 72,
+        "speed": 320,
+        "valid_post": 320
+      },
+      "training_record": "8af2be527811c87c505401422de6338b7b4ccf242820daae57932290a99a6233",
+      "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-cb4921852235/P04-dev-P8-e-swap-8013-now-0000.tar"
+    },
+    "swap-straight": {
+      "actor_hash": "044451714289489132f36f9074083d1d30b590f3c9fa42d26389670829bb2107",
+      "all384": {
+        "completed": 384,
+        "failed": 0,
+        "fall": 0,
+        "joint_limit": 0,
+        "n": 384,
+        "nonfinite": 0,
+        "warnings": 0
+      },
+      "asset_id": 888198459,
+      "at": "2026-12-16T10:05:48+08:00",
+      "checkpoint": "db48b92b0c3b330ac56f3d0af9f3d2c058727faa61c2a2c50d01bb4b1e8f260d",
+      "id": "P04-dev-P8-e-swap-8013-straight",
+      "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+      "matrix": "20646db1f5c6269ce1ff2f764c038b471f80f05320bc6a671e37ba0a41de41c2",
+      "members": {
+        "result.json": "8cec08ef78bf82a2f2660d25107f5acbca3ac2d085c1f5daee9171b84c0db8fa",
+        "score/cases.npz": "f95b39ba20df2d1ff80643b92df19b0b735300938818df235a7a084370ab1cee",
+        "score/e11_signal_cases.npz": "213e0b0cd9f36b0cb3e0ba250752df4d90707da1f3cefa3b98ec93f1b17d56a1",
+        "summary.json": "92257c90895791d930725124984b83365172fe7083558817b55a1603bb0ef375"
+      },
+      "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7",
+      "sha256": "85a14a38030752cb8a5da51a5e1c20896b3ff8dfe597fd0c794b1451fc42a1ea",
+      "signature": "b626fa4352e4bd54187b7f80881ffcbfe9907f2886eebb7e7920386c42d60972",
+      "size": 516014080,
+      "source": "cb492185223528d1cd6bb95f3f61f1c129f7e9f2",
+      "stops": {
+        "before": 320,
+        "dense_joint": 24,
+        "dense_settled": 24,
+        "directed_dense_joint": 24,
+        "directed_joint": 68,
+        "exchange_joint": 24,
+        "fall": 0,
+        "fall_early": 0,
+        "fall_from_release_s": null,
+        "fall_late": 0,
+        "fall_pre": 0,
+        "fall_wait": 0,
+        "full": 320,
+        "joint": 68,
+        "joint_limit": 0,
+        "n": 320,
+        "nonfinite": 0,
+        "position_ok": 320,
+        "post_J": [
+          28.253784629138554,
+          33.1259895291227,
+          39.184071541421616
+        ],
+        "post_J_per_m": [
+          141.11933695436926,
+          168.11494388662476,
+          194.40591886776355
+        ],
+        "post_m": [
+          0.14795200033793304,
+          0.19741433299070904,
+          0.2680843121079253
+        ],
+        "post_switch": 320,
+        "post_switch_full": 320,
+        "progress": 320,
+        "settled": 68,
+        "speed": 320,
+        "valid_post": 320
+      },
+      "training_record": "8af2be527811c87c505401422de6338b7b4ccf242820daae57932290a99a6233",
+      "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-cb4921852235/P04-dev-P8-e-swap-8013-straight-0000.tar"
+    }
+  }
+}

@@ -1,5 +1,7 @@
 # 如何复核这份研究
 
+完整停走对照可单独执行 `python -B tools/control_results.py`。逐项核对 12 项末评签收、36 份评测绑定和 3,840 个旧新配对位置。[数据与复算说明](../data/v3_long/control/README.md)
+
 [项目首页](../README.md) · [证据索引](history/README.md) · [发布包](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-basis-20261216) · [SHA-256 及逐文件清单](../data/bundles.json)
 
 ## 1　只用 Python 标准库复核，适合第一次打开仓库

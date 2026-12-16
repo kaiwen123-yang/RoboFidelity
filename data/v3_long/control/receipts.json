@@ -1,0 +1,134 @@
+{
+  "panel-band-lag30": {
+    "exit_code": 0,
+    "receipt": {
+      "id": "P04-dev-P8-v3-panel-band-lag30",
+      "lease": "17fab05d1df03e1f80de3c62cdce7164e02cd0223a59475fa8b6c97480a9d0e4",
+      "result": "90fd6d4bcadfeaa5bb71b79e39f89806831358ddeabfeda5fcdd2874d10e07b8",
+      "source": "3ae68421af29ebf2884a30bfa7b9813e993b8c2c",
+      "status": "scored"
+    },
+    "state": "ended"
+  },
+  "panel-band-now": {
+    "exit_code": 0,
+    "receipt": {
+      "id": "P04-dev-P8-v3-panel-band-now",
+      "lease": "900f5fbc6dd327a5f9542e3f40b8a96b14ef0f25d1a78dd7acfab7877e483060",
+      "result": "aabbf594f23907fe92c04aacd93518aa8ab25a152d8634a644c0676c91ea12da",
+      "source": "3ae68421af29ebf2884a30bfa7b9813e993b8c2c",
+      "status": "scored"
+    },
+    "state": "ended"
+  },
+  "panel-band-straight": {
+    "exit_code": 0,
+    "receipt": {
+      "id": "P04-dev-P8-v3-panel-band-straight",
+      "lease": "50dc57ebd26c217d9e6a504959a3af98dd31b01fe423764bfc2cfc94a1b3fe38",
+      "result": "2d8fe3d2110a945cfd9cb877b2188b6016b4f678d9f78557aeb6a9e920322ec3",
+      "source": "3ae68421af29ebf2884a30bfa7b9813e993b8c2c",
+      "status": "scored"
+    },
+    "state": "ended"
+  },
+  "panel-coupled-lag30": {
+    "exit_code": 0,
+    "receipt": {
+      "id": "P04-dev-P8-v3-panel-coupled-lag30",
+      "lease": "202a5e8d84fb3e07f97004af1bb1eb842ebbad219aa75f1482b911554cfcb65d",
+      "result": "d2e31d680a4c53e834570da5c7e55911ab1f121eaeac02fd422b99d1f7bb2947",
+      "source": "3ae68421af29ebf2884a30bfa7b9813e993b8c2c",
+      "status": "scored"
+    },
+    "state": "ended"
+  },
+  "panel-coupled-now": {
+    "exit_code": 0,
+    "receipt": {
+      "id": "P04-dev-P8-v3-panel-coupled-now",
+      "lease": "78271a7bb119dc6108f446c55bd8af7781451ba80ada656d40ad118af49caf1f",
+      "result": "a2dd1c69a88e4f3f08f00d29d7aeae2ce041ca72ad1c4b777beff7a6f530f147",
+      "source": "3ae68421af29ebf2884a30bfa7b9813e993b8c2c",
+      "status": "scored"
+    },
+    "state": "ended"
+  },
+  "panel-coupled-straight": {
+    "exit_code": 0,
+    "receipt": {
+      "id": "P04-dev-P8-v3-panel-coupled-straight",
+      "lease": "76666cec6b3e5369a550805d2f9cde7148d4d0daad02ed9a92aadc267b6e2ec2",
+      "result": "fb0e81e06e1122dcd66d41dcb42a5d98977c045cad6b657d4d0f3fafee5598b0",
+      "source": "3ae68421af29ebf2884a30bfa7b9813e993b8c2c",
+      "status": "scored"
+    },
+    "state": "ended"
+  },
+  "panel-peak-lag30": {
+    "exit_code": 0,
+    "receipt": {
+      "id": "P04-dev-P8-v3-panel-peak-lag30",
+      "lease": "dab7f9d452c14fe3243090bac027499181eb16438d89452d0e485e69b9ced499",
+      "result": "ec100b6d1c2589417ea3511a4837ab891cb3081423859ed476639842b661739f",
+      "source": "3ae68421af29ebf2884a30bfa7b9813e993b8c2c",
+      "status": "scored"
+    },
+    "state": "ended"
+  },
+  "panel-peak-now": {
+    "exit_code": 0,
+    "receipt": {
+      "id": "P04-dev-P8-v3-panel-peak-now",
+      "lease": "8b5ce93cec3d6a57081af23e80a1ec0dd24055542d9dd444e66278c6925042f2",
+      "result": "34489776d418a89f8c3c8a1fb05ea8e3a77039174a54eda8d4b322c138dea799",
+      "source": "3ae68421af29ebf2884a30bfa7b9813e993b8c2c",
+      "status": "scored"
+    },
+    "state": "ended"
+  },
+  "panel-peak-straight": {
+    "exit_code": 0,
+    "receipt": {
+      "id": "P04-dev-P8-v3-panel-peak-straight",
+      "lease": "7ab1de6cef3e780f273e395dce5203c240e41ac87900b6dcd096f59dbe389650",
+      "result": "510f243580d9d9d0881d077c5d0afd518a53cd4ce86b93c7a9651a61e9d8db06",
+      "source": "3ae68421af29ebf2884a30bfa7b9813e993b8c2c",
+      "status": "scored"
+    },
+    "state": "ended"
+  },
+  "panel-swap-lag30": {
+    "exit_code": 0,
+    "receipt": {
+      "id": "P04-dev-P8-v3-panel-swap-lag30",
+      "lease": "a96d6ef41b451d8fc86377971dbbc054466b6ec8e5c5cbce2b24a11672d38df8",
+      "result": "f1d4ae2b658b70e3365debb7276d5ea6035735f742b6afed78aa288c6bb8a59e",
+      "source": "3ae68421af29ebf2884a30bfa7b9813e993b8c2c",
+      "status": "scored"
+    },
+    "state": "ended"
+  },
+  "panel-swap-now": {
+    "exit_code": 0,
+    "receipt": {
+      "id": "P04-dev-P8-v3-panel-swap-now",
+      "lease": "eecf2bfb09732863121c1456e472394cf07700ae241b7634d6ad5315f049eb36",
+      "result": "f0888bc07c77904f871678f95ce802863b1541c6e00ae557d8df5d3c48ca0589",
+      "source": "3ae68421af29ebf2884a30bfa7b9813e993b8c2c",
+      "status": "scored"
+    },
+    "state": "ended"
+  },
+  "panel-swap-straight": {
+    "exit_code": 0,
+    "receipt": {
+      "id": "P04-dev-P8-v3-panel-swap-straight",
+      "lease": "5f6111fd4e4d49a9521fda6650c445c3dba2338f2652e4a959a0db42f70ab72a",
+      "result": "0e1d21119bcbb0ad3a3eb88c49cee5f7fc9e0951220b2610852cdaa14d1674d2",
+      "source": "3ae68421af29ebf2884a30bfa7b9813e993b8c2c",
+      "status": "scored"
+    },
+    "state": "ended"
+  }
+}

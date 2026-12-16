@@ -1,0 +1,90 @@
+{
+  "band": {
+    "actor_hash": "9dde7b942e4a3d77340a0a544f3432c1ed8fa3c3af30cd81c9bc46c4efa82619",
+    "asset_id": 888162748,
+    "checkpoint": "03f4a6810a377279ab1cf8fdcc78b7d0785933c5dae39982b32460feb86d484e",
+    "falls": 30,
+    "first": {
+      "actor_delta": 0.09302565455436707,
+      "grad_norm": 28.98102569580078,
+      "speed_mae": 0.24742096662521362
+    },
+    "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+    "initial_state_sha256": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "last32_mae": 0.020794512645807117,
+    "optimizer_steps": 16384,
+    "physics_steps": 838860800,
+    "result": "b37d34033bc675f6a5d4ecdd076f1f665af5458c5a2033321323677af59b8349",
+    "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7",
+    "sha256": "8669c6205590a430d35831ae862a3c38ac11beccc0f684757b2c0c11228eca1f",
+    "signature": "b626fa4352e4bd54187b7f80881ffcbfe9907f2886eebb7e7920386c42d60972",
+    "size": 7690240,
+    "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-cb4921852235/P04-dev-P8-fit-band-8013-0000.tar"
+  },
+  "coupled": {
+    "actor_hash": "26d72049556838f7b8d7a827b12ae5d86f57cc614024a59f917fbe0490d8d692",
+    "asset_id": 888128965,
+    "checkpoint": "7e48cd93d3a69d062fe8a1560642733d78e9981c29839e2d03530b22a15d2b6f",
+    "falls": 18,
+    "first": {
+      "actor_delta": 0.09300906956195831,
+      "grad_norm": 28.99957275390625,
+      "speed_mae": 0.24738633632659912
+    },
+    "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+    "initial_state_sha256": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "last32_mae": 0.02553747402271256,
+    "optimizer_steps": 16384,
+    "physics_steps": 838860800,
+    "result": "5e41d2ccf42da149a3f5b54b029291e0c5d336d7a8ce3685ee85e10aea0ec694",
+    "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7",
+    "sha256": "6e0c7271ac50f7c1a28629f26fe61c68b740f8aafe560a05ef77ee9af04fe39a",
+    "signature": "b626fa4352e4bd54187b7f80881ffcbfe9907f2886eebb7e7920386c42d60972",
+    "size": 7700480,
+    "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-cb4921852235/P04-dev-P8-fit-coupled-8013-0000.tar"
+  },
+  "peak": {
+    "actor_hash": "2b4fad1adf9a5a93a61ce1ee8da9d92253233b405b7fa05a154aeef3b2b7d823",
+    "asset_id": 888132556,
+    "checkpoint": "7e6559217ce0cf607dd213008c0bf30312e484f82f4eb4142a9cde4451fe12cc",
+    "falls": 25,
+    "first": {
+      "actor_delta": 0.09294218569993973,
+      "grad_norm": 29.002410888671875,
+      "speed_mae": 0.24739661812782288
+    },
+    "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+    "initial_state_sha256": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "last32_mae": 0.024211819225456566,
+    "optimizer_steps": 16384,
+    "physics_steps": 838860800,
+    "result": "336b91b37a5ae9045c12c939f4a559ba4275eefb8fb061e30c658b49045e2a37",
+    "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7",
+    "sha256": "e17d49f6ec13cfe4690e86db47ce661fceef66b08743253ee25582e6fec8fa6f",
+    "signature": "b626fa4352e4bd54187b7f80881ffcbfe9907f2886eebb7e7920386c42d60972",
+    "size": 7700480,
+    "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-cb4921852235/P04-dev-P8-fit-peak-8013-0000.tar"
+  },
+  "swap": {
+    "actor_hash": "044451714289489132f36f9074083d1d30b590f3c9fa42d26389670829bb2107",
+    "asset_id": 888140177,
+    "checkpoint": "db48b92b0c3b330ac56f3d0af9f3d2c058727faa61c2a2c50d01bb4b1e8f260d",
+    "falls": 47,
+    "first": {
+      "actor_delta": 0.09308615326881409,
+      "grad_norm": 28.996828079223633,
+      "speed_mae": 0.24741193652153015
+    },
+    "initial_sha256": "eea1e5549c4d569762da6e85580526ab773d023a41805fc3f5b6d58b753bf3ff",
+    "initial_state_sha256": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "last32_mae": 0.03042732464382425,
+    "optimizer_steps": 16384,
+    "physics_steps": 838860800,
+    "result": "8af2be527811c87c505401422de6338b7b4ccf242820daae57932290a99a6233",
+    "schedule_sha256": "00f19fe579c35d20ce3c152ce4b40d8e475067d107d0d5f9704946cb4c6fd7e7",
+    "sha256": "107a801c053fa4a84696a44fcf6b85c55dc9eab09675a10e0b352abe11e6a392",
+    "signature": "b626fa4352e4bd54187b7f80881ffcbfe9907f2886eebb7e7920386c42d60972",
+    "size": 7700480,
+    "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-cb4921852235/P04-dev-P8-fit-swap-8013-0000.tar"
+  }
+}
