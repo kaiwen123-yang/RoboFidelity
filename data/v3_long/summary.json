@@ -1,0 +1,30 @@
+{
+  "long-F": {
+    "card_s_per_policy": 335.6495805425414,
+    "identical_archives": 0,
+    "inclusive_gain": 4.738461852078869,
+    "inclusive_rate": 24992.15993787544,
+    "matched_checkpoint_pairs": 36,
+    "matched_fields": 324,
+    "matched_log_pairs": 2048,
+    "policies": 24,
+    "saved_card_fraction": 0.7889610529287521,
+    "steady_gain": 4.737524076697537,
+    "steady_rate": 25023.1735543224,
+    "steady_rate_per_policy": 1042.6322314300999,
+    "wall_s": 8055.589933020994,
+    "wave_wall_ratio": 1.2662336824274876
+  },
+  "reference": {
+    "card_s_per_policy": 1590.4627330671065,
+    "inclusive_gain": 1.0,
+    "inclusive_rate": 5274.3191183254585,
+    "policies": 4,
+    "saved_card_fraction": 0.0,
+    "steady_gain": 1.0,
+    "steady_rate": 5281.909526835737,
+    "steady_rate_per_policy": 1320.4773817089342,
+    "wall_s": 6361.850932268426,
+    "wave_wall_ratio": 1.0
+  }
+}

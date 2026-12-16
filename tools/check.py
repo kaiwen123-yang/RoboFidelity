@@ -62,6 +62,14 @@ def verify():
     assert saved["raw"]["raw_logs"]==3072
     print("short-test rate ratios:",original["steady_gain"],original["inclusive_gain"])
     run("studies/v3/verify_local.py")
+    sustained=json.loads(run("tools/long_results.py"))
+    inherited=plan["inherited_long_run"]
+    assert inherited["new_experiment_credit"] is False and inherited["paired_seed"]==8013
+    assert sustained==read(inherited["summary"])
+    assert sustained[inherited["stage"]]["matched_checkpoint_pairs"]==len(inherited["paired_arms"])*inherited["paired_snapshots_per_arm"]
+    assert sustained[inherited["baseline"]]["policies"]==len(inherited["paired_arms"])
+    run("tools/long_plot.py")
+    print("PASS matched 512-update logs, linked CPU checkpoint evidence, tables and figure")
     run("studies/adaptive/verify.py")
     bundles=read("data/bundles.json")["bundles"]
     for tag,filename in [('v1','pilot'),('sync','aligned'),('check','peak')]:
@@ -78,8 +86,8 @@ def verify():
     run("-m","unittest","discover","-s","tests","-q")
     print("PASS stored selection evidence; use budget_replay.py --check to recompute it")
     links=0
-    docs=[ROOT/'README.md']
-    for d in ('docs','studies','results','data','scripts','config'):
+    docs=[ROOT/n for n in ('README.md','AGENTS.md','NOTICE.md')]
+    for d in ('docs','studies','results','data','scripts','config','logs'):
         docs.extend(p for p in (ROOT/d).rglob('*') if p.suffix in ('.md','.html'))
     for p in docs:
         s=p.read_text(encoding="utf-8-sig")

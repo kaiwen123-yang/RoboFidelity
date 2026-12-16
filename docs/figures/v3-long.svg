@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 704" width="1040" height="704" role="img">
+<title>V3 • Throughput, completion time and matched speed error</title>
+<desc>One GPU. One wave per layout. Each policy completed 512 updates. The four paired traces at seed 8013 are identical within each learning objective.</desc>
+<rect width="1040" height="704" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#143042">
+<text x="32" y="37" fill="#173649" font-size="25" font-weight="700" text-anchor="start">V3   /   512 updates per policy</text>
+<text x="1008" y="36" fill="#52687a" font-size="16" font-weight="400" text-anchor="end">Go2     •     1 × RTX PRO 6000     •     fixed solver</text>
+<text x="32" y="66" fill="#173649" font-size="18" font-weight="400" text-anchor="start">One measured wave per layout. F trains six times as many policies as the reference.</text>
+<text x="32" y="111" fill="#173649" font-size="20" font-weight="700" text-anchor="start">Card throughput   ↑</text>
+<text x="32" y="135" fill="#52687a" font-size="15" font-weight="400" text-anchor="start">decisions/s</text>
+<text x="32" y="169" fill="#173649" font-size="16" font-weight="400" text-anchor="start">Reference 4×1</text>
+<rect x="158" y="153" width="261.00" height="17" rx="4" fill="#edf2f6"/>
+<rect x="158" y="153" width="51.06" height="17" rx="4" fill="#62758a"/>
+<text x="497" y="169" fill="#62758a" font-size="17" font-weight="700" text-anchor="end">5,282</text>
+<text x="32" y="208" fill="#173649" font-size="16" font-weight="400" text-anchor="start">F 3×8</text>
+<rect x="158" y="192" width="261.00" height="17" rx="4" fill="#edf2f6"/>
+<rect x="158" y="192" width="241.89" height="17" rx="4" fill="#007560"/>
+<text x="497" y="208" fill="#007560" font-size="17" font-weight="700" text-anchor="end">25,023</text>
+<text x="538" y="111" fill="#173649" font-size="20" font-weight="700" text-anchor="start">Full wave duration   ↓</text>
+<text x="538" y="135" fill="#52687a" font-size="15" font-weight="400" text-anchor="start">minutes</text>
+<text x="538" y="169" fill="#173649" font-size="16" font-weight="400" text-anchor="start">Reference 4×1</text>
+<rect x="664" y="153" width="261.00" height="17" rx="4" fill="#edf2f6"/>
+<rect x="664" y="153" width="193.07" height="17" rx="4" fill="#62758a"/>
+<text x="1003" y="169" fill="#62758a" font-size="17" font-weight="700" text-anchor="end">106.03</text>
+<text x="538" y="208" fill="#173649" font-size="16" font-weight="400" text-anchor="start">F 3×8</text>
+<rect x="664" y="192" width="261.00" height="17" rx="4" fill="#edf2f6"/>
+<rect x="664" y="192" width="244.48" height="17" rx="4" fill="#007560"/>
+<text x="1003" y="208" fill="#007560" font-size="17" font-weight="700" text-anchor="end">134.26</text>
+<rect x="32" y="274" width="976.00" height="55" rx="4" fill="#eaf6f3"/>
+<text x="50" y="308" fill="#00534a" font-size="19" font-weight="700" text-anchor="start">F / reference    4.74× throughput      •      1.27× wave duration      •      4 paired policies</text>
+<text x="32" y="368" fill="#173649" font-size="20" font-weight="700" text-anchor="start">Mean speed tracking error (mm/s)     ↓</text>
+<text x="32" y="393" fill="#52687a" font-size="16" font-weight="400" text-anchor="start">Seed 8013  •  32-update averages  •  paired logs coincide, so each objective is drawn once</text>
+<rect x="56" y="412" width="20.00" height="5" rx="4" fill="#007560"/>
+<text x="83" y="420" fill="#007560" font-size="16" font-weight="700" text-anchor="start">coupled</text>
+<rect x="220" y="412" width="20.00" height="5" rx="4" fill="#275bbb"/>
+<text x="247" y="420" fill="#275bbb" font-size="16" font-weight="700" text-anchor="start">peak</text>
+<rect x="384" y="412" width="20.00" height="5" rx="4" fill="#ad5506"/>
+<text x="411" y="420" fill="#ad5506" font-size="16" font-weight="700" text-anchor="start">swap</text>
+<rect x="548" y="412" width="20.00" height="5" rx="4" fill="#843c99"/>
+<text x="575" y="420" fill="#843c99" font-size="16" font-weight="700" text-anchor="start">band</text>
+<text x="75" y="458" fill="#173649" font-size="17" font-weight="700" text-anchor="start">All updates</text>
+<path d="M75 627.0 h404" stroke="#dce6ec"/>
+<text x="64" y="632" fill="#52687a" font-size="14" font-weight="400" text-anchor="end">0</text>
+<path d="M75 577.7 h404" stroke="#dce6ec"/>
+<text x="64" y="583" fill="#52687a" font-size="14" font-weight="400" text-anchor="end">60</text>
+<path d="M75 528.3 h404" stroke="#dce6ec"/>
+<text x="64" y="533" fill="#52687a" font-size="14" font-weight="400" text-anchor="end">120</text>
+<path d="M75 479.0 h404" stroke="#dce6ec"/>
+<text x="64" y="484" fill="#52687a" font-size="14" font-weight="400" text-anchor="end">180</text>
+<text x="75" y="652" fill="#52687a" font-size="14" font-weight="400" text-anchor="middle">32</text>
+<text x="156" y="652" fill="#52687a" font-size="14" font-weight="400" text-anchor="middle">128</text>
+<text x="264" y="652" fill="#52687a" font-size="14" font-weight="400" text-anchor="middle">256</text>
+<text x="371" y="652" fill="#52687a" font-size="14" font-weight="400" text-anchor="middle">384</text>
+<text x="479" y="652" fill="#52687a" font-size="14" font-weight="400" text-anchor="middle">512</text>
+<text x="277.0" y="685" fill="#52687a" font-size="15" font-weight="400" text-anchor="middle">Last update in each window</text>
+<polyline points="75.00,494.48 101.93,521.27 128.87,560.90 155.80,572.48 182.73,585.18 209.67,587.90 236.60,591.44 263.53,592.63 290.47,593.90 317.40,597.08 344.33,598.27 371.27,598.53 398.20,601.47 425.13,603.98 452.07,605.28 479.00,606.61" stroke="#007560" fill="none" stroke-linejoin="round" stroke-width="2.8"/>
+<circle cx="479.0" cy="606.61" r="3.3" fill="#007560"/>
+<polyline points="75.00,494.51 101.93,522.37 128.87,561.77 155.80,573.96 182.73,586.00 209.67,588.75 236.60,590.55 263.53,592.05 290.47,593.19 317.40,594.79 344.33,596.94 371.27,597.36 398.20,598.95 425.13,601.74 452.07,602.76 479.00,604.61" stroke="#275bbb" fill="none" stroke-linejoin="round" stroke-width="2.8"/>
+<circle cx="479.0" cy="604.61" r="3.3" fill="#275bbb"/>
+<polyline points="75.00,494.70 101.93,522.99 128.87,562.74 155.80,574.60 182.73,583.09 209.67,588.67 236.60,591.87 263.53,592.54 290.47,593.44 317.40,596.41 344.33,596.85 371.27,596.66 398.20,597.89 425.13,600.07 452.07,601.59 479.00,602.03" stroke="#ad5506" fill="none" stroke-linejoin="round" stroke-width="2.8"/>
+<circle cx="479.0" cy="602.03" r="3.3" fill="#ad5506"/>
+<polyline points="75.00,494.55 101.93,523.88 128.87,562.72 155.80,576.51 182.73,586.44 209.67,590.20 236.60,591.33 263.53,594.43 290.47,594.65 317.40,596.72 344.33,596.79 371.27,596.40 398.20,599.73 425.13,600.49 452.07,601.12 479.00,600.92" stroke="#843c99" fill="none" stroke-linejoin="round" stroke-width="2.8"/>
+<circle cx="479.0" cy="600.92" r="3.3" fill="#843c99"/>
+<text x="575" y="458" fill="#173649" font-size="17" font-weight="700" text-anchor="start">Second half, expanded scale</text>
+<path d="M575 627.0 h404" stroke="#dce6ec"/>
+<text x="564" y="632" fill="#52687a" font-size="14" font-weight="400" text-anchor="end">20</text>
+<path d="M575 577.7 h404" stroke="#dce6ec"/>
+<text x="564" y="583" fill="#52687a" font-size="14" font-weight="400" text-anchor="end">30</text>
+<path d="M575 528.3 h404" stroke="#dce6ec"/>
+<text x="564" y="533" fill="#52687a" font-size="14" font-weight="400" text-anchor="end">40</text>
+<path d="M575 479.0 h404" stroke="#dce6ec"/>
+<text x="564" y="484" fill="#52687a" font-size="14" font-weight="400" text-anchor="end">50</text>
+<text x="575" y="652" fill="#52687a" font-size="14" font-weight="400" text-anchor="middle">288</text>
+<text x="690" y="652" fill="#52687a" font-size="14" font-weight="400" text-anchor="middle">352</text>
+<text x="806" y="652" fill="#52687a" font-size="14" font-weight="400" text-anchor="middle">416</text>
+<text x="979" y="652" fill="#52687a" font-size="14" font-weight="400" text-anchor="middle">512</text>
+<text x="777.0" y="685" fill="#52687a" font-size="15" font-weight="400" text-anchor="middle">Last update in each window</text>
+<polyline points="575.00,527.05 632.71,546.12 690.43,553.28 748.14,554.85 805.86,572.49 863.57,587.56 921.29,595.36 979.00,603.32" stroke="#007560" fill="none" stroke-linejoin="round" stroke-width="2.8"/>
+<circle cx="979.0" cy="603.32" r="3.3" fill="#007560"/>
+<polyline points="575.00,522.82 632.71,532.38 690.43,545.28 748.14,547.84 805.86,557.34 863.57,574.12 921.29,580.21 979.00,591.34" stroke="#275bbb" fill="none" stroke-linejoin="round" stroke-width="2.8"/>
+<circle cx="979.0" cy="591.34" r="3.3" fill="#275bbb"/>
+<polyline points="575.00,524.33 632.71,542.15 690.43,544.79 748.14,543.63 805.86,551.00 863.57,564.11 921.29,573.23 979.00,575.83" stroke="#ad5506" fill="none" stroke-linejoin="round" stroke-width="2.8"/>
+<circle cx="979.0" cy="575.83" r="3.3" fill="#ad5506"/>
+<polyline points="575.00,531.54 632.71,544.00 690.43,544.39 748.14,542.09 805.86,562.03 863.57,566.60 921.29,570.38 979.00,569.17" stroke="#843c99" fill="none" stroke-linejoin="round" stroke-width="2.8"/>
+<circle cx="979.0" cy="569.17" r="3.3" fill="#843c99"/>
+</g>
+</svg>

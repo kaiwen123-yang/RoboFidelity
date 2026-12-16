@@ -26,6 +26,10 @@ python -B -m unittest discover -s tests -v
 
 对比哈希不代表重新读取了 D57 的全部权重张量。V3 短测原件仍保留在[原项目发布页](https://github.com/kaiwen123-yang/MCP-RL/releases/tag/p04-dev-3ae68421af29)，按 [audit.json](../results/terrain_memory/p08/v3_paper/audit.json) 的 release_evidence 字段追溯。原来与论文投稿、设备部署及控制实验相关的历史说明均有时间边界。
 
+### 512 轮长期基线
+
+先执行 `python -B tools/long_results.py` 和 `python -B tools/long_plot.py`，复核两类时钟、逐轮签名、检查点摘要绑定、学习曲线和图表。这两项已纳入 `tools/check.py`。如果持有历史原始 tar，可另行[用 CPU 读取权重](../data/v3_long/README.md)，无需连接实验主机。普通复核不会访问服务器。
+
 ## 2　按需取用输入
 
 Git 只存紧凑结果、源代码和数据身份。Release 提供两个压缩包。Windows 原生可以校验及解包，深度复算需 Linux 或 WSL 的 POSIX 模块。

@@ -3,6 +3,16 @@
   "as_of": "2026-12-16",
   "status": "design_only",
   "submitted": false,
+  "inherited_long_run": {
+    "summary": "data/v3_long/summary.json",
+    "stage": "long-F",
+    "role": "bulk fixed-layout throughput baseline only",
+    "baseline": "reference",
+    "paired_seed": 8013,
+    "paired_arms": ["coupled", "peak", "swap", "band"],
+    "paired_snapshots_per_arm": 9,
+    "new_experiment_credit": false
+  },
   "scope": "one independent RTX PRO 6000; none of the inherited queue scripts are launchers for this study",
   "references": {
     "campaign": "3ae68421af29ebf2884a30bfa7b9813e993b8c2c",
@@ -74,6 +84,8 @@
     },
     {
       "id": "RF-02",
+      "matched_work": ["four shared identities vs four isolated", "24 shared identities vs six independent waves of four"],
+      "latency_metrics": ["first completion", "p50", "p95", "last completion"],
       "name": "critical path and resource profiling",
       "hours": [
         4,
@@ -139,6 +151,7 @@
     },
     {
       "id": "RF-05",
+      "regroup_parent_updates": [9, 12, 64],
       "name": "shared execution and update-boundary regrouping",
       "hours": [
         24,
@@ -174,6 +187,8 @@
     },
     {
       "id": "RF-06",
+      "diagnostic_only": ["peak-8014", "peak-8016"],
+      "require_holdout_seeds": true,
       "name": "cross-robot independent evaluation and capacity-limited confirmation",
       "hours": [
         40,

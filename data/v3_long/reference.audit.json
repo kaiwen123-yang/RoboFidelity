@@ -1,0 +1,85 @@
+{
+  "assets": [
+    {
+      "at": "2026-12-16T20:24:37+08:00",
+      "id": 890359183,
+      "name": "P04-dev-P8-v3-reference-0000.tar",
+      "sha256": "e4dae205a430f6a5b3fcd12f4883dac82b61335dcd237527ab8855d4d9fc1bbb",
+      "size": 34129920,
+      "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-3ae68421af29/P04-dev-P8-v3-reference-0000.tar"
+    }
+  ],
+  "clock_MHz": [
+    2355.0,
+    2355.0,
+    2355.0
+  ],
+  "common_s": 6257.655645810068,
+  "common_samples": 414,
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "ended": "2026-12-16T20:24:15+08:00",
+  "exit_code": 0,
+  "mean_power_W": 123.87173913043478,
+  "per_rank_graph": {},
+  "progress": {
+    "band-8013": {
+      "first_mae": 0.24739795923233032,
+      "first_reward": 1.358790397644043,
+      "last_32_mae": 0.0317227664636448,
+      "last_32_reward": 2.7074420005083084,
+      "log": "e9e6546d4b4381b62e1debbefa42ef76bcc18c47a5718697efac279f1d415f4f",
+      "rows": 512
+    },
+    "coupled-8013": {
+      "first_mae": 0.24739795923233032,
+      "first_reward": 1.3590832948684692,
+      "last_32_mae": 0.024799816659651697,
+      "last_32_reward": 3.0689876675605774,
+      "log": "81362847ca607758e7ebc0de2236d21bbd383bdc2168d29a60f28b13b37c432d",
+      "rows": 512
+    },
+    "peak-8013": {
+      "first_mae": 0.24739795923233032,
+      "first_reward": 1.3590832948684692,
+      "last_32_mae": 0.027229133644141257,
+      "last_32_reward": 3.023734726011753,
+      "log": "31f366e190add308c8b24dbc0158177c12357577b55de2ed9e7d8eb873eef86a",
+      "rows": 512
+    },
+    "swap-8013": {
+      "first_mae": 0.24739795923233032,
+      "first_reward": 1.3590832948684692,
+      "last_32_mae": 0.03037240367848426,
+      "last_32_reward": 2.9856022149324417,
+      "log": "11e91e8ca7b9ac7307c74ca241dec0bd07e8449f27c7b036d0b70df6caab9839",
+      "rows": 512
+    }
+  },
+  "rank_last_minus_release_s": [
+    6257.655645810068,
+    6296.7821262758225,
+    6306.4956561625,
+    6340.300951739773
+  ],
+  "receipt": {
+    "id": "P04-dev-P8-v3-reference",
+    "lease": "2072541bf3d2c636bd54433bfb2d4d6aa2a902eb68dffb963b54160bef61dae2",
+    "result": "46e677a902adfe3c0b46cf33966f651f5a2300f1f01dc5523e91ef687743c8c7",
+    "source": "3ae68421af29ebf2884a30bfa7b9813e993b8c2c",
+    "status": "trained"
+  },
+  "registered": "2026-12-16T18:38:11+08:00",
+  "stage": "reference",
+  "starts": {
+    "band-8013": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "coupled-8013": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "peak-8013": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "swap-8013": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546"
+  },
+  "temperature_C": [
+    35.0,
+    37.0,
+    39.0
+  ],
+  "torch": "2.8.0+cu128"
+}

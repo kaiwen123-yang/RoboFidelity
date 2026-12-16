@@ -1,0 +1,280 @@
+{
+  "assets": [
+    {
+      "at": "2026-12-16T22:39:20+08:00",
+      "id": 890898946,
+      "name": "P04-dev-P8-v3-long-F-0000.tar",
+      "sha256": "81b2ef497d47afa4702a4f0942edfd44f26020e5431ef419bfdcb9ca7eaab9e8",
+      "size": 204339200,
+      "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-3ae68421af29/P04-dev-P8-v3-long-F-0000.tar"
+    }
+  ],
+  "clock_MHz": [
+    2332.0,
+    2340.0,
+    2422.0
+  ],
+  "common_s": 7981.534744894132,
+  "common_samples": 526,
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "ended": "2026-12-16T22:38:41+08:00",
+  "exit_code": 0,
+  "mean_power_W": 196.61150190114068,
+  "per_rank_graph": {
+    "0": {
+      "capture_count": 8,
+      "optimizer_steps": 131072,
+      "replays": 131040
+    },
+    "1": {
+      "capture_count": 8,
+      "optimizer_steps": 131072,
+      "replays": 131040
+    },
+    "2": {
+      "capture_count": 8,
+      "optimizer_steps": 131072,
+      "replays": 131040
+    }
+  },
+  "progress": {
+    "band-8011": {
+      "first_mae": 0.25212979316711426,
+      "first_reward": 1.335556983947754,
+      "last_32_mae": 0.030599600984714925,
+      "last_32_reward": 2.7201011180877686,
+      "log": "4f4b57b51badd5a8a98e87a40191a47a67d70ef7743c8f031c7feacb5d7646c5",
+      "rows": 512
+    },
+    "band-8012": {
+      "first_mae": 0.25094977021217346,
+      "first_reward": 1.3415727615356445,
+      "last_32_mae": 0.027606949384789914,
+      "last_32_reward": 2.7371461167931557,
+      "log": "e8407e7e529b21910d6b2cfb58b5e8d721bf9b15e89a9278202d6e014837575d",
+      "rows": 512
+    },
+    "band-8013": {
+      "first_mae": 0.24739795923233032,
+      "first_reward": 1.358790397644043,
+      "last_32_mae": 0.0317227664636448,
+      "last_32_reward": 2.7074420005083084,
+      "log": "e9e6546d4b4381b62e1debbefa42ef76bcc18c47a5718697efac279f1d415f4f",
+      "rows": 512
+    },
+    "band-8014": {
+      "first_mae": 0.24922838807106018,
+      "first_reward": 1.3494819402694702,
+      "last_32_mae": 0.02928208711091429,
+      "last_32_reward": 2.7199226394295692,
+      "log": "d3ac28fa751810528e4e20a587bcb554415a77c38305116183a532c7d366bf27",
+      "rows": 512
+    },
+    "band-8015": {
+      "first_mae": 0.24986858665943146,
+      "first_reward": 1.3437519073486328,
+      "last_32_mae": 0.028662105731200427,
+      "last_32_reward": 2.7123620435595512,
+      "log": "8018d2396562a826fb625587bcf80e176559e08ad1b78b5506042cef0d82abba",
+      "rows": 512
+    },
+    "band-8016": {
+      "first_mae": 0.2533034086227417,
+      "first_reward": 1.3286694288253784,
+      "last_32_mae": 0.028039774566423148,
+      "last_32_reward": 2.751600794494152,
+      "log": "dd487e98c9cdc8acd2761a1c2f1d2786453d2fc33be4d1af38c5c62048f8c5ab",
+      "rows": 512
+    },
+    "coupled-8011": {
+      "first_mae": 0.25212979316711426,
+      "first_reward": 1.3358498811721802,
+      "last_32_mae": 0.021032585587818176,
+      "last_32_reward": 3.012679100036621,
+      "log": "5520a28b6d07040065f574b0a083dea8c3e9906d8459c6ac8e39f294000fa49c",
+      "rows": 512
+    },
+    "coupled-8012": {
+      "first_mae": 0.25094977021217346,
+      "first_reward": 1.3417682647705078,
+      "last_32_mae": 0.02071547240484506,
+      "last_32_reward": 2.99946491420269,
+      "log": "25f1a0d250dd7c5c3aa3fcc0cea8e692e8370c80dc57be5fcc22373e67d29a89",
+      "rows": 512
+    },
+    "coupled-8013": {
+      "first_mae": 0.24739795923233032,
+      "first_reward": 1.3590832948684692,
+      "last_32_mae": 0.024799816659651697,
+      "last_32_reward": 3.0689876675605774,
+      "log": "81362847ca607758e7ebc0de2236d21bbd383bdc2168d29a60f28b13b37c432d",
+      "rows": 512
+    },
+    "coupled-8014": {
+      "first_mae": 0.24922838807106018,
+      "first_reward": 1.3495795726776123,
+      "last_32_mae": 0.02410556370159611,
+      "last_32_reward": 3.1031185314059258,
+      "log": "e89b38126ef1569f5e0269c6c82c0a3e9e2c39c88713e38f12c3d0bb681c0e28",
+      "rows": 512
+    },
+    "coupled-8015": {
+      "first_mae": 0.24986858665943146,
+      "first_reward": 1.3437519073486328,
+      "last_32_mae": 0.025668365939054638,
+      "last_32_reward": 2.954500064253807,
+      "log": "b2319fd0204117e36ca500fc6c81791f1cbb549ba136b2447434f9bd9868df5c",
+      "rows": 512
+    },
+    "coupled-8016": {
+      "first_mae": 0.2533034086227417,
+      "first_reward": 1.3289624452590942,
+      "last_32_mae": 0.022882093267980963,
+      "last_32_reward": 2.997506633400917,
+      "log": "7260e9abfbac9a47cec20a5e1b700a826ea32670ba81ea7a21bb7a44c3709a8f",
+      "rows": 512
+    },
+    "peak-8011": {
+      "first_mae": 0.25212979316711426,
+      "first_reward": 1.3358498811721802,
+      "last_32_mae": 0.01977033948060125,
+      "last_32_reward": 3.007734924554825,
+      "log": "179407bf9a305a0c4e7a512ab2d0a74d4e28ff62e5a03185a41c3245a1fecabc",
+      "rows": 512
+    },
+    "peak-8012": {
+      "first_mae": 0.25094977021217346,
+      "first_reward": 1.3417682647705078,
+      "last_32_mae": 0.019779197697062045,
+      "last_32_reward": 3.0070110708475113,
+      "log": "030812a6367a6360fc388ddbd382be942ac9582c06d3d5b9fb8b8a944b0e7592",
+      "rows": 512
+    },
+    "peak-8013": {
+      "first_mae": 0.24739795923233032,
+      "first_reward": 1.3590832948684692,
+      "last_32_mae": 0.027229133644141257,
+      "last_32_reward": 3.023734726011753,
+      "log": "31f366e190add308c8b24dbc0158177c12357577b55de2ed9e7d8eb873eef86a",
+      "rows": 512
+    },
+    "peak-8014": {
+      "first_mae": 0.24922838807106018,
+      "first_reward": 1.3495795726776123,
+      "last_32_mae": 0.028027594671584666,
+      "last_32_reward": 2.7212589234113693,
+      "log": "68ed53cfccfa4936557950b21383820cc697345a09a9c1a821b9faacb4d54d0a",
+      "rows": 512
+    },
+    "peak-8015": {
+      "first_mae": 0.24986858665943146,
+      "first_reward": 1.3437519073486328,
+      "last_32_mae": 0.022838094213511795,
+      "last_32_reward": 2.9784634560346603,
+      "log": "61de5bbc33ccd56a67d856c8b2be2c1736e191bfb217b2fce29378795db3f1d8",
+      "rows": 512
+    },
+    "peak-8016": {
+      "first_mae": 0.2533034086227417,
+      "first_reward": 1.3289624452590942,
+      "last_32_mae": 0.019639536330942065,
+      "last_32_reward": 3.0242891758680344,
+      "log": "e2843c294a22e8ac32f8bfa5bf5ad67cd14b2c2ab38c3bdd11b7572967441533",
+      "rows": 512
+    },
+    "swap-8011": {
+      "first_mae": 0.25212979316711426,
+      "first_reward": 1.3358498811721802,
+      "last_32_mae": 0.021762388583738357,
+      "last_32_reward": 2.957537390291691,
+      "log": "8c1d3829d0aa67cc4a8f1bedbb120b7f5edf6158a8ce1be1fdf711971fe13940",
+      "rows": 512
+    },
+    "swap-8012": {
+      "first_mae": 0.25094977021217346,
+      "first_reward": 1.3417682647705078,
+      "last_32_mae": 0.02303486329037696,
+      "last_32_reward": 2.9562666192650795,
+      "log": "3acbca51555126ef95944cac5cfeff6d8aefc530c3ef3fcb9b788d7f22802d79",
+      "rows": 512
+    },
+    "swap-8013": {
+      "first_mae": 0.24739795923233032,
+      "first_reward": 1.3590832948684692,
+      "last_32_mae": 0.03037240367848426,
+      "last_32_reward": 2.9856022149324417,
+      "log": "11e91e8ca7b9ac7307c74ca241dec0bd07e8449f27c7b036d0b70df6caab9839",
+      "rows": 512
+    },
+    "swap-8014": {
+      "first_mae": 0.24922838807106018,
+      "first_reward": 1.3495795726776123,
+      "last_32_mae": 0.022211866918951273,
+      "last_32_reward": 2.962795674800873,
+      "log": "e6748a0dfbc417e3139fa14ec9867689c51ed896934f7693deccadb68ba10bc7",
+      "rows": 512
+    },
+    "swap-8015": {
+      "first_mae": 0.24986858665943146,
+      "first_reward": 1.3437519073486328,
+      "last_32_mae": 0.027912038727663457,
+      "last_32_reward": 2.9100855588912964,
+      "log": "fab0c120bd6017285f4db103ceac46698c282d1ad0b757b41a0dacf6f4ea5add",
+      "rows": 512
+    },
+    "swap-8016": {
+      "first_mae": 0.2533034086227417,
+      "first_reward": 1.3289624452590942,
+      "last_32_mae": 0.02177879848750308,
+      "last_32_reward": 2.9495350420475006,
+      "log": "b855dffd8b111419b824a774ca1d35491b68c0869ecb36445bda18eda3866653",
+      "rows": 512
+    }
+  },
+  "rank_last_minus_release_s": [
+    8029.891794651747,
+    7981.534744894132,
+    7990.414538981393
+  ],
+  "receipt": {
+    "id": "P04-dev-P8-v3-long-F",
+    "lease": "c241f3da26f35d4bb6e83c5a038269c2a749135f104066687b36d42611072f5f",
+    "result": "c3782910fb528a17d7b5c25e285855fb76f520d0e799cc039460b0c5410435dd",
+    "source": "3ae68421af29ebf2884a30bfa7b9813e993b8c2c",
+    "status": "trained"
+  },
+  "registered": "2026-12-16T20:24:22+08:00",
+  "stage": "long-F",
+  "starts": {
+    "band-8011": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "band-8012": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "band-8013": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "band-8014": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "band-8015": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "band-8016": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "coupled-8011": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "coupled-8012": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "coupled-8013": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "coupled-8014": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "coupled-8015": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "coupled-8016": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "peak-8011": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "peak-8012": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "peak-8013": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "peak-8014": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "peak-8015": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "peak-8016": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "swap-8011": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "swap-8012": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "swap-8013": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "swap-8014": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "swap-8015": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "swap-8016": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546"
+  },
+  "temperature_C": [
+    41.0,
+    44.0,
+    45.0
+  ],
+  "torch": "2.8.0+cu128"
+}
