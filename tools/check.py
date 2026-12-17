@@ -73,6 +73,7 @@ def verify():
     print("PASS matched 512-update logs, linked CPU checkpoint evidence, tables and figure")
     run("tools/control_results.py")
     run("tools/diagnose_control.py")
+    run("tools/restart_results.py")
     print("PASS evaluation receipts, all 36 bindings, 3840 matched stop cases and control tables")
     run("studies/adaptive/verify.py")
     bundles=read("data/bundles.json")["bundles"]

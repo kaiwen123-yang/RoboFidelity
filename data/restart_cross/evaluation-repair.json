@@ -1,0 +1,39 @@
+{
+  "tasks": {
+    "L6R_rigid_eval": {
+      "mod": "rigid_eval",
+      "args": [],
+      "after": [],
+      "gate": [],
+      "kind": "science",
+      "priority": 0,
+      "lane": 6,
+      "cores": 2,
+      "ram": 12,
+      "gpu": 40,
+      "scratch": 2
+    }
+  },
+  "groups": [
+    "nominal",
+    "yaw+5",
+    "yaw-5",
+    "vy+0.10",
+    "vy-0.10",
+    "switch"
+  ],
+  "switch_m_s": [
+    0.14,
+    0.23,
+    0.16,
+    0.22
+  ],
+  "seed": 631217,
+  "matched_per_group": 64,
+  "weight_sha256": "af39ad36df5f667cc8ae7e942466c5114b3d6680d23285b0fc7eb71ff21cf73c",
+  "scope": "one frozen deterministic baseline; matched phase, in-range command, initial yaw, lateral velocity, 3s command changes; no policy updates",
+  "reject": "terminate and retain first fall or joint range departure on every 50 Hz boundary. Scores only on complete histories.",
+  "deadline": null,
+  "wall_deadline_enabled": false,
+  "kill_on_conversation_end": false
+}

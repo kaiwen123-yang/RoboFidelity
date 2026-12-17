@@ -1,5 +1,7 @@
 # 如何复核这份研究
 
+12 月 17 日直行交叉评测的 12 份实测记录独立保存在[交叉评测目录](../data/restart_cross/README.md)。使用 `python -B tools/restart_results.py` 离线重算逐项成绩、同模型复测变化及对照。
+
 完整停走对照可单独执行 `python -B tools/control_results.py`。逐项核对 12 项末评签收、36 份评测绑定和 3,840 个旧新配对位置。[数据与复算说明](../data/v3_long/control/README.md)
 
 [项目首页](../README.md) · [证据索引](history/README.md) · [发布包](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-basis-20261216) · [SHA-256 及逐文件清单](../data/bundles.json)

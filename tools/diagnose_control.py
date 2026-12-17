@@ -92,4 +92,4 @@ if __name__ == "__main__":
         OUTPUT.write_bytes((json.dumps(result, indent=2, sort_keys=True, allow_nan=False) + "\n").encode())
     else:
         assert read(OUTPUT) == result
-    print("Verified the paired subset and independent historical replay. Cross-evaluations are pending.")
+    print("Verified the paired subset, historical replay and the original cross-evaluation plan.")

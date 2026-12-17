@@ -1,6 +1,6 @@
 # 训练加快以后，机器狗还能停稳、迈步和转弯吗？
 
-**12 月 17 日补充**　[三种布局的权重对应关系、直行退化复算和交叉验证设计](restart-diagnosis.md)区分训练侧与评测侧的影响。两次交叉评测尚未运行。
+**12 月 17 日补充**　[交叉评测结果](restart-cross.md)和[权重对应关系与直行退化复算](restart-diagnosis.md)区分训练侧与评测侧的影响。以下原始末评仍按 12 月 16 日的两组记录报告。
 
 [项目首页](../README.md) · [逐项配对和五类场景表](../data/v3_long/control/tables.md) · [评测数据和复算](../data/v3_long/control/README.md) · [训练速度](v3-long.md) · [每日记录](../logs/daily/2026-12-16.md)
 

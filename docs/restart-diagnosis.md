@@ -1,5 +1,7 @@
 # 停稳后为什么走不起来
 
+**后续实测**　[两种求解器与两套模型的交叉结果](restart-cross.md)单独保存。以下为评测前的分析和设计，原有待测标记仅指形成设计时的状态。
+
 2026 年 12 月 17 日　·　[完整评测](control.md) · [配对数据与待测权重](../data/v3_long/control/restart_diagnostic.json) · [复算代码](../tools/diagnose_control.py) · [研究决策](research.md)
 
 ## 相同的是哪两份权重
