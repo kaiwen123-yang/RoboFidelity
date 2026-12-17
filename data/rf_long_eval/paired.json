@@ -1,0 +1,750 @@
+{
+  "events_all384": {
+    "fixed": {
+      "completed": 1873,
+      "fall": 431,
+      "joint_limit": 0,
+      "n": 2304,
+      "nonfinite": 0,
+      "warnings": 0
+    },
+    "stock": {
+      "completed": 2038,
+      "fall": 266,
+      "joint_limit": 0,
+      "n": 2304,
+      "nonfinite": 0,
+      "warnings": 0
+    }
+  },
+  "groups": {
+    "bias": {
+      "fixed": 279,
+      "gained": 12,
+      "lost": 100,
+      "n": 384,
+      "stock": 367
+    },
+    "load": {
+      "fixed": 273,
+      "gained": 28,
+      "lost": 101,
+      "n": 384,
+      "stock": 346
+    },
+    "stop_long": {
+      "fixed": 276,
+      "gained": 12,
+      "lost": 104,
+      "n": 384,
+      "stock": 368
+    },
+    "stop_short": {
+      "fixed": 225,
+      "gained": 36,
+      "lost": 71,
+      "n": 384,
+      "stock": 260
+    },
+    "unseen_combo": {
+      "fixed": 276,
+      "gained": 84,
+      "lost": 8,
+      "n": 384,
+      "stock": 200
+    }
+  },
+  "improved": 2,
+  "inputs_sha256": "5c5f13cc63a23020589576dc73a7dfa9a30b4d1ecaee941dde4744137ad1a422",
+  "leave_one_seed_out_mean_pp": {
+    "8011": -11.75,
+    "8012": -13.375,
+    "8013": -5.5,
+    "8014": -21.125,
+    "8015": -1.6875,
+    "8016": -12.8125
+  },
+  "mean_delta_pp": -11.041666666666666,
+  "median_delta_pp": -4.84375,
+  "pairs": [
+    {
+      "control_events": {
+        "dense_settled": [
+          307,
+          283
+        ],
+        "full": [
+          320,
+          320
+        ],
+        "position_ok": [
+          320,
+          320
+        ],
+        "post_switch": [
+          320,
+          320
+        ],
+        "speed": [
+          320,
+          320
+        ]
+      },
+      "failure_phase": {
+        "fixed": {
+          "fall_early": 0,
+          "fall_late": 0,
+          "fall_pre": 0,
+          "fall_wait": 0,
+          "nonstop_falls": 0,
+          "stop_cases_fallen": 0,
+          "stop_fall_endpoint_ms": null
+        },
+        "stock": {
+          "fall_early": 0,
+          "fall_late": 0,
+          "fall_pre": 0,
+          "fall_wait": 0,
+          "nonstop_falls": 0,
+          "stop_cases_fallen": 0,
+          "stop_fall_endpoint_ms": null
+        }
+      },
+      "fell_all384": [
+        0,
+        0
+      ],
+      "groups": {
+        "bias": {
+          "delta_pp": 0.0,
+          "fixed": 64,
+          "gained": 0,
+          "lost": 0,
+          "n": 64,
+          "stock": 64
+        },
+        "load": {
+          "delta_pp": 0.0,
+          "fixed": 64,
+          "gained": 0,
+          "lost": 0,
+          "n": 64,
+          "stock": 64
+        },
+        "stop_long": {
+          "delta_pp": 0.0,
+          "fixed": 64,
+          "gained": 0,
+          "lost": 0,
+          "n": 64,
+          "stock": 64
+        },
+        "stop_short": {
+          "delta_pp": -37.5,
+          "fixed": 27,
+          "gained": 1,
+          "lost": 25,
+          "n": 64,
+          "stock": 51
+        },
+        "unseen_combo": {
+          "delta_pp": 0.0,
+          "fixed": 64,
+          "gained": 0,
+          "lost": 0,
+          "n": 64,
+          "stock": 64
+        }
+      },
+      "seed": 8011,
+      "strict": {
+        "delta_pp": -7.5,
+        "fixed": 283,
+        "gained": 1,
+        "lost": 25,
+        "n": 320,
+        "stock": 307
+      }
+    },
+    {
+      "control_events": {
+        "dense_settled": [
+          314,
+          311
+        ],
+        "full": [
+          320,
+          320
+        ],
+        "position_ok": [
+          315,
+          320
+        ],
+        "post_switch": [
+          317,
+          320
+        ],
+        "speed": [
+          317,
+          320
+        ]
+      },
+      "failure_phase": {
+        "fixed": {
+          "fall_early": 0,
+          "fall_late": 0,
+          "fall_pre": 0,
+          "fall_wait": 0,
+          "nonstop_falls": 0,
+          "stop_cases_fallen": 0,
+          "stop_fall_endpoint_ms": null
+        },
+        "stock": {
+          "fall_early": 0,
+          "fall_late": 0,
+          "fall_pre": 0,
+          "fall_wait": 0,
+          "nonstop_falls": 0,
+          "stop_cases_fallen": 0,
+          "stop_fall_endpoint_ms": null
+        }
+      },
+      "fell_all384": [
+        0,
+        0
+      ],
+      "groups": {
+        "bias": {
+          "delta_pp": 3.125,
+          "fixed": 64,
+          "gained": 2,
+          "lost": 0,
+          "n": 64,
+          "stock": 62
+        },
+        "load": {
+          "delta_pp": 1.5625,
+          "fixed": 64,
+          "gained": 1,
+          "lost": 0,
+          "n": 64,
+          "stock": 63
+        },
+        "stop_long": {
+          "delta_pp": 3.125,
+          "fixed": 64,
+          "gained": 2,
+          "lost": 0,
+          "n": 64,
+          "stock": 62
+        },
+        "stop_short": {
+          "delta_pp": -4.6875,
+          "fixed": 55,
+          "gained": 4,
+          "lost": 7,
+          "n": 64,
+          "stock": 58
+        },
+        "unseen_combo": {
+          "delta_pp": 0.0,
+          "fixed": 64,
+          "gained": 0,
+          "lost": 0,
+          "n": 64,
+          "stock": 64
+        }
+      },
+      "seed": 8012,
+      "strict": {
+        "delta_pp": 0.625,
+        "fixed": 311,
+        "gained": 9,
+        "lost": 7,
+        "n": 320,
+        "stock": 309
+      }
+    },
+    {
+      "control_events": {
+        "dense_settled": [
+          316,
+          320
+        ],
+        "full": [
+          320,
+          320
+        ],
+        "position_ok": [
+          320,
+          224
+        ],
+        "post_switch": [
+          320,
+          193
+        ],
+        "speed": [
+          320,
+          193
+        ]
+      },
+      "failure_phase": {
+        "fixed": {
+          "fall_early": 0,
+          "fall_late": 0,
+          "fall_pre": 0,
+          "fall_wait": 0,
+          "nonstop_falls": 0,
+          "stop_cases_fallen": 0,
+          "stop_fall_endpoint_ms": null
+        },
+        "stock": {
+          "fall_early": 0,
+          "fall_late": 0,
+          "fall_pre": 0,
+          "fall_wait": 0,
+          "nonstop_falls": 0,
+          "stop_cases_fallen": 0,
+          "stop_fall_endpoint_ms": null
+        }
+      },
+      "fell_all384": [
+        0,
+        0
+      ],
+      "groups": {
+        "bias": {
+          "delta_pp": -64.0625,
+          "fixed": 23,
+          "gained": 0,
+          "lost": 41,
+          "n": 64,
+          "stock": 64
+        },
+        "load": {
+          "delta_pp": -65.625,
+          "fixed": 22,
+          "gained": 0,
+          "lost": 42,
+          "n": 64,
+          "stock": 64
+        },
+        "stop_long": {
+          "delta_pp": -68.75,
+          "fixed": 20,
+          "gained": 0,
+          "lost": 44,
+          "n": 64,
+          "stock": 64
+        },
+        "stop_short": {
+          "delta_pp": 4.6875,
+          "fixed": 63,
+          "gained": 3,
+          "lost": 0,
+          "n": 64,
+          "stock": 60
+        },
+        "unseen_combo": {
+          "delta_pp": 0.0,
+          "fixed": 64,
+          "gained": 0,
+          "lost": 0,
+          "n": 64,
+          "stock": 64
+        }
+      },
+      "seed": 8013,
+      "strict": {
+        "delta_pp": -38.75,
+        "fixed": 192,
+        "gained": 3,
+        "lost": 127,
+        "n": 320,
+        "stock": 316
+      }
+    },
+    {
+      "control_events": {
+        "dense_settled": [
+          174,
+          295
+        ],
+        "full": [
+          207,
+          320
+        ],
+        "position_ok": [
+          199,
+          320
+        ],
+        "post_switch": [
+          288,
+          320
+        ],
+        "speed": [
+          206,
+          320
+        ]
+      },
+      "failure_phase": {
+        "fixed": {
+          "fall_early": 0,
+          "fall_late": 0,
+          "fall_pre": 0,
+          "fall_wait": 0,
+          "nonstop_falls": 0,
+          "stop_cases_fallen": 0,
+          "stop_fall_endpoint_ms": null
+        },
+        "stock": {
+          "fall_early": 4,
+          "fall_late": 81,
+          "fall_pre": 9,
+          "fall_wait": 19,
+          "nonstop_falls": 11,
+          "stop_cases_fallen": 113,
+          "stop_fall_endpoint_ms": [
+            3260,
+            8480,
+            11820
+          ]
+        }
+      },
+      "fell_all384": [
+        124,
+        0
+      ],
+      "groups": {
+        "bias": {
+          "delta_pp": 15.625,
+          "fixed": 64,
+          "gained": 10,
+          "lost": 0,
+          "n": 64,
+          "stock": 54
+        },
+        "load": {
+          "delta_pp": 42.1875,
+          "fixed": 64,
+          "gained": 27,
+          "lost": 0,
+          "n": 64,
+          "stock": 37
+        },
+        "stop_long": {
+          "delta_pp": 15.625,
+          "fixed": 64,
+          "gained": 10,
+          "lost": 0,
+          "n": 64,
+          "stock": 54
+        },
+        "stop_short": {
+          "delta_pp": 23.4375,
+          "fixed": 39,
+          "gained": 23,
+          "lost": 8,
+          "n": 64,
+          "stock": 24
+        },
+        "unseen_combo": {
+          "delta_pp": 100.0,
+          "fixed": 64,
+          "gained": 64,
+          "lost": 0,
+          "n": 64,
+          "stock": 0
+        }
+      },
+      "seed": 8014,
+      "strict": {
+        "delta_pp": 39.375,
+        "fixed": 295,
+        "gained": 134,
+        "lost": 8,
+        "n": 320,
+        "stock": 169
+      }
+    },
+    {
+      "control_events": {
+        "dense_settled": [
+          185,
+          0
+        ],
+        "full": [
+          238,
+          0
+        ],
+        "position_ok": [
+          238,
+          0
+        ],
+        "post_switch": [
+          315,
+          68
+        ],
+        "speed": [
+          236,
+          0
+        ]
+      },
+      "failure_phase": {
+        "fixed": {
+          "fall_early": 30,
+          "fall_late": 72,
+          "fall_pre": 128,
+          "fall_wait": 90,
+          "nonstop_falls": 64,
+          "stop_cases_fallen": 320,
+          "stop_fall_endpoint_ms": [
+            2160,
+            4220.0,
+            8880
+          ]
+        },
+        "stock": {
+          "fall_early": 0,
+          "fall_late": 77,
+          "fall_pre": 1,
+          "fall_wait": 4,
+          "nonstop_falls": 4,
+          "stop_cases_fallen": 82,
+          "stop_fall_endpoint_ms": [
+            2920,
+            8600.0,
+            11820
+          ]
+        }
+      },
+      "fell_all384": [
+        86,
+        384
+      ],
+      "groups": {
+        "bias": {
+          "delta_pp": -92.1875,
+          "fixed": 0,
+          "gained": 0,
+          "lost": 59,
+          "n": 64,
+          "stock": 59
+        },
+        "load": {
+          "delta_pp": -84.375,
+          "fixed": 0,
+          "gained": 0,
+          "lost": 54,
+          "n": 64,
+          "stock": 54
+        },
+        "stop_long": {
+          "delta_pp": -93.75,
+          "fixed": 0,
+          "gained": 0,
+          "lost": 60,
+          "n": 64,
+          "stock": 60
+        },
+        "stop_short": {
+          "delta_pp": -18.75,
+          "fixed": 0,
+          "gained": 0,
+          "lost": 12,
+          "n": 64,
+          "stock": 12
+        },
+        "unseen_combo": {
+          "delta_pp": 0.0,
+          "fixed": 0,
+          "gained": 0,
+          "lost": 0,
+          "n": 64,
+          "stock": 0
+        }
+      },
+      "seed": 8015,
+      "strict": {
+        "delta_pp": -57.8125,
+        "fixed": 0,
+        "gained": 0,
+        "lost": 185,
+        "n": 320,
+        "stock": 185
+      }
+    },
+    {
+      "control_events": {
+        "dense_settled": [
+          255,
+          248
+        ],
+        "full": [
+          264,
+          273
+        ],
+        "position_ok": [
+          264,
+          273
+        ],
+        "post_switch": [
+          318,
+          313
+        ],
+        "speed": [
+          264,
+          273
+        ]
+      },
+      "failure_phase": {
+        "fixed": {
+          "fall_early": 2,
+          "fall_late": 40,
+          "fall_pre": 1,
+          "fall_wait": 4,
+          "nonstop_falls": 0,
+          "stop_cases_fallen": 47,
+          "stop_fall_endpoint_ms": [
+            3700,
+            10800,
+            12000
+          ]
+        },
+        "stock": {
+          "fall_early": 0,
+          "fall_late": 54,
+          "fall_pre": 1,
+          "fall_wait": 1,
+          "nonstop_falls": 0,
+          "stop_cases_fallen": 56,
+          "stop_fall_endpoint_ms": [
+            3500,
+            11100.0,
+            11940
+          ]
+        }
+      },
+      "fell_all384": [
+        56,
+        47
+      ],
+      "groups": {
+        "bias": {
+          "delta_pp": 0.0,
+          "fixed": 64,
+          "gained": 0,
+          "lost": 0,
+          "n": 64,
+          "stock": 64
+        },
+        "load": {
+          "delta_pp": -7.8125,
+          "fixed": 59,
+          "gained": 0,
+          "lost": 5,
+          "n": 64,
+          "stock": 64
+        },
+        "stop_long": {
+          "delta_pp": 0.0,
+          "fixed": 64,
+          "gained": 0,
+          "lost": 0,
+          "n": 64,
+          "stock": 64
+        },
+        "stop_short": {
+          "delta_pp": -21.875,
+          "fixed": 41,
+          "gained": 5,
+          "lost": 19,
+          "n": 64,
+          "stock": 55
+        },
+        "unseen_combo": {
+          "delta_pp": 18.75,
+          "fixed": 20,
+          "gained": 20,
+          "lost": 8,
+          "n": 64,
+          "stock": 8
+        }
+      },
+      "seed": 8016,
+      "strict": {
+        "delta_pp": -2.1875,
+        "fixed": 248,
+        "gained": 25,
+        "lost": 32,
+        "n": 320,
+        "stock": 255
+      }
+    }
+  ],
+  "pooled": {
+    "fixed": 1329,
+    "gained": 172,
+    "lost": 384,
+    "n": 1920,
+    "stock": 1541
+  },
+  "schema": "rf-long-paired-1",
+  "solo": {
+    "fixed-8013": {
+      "all384_equal": true,
+      "cases_equal": true,
+      "fell": 0,
+      "mismatched_traces": [],
+      "prior_stack": {
+        "current": 192,
+        "earlier": 191,
+        "gained": 4,
+        "lost": 3
+      },
+      "same_actor": true,
+      "same_checkpoint": false,
+      "solo_sha256": "e6b1bcf504609593c5b0af65d9bac3319b37f243b19f068c5df9ce9f5b1cf0ec",
+      "strict": 192
+    },
+    "fixed-8015": {
+      "all384_equal": true,
+      "cases_equal": true,
+      "fell": 384,
+      "mismatched_traces": [],
+      "same_actor": true,
+      "same_checkpoint": true,
+      "solo_sha256": "56a72a63eb86a665e379ea7dcf92b42e74c3d075fb2653b9e836410c3b843c7b",
+      "strict": 0
+    },
+    "stock-8013": {
+      "all384_equal": true,
+      "cases_equal": true,
+      "fell": 0,
+      "mismatched_traces": [],
+      "prior_stack": {
+        "current": 316,
+        "earlier": 315,
+        "gained": 1,
+        "lost": 0
+      },
+      "same_actor": true,
+      "same_checkpoint": true,
+      "solo_sha256": "8633fc4cdd82ea46739bb9fab0b0bb1c06e2a160267ae271901f4099481a36f5",
+      "strict": 316
+    },
+    "stock-8015": {
+      "all384_equal": true,
+      "cases_equal": true,
+      "fell": 86,
+      "mismatched_traces": [],
+      "same_actor": true,
+      "same_checkpoint": true,
+      "solo_sha256": "6f2b8afffb96788cfc8f3e43e2a6779e27347956ee27e860812a2651eee05d31",
+      "strict": 185
+    }
+  },
+  "summary_sha256": "14a06b39881e3f2692886999c6208fc4580050f0943ae7a09ef13db2e76cc2ac",
+  "tied": 0,
+  "worse": 4
+}
