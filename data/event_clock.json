@@ -1,0 +1,32 @@
+{
+  "seed": 8011,
+  "policy": "coupled",
+  "prefix": "H",
+  "held_out_actions": 5120,
+  "original": 378,
+  "aligned": 379,
+  "differing": 121,
+  "matched_by_radius_0_to_3": [
+    318,
+    369,
+    376,
+    378
+  ],
+  "cross_block_at_radius_3": [
+    {
+      "world": 48,
+      "original": 191,
+      "aligned": 192
+    },
+    {
+      "world": 48,
+      "original": 158,
+      "aligned": 160
+    }
+  ],
+  "gae_squared": 245.39150982074426,
+  "gae_squared_without_crossing_pairs": 196.4680528890366,
+  "one_tick_within_max_per_reward_squared": 1.0299785267038084,
+  "one_tick_across_per_reward_squared": 9.49020930872635,
+  "scope": "Post hoc one-to-one matches, zero-based times. No physical event identity or gradient claim."
+}

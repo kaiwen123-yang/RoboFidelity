@@ -2,6 +2,8 @@
 
 [首页](../README.md) · [先导实验](../studies/adaptive/02_先导实验与推导.md) · [RF 计划](plan.md) · [已知先例](systems-literature.md)
 
+[12 月 17 日的创新判断](innovation-review.md)和[事件时刻与预算复算](event-evidence.md)补充了两个检验。简单的足力历史规则能否达到相同效果？奖励提前或推迟一拍，是否恰好越过策略更新的分段边界？
+
 **确定主线**　在固定机器人模型、任务定义和采样预算的条件下，预测哪一段前向物理近似会损害策略学习。把计算优先投入这些世界，在 GPU 上以稳定的数值次序执行，并使目标学习器的精度选择不受其他任务加入、退出与重排影响。以独立评价中达到同一控制质量所需的实际时间检验系统价值。
 
 候选题名为 *RoboFidelity: Learning-Aware Solver Budgets for Reproducible Batched Robot Learning*。这是研究目标，尚无论文接收或完整方法有效性结论。
