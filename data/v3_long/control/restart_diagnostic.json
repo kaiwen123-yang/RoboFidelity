@@ -1,0 +1,281 @@
+{
+  "actor_hashes": {
+    "band": {
+      "ordered_four": "b380bb131dbe28c06e5afd06ff39e3ba5928f8e9cec2259450670789d181e29b",
+      "ordered_independent": "b380bb131dbe28c06e5afd06ff39e3ba5928f8e9cec2259450670789d181e29b",
+      "ordered_twenty_four": "b380bb131dbe28c06e5afd06ff39e3ba5928f8e9cec2259450670789d181e29b",
+      "original": "9dde7b942e4a3d77340a0a544f3432c1ed8fa3c3af30cd81c9bc46c4efa82619"
+    },
+    "coupled": {
+      "ordered_four": "5a493f251501a3eddfa245a2ee2d65b84a0cfa782e5a0d7b40f18eea980c68be",
+      "ordered_independent": "5a493f251501a3eddfa245a2ee2d65b84a0cfa782e5a0d7b40f18eea980c68be",
+      "ordered_twenty_four": "5a493f251501a3eddfa245a2ee2d65b84a0cfa782e5a0d7b40f18eea980c68be",
+      "original": "26d72049556838f7b8d7a827b12ae5d86f57cc614024a59f917fbe0490d8d692"
+    },
+    "peak": {
+      "ordered_four": "5a8d1aa290781e11cf67befaa472c421577a8cb1b43c90a514dd4124d4cef259",
+      "ordered_independent": "5a8d1aa290781e11cf67befaa472c421577a8cb1b43c90a514dd4124d4cef259",
+      "ordered_twenty_four": "5a8d1aa290781e11cf67befaa472c421577a8cb1b43c90a514dd4124d4cef259",
+      "original": "2b4fad1adf9a5a93a61ce1ee8da9d92253233b405b7fa05a154aeef3b2b7d823"
+    },
+    "swap": {
+      "ordered_four": "a126b452ecaff423f9fed9e9d72295bd589d6ef7875184cbfb2cb83095f92263",
+      "ordered_independent": "a126b452ecaff423f9fed9e9d72295bd589d6ef7875184cbfb2cb83095f92263",
+      "ordered_twenty_four": "a126b452ecaff423f9fed9e9d72295bd589d6ef7875184cbfb2cb83095f92263",
+      "original": "044451714289489132f36f9074083d1d30b590f3c9fa42d26389670829bb2107"
+    }
+  },
+  "development_8011_now": {
+    "coupled": {
+      "ordered_repeat": 0,
+      "repeat_to_ordered": [],
+      "stock_repeat": [],
+      "stock_to_ordered": []
+    },
+    "peak": {
+      "ordered_repeat": 0,
+      "repeat_to_ordered": [
+        66,
+        107,
+        113,
+        127,
+        322,
+        350
+      ],
+      "stock_repeat": [
+        67,
+        102,
+        107,
+        127,
+        350
+      ],
+      "stock_to_ordered": [
+        66,
+        67,
+        102,
+        113,
+        322
+      ]
+    }
+  },
+  "historical_panel_s": {
+    "max": 90,
+    "median": 88.5,
+    "min": 85
+  },
+  "paired_straight": {
+    "gained_worlds": [
+      72,
+      86,
+      89,
+      91
+    ],
+    "lost_new": {
+      "median": {
+        "post_position_m": 0.08250617978749905,
+        "post_switch_count": 0,
+        "post_target_m": 0.1667308034052015,
+        "post_work_J": 6.5086435891362715
+      },
+      "n": 127,
+      "neither": 125,
+      "speed": 1,
+      "switch": 1
+    },
+    "lost_old": {
+      "median": {
+        "post_position_m": 0.16935674124159114,
+        "post_switch_count": 8,
+        "post_target_m": 0.1667308034052015,
+        "post_work_J": 27.445262454026008
+      },
+      "n": 127,
+      "neither": 0,
+      "speed": 127,
+      "switch": 127
+    },
+    "lost_with_less_progress": 127,
+    "lost_worlds": [
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      139,
+      140,
+      143,
+      144,
+      145,
+      146,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      160,
+      161,
+      162,
+      164,
+      166,
+      168,
+      170,
+      171,
+      175,
+      176,
+      177,
+      178,
+      181,
+      183,
+      185,
+      186,
+      187,
+      188,
+      190,
+      192,
+      193,
+      194,
+      196,
+      198,
+      199,
+      200,
+      202,
+      203,
+      204,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      222,
+      223,
+      224,
+      226,
+      228,
+      232,
+      235,
+      236,
+      239,
+      241,
+      242,
+      245,
+      247,
+      249,
+      250,
+      251,
+      252,
+      254,
+      256,
+      257,
+      258,
+      260,
+      262,
+      263,
+      264,
+      266,
+      267,
+      268,
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286,
+      287,
+      288,
+      290,
+      292,
+      296,
+      299,
+      303,
+      305,
+      309,
+      311,
+      313,
+      314,
+      315,
+      316,
+      318
+    ],
+    "n": 320,
+    "new": {
+      "median": {
+        "post_position_m": 0.13892884575770378,
+        "post_switch_count": 4.0,
+        "post_target_m": 0.1944185803240544,
+        "post_work_J": 20.572095226377918
+      },
+      "n": 320,
+      "neither": 126,
+      "speed": 193,
+      "switch": 193
+    },
+    "old": {
+      "median": {
+        "post_position_m": 0.1946865227164143,
+        "post_switch_count": 8.0,
+        "post_target_m": 0.1944185803240544,
+        "post_work_J": 31.16141759915004
+      },
+      "n": 320,
+      "neither": 0,
+      "speed": 320,
+      "switch": 320
+    }
+  },
+  "proposed_only": {
+    "arm": "coupled",
+    "executed": false,
+    "jobs": [
+      {
+        "actor_hash": "26d72049556838f7b8d7a827b12ae5d86f57cc614024a59f917fbe0490d8d692",
+        "archive_sha256": "6e0c7271ac50f7c1a28629f26fe61c68b740f8aafe560a05ef77ee9af04fe39a",
+        "checkpoint_sha256": "7e48cd93d3a69d062fe8a1560642733d78e9981c29839e2d03530b22a15d2b6f",
+        "evaluate": "fixed",
+        "train": "stock",
+        "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-cb4921852235/P04-dev-P8-fit-coupled-8013-0000.tar"
+      },
+      {
+        "actor_hash": "5a493f251501a3eddfa245a2ee2d65b84a0cfa782e5a0d7b40f18eea980c68be",
+        "archive_sha256": "e4dae205a430f6a5b3fcd12f4883dac82b61335dcd237527ab8855d4d9fc1bbb",
+        "checkpoint_sha256": "27dcfa60e1973f337c5f78e83629193e7363df03c4fde54e431124f75c82fab4",
+        "evaluate": "stock",
+        "train": "fixed",
+        "url": "https://github.com/kaiwen123-yang/MCP-RL/releases/download/p04-dev-3ae68421af29/P04-dev-P8-v3-reference-0000.tar"
+      }
+    ],
+    "matrix_sha256": "20646db1f5c6269ce1ff2f764c038b471f80f05320bc6a671e37ba0a41de41c2",
+    "panel": "straight",
+    "primary_cases": 320,
+    "seed": 8013,
+    "update": 512,
+    "worlds": 384
+  }
+}
