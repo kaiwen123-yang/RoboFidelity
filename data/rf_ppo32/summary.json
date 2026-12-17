@@ -1,0 +1,7203 @@
+{
+ "schema": "rf.ppo32.summary.v1",
+ "files": {
+  "coupled-N6-calibration.json": "847408bca79b09bbded1da708865818414f0119247c4c6fcf0d40731a9a0041c",
+  "coupled-N6-32.json": "f98b0cc438a74771570614d3759cf233dbc3c17e82cae1752bc2ffe5f3231712",
+  "coupled-N6-48.json": "1e2982dc3f3be82e42fa34409e2565703fef572e3759443324b9c5d829f61497",
+  "coupled-N6-64.json": "f09a817880a1db186785deff697852cdcf37f69c7707bf28f84139b255138a0a",
+  "coupled-N4-calibration.json": "2b6870847fd1e6e36b9e798ae2e03f78c1a0f3bc78c284ab17eea1f5e7cf4af1",
+  "coupled-N4-32.json": "04b3318dc893c8e8950efc200b618d89e6b3c25f7aec9d0f2f85229e3150887f",
+  "coupled-N4-48.json": "bcd34148105527e13b6f8769b7008a9bbd5904b7323bb19c06686add2d31c278",
+  "coupled-N4-64.json": "bffad2c071d99818b8a9cea8cf93fcc834a8b9840c39c79b19ec125b912e4e9b",
+  "peak-N6-calibration.json": "1dcde72ce44a6899b48e9a406aa8c8da6285d91c1909766c5bb58c8336c6195d",
+  "peak-N6-32.json": "a1a935a8bb8671718bb4f8ae0f040176cc247578d8036b0474382cd6e85f1ce6",
+  "peak-N6-48.json": "8c6a55346d63fb58ee36d0bfcc8f9108cdedbdad0fe2c92279d030d2a03b40bd",
+  "peak-N6-64.json": "e9d67c8607d53f2c0bbaf7e7560af0551ad5c3a9b6b99292b17f9246eb4ad405",
+  "peak-N4-calibration.json": "1516966e399f9689b922354b62a0db24287027596a148ae5e6770f3caf76b042",
+  "peak-N4-32.json": "59ee4a6effef4ccf4852f93a53bcb9fdcc6f3d78d40cc7635ab60a3a43b67e7e",
+  "peak-N4-48.json": "eaf7ba4a41f4c49ed23e04918466b53ea6b1eaa1b227acc6f0bf48bfbf45c8e5",
+  "peak-N4-64.json": "7d5e61b92077e30bbd008bd3c7a8f5e776caf6ecb476c647a5ac06196779ed72"
+ },
+ "panels": 3,
+ "blocks": 39,
+ "permutations": [
+  27101,
+  27102
+ ],
+ "relative_error_unit": "percent",
+ "squared_relative_tie": 1e-12,
+ "comparisons": {
+  "coupled-N6": {
+   "N12": {
+    "methods": {
+     "low": {
+      "ppo32": {
+       "median": 34.29116372847929,
+       "worst": 75.18126954591827,
+       "worst_offset_block": [
+        32,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 32.510554758857005,
+        "worst": 73.08577785753621,
+        "worst_offset_block": [
+         32,
+         1
+        ]
+       },
+       {
+        "median": 29.01782854807748,
+        "worst": 80.20229461196114,
+        "worst_offset_block": [
+         48,
+         12
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.893155764826675,
+       "worst": 17.43313529438985,
+       "worst_offset_block": [
+        48,
+        5
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "high": {
+      "ppo32": {
+       "median": 9.697391767126566,
+       "worst": 59.387935308223874,
+       "worst_offset_block": [
+        48,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 10.138751183551614,
+        "worst": 61.245368773083946,
+        "worst_offset_block": [
+         48,
+         11
+        ]
+       },
+       {
+        "median": 6.21919665311342,
+        "worst": 57.530501843363794,
+        "worst_offset_block": [
+         48,
+         11
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.05008600720964721,
+       "worst": 6.582948856109354,
+       "worst_offset_block": [
+        48,
+        11
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "event": {
+      "ppo32": {
+       "median": 22.088953723836887,
+       "worst": 66.30884523107184,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 20.01355007710559,
+        "worst": 60.96861528587732,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 21.220731334313246,
+        "worst": 71.64907517626638,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.2616232061157435,
+       "worst": 8.381771160534008,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "velocity": {
+      "ppo32": {
+       "median": 18.378053086298227,
+       "worst": 71.44917945101983,
+       "worst_offset_block": [
+        48,
+        12
+       ]
+      },
+      "per_order": [
+       {
+        "median": 19.131121400608023,
+        "worst": 61.460983744592745,
+        "worst_offset_block": [
+         32,
+         4
+        ]
+       },
+       {
+        "median": 18.625544200916774,
+        "worst": 85.88916647520226,
+        "worst_offset_block": [
+         48,
+         12
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.18413723720195385,
+       "worst": 14.45785630503053,
+       "worst_offset_block": [
+        32,
+        4
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "td": {
+      "ppo32": {
+       "median": 18.437096372793114,
+       "worst": 52.89764759801517,
+       "worst_offset_block": [
+        32,
+        4
+       ]
+      },
+      "per_order": [
+       {
+        "median": 18.811452946525176,
+        "worst": 61.46489559031667,
+        "worst_offset_block": [
+         32,
+         4
+        ]
+       },
+       {
+        "median": 19.376585720310015,
+        "worst": 52.15028693131068,
+        "worst_offset_block": [
+         64,
+         3
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.1842013012162539,
+       "worst": 14.453314406731508,
+       "worst_offset_block": [
+        32,
+        4
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "score": {
+      "ppo32": {
+       "median": 18.4355135470961,
+       "worst": 52.872800200385626,
+       "worst_offset_block": [
+        32,
+        4
+       ]
+      },
+      "per_order": [
+       {
+        "median": 18.02231007397599,
+        "worst": 61.46546836152668,
+        "worst_offset_block": [
+         32,
+         4
+        ]
+       },
+       {
+        "median": 17.81902421384815,
+        "worst": 53.27716985221944,
+        "worst_offset_block": [
+         64,
+         3
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.1845673681455586,
+       "worst": 14.448009142874987,
+       "worst_offset_block": [
+        32,
+        4
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "signed": {
+      "ppo32": {
+       "median": 25.19644851178194,
+       "worst": 76.62689131577346,
+       "worst_offset_block": [
+        32,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 23.708925160288576,
+        "worst": 74.02018577474485,
+        "worst_offset_block": [
+         64,
+         10
+        ]
+       },
+       {
+        "median": 24.48989890843924,
+        "worst": 79.74959123179448,
+        "worst_offset_block": [
+         32,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.3396851367037708,
+       "worst": 14.565095542820035,
+       "worst_offset_block": [
+        32,
+        4
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "no_boundary": {
+      "ppo32": {
+       "median": 25.410338259923492,
+       "worst": 66.80191073347856,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 26.128023754826305,
+        "worst": 73.05385987242497,
+        "worst_offset_block": [
+         64,
+         10
+        ]
+       },
+       {
+        "median": 24.23694386471475,
+        "worst": 77.92798040734182,
+        "worst_offset_block": [
+         48,
+         11
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.3046506100298428,
+       "worst": 14.49724979418064,
+       "worst_offset_block": [
+        32,
+        4
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "random": {
+      "ppo32": {
+       "median": 29.69338217848457,
+       "worst": 74.4242838547905,
+       "worst_offset_block": [
+        32,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 33.576296303549114,
+        "worst": 72.95355183215199,
+        "worst_offset_block": [
+         64,
+         10
+        ]
+       },
+       {
+        "median": 23.84963864801724,
+        "worst": 77.85876973256413,
+        "worst_offset_block": [
+         32,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.4980663027150064,
+       "worst": 12.986571616807243,
+       "worst_offset_block": [
+        48,
+        12
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "only_labels": {
+      "ppo32": {
+       "median": 0.07593707043964976,
+       "worst": 9.33255145905268,
+       "worst_offset_block": [
+        32,
+        5
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.06959379230073112,
+        "worst": 2.1992781210905954,
+        "worst_offset_block": [
+         48,
+         9
+        ]
+       },
+       {
+        "median": 0.07484737142839659,
+        "worst": 18.606228393820704,
+        "worst_offset_block": [
+         32,
+         5
+        ]
+       }
+      ]
+     },
+     "only_td": {
+      "ppo32": {
+       "median": 34.30064974364163,
+       "worst": 75.17255493666985,
+       "worst_offset_block": [
+        32,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 32.51084272546742,
+        "worst": 73.07529333988604,
+        "worst_offset_block": [
+         32,
+         1
+        ]
+       },
+       {
+        "median": 29.018544003488156,
+        "worst": 80.20707598711353,
+        "worst_offset_block": [
+         48,
+         12
+        ]
+       }
+      ]
+     },
+     "only_swap": {
+      "ppo32": {
+       "median": 0.0,
+       "worst": 74.67553935203273,
+       "worst_offset_block": [
+        32,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.0,
+        "worst": 69.86996488786964,
+        "worst_offset_block": [
+         64,
+         10
+        ]
+       },
+       {
+        "median": 0.0,
+        "worst": 81.492985146277,
+        "worst_offset_block": [
+         48,
+         11
+        ]
+       }
+      ]
+     },
+     "except_swap": {
+      "ppo32": {
+       "median": 19.630598951821025,
+       "worst": 44.86861841269955,
+       "worst_offset_block": [
+        32,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 21.459930145534706,
+        "worst": 53.60969220835261,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       },
+       {
+        "median": 19.56464760569732,
+        "worst": 57.80793912656328,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ]
+     },
+     "N12": {
+      "ppo32": {
+       "median": 0.0,
+       "worst": 0.0,
+       "worst_offset_block": [
+        32,
+        0
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.0,
+        "worst": 0.0,
+        "worst_offset_block": [
+         32,
+         0
+        ]
+       },
+       {
+        "median": 0.0,
+        "worst": 0.0,
+        "worst_offset_block": [
+         32,
+         0
+        ]
+       }
+      ]
+     },
+     "N10": {
+      "ppo32": {
+       "median": 0.053738927865965264,
+       "worst": 20.956298752860917,
+       "worst_offset_block": [
+        64,
+        8
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.041214334928621484,
+        "worst": 39.2260598995627,
+        "worst_offset_block": [
+         64,
+         12
+        ]
+       },
+       {
+        "median": 0.0503771499417129,
+        "worst": 23.14236606199405,
+        "worst_offset_block": [
+         64,
+         1
+        ]
+       }
+      ]
+     }
+    },
+    "contrasts": {
+     "signed_vs_td": {
+      "virtual": {
+       "wins": 9,
+       "losses": 30,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 9,
+       "losses": 30,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 14,
+        "losses": 25,
+        "ties": 0
+       },
+       {
+        "wins": 9,
+        "losses": 30,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 26,
+       "reversed": 13,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 33,
+       "reversed": 6,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_event": {
+      "virtual": {
+       "wins": 16,
+       "losses": 23,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 19,
+       "losses": 20,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 19,
+        "losses": 20,
+        "ties": 0
+       },
+       {
+        "wins": 16,
+        "losses": 23,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 20,
+       "reversed": 19,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 24,
+       "reversed": 15,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_random": {
+      "virtual": {
+       "wins": 21,
+       "losses": 18,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 18,
+       "losses": 21,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 20,
+        "losses": 19,
+        "ties": 0
+       },
+       {
+        "wins": 17,
+        "losses": 22,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 26,
+       "reversed": 13,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 24,
+       "reversed": 15,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_no_boundary": {
+      "virtual": {
+       "wins": 13,
+       "losses": 26,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 15,
+       "losses": 24,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 17,
+        "losses": 22,
+        "ties": 0
+       },
+       {
+        "wins": 18,
+        "losses": 21,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 24,
+       "reversed": 15,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 25,
+       "reversed": 14,
+       "any_tie": 0
+      }
+     },
+     "event_vs_td": {
+      "virtual": {
+       "wins": 16,
+       "losses": 23,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 14,
+       "losses": 25,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 15,
+        "losses": 24,
+        "ties": 0
+       },
+       {
+        "wins": 11,
+        "losses": 28,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 21,
+       "reversed": 18,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 27,
+       "reversed": 12,
+       "any_tie": 0
+      }
+     },
+     "event_vs_velocity": {
+      "virtual": {
+       "wins": 16,
+       "losses": 23,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 16,
+       "losses": 23,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 17,
+        "losses": 22,
+        "ties": 0
+       },
+       {
+        "wins": 14,
+        "losses": 25,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 30,
+       "reversed": 9,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 29,
+       "reversed": 10,
+       "any_tie": 0
+      }
+     },
+     "td_vs_velocity": {
+      "virtual": {
+       "wins": 17,
+       "losses": 22,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 21,
+       "losses": 18,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 18,
+        "losses": 21,
+        "ties": 0
+       },
+       {
+        "wins": 26,
+        "losses": 13,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 23,
+       "reversed": 16,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 29,
+       "reversed": 10,
+       "any_tie": 0
+      }
+     },
+     "td_vs_score": {
+      "virtual": {
+       "wins": 20,
+       "losses": 19,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 13,
+       "losses": 26,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 18,
+        "losses": 21,
+        "ties": 0
+       },
+       {
+        "wins": 20,
+        "losses": 19,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 21,
+       "reversed": 18,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 20,
+       "reversed": 19,
+       "any_tie": 0
+      }
+     },
+     "td_vs_low": {
+      "virtual": {
+       "wins": 33,
+       "losses": 6,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 31,
+       "losses": 8,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 28,
+        "losses": 11,
+        "ties": 0
+       },
+       {
+        "wins": 30,
+        "losses": 9,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 29,
+       "reversed": 10,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 31,
+       "reversed": 8,
+       "any_tie": 0
+      }
+     }
+    },
+    "signal_contrasts": {
+     "except_swap_vs_low": {
+      "wins": 18,
+      "losses": 0,
+      "ties": 21
+     },
+     "only_labels_vs_only_td": {
+      "wins": 39,
+      "losses": 0,
+      "ties": 0
+     },
+     "only_swap_vs_low": {
+      "wins": 27,
+      "losses": 12,
+      "ties": 0
+     },
+     "only_td_vs_low": {
+      "wins": 23,
+      "losses": 16,
+      "ties": 0
+     }
+    },
+    "swap_nonzero_blocks": 18
+   },
+   "N10": {
+    "methods": {
+     "low": {
+      "ppo32": {
+       "median": 34.239599488838536,
+       "worst": 75.20406669910315,
+       "worst_offset_block": [
+        32,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 33.066474072163466,
+        "worst": 73.07775099265046,
+        "worst_offset_block": [
+         32,
+         1
+        ]
+       },
+       {
+        "median": 29.01741519785262,
+        "worst": 80.20541957900373,
+        "worst_offset_block": [
+         48,
+         12
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.8930132184663387,
+       "worst": 17.43084001785177,
+       "worst_offset_block": [
+        48,
+        5
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "high": {
+      "ppo32": {
+       "median": 6.069552495810134,
+       "worst": 59.388234095093495,
+       "worst_offset_block": [
+        48,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 8.422949696182327,
+        "worst": 61.24574143751172,
+        "worst_offset_block": [
+         48,
+         11
+        ]
+       },
+       {
+        "median": 6.220549514078118,
+        "worst": 57.53072675267527,
+        "worst_offset_block": [
+         48,
+         11
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.047487429008411894,
+       "worst": 6.582918271217143,
+       "worst_offset_block": [
+        48,
+        11
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "event": {
+      "ppo32": {
+       "median": 22.080739832674325,
+       "worst": 65.57277456701601,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 19.144721759417543,
+        "worst": 60.96759433922858,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 21.222157282057594,
+        "worst": 70.17795479480344,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.2430161500386432,
+       "worst": 8.381667548185002,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "velocity": {
+      "ppo32": {
+       "median": 17.745337486154547,
+       "worst": 71.43812902186133,
+       "worst_offset_block": [
+        48,
+        12
+       ]
+      },
+      "per_order": [
+       {
+        "median": 18.014259323563238,
+        "worst": 61.459481512958256,
+        "worst_offset_block": [
+         32,
+         4
+        ]
+       },
+       {
+        "median": 14.322142007917448,
+        "worst": 85.88153302426059,
+        "worst_offset_block": [
+         48,
+         12
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.1797028403828571,
+       "worst": 14.45783337391684,
+       "worst_offset_block": [
+        32,
+        4
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "td": {
+      "ppo32": {
+       "median": 18.05030194532809,
+       "worst": 52.898116015611734,
+       "worst_offset_block": [
+        32,
+        4
+       ]
+      },
+      "per_order": [
+       {
+        "median": 18.40307188363664,
+        "worst": 61.463393850067476,
+        "worst_offset_block": [
+         32,
+         4
+        ]
+       },
+       {
+        "median": 18.22296932640807,
+        "worst": 52.150156393540406,
+        "worst_offset_block": [
+         64,
+         3
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.14792203469171553,
+       "worst": 14.453291411863988,
+       "worst_offset_block": [
+        32,
+        4
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "score": {
+      "ppo32": {
+       "median": 18.43456544857125,
+       "worst": 52.87327287280972,
+       "worst_offset_block": [
+        32,
+        4
+       ]
+      },
+      "per_order": [
+       {
+        "median": 17.527179208564444,
+        "worst": 61.46396772174582,
+        "worst_offset_block": [
+         32,
+         4
+        ]
+       },
+       {
+        "median": 17.834955632746226,
+        "worst": 53.27695468429161,
+        "worst_offset_block": [
+         64,
+         3
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.14767500286441512,
+       "worst": 14.447986128454948,
+       "worst_offset_block": [
+        32,
+        4
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "signed": {
+      "ppo32": {
+       "median": 25.19421229945435,
+       "worst": 76.60938758150301,
+       "worst_offset_block": [
+        32,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 23.633356639740104,
+        "worst": 73.49847883137559,
+        "worst_offset_block": [
+         32,
+         1
+        ]
+       },
+       {
+        "median": 24.489696595987258,
+        "worst": 79.72029633163044,
+        "worst_offset_block": [
+         32,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.33629930882180925,
+       "worst": 14.565073288217725,
+       "worst_offset_block": [
+        32,
+        4
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "no_boundary": {
+      "ppo32": {
+       "median": 25.39509080002435,
+       "worst": 66.24184684742717,
+       "worst_offset_block": [
+        48,
+        12
+       ]
+      },
+      "per_order": [
+       {
+        "median": 26.12411189995356,
+        "worst": 72.29595851568067,
+        "worst_offset_block": [
+         64,
+         10
+        ]
+       },
+       {
+        "median": 24.23493915947167,
+        "worst": 77.92705857373983,
+        "worst_offset_block": [
+         48,
+         11
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.29961851019302177,
+       "worst": 14.497227107509067,
+       "worst_offset_block": [
+        32,
+        4
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "random": {
+      "ppo32": {
+       "median": 30.334640132385697,
+       "worst": 74.4249377793237,
+       "worst_offset_block": [
+        32,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 33.57938341127547,
+        "worst": 72.29545003118537,
+        "worst_offset_block": [
+         64,
+         10
+        ]
+       },
+       {
+        "median": 27.089896853495922,
+        "worst": 77.8598606014921,
+        "worst_offset_block": [
+         32,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.49839848818265564,
+       "worst": 12.986436370637751,
+       "worst_offset_block": [
+        48,
+        12
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "only_labels": {
+      "ppo32": {
+       "median": 0.15995332221470804,
+       "worst": 22.335815949454442,
+       "worst_offset_block": [
+        64,
+        8
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.12355841691529625,
+        "worst": 35.43272088959942,
+        "worst_offset_block": [
+         64,
+         12
+        ]
+       },
+       {
+        "median": 0.137217300213482,
+        "worst": 22.730523556884282,
+        "worst_offset_block": [
+         48,
+         3
+        ]
+       }
+      ]
+     },
+     "only_td": {
+      "ppo32": {
+       "median": 34.24416142482663,
+       "worst": 75.19533737148325,
+       "worst_offset_block": [
+        32,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 33.06718804676821,
+        "worst": 73.0672596403371,
+        "worst_offset_block": [
+         32,
+         1
+        ]
+       },
+       {
+        "median": 29.01813063193281,
+        "worst": 80.21020402234814,
+        "worst_offset_block": [
+         48,
+         12
+        ]
+       }
+      ]
+     },
+     "only_swap": {
+      "ppo32": {
+       "median": 12.463099018163682,
+       "worst": 74.58209268059085,
+       "worst_offset_block": [
+        32,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 9.93397976886646,
+        "worst": 69.44811979588178,
+        "worst_offset_block": [
+         64,
+         10
+        ]
+       },
+       {
+        "median": 7.479473662752459,
+        "worst": 81.49197634269456,
+        "worst_offset_block": [
+         48,
+         11
+        ]
+       }
+      ]
+     },
+     "except_swap": {
+      "ppo32": {
+       "median": 19.964900082533198,
+       "worst": 44.951808717382164,
+       "worst_offset_block": [
+        32,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 22.314591039496342,
+        "worst": 53.62066873467693,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       },
+       {
+        "median": 19.883403262623236,
+        "worst": 57.80037483877354,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ]
+     },
+     "N12": {
+      "ppo32": {
+       "median": 0.05374057195252803,
+       "worst": 22.334000964819936,
+       "worst_offset_block": [
+        64,
+        8
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.04121571910201816,
+        "worst": 35.446543744358586,
+        "worst_offset_block": [
+         64,
+         12
+        ]
+       },
+       {
+        "median": 0.050374343709224556,
+        "worst": 22.74864322700206,
+        "worst_offset_block": [
+         48,
+         3
+        ]
+       }
+      ]
+     },
+     "N10": {
+      "ppo32": {
+       "median": 0.0,
+       "worst": 0.0,
+       "worst_offset_block": [
+        32,
+        0
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.0,
+        "worst": 0.0,
+        "worst_offset_block": [
+         32,
+         0
+        ]
+       },
+       {
+        "median": 0.0,
+        "worst": 0.0,
+        "worst_offset_block": [
+         32,
+         0
+        ]
+       }
+      ]
+     }
+    },
+    "contrasts": {
+     "signed_vs_td": {
+      "virtual": {
+       "wins": 8,
+       "losses": 31,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 9,
+       "losses": 30,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 13,
+        "losses": 26,
+        "ties": 0
+       },
+       {
+        "wins": 9,
+        "losses": 30,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 27,
+       "reversed": 12,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 34,
+       "reversed": 5,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_event": {
+      "virtual": {
+       "wins": 15,
+       "losses": 24,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 21,
+       "losses": 18,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 20,
+        "losses": 19,
+        "ties": 0
+       },
+       {
+        "wins": 17,
+        "losses": 22,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 22,
+       "reversed": 17,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 27,
+       "reversed": 12,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_random": {
+      "virtual": {
+       "wins": 21,
+       "losses": 18,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 17,
+       "losses": 22,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 17,
+        "losses": 22,
+        "ties": 0
+       },
+       {
+        "wins": 18,
+        "losses": 21,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 28,
+       "reversed": 11,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 23,
+       "reversed": 16,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_no_boundary": {
+      "virtual": {
+       "wins": 12,
+       "losses": 27,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 15,
+       "losses": 24,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 16,
+        "losses": 23,
+        "ties": 0
+       },
+       {
+        "wins": 19,
+        "losses": 20,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 26,
+       "reversed": 13,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 26,
+       "reversed": 13,
+       "any_tie": 0
+      }
+     },
+     "event_vs_td": {
+      "virtual": {
+       "wins": 15,
+       "losses": 24,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 14,
+       "losses": 25,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 13,
+        "losses": 26,
+        "ties": 0
+       },
+       {
+        "wins": 11,
+        "losses": 28,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 23,
+       "reversed": 16,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 26,
+       "reversed": 13,
+       "any_tie": 0
+      }
+     },
+     "event_vs_velocity": {
+      "virtual": {
+       "wins": 15,
+       "losses": 24,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 15,
+       "losses": 24,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 15,
+        "losses": 24,
+        "ties": 0
+       },
+       {
+        "wins": 14,
+        "losses": 25,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 30,
+       "reversed": 9,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 29,
+       "reversed": 10,
+       "any_tie": 0
+      }
+     },
+     "td_vs_velocity": {
+      "virtual": {
+       "wins": 16,
+       "losses": 23,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 19,
+       "losses": 20,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 17,
+        "losses": 22,
+        "ties": 0
+       },
+       {
+        "wins": 24,
+        "losses": 15,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 20,
+       "reversed": 19,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 28,
+       "reversed": 11,
+       "any_tie": 0
+      }
+     },
+     "td_vs_score": {
+      "virtual": {
+       "wins": 19,
+       "losses": 20,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 13,
+       "losses": 26,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 20,
+        "losses": 19,
+        "ties": 0
+       },
+       {
+        "wins": 20,
+        "losses": 19,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 19,
+       "reversed": 20,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 21,
+       "reversed": 18,
+       "any_tie": 0
+      }
+     },
+     "td_vs_low": {
+      "virtual": {
+       "wins": 34,
+       "losses": 5,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 33,
+       "losses": 6,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 29,
+        "losses": 10,
+        "ties": 0
+       },
+       {
+        "wins": 30,
+        "losses": 9,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 30,
+       "reversed": 9,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 32,
+       "reversed": 7,
+       "any_tie": 0
+      }
+     }
+    },
+    "signal_contrasts": {
+     "except_swap_vs_low": {
+      "wins": 17,
+      "losses": 1,
+      "ties": 21
+     },
+     "only_labels_vs_only_td": {
+      "wins": 38,
+      "losses": 1,
+      "ties": 0
+     },
+     "only_swap_vs_low": {
+      "wins": 27,
+      "losses": 12,
+      "ties": 0
+     },
+     "only_td_vs_low": {
+      "wins": 24,
+      "losses": 15,
+      "ties": 0
+     }
+    },
+    "swap_nonzero_blocks": 39
+   },
+   "reference_agreement": {
+    "signed_vs_td": {
+     "same": 39,
+     "reversed": 0,
+     "any_tie": 0
+    },
+    "signed_vs_event": {
+     "same": 37,
+     "reversed": 2,
+     "any_tie": 0
+    },
+    "signed_vs_random": {
+     "same": 38,
+     "reversed": 1,
+     "any_tie": 0
+    },
+    "signed_vs_no_boundary": {
+     "same": 39,
+     "reversed": 0,
+     "any_tie": 0
+    },
+    "event_vs_td": {
+     "same": 39,
+     "reversed": 0,
+     "any_tie": 0
+    },
+    "event_vs_velocity": {
+     "same": 38,
+     "reversed": 1,
+     "any_tie": 0
+    },
+    "td_vs_velocity": {
+     "same": 37,
+     "reversed": 2,
+     "any_tie": 0
+    },
+    "td_vs_score": {
+     "same": 35,
+     "reversed": 4,
+     "any_tie": 0
+    },
+    "td_vs_low": {
+     "same": 37,
+     "reversed": 2,
+     "any_tie": 0
+    }
+   }
+  },
+  "coupled-N4": {
+   "N12": {
+    "methods": {
+     "low": {
+      "ppo32": {
+       "median": 53.2238537017615,
+       "worst": 107.53709437440659,
+       "worst_offset_block": [
+        64,
+        9
+       ]
+      },
+      "per_order": [
+       {
+        "median": 53.028116670333425,
+        "worst": 121.55684469616652,
+        "worst_offset_block": [
+         64,
+         9
+        ]
+       },
+       {
+        "median": 53.41959073318958,
+        "worst": 93.51734405264666,
+        "worst_offset_block": [
+         64,
+         9
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 7.302003088955571,
+       "worst": 30.372536384874877,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "high": {
+      "ppo32": {
+       "median": 9.697391767126566,
+       "worst": 59.387935308223874,
+       "worst_offset_block": [
+        48,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 10.138751183551614,
+        "worst": 61.245368773083946,
+        "worst_offset_block": [
+         48,
+         11
+        ]
+       },
+       {
+        "median": 6.21919665311342,
+        "worst": 57.530501843363794,
+        "worst_offset_block": [
+         48,
+         11
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.05008600720964721,
+       "worst": 6.582948856109354,
+       "worst_offset_block": [
+        48,
+        11
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "event": {
+      "ppo32": {
+       "median": 25.922576522294065,
+       "worst": 68.71994502550893,
+       "worst_offset_block": [
+        64,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 24.92615839075761,
+        "worst": 74.4477091060384,
+        "worst_offset_block": [
+         64,
+         11
+        ]
+       },
+       {
+        "median": 26.641351195568923,
+        "worst": 73.35225924459813,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.4265095058170015,
+       "worst": 12.157245388398746,
+       "worst_offset_block": [
+        64,
+        11
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "velocity": {
+      "ppo32": {
+       "median": 30.219744287746753,
+       "worst": 88.55844523690902,
+       "worst_offset_block": [
+        64,
+        2
+       ]
+      },
+      "per_order": [
+       {
+        "median": 29.81138188600406,
+        "worst": 94.94072483429389,
+        "worst_offset_block": [
+         48,
+         3
+        ]
+       },
+       {
+        "median": 29.61299975919011,
+        "worst": 88.41751577776513,
+        "worst_offset_block": [
+         32,
+         2
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 1.2359057452667097,
+       "worst": 27.54034391387788,
+       "worst_offset_block": [
+        64,
+        2
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "td": {
+      "ppo32": {
+       "median": 25.404351636711613,
+       "worst": 73.87756183225832,
+       "worst_offset_block": [
+        48,
+        3
+       ]
+      },
+      "per_order": [
+       {
+        "median": 28.05867792248601,
+        "worst": 73.12589356169971,
+        "worst_offset_block": [
+         48,
+         3
+        ]
+       },
+       {
+        "median": 25.029203705933778,
+        "worst": 74.62923010281693,
+        "worst_offset_block": [
+         48,
+         3
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.5204274701295678,
+       "worst": 15.310894210195212,
+       "worst_offset_block": [
+        48,
+        3
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "score": {
+      "ppo32": {
+       "median": 30.893757923627277,
+       "worst": 74.62001232519259,
+       "worst_offset_block": [
+        48,
+        3
+       ]
+      },
+      "per_order": [
+       {
+        "median": 28.616805881819438,
+        "worst": 76.46931592707502,
+        "worst_offset_block": [
+         64,
+         1
+        ]
+       },
+       {
+        "median": 29.78456922133411,
+        "worst": 73.75947073550843,
+        "worst_offset_block": [
+         48,
+         3
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.5575881679690924,
+       "worst": 15.292350576547511,
+       "worst_offset_block": [
+        48,
+        3
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "signed": {
+      "ppo32": {
+       "median": 29.25411829211815,
+       "worst": 81.90168846022027,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 30.439405489233682,
+        "worst": 90.85499062938885,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 29.11315521440658,
+        "worst": 83.43479295276606,
+        "worst_offset_block": [
+         48,
+         12
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.9562020260899249,
+       "worst": 18.575260081344723,
+       "worst_offset_block": [
+        64,
+        2
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "no_boundary": {
+      "ppo32": {
+       "median": 35.56414052846492,
+       "worst": 79.8219796803211,
+       "worst_offset_block": [
+        32,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 33.58553501674258,
+        "worst": 84.50912134288188,
+        "worst_offset_block": [
+         32,
+         1
+        ]
+       },
+       {
+        "median": 29.644424768754323,
+        "worst": 79.30006699598273,
+        "worst_offset_block": [
+         48,
+         12
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.9748123404186487,
+       "worst": 16.947855246135035,
+       "worst_offset_block": [
+        48,
+        12
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "random": {
+      "ppo32": {
+       "median": 51.65195478179089,
+       "worst": 88.23049852463001,
+       "worst_offset_block": [
+        64,
+        9
+       ]
+      },
+      "per_order": [
+       {
+        "median": 52.32603994364811,
+        "worst": 92.3285603483499,
+        "worst_offset_block": [
+         64,
+         9
+        ]
+       },
+       {
+        "median": 52.76742793996132,
+        "worst": 85.84229177433227,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 6.3725616451680445,
+       "worst": 29.69048816462169,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "only_labels": {
+      "ppo32": {
+       "median": 0.4138055485639039,
+       "worst": 18.774464990982125,
+       "worst_offset_block": [
+        64,
+        12
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.21436389593038033,
+        "worst": 36.778660683490145,
+        "worst_offset_block": [
+         64,
+         12
+        ]
+       },
+       {
+        "median": 0.19845129653267365,
+        "worst": 31.3636070498764,
+        "worst_offset_block": [
+         48,
+         12
+        ]
+       }
+      ]
+     },
+     "only_td": {
+      "ppo32": {
+       "median": 52.72382292602141,
+       "worst": 107.68545957016423,
+       "worst_offset_block": [
+        64,
+        9
+       ]
+      },
+      "per_order": [
+       {
+        "median": 52.49037778146185,
+        "worst": 121.53632539674504,
+        "worst_offset_block": [
+         64,
+         9
+        ]
+       },
+       {
+        "median": 53.42758440007367,
+        "worst": 93.83459374358343,
+        "worst_offset_block": [
+         64,
+         9
+        ]
+       }
+      ]
+     },
+     "only_swap": {
+      "ppo32": {
+       "median": 54.646348057952096,
+       "worst": 98.9958928765662,
+       "worst_offset_block": [
+        64,
+        9
+       ]
+      },
+      "per_order": [
+       {
+        "median": 54.86191104638952,
+        "worst": 118.64713410556892,
+        "worst_offset_block": [
+         64,
+         9
+        ]
+       },
+       {
+        "median": 52.978510310336034,
+        "worst": 86.93922891845756,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       }
+      ]
+     },
+     "except_swap": {
+      "ppo32": {
+       "median": 23.325862590651077,
+       "worst": 53.905222385804514,
+       "worst_offset_block": [
+        48,
+        12
+       ]
+      },
+      "per_order": [
+       {
+        "median": 27.777042090085093,
+        "worst": 59.185959481580696,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 25.968144888519298,
+        "worst": 56.10983724339873,
+        "worst_offset_block": [
+         48,
+         12
+        ]
+       }
+      ]
+     },
+     "N12": {
+      "ppo32": {
+       "median": 0.0,
+       "worst": 0.0,
+       "worst_offset_block": [
+        32,
+        0
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.0,
+        "worst": 0.0,
+        "worst_offset_block": [
+         32,
+         0
+        ]
+       },
+       {
+        "median": 0.0,
+        "worst": 0.0,
+        "worst_offset_block": [
+         32,
+         0
+        ]
+       }
+      ]
+     },
+     "N10": {
+      "ppo32": {
+       "median": 0.053738927865965264,
+       "worst": 20.956298752860917,
+       "worst_offset_block": [
+        64,
+        8
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.041214334928621484,
+        "worst": 39.2260598995627,
+        "worst_offset_block": [
+         64,
+         12
+        ]
+       },
+       {
+        "median": 0.0503771499417129,
+        "worst": 23.14236606199405,
+        "worst_offset_block": [
+         64,
+         1
+        ]
+       }
+      ]
+     }
+    },
+    "contrasts": {
+     "signed_vs_td": {
+      "virtual": {
+       "wins": 9,
+       "losses": 30,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 14,
+       "losses": 25,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 17,
+        "losses": 22,
+        "ties": 0
+       },
+       {
+        "wins": 18,
+        "losses": 21,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 22,
+       "reversed": 17,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 30,
+       "reversed": 9,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_event": {
+      "virtual": {
+       "wins": 11,
+       "losses": 28,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 16,
+       "losses": 23,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 12,
+        "losses": 27,
+        "ties": 0
+       },
+       {
+        "wins": 18,
+        "losses": 21,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 23,
+       "reversed": 16,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 30,
+       "reversed": 9,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_random": {
+      "virtual": {
+       "wins": 34,
+       "losses": 5,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 33,
+       "losses": 6,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 30,
+        "losses": 9,
+        "ties": 0
+       },
+       {
+        "wins": 34,
+        "losses": 5,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 31,
+       "reversed": 8,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 36,
+       "reversed": 3,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_no_boundary": {
+      "virtual": {
+       "wins": 20,
+       "losses": 19,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 20,
+       "losses": 19,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 23,
+        "losses": 16,
+        "ties": 0
+       },
+       {
+        "wins": 18,
+        "losses": 21,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 24,
+       "reversed": 15,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 29,
+       "reversed": 10,
+       "any_tie": 0
+      }
+     },
+     "event_vs_td": {
+      "virtual": {
+       "wins": 12,
+       "losses": 27,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 17,
+       "losses": 22,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 14,
+        "losses": 25,
+        "ties": 0
+       },
+       {
+        "wins": 21,
+        "losses": 18,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 26,
+       "reversed": 13,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 32,
+       "reversed": 7,
+       "any_tie": 0
+      }
+     },
+     "event_vs_velocity": {
+      "virtual": {
+       "wins": 24,
+       "losses": 15,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 22,
+       "losses": 17,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 24,
+        "losses": 15,
+        "ties": 0
+       },
+       {
+        "wins": 25,
+        "losses": 14,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 28,
+       "reversed": 11,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 33,
+       "reversed": 6,
+       "any_tie": 0
+      }
+     },
+     "td_vs_velocity": {
+      "virtual": {
+       "wins": 27,
+       "losses": 12,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 24,
+       "losses": 15,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 21,
+        "losses": 18,
+        "ties": 0
+       },
+       {
+        "wins": 22,
+        "losses": 17,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 20,
+       "reversed": 19,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 28,
+       "reversed": 11,
+       "any_tie": 0
+      }
+     },
+     "td_vs_score": {
+      "virtual": {
+       "wins": 25,
+       "losses": 14,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 24,
+       "losses": 15,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 19,
+        "losses": 20,
+        "ties": 0
+       },
+       {
+        "wins": 21,
+        "losses": 18,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 23,
+       "reversed": 16,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 22,
+       "reversed": 17,
+       "any_tie": 0
+      }
+     },
+     "td_vs_low": {
+      "virtual": {
+       "wins": 36,
+       "losses": 3,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 35,
+       "losses": 4,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 34,
+        "losses": 5,
+        "ties": 0
+       },
+       {
+        "wins": 33,
+        "losses": 6,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 34,
+       "reversed": 5,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 36,
+       "reversed": 3,
+       "any_tie": 0
+      }
+     }
+    },
+    "signal_contrasts": {
+     "except_swap_vs_low": {
+      "wins": 33,
+      "losses": 0,
+      "ties": 6
+     },
+     "only_labels_vs_only_td": {
+      "wins": 39,
+      "losses": 0,
+      "ties": 0
+     },
+     "only_swap_vs_low": {
+      "wins": 22,
+      "losses": 17,
+      "ties": 0
+     },
+     "only_td_vs_low": {
+      "wins": 24,
+      "losses": 15,
+      "ties": 0
+     }
+    },
+    "swap_nonzero_blocks": 33
+   },
+   "N10": {
+    "methods": {
+     "low": {
+      "ppo32": {
+       "median": 53.22446003882878,
+       "worst": 107.41993489664856,
+       "worst_offset_block": [
+        64,
+        9
+       ]
+      },
+      "per_order": [
+       {
+        "median": 53.02975861760845,
+        "worst": 121.24942675151304,
+        "worst_offset_block": [
+         64,
+         9
+        ]
+       },
+       {
+        "median": 53.41916146004912,
+        "worst": 93.59044304178408,
+        "worst_offset_block": [
+         64,
+         9
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 7.30085452046917,
+       "worst": 30.37262825906617,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "high": {
+      "ppo32": {
+       "median": 6.069552495810134,
+       "worst": 59.388234095093495,
+       "worst_offset_block": [
+        48,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 8.422949696182327,
+        "worst": 61.24574143751172,
+        "worst_offset_block": [
+         48,
+         11
+        ]
+       },
+       {
+        "median": 6.220549514078118,
+        "worst": 57.53072675267527,
+        "worst_offset_block": [
+         48,
+         11
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.047487429008411894,
+       "worst": 6.582918271217143,
+       "worst_offset_block": [
+        48,
+        11
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "event": {
+      "ppo32": {
+       "median": 25.92420243550266,
+       "worst": 68.71652794215588,
+       "worst_offset_block": [
+        64,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 24.951189870540976,
+        "worst": 74.44655696282612,
+        "worst_offset_block": [
+         64,
+         11
+        ]
+       },
+       {
+        "median": 26.64003909085718,
+        "worst": 71.78130894347844,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.4034405050506084,
+       "worst": 12.15738920820352,
+       "worst_offset_block": [
+        64,
+        11
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "velocity": {
+      "ppo32": {
+       "median": 30.222549503334783,
+       "worst": 88.5634918789253,
+       "worst_offset_block": [
+        64,
+        2
+       ]
+      },
+      "per_order": [
+       {
+        "median": 29.810632538644352,
+        "worst": 95.1290300440361,
+        "worst_offset_block": [
+         48,
+         3
+        ]
+       },
+       {
+        "median": 29.61843628303508,
+        "worst": 88.4118946535834,
+        "worst_offset_block": [
+         32,
+         2
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 1.2358826532065765,
+       "worst": 27.540352241214787,
+       "worst_offset_block": [
+        64,
+        2
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "td": {
+      "ppo32": {
+       "median": 25.403749234404366,
+       "worst": 74.62616627993074,
+       "worst_offset_block": [
+        48,
+        3
+       ]
+      },
+      "per_order": [
+       {
+        "median": 28.05890312197359,
+        "worst": 72.67449905454897,
+        "worst_offset_block": [
+         48,
+         3
+        ]
+       },
+       {
+        "median": 25.028068645269936,
+        "worst": 76.5778335053125,
+        "worst_offset_block": [
+         48,
+         3
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.5207639583952001,
+       "worst": 15.315618876905571,
+       "worst_offset_block": [
+        48,
+        3
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "score": {
+      "ppo32": {
+       "median": 30.887423604799967,
+       "worst": 75.17963340057855,
+       "worst_offset_block": [
+        48,
+        3
+       ]
+      },
+      "per_order": [
+       {
+        "median": 28.618648554138648,
+        "worst": 76.52465474873763,
+        "worst_offset_block": [
+         64,
+         1
+        ]
+       },
+       {
+        "median": 29.77388573386095,
+        "worst": 75.00382544040819,
+        "worst_offset_block": [
+         48,
+         3
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.5575079370234916,
+       "worst": 15.297015380023607,
+       "worst_offset_block": [
+        48,
+        3
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "signed": {
+      "ppo32": {
+       "median": 29.253498281346126,
+       "worst": 82.23177811312661,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 31.024606902489026,
+        "worst": 90.84862186015096,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 29.757157846711596,
+        "worst": 83.44004667883185,
+        "worst_offset_block": [
+         48,
+         12
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.9555428207004911,
+       "worst": 18.575370925710146,
+       "worst_offset_block": [
+        64,
+        2
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "no_boundary": {
+      "ppo32": {
+       "median": 38.06779736224475,
+       "worst": 79.96010826862958,
+       "worst_offset_block": [
+        32,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 33.21627024253277,
+        "worst": 84.51622815332979,
+        "worst_offset_block": [
+         32,
+         1
+        ]
+       },
+       {
+        "median": 29.649347839851945,
+        "worst": 79.29983113767501,
+        "worst_offset_block": [
+         48,
+         12
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.9748610752099776,
+       "worst": 16.947993899167795,
+       "worst_offset_block": [
+        48,
+        12
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "random": {
+      "ppo32": {
+       "median": 51.65177857552666,
+       "worst": 88.02346894139265,
+       "worst_offset_block": [
+        64,
+        9
+       ]
+      },
+      "per_order": [
+       {
+        "median": 52.32632528066069,
+        "worst": 92.25943439005368,
+        "worst_offset_block": [
+         64,
+         11
+        ]
+       },
+       {
+        "median": 52.64654208585513,
+        "worst": 85.8418203058172,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 6.3726081948447995,
+       "worst": 29.690565999956522,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "only_labels": {
+      "ppo32": {
+       "median": 1.1913781550329108,
+       "worst": 22.33082425563047,
+       "worst_offset_block": [
+        64,
+        8
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.5596777805582175,
+        "worst": 24.51759798875293,
+        "worst_offset_block": [
+         64,
+         8
+        ]
+       },
+       {
+        "median": 0.2115305415623261,
+        "worst": 31.369163163887237,
+        "worst_offset_block": [
+         48,
+         12
+        ]
+       }
+      ]
+     },
+     "only_td": {
+      "ppo32": {
+       "median": 52.723777604625525,
+       "worst": 107.56885101131803,
+       "worst_offset_block": [
+        64,
+        9
+       ]
+      },
+      "per_order": [
+       {
+        "median": 52.4879449582607,
+        "worst": 121.22886341291543,
+        "worst_offset_block": [
+         64,
+         9
+        ]
+       },
+       {
+        "median": 53.42715336357655,
+        "worst": 93.90883860972063,
+        "worst_offset_block": [
+         64,
+         9
+        ]
+       }
+      ]
+     },
+     "only_swap": {
+      "ppo32": {
+       "median": 54.645501777350574,
+       "worst": 98.82035109155476,
+       "worst_offset_block": [
+        64,
+        9
+       ]
+      },
+      "per_order": [
+       {
+        "median": 54.8602121075271,
+        "worst": 118.39321351483024,
+        "worst_offset_block": [
+         64,
+         9
+        ]
+       },
+       {
+        "median": 52.97814788885786,
+        "worst": 86.938091069848,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       }
+      ]
+     },
+     "except_swap": {
+      "ppo32": {
+       "median": 23.326207469092694,
+       "worst": 53.89813906632229,
+       "worst_offset_block": [
+        48,
+        12
+       ]
+      },
+      "per_order": [
+       {
+        "median": 27.773238494802488,
+        "worst": 59.212948208350696,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 25.96746018058429,
+        "worst": 56.11361146284772,
+        "worst_offset_block": [
+         48,
+         12
+        ]
+       }
+      ]
+     },
+     "N12": {
+      "ppo32": {
+       "median": 0.05374057195252803,
+       "worst": 22.334000964819936,
+       "worst_offset_block": [
+        64,
+        8
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.04121571910201816,
+        "worst": 35.446543744358586,
+        "worst_offset_block": [
+         64,
+         12
+        ]
+       },
+       {
+        "median": 0.050374343709224556,
+        "worst": 22.74864322700206,
+        "worst_offset_block": [
+         48,
+         3
+        ]
+       }
+      ]
+     },
+     "N10": {
+      "ppo32": {
+       "median": 0.0,
+       "worst": 0.0,
+       "worst_offset_block": [
+        32,
+        0
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.0,
+        "worst": 0.0,
+        "worst_offset_block": [
+         32,
+         0
+        ]
+       },
+       {
+        "median": 0.0,
+        "worst": 0.0,
+        "worst_offset_block": [
+         32,
+         0
+        ]
+       }
+      ]
+     }
+    },
+    "contrasts": {
+     "signed_vs_td": {
+      "virtual": {
+       "wins": 8,
+       "losses": 31,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 13,
+       "losses": 26,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 16,
+        "losses": 23,
+        "ties": 0
+       },
+       {
+        "wins": 17,
+        "losses": 22,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 22,
+       "reversed": 17,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 30,
+       "reversed": 9,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_event": {
+      "virtual": {
+       "wins": 11,
+       "losses": 28,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 14,
+       "losses": 25,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 11,
+        "losses": 28,
+        "ties": 0
+       },
+       {
+        "wins": 17,
+        "losses": 22,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 25,
+       "reversed": 14,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 30,
+       "reversed": 9,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_random": {
+      "virtual": {
+       "wins": 35,
+       "losses": 4,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 34,
+       "losses": 5,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 31,
+        "losses": 8,
+        "ties": 0
+       },
+       {
+        "wins": 35,
+        "losses": 4,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 31,
+       "reversed": 8,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 36,
+       "reversed": 3,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_no_boundary": {
+      "virtual": {
+       "wins": 19,
+       "losses": 20,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 18,
+       "losses": 21,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 23,
+        "losses": 16,
+        "ties": 0
+       },
+       {
+        "wins": 16,
+        "losses": 23,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 26,
+       "reversed": 13,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 28,
+       "reversed": 11,
+       "any_tie": 0
+      }
+     },
+     "event_vs_td": {
+      "virtual": {
+       "wins": 12,
+       "losses": 27,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 15,
+       "losses": 24,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 13,
+        "losses": 26,
+        "ties": 0
+       },
+       {
+        "wins": 20,
+        "losses": 19,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 26,
+       "reversed": 13,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 32,
+       "reversed": 7,
+       "any_tie": 0
+      }
+     },
+     "event_vs_velocity": {
+      "virtual": {
+       "wins": 25,
+       "losses": 14,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 23,
+       "losses": 16,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 25,
+        "losses": 14,
+        "ties": 0
+       },
+       {
+        "wins": 24,
+        "losses": 15,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 28,
+       "reversed": 11,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 33,
+       "reversed": 6,
+       "any_tie": 0
+      }
+     },
+     "td_vs_velocity": {
+      "virtual": {
+       "wins": 28,
+       "losses": 11,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 25,
+       "losses": 14,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 24,
+        "losses": 15,
+        "ties": 0
+       },
+       {
+        "wins": 22,
+        "losses": 17,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 19,
+       "reversed": 20,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 28,
+       "reversed": 11,
+       "any_tie": 0
+      }
+     },
+     "td_vs_score": {
+      "virtual": {
+       "wins": 26,
+       "losses": 13,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 24,
+       "losses": 15,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 20,
+        "losses": 19,
+        "ties": 0
+       },
+       {
+        "wins": 21,
+        "losses": 18,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 22,
+       "reversed": 17,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 23,
+       "reversed": 16,
+       "any_tie": 0
+      }
+     },
+     "td_vs_low": {
+      "virtual": {
+       "wins": 37,
+       "losses": 2,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 36,
+       "losses": 3,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 35,
+        "losses": 4,
+        "ties": 0
+       },
+       {
+        "wins": 34,
+        "losses": 5,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 34,
+       "reversed": 5,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 36,
+       "reversed": 3,
+       "any_tie": 0
+      }
+     }
+    },
+    "signal_contrasts": {
+     "except_swap_vs_low": {
+      "wins": 33,
+      "losses": 0,
+      "ties": 6
+     },
+     "only_labels_vs_only_td": {
+      "wins": 38,
+      "losses": 1,
+      "ties": 0
+     },
+     "only_swap_vs_low": {
+      "wins": 22,
+      "losses": 17,
+      "ties": 0
+     },
+     "only_td_vs_low": {
+      "wins": 24,
+      "losses": 15,
+      "ties": 0
+     }
+    },
+    "swap_nonzero_blocks": 39
+   },
+   "reference_agreement": {
+    "signed_vs_td": {
+     "same": 38,
+     "reversed": 1,
+     "any_tie": 0
+    },
+    "signed_vs_event": {
+     "same": 37,
+     "reversed": 2,
+     "any_tie": 0
+    },
+    "signed_vs_random": {
+     "same": 38,
+     "reversed": 1,
+     "any_tie": 0
+    },
+    "signed_vs_no_boundary": {
+     "same": 37,
+     "reversed": 2,
+     "any_tie": 0
+    },
+    "event_vs_td": {
+     "same": 37,
+     "reversed": 2,
+     "any_tie": 0
+    },
+    "event_vs_velocity": {
+     "same": 38,
+     "reversed": 1,
+     "any_tie": 0
+    },
+    "td_vs_velocity": {
+     "same": 36,
+     "reversed": 3,
+     "any_tie": 0
+    },
+    "td_vs_score": {
+     "same": 39,
+     "reversed": 0,
+     "any_tie": 0
+    },
+    "td_vs_low": {
+     "same": 38,
+     "reversed": 1,
+     "any_tie": 0
+    }
+   }
+  },
+  "peak-N6": {
+   "N12": {
+    "methods": {
+     "low": {
+      "ppo32": {
+       "median": 22.037860860947667,
+       "worst": 96.90927848017711,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 21.72901079196081,
+        "worst": 70.58303066824118,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       },
+       {
+        "median": 20.839858933286713,
+        "worst": 135.75415478332988,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.4055508550490493,
+       "worst": 21.099753654434288,
+       "worst_offset_block": [
+        64,
+        0
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "high": {
+      "ppo32": {
+       "median": 10.113608190403173,
+       "worst": 38.393805828382895,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 11.356113609925046,
+        "worst": 48.45768697786782,
+        "worst_offset_block": [
+         48,
+         12
+        ]
+       },
+       {
+        "median": 7.345518458877417,
+        "worst": 47.19419070698823,
+        "worst_offset_block": [
+         48,
+         2
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.12968771300861415,
+       "worst": 0.5352489537243628,
+       "worst_offset_block": [
+        64,
+        0
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "event": {
+      "ppo32": {
+       "median": 17.949366714081123,
+       "worst": 42.140457212764176,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 17.554568378301845,
+        "worst": 43.38672261284239,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 18.08353049740507,
+        "worst": 41.680799676914745,
+        "worst_offset_block": [
+         32,
+         12
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.3447158945250185,
+       "worst": 1.2687000878424135,
+       "worst_offset_block": [
+        48,
+        2
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "velocity": {
+      "ppo32": {
+       "median": 20.009078742216637,
+       "worst": 98.38517116063156,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 18.128678851489745,
+        "worst": 72.095184082286,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       },
+       {
+        "median": 18.371188391360306,
+        "worst": 141.1632843020525,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.32008590323418096,
+       "worst": 20.24872013646882,
+       "worst_offset_block": [
+        64,
+        2
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "td": {
+      "ppo32": {
+       "median": 18.887201129358935,
+       "worst": 99.7523491332633,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 18.470510895527163,
+        "worst": 77.64063329864065,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       },
+       {
+        "median": 18.5893923297613,
+        "worst": 121.86406496788594,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.28335566562877307,
+       "worst": 19.492361785655827,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "score": {
+      "ppo32": {
+       "median": 18.822459327194878,
+       "worst": 92.529535266697,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 16.770326878944477,
+        "worst": 76.98128040408122,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       },
+       {
+        "median": 16.826576423380544,
+        "worst": 108.07779012931276,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.3141080991878079,
+       "worst": 19.499418245238317,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "signed": {
+      "ppo32": {
+       "median": 20.009701131372495,
+       "worst": 104.37386209029602,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 17.807712091375283,
+        "worst": 67.62471720578799,
+        "worst_offset_block": [
+         48,
+         0
+        ]
+       },
+       {
+        "median": 21.454676201451047,
+        "worst": 141.47828808426905,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.32974126034193085,
+       "worst": 19.625098303377158,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "no_boundary": {
+      "ppo32": {
+       "median": 17.8844442418618,
+       "worst": 98.9435950945969,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 18.884135987654815,
+        "worst": 67.37034588814267,
+        "worst_offset_block": [
+         48,
+         0
+        ]
+       },
+       {
+        "median": 17.562061367202606,
+        "worst": 141.09694649907988,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.3576574960766346,
+       "worst": 19.59813710559356,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "random": {
+      "ppo32": {
+       "median": 21.96342868973519,
+       "worst": 98.18094897210044,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 19.31062505109741,
+        "worst": 68.05497718086536,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       },
+       {
+        "median": 21.259582013550638,
+        "worst": 137.80370500176883,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.37751623087518515,
+       "worst": 21.136577493216897,
+       "worst_offset_block": [
+        64,
+        0
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "only_labels": {
+      "ppo32": {
+       "median": 0.11971138727520536,
+       "worst": 7.9597799059427565,
+       "worst_offset_block": [
+        64,
+        7
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.10743183690327662,
+        "worst": 15.863324320562924,
+        "worst_offset_block": [
+         64,
+         7
+        ]
+       },
+       {
+        "median": 0.10113829061011988,
+        "worst": 7.452972326944465,
+        "worst_offset_block": [
+         32,
+         5
+        ]
+       }
+      ]
+     },
+     "only_td": {
+      "ppo32": {
+       "median": 22.219051070631913,
+       "worst": 96.90099697817513,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 21.735410661172025,
+        "worst": 70.5160388404212,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       },
+       {
+        "median": 20.83597283073294,
+        "worst": 135.77281889859952,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ]
+     },
+     "only_swap": {
+      "ppo32": {
+       "median": 0.0,
+       "worst": 95.22447962921068,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.0,
+        "worst": 65.24895029088938,
+        "worst_offset_block": [
+         48,
+         0
+        ]
+       },
+       {
+        "median": 0.0,
+        "worst": 127.1310751268557,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ]
+     },
+     "except_swap": {
+      "ppo32": {
+       "median": 20.84756243257454,
+       "worst": 45.852997983679764,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 18.94693892233367,
+        "worst": 49.13394282303148,
+        "worst_offset_block": [
+         48,
+         12
+        ]
+       },
+       {
+        "median": 17.507918906680093,
+        "worst": 50.37648598633107,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       }
+      ]
+     },
+     "N12": {
+      "ppo32": {
+       "median": 0.0,
+       "worst": 0.0,
+       "worst_offset_block": [
+        32,
+        0
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.0,
+        "worst": 0.0,
+        "worst_offset_block": [
+         32,
+         0
+        ]
+       },
+       {
+        "median": 0.0,
+        "worst": 0.0,
+        "worst_offset_block": [
+         32,
+         0
+        ]
+       }
+      ]
+     },
+     "N10": {
+      "ppo32": {
+       "median": 0.07292253126223933,
+       "worst": 31.057304448795964,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.07206863238633063,
+        "worst": 31.225511419001293,
+        "worst_offset_block": [
+         32,
+         2
+        ]
+       },
+       {
+        "median": 0.04286767914823382,
+        "worst": 38.720050129134705,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       }
+      ]
+     }
+    },
+    "contrasts": {
+     "signed_vs_td": {
+      "virtual": {
+       "wins": 11,
+       "losses": 28,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 19,
+       "losses": 20,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 21,
+        "losses": 18,
+        "ties": 0
+       },
+       {
+        "wins": 19,
+        "losses": 20,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 21,
+       "reversed": 18,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 21,
+       "reversed": 18,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_event": {
+      "virtual": {
+       "wins": 23,
+       "losses": 16,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 22,
+       "losses": 17,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 22,
+        "losses": 17,
+        "ties": 0
+       },
+       {
+        "wins": 20,
+        "losses": 19,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 27,
+       "reversed": 12,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 24,
+       "reversed": 15,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_random": {
+      "virtual": {
+       "wins": 27,
+       "losses": 12,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 26,
+       "losses": 13,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 27,
+        "losses": 12,
+        "ties": 0
+       },
+       {
+        "wins": 26,
+        "losses": 13,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 24,
+       "reversed": 15,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 26,
+       "reversed": 13,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_no_boundary": {
+      "virtual": {
+       "wins": 19,
+       "losses": 20,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 18,
+       "losses": 21,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 22,
+        "losses": 17,
+        "ties": 0
+       },
+       {
+        "wins": 14,
+        "losses": 25,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 19,
+       "reversed": 20,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 20,
+       "reversed": 19,
+       "any_tie": 0
+      }
+     },
+     "event_vs_td": {
+      "virtual": {
+       "wins": 9,
+       "losses": 30,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 16,
+       "losses": 23,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 15,
+        "losses": 24,
+        "ties": 0
+       },
+       {
+        "wins": 17,
+        "losses": 22,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 21,
+       "reversed": 18,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 28,
+       "reversed": 11,
+       "any_tie": 0
+      }
+     },
+     "event_vs_velocity": {
+      "virtual": {
+       "wins": 12,
+       "losses": 27,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 18,
+       "losses": 21,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 21,
+        "losses": 18,
+        "ties": 0
+       },
+       {
+        "wins": 12,
+        "losses": 27,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 20,
+       "reversed": 19,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 25,
+       "reversed": 14,
+       "any_tie": 0
+      }
+     },
+     "td_vs_velocity": {
+      "virtual": {
+       "wins": 19,
+       "losses": 20,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 18,
+       "losses": 21,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 25,
+        "losses": 14,
+        "ties": 0
+       },
+       {
+        "wins": 18,
+        "losses": 21,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 22,
+       "reversed": 17,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 22,
+       "reversed": 17,
+       "any_tie": 0
+      }
+     },
+     "td_vs_score": {
+      "virtual": {
+       "wins": 21,
+       "losses": 18,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 14,
+       "losses": 25,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 11,
+        "losses": 28,
+        "ties": 0
+       },
+       {
+        "wins": 18,
+        "losses": 21,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 20,
+       "reversed": 19,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 16,
+       "reversed": 23,
+       "any_tie": 0
+      }
+     },
+     "td_vs_low": {
+      "virtual": {
+       "wins": 34,
+       "losses": 5,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 24,
+       "losses": 15,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 22,
+        "losses": 17,
+        "ties": 0
+       },
+       {
+        "wins": 24,
+        "losses": 15,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 21,
+       "reversed": 18,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 27,
+       "reversed": 12,
+       "any_tie": 0
+      }
+     }
+    },
+    "signal_contrasts": {
+     "except_swap_vs_low": {
+      "wins": 6,
+      "losses": 0,
+      "ties": 33
+     },
+     "only_labels_vs_only_td": {
+      "wins": 39,
+      "losses": 0,
+      "ties": 0
+     },
+     "only_swap_vs_low": {
+      "wins": 36,
+      "losses": 3,
+      "ties": 0
+     },
+     "only_td_vs_low": {
+      "wins": 21,
+      "losses": 18,
+      "ties": 0
+     }
+    },
+    "swap_nonzero_blocks": 6
+   },
+   "N10": {
+    "methods": {
+     "low": {
+      "ppo32": {
+       "median": 21.713011021360344,
+       "worst": 96.9190818443771,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 19.98950142397755,
+        "worst": 70.57291085548916,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       },
+       {
+        "median": 19.88042568449689,
+        "worst": 135.7670362769066,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.39236455972524187,
+       "worst": 21.099376438861036,
+       "worst_offset_block": [
+        64,
+        0
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "high": {
+      "ppo32": {
+       "median": 10.097096925068428,
+       "worst": 47.62204387765475,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 11.637302921975945,
+        "worst": 51.98199217243285,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 5.170639524536601,
+        "worst": 47.19447458910846,
+        "worst_offset_block": [
+         48,
+         2
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.1296313612526371,
+       "worst": 0.5357293897554783,
+       "worst_offset_block": [
+        64,
+        0
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "event": {
+      "ppo32": {
+       "median": 17.954542757172355,
+       "worst": 41.821011551371114,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 17.20953939293157,
+        "worst": 46.964318571057525,
+        "worst_offset_block": [
+         32,
+         2
+        ]
+       },
+       {
+        "median": 17.48649112226726,
+        "worst": 41.69443983924077,
+        "worst_offset_block": [
+         32,
+         12
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.34022671280565264,
+       "worst": 1.2680866580509969,
+       "worst_offset_block": [
+        48,
+        2
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "velocity": {
+      "ppo32": {
+       "median": 19.071187492999456,
+       "worst": 98.39687824538707,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 18.99210174256798,
+        "worst": 72.09408006779586,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       },
+       {
+        "median": 17.51000258087965,
+        "worst": 141.17567332100867,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.3199542472167367,
+       "worst": 20.24846774509157,
+       "worst_offset_block": [
+        64,
+        2
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "td": {
+      "ppo32": {
+       "median": 17.676703447504977,
+       "worst": 99.76417981415733,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 17.890038006198857,
+        "worst": 77.6512623466506,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       },
+       {
+        "median": 17.556210785601348,
+        "worst": 121.87709728166406,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.2832015385551228,
+       "worst": 19.49214631728685,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "score": {
+      "ppo32": {
+       "median": 18.234120438523085,
+       "worst": 92.53906441375628,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 16.47765640725626,
+        "worst": 76.99194072853962,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       },
+       {
+        "median": 16.826807105900563,
+        "worst": 108.08618809897294,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.3138260386140785,
+       "worst": 19.499202280538867,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "signed": {
+      "ppo32": {
+       "median": 19.734708984415064,
+       "worst": 104.3838602913448,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 16.050989497108823,
+        "worst": 67.61716068703477,
+        "worst_offset_block": [
+         48,
+         0
+        ]
+       },
+       {
+        "median": 21.454754025582815,
+        "worst": 141.49063250988206,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.3181517518769763,
+       "worst": 19.624881656297998,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "no_boundary": {
+      "ppo32": {
+       "median": 17.564642737397627,
+       "worst": 98.9558186382323,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 19.381115044818518,
+        "worst": 67.36426613817734,
+        "worst_offset_block": [
+         48,
+         0
+        ]
+       },
+       {
+        "median": 17.874275346334212,
+        "worst": 141.1095756933393,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.3570685212059958,
+       "worst": 19.597922172663377,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "random": {
+      "ppo32": {
+       "median": 21.281873639412936,
+       "worst": 98.19122538181797,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 18.762581125240807,
+        "worst": 68.04432404970987,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       },
+       {
+        "median": 21.25951539769911,
+        "worst": 137.81745772570025,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.37703783334951513,
+       "worst": 21.13620102084726,
+       "worst_offset_block": [
+        64,
+        0
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "only_labels": {
+      "ppo32": {
+       "median": 0.18266513805556986,
+       "worst": 30.37480517145311,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.1767944669527911,
+        "worst": 33.24162349012682,
+        "worst_offset_block": [
+         32,
+         2
+        ]
+       },
+       {
+        "median": 0.13446036252802812,
+        "worst": 36.88865944204841,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       }
+      ]
+     },
+     "only_td": {
+      "ppo32": {
+       "median": 21.714481958987832,
+       "worst": 96.91078717940283,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 19.986268269364583,
+        "worst": 70.50540571355107,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       },
+       {
+        "median": 19.89013118714437,
+        "worst": 135.78570376616622,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ]
+     },
+     "only_swap": {
+      "ppo32": {
+       "median": 0.13177615298727963,
+       "worst": 95.23751504034036,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.10847374545972008,
+        "worst": 65.23938969686085,
+        "worst_offset_block": [
+         48,
+         0
+        ]
+       },
+       {
+        "median": 0.0710397478648491,
+        "worst": 127.14326291198098,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ]
+     },
+     "except_swap": {
+      "ppo32": {
+       "median": 20.335260126548285,
+       "worst": 43.46324592040467,
+       "worst_offset_block": [
+        48,
+        12
+       ]
+      },
+      "per_order": [
+       {
+        "median": 18.94636396811542,
+        "worst": 49.14319554591788,
+        "worst_offset_block": [
+         48,
+         12
+        ]
+       },
+       {
+        "median": 17.508112450668524,
+        "worst": 45.03244796402156,
+        "worst_offset_block": [
+         64,
+         1
+        ]
+       }
+      ]
+     },
+     "N12": {
+      "ppo32": {
+       "median": 0.07292511530653438,
+       "worst": 30.936206535670955,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.0720650181837938,
+        "worst": 33.24155342565063,
+        "worst_offset_block": [
+         32,
+         2
+        ]
+       },
+       {
+        "median": 0.04286278349441066,
+        "worst": 38.04333775142402,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       }
+      ]
+     },
+     "N10": {
+      "ppo32": {
+       "median": 0.0,
+       "worst": 0.0,
+       "worst_offset_block": [
+        32,
+        0
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.0,
+        "worst": 0.0,
+        "worst_offset_block": [
+         32,
+         0
+        ]
+       },
+       {
+        "median": 0.0,
+        "worst": 0.0,
+        "worst_offset_block": [
+         32,
+         0
+        ]
+       }
+      ]
+     }
+    },
+    "contrasts": {
+     "signed_vs_td": {
+      "virtual": {
+       "wins": 11,
+       "losses": 28,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 19,
+       "losses": 20,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 22,
+        "losses": 17,
+        "ties": 0
+       },
+       {
+        "wins": 17,
+        "losses": 22,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 22,
+       "reversed": 17,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 17,
+       "reversed": 22,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_event": {
+      "virtual": {
+       "wins": 24,
+       "losses": 15,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 24,
+       "losses": 15,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 22,
+        "losses": 17,
+        "ties": 0
+       },
+       {
+        "wins": 19,
+        "losses": 20,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 24,
+       "reversed": 15,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 25,
+       "reversed": 14,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_random": {
+      "virtual": {
+       "wins": 27,
+       "losses": 12,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 27,
+       "losses": 12,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 28,
+        "losses": 11,
+        "ties": 0
+       },
+       {
+        "wins": 21,
+        "losses": 18,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 24,
+       "reversed": 15,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 27,
+       "reversed": 12,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_no_boundary": {
+      "virtual": {
+       "wins": 19,
+       "losses": 20,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 16,
+       "losses": 23,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 24,
+        "losses": 15,
+        "ties": 0
+       },
+       {
+        "wins": 12,
+        "losses": 27,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 17,
+       "reversed": 22,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 18,
+       "reversed": 21,
+       "any_tie": 0
+      }
+     },
+     "event_vs_td": {
+      "virtual": {
+       "wins": 11,
+       "losses": 28,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 15,
+       "losses": 24,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 15,
+        "losses": 24,
+        "ties": 0
+       },
+       {
+        "wins": 15,
+        "losses": 24,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 21,
+       "reversed": 18,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 27,
+       "reversed": 12,
+       "any_tie": 0
+      }
+     },
+     "event_vs_velocity": {
+      "virtual": {
+       "wins": 13,
+       "losses": 26,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 15,
+       "losses": 24,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 22,
+        "losses": 17,
+        "ties": 0
+       },
+       {
+        "wins": 12,
+        "losses": 27,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 21,
+       "reversed": 18,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 29,
+       "reversed": 10,
+       "any_tie": 0
+      }
+     },
+     "td_vs_velocity": {
+      "virtual": {
+       "wins": 19,
+       "losses": 20,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 18,
+       "losses": 21,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 24,
+        "losses": 15,
+        "ties": 0
+       },
+       {
+        "wins": 18,
+        "losses": 21,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 21,
+       "reversed": 18,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 24,
+       "reversed": 15,
+       "any_tie": 0
+      }
+     },
+     "td_vs_score": {
+      "virtual": {
+       "wins": 22,
+       "losses": 17,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 15,
+       "losses": 24,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 11,
+        "losses": 28,
+        "ties": 0
+       },
+       {
+        "wins": 18,
+        "losses": 21,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 20,
+       "reversed": 19,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 14,
+       "reversed": 25,
+       "any_tie": 0
+      }
+     },
+     "td_vs_low": {
+      "virtual": {
+       "wins": 32,
+       "losses": 7,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 25,
+       "losses": 14,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 22,
+        "losses": 17,
+        "ties": 0
+       },
+       {
+        "wins": 25,
+        "losses": 14,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 22,
+       "reversed": 17,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 26,
+       "reversed": 13,
+       "any_tie": 0
+      }
+     }
+    },
+    "signal_contrasts": {
+     "except_swap_vs_low": {
+      "wins": 6,
+      "losses": 0,
+      "ties": 33
+     },
+     "only_labels_vs_only_td": {
+      "wins": 39,
+      "losses": 0,
+      "ties": 0
+     },
+     "only_swap_vs_low": {
+      "wins": 36,
+      "losses": 3,
+      "ties": 0
+     },
+     "only_td_vs_low": {
+      "wins": 20,
+      "losses": 19,
+      "ties": 0
+     }
+    },
+    "swap_nonzero_blocks": 39
+   },
+   "reference_agreement": {
+    "signed_vs_td": {
+     "same": 37,
+     "reversed": 2,
+     "any_tie": 0
+    },
+    "signed_vs_event": {
+     "same": 35,
+     "reversed": 4,
+     "any_tie": 0
+    },
+    "signed_vs_random": {
+     "same": 36,
+     "reversed": 3,
+     "any_tie": 0
+    },
+    "signed_vs_no_boundary": {
+     "same": 35,
+     "reversed": 4,
+     "any_tie": 0
+    },
+    "event_vs_td": {
+     "same": 38,
+     "reversed": 1,
+     "any_tie": 0
+    },
+    "event_vs_velocity": {
+     "same": 34,
+     "reversed": 5,
+     "any_tie": 0
+    },
+    "td_vs_velocity": {
+     "same": 37,
+     "reversed": 2,
+     "any_tie": 0
+    },
+    "td_vs_score": {
+     "same": 38,
+     "reversed": 1,
+     "any_tie": 0
+    },
+    "td_vs_low": {
+     "same": 38,
+     "reversed": 1,
+     "any_tie": 0
+    }
+   }
+  },
+  "peak-N4": {
+   "N12": {
+    "methods": {
+     "low": {
+      "ppo32": {
+       "median": 36.1768330276452,
+       "worst": 78.74265462686125,
+       "worst_offset_block": [
+        64,
+        10
+       ]
+      },
+      "per_order": [
+       {
+        "median": 33.405440936439184,
+        "worst": 93.06045760641908,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 39.90085552490489,
+        "worst": 71.13996046981903,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 3.337090337919977,
+       "worst": 40.034718960182424,
+       "worst_offset_block": [
+        64,
+        2
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "high": {
+      "ppo32": {
+       "median": 10.113608190403173,
+       "worst": 38.393805828382895,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 11.356113609925046,
+        "worst": 48.45768697786782,
+        "worst_offset_block": [
+         48,
+         12
+        ]
+       },
+       {
+        "median": 7.345518458877417,
+        "worst": 47.19419070698823,
+        "worst_offset_block": [
+         48,
+         2
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.12968771300861415,
+       "worst": 0.5352489537243628,
+       "worst_offset_block": [
+        64,
+        0
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "event": {
+      "ppo32": {
+       "median": 22.60045355222725,
+       "worst": 64.88868858251284,
+       "worst_offset_block": [
+        32,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 18.72289535347192,
+        "worst": 73.48399366912726,
+        "worst_offset_block": [
+         32,
+         1
+        ]
+       },
+       {
+        "median": 21.913192867674415,
+        "worst": 56.29338349589842,
+        "worst_offset_block": [
+         32,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.8457488807121247,
+       "worst": 19.128973427750807,
+       "worst_offset_block": [
+        32,
+        1
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "velocity": {
+      "ppo32": {
+       "median": 30.102195892899125,
+       "worst": 83.64513413553243,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 28.33157008289358,
+        "worst": 92.8313264604286,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 29.96909002527154,
+        "worst": 105.38892270672358,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 1.248672219063641,
+       "worst": 39.792296566486094,
+       "worst_offset_block": [
+        64,
+        2
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "td": {
+      "ppo32": {
+       "median": 25.640884936540147,
+       "worst": 84.81989204805306,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 26.20704028785447,
+        "worst": 94.04040456670239,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 25.07472958522582,
+        "worst": 97.55573207659755,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.873494612330654,
+       "worst": 28.026498061874143,
+       "worst_offset_block": [
+        64,
+        2
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "score": {
+      "ppo32": {
+       "median": 24.83048511406492,
+       "worst": 82.60389187470052,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 25.53649800701248,
+        "worst": 93.1158555965159,
+        "worst_offset_block": [
+         32,
+         1
+        ]
+       },
+       {
+        "median": 26.298353143496765,
+        "worst": 103.85064040280795,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.852579633104034,
+       "worst": 28.19309145068159,
+       "worst_offset_block": [
+        64,
+        2
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "signed": {
+      "ppo32": {
+       "median": 30.46012140994921,
+       "worst": 70.28649803364041,
+       "worst_offset_block": [
+        64,
+        10
+       ]
+      },
+      "per_order": [
+       {
+        "median": 26.72039528345915,
+        "worst": 75.81610714714246,
+        "worst_offset_block": [
+         64,
+         10
+        ]
+       },
+       {
+        "median": 29.087227893029937,
+        "worst": 70.61475184248457,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 1.432560334203847,
+       "worst": 31.543000781699966,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "no_boundary": {
+      "ppo32": {
+       "median": 24.510439837537085,
+       "worst": 72.72949385398375,
+       "worst_offset_block": [
+        64,
+        2
+       ]
+      },
+      "per_order": [
+       {
+        "median": 22.96307499916381,
+        "worst": 70.38353768751955,
+        "worst_offset_block": [
+         48,
+         12
+        ]
+       },
+       {
+        "median": 29.735413736561103,
+        "worst": 76.15559150488322,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 1.315117434243202,
+       "worst": 31.45759663989193,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "random": {
+      "ppo32": {
+       "median": 34.58376281245348,
+       "worst": 78.11336079687128,
+       "worst_offset_block": [
+        64,
+        10
+       ]
+      },
+      "per_order": [
+       {
+        "median": 34.539036726094636,
+        "worst": 88.19508968083043,
+        "worst_offset_block": [
+         64,
+         10
+        ]
+       },
+       {
+        "median": 33.129636085918705,
+        "worst": 71.4193311300337,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 3.094560409678605,
+       "worst": 39.85004010431554,
+       "worst_offset_block": [
+        64,
+        2
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "only_labels": {
+      "ppo32": {
+       "median": 0.26396572494127263,
+       "worst": 7.998199099792874,
+       "worst_offset_block": [
+        64,
+        7
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.26223713660893955,
+        "worst": 15.867924030040351,
+        "worst_offset_block": [
+         64,
+         7
+        ]
+       },
+       {
+        "median": 0.2477373920056464,
+        "worst": 12.815779895576462,
+        "worst_offset_block": [
+         48,
+         2
+        ]
+       }
+      ]
+     },
+     "only_td": {
+      "ppo32": {
+       "median": 36.15200101592535,
+       "worst": 77.62861559288996,
+       "worst_offset_block": [
+        32,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 33.387314953508294,
+        "worst": 93.06887759029456,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 39.898278828104495,
+        "worst": 71.27203508401033,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       }
+      ]
+     },
+     "only_swap": {
+      "ppo32": {
+       "median": 26.088294869349923,
+       "worst": 81.744913814444,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 26.454928368047927,
+        "worst": 97.70752704015315,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 24.423855714387038,
+        "worst": 77.15352691377267,
+        "worst_offset_block": [
+         64,
+         0
+        ]
+       }
+      ]
+     },
+     "except_swap": {
+      "ppo32": {
+       "median": 23.618077408046865,
+       "worst": 54.89157241723131,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 22.275932561193446,
+        "worst": 49.93618753545871,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 22.27646679873122,
+        "worst": 59.84695729900391,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       }
+      ]
+     },
+     "N12": {
+      "ppo32": {
+       "median": 0.0,
+       "worst": 0.0,
+       "worst_offset_block": [
+        32,
+        0
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.0,
+        "worst": 0.0,
+        "worst_offset_block": [
+         32,
+         0
+        ]
+       },
+       {
+        "median": 0.0,
+        "worst": 0.0,
+        "worst_offset_block": [
+         32,
+         0
+        ]
+       }
+      ]
+     },
+     "N10": {
+      "ppo32": {
+       "median": 0.07292253126223933,
+       "worst": 31.057304448795964,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.07206863238633063,
+        "worst": 31.225511419001293,
+        "worst_offset_block": [
+         32,
+         2
+        ]
+       },
+       {
+        "median": 0.04286767914823382,
+        "worst": 38.720050129134705,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       }
+      ]
+     }
+    },
+    "contrasts": {
+     "signed_vs_td": {
+      "virtual": {
+       "wins": 14,
+       "losses": 25,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 21,
+       "losses": 18,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 25,
+        "losses": 14,
+        "ties": 0
+       },
+       {
+        "wins": 21,
+        "losses": 18,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 29,
+       "reversed": 10,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 26,
+       "reversed": 13,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_event": {
+      "virtual": {
+       "wins": 16,
+       "losses": 23,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 17,
+       "losses": 22,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 18,
+        "losses": 21,
+        "ties": 0
+       },
+       {
+        "wins": 17,
+        "losses": 22,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 26,
+       "reversed": 13,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 30,
+       "reversed": 9,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_random": {
+      "virtual": {
+       "wins": 26,
+       "losses": 13,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 25,
+       "losses": 14,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 24,
+        "losses": 15,
+        "ties": 0
+       },
+       {
+        "wins": 25,
+        "losses": 14,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 22,
+       "reversed": 17,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 30,
+       "reversed": 9,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_no_boundary": {
+      "virtual": {
+       "wins": 19,
+       "losses": 20,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 21,
+       "losses": 18,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 18,
+        "losses": 21,
+        "ties": 0
+       },
+       {
+        "wins": 22,
+        "losses": 17,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 19,
+       "reversed": 20,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 23,
+       "reversed": 16,
+       "any_tie": 0
+      }
+     },
+     "event_vs_td": {
+      "virtual": {
+       "wins": 16,
+       "losses": 23,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 26,
+       "losses": 13,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 25,
+        "losses": 14,
+        "ties": 0
+       },
+       {
+        "wins": 25,
+        "losses": 14,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 23,
+       "reversed": 16,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 29,
+       "reversed": 10,
+       "any_tie": 0
+      }
+     },
+     "event_vs_velocity": {
+      "virtual": {
+       "wins": 19,
+       "losses": 20,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 26,
+       "losses": 13,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 24,
+        "losses": 15,
+        "ties": 0
+       },
+       {
+        "wins": 26,
+        "losses": 13,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 25,
+       "reversed": 14,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 32,
+       "reversed": 7,
+       "any_tie": 0
+      }
+     },
+     "td_vs_velocity": {
+      "virtual": {
+       "wins": 22,
+       "losses": 17,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 23,
+       "losses": 16,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 16,
+        "losses": 23,
+        "ties": 0
+       },
+       {
+        "wins": 25,
+        "losses": 14,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 24,
+       "reversed": 15,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 24,
+       "reversed": 15,
+       "any_tie": 0
+      }
+     },
+     "td_vs_score": {
+      "virtual": {
+       "wins": 18,
+       "losses": 21,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 18,
+       "losses": 21,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 16,
+        "losses": 23,
+        "ties": 0
+       },
+       {
+        "wins": 24,
+        "losses": 15,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 21,
+       "reversed": 18,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 25,
+       "reversed": 14,
+       "any_tie": 0
+      }
+     },
+     "td_vs_low": {
+      "virtual": {
+       "wins": 36,
+       "losses": 3,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 24,
+       "losses": 15,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 23,
+        "losses": 16,
+        "ties": 0
+       },
+       {
+        "wins": 27,
+        "losses": 12,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 23,
+       "reversed": 16,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 27,
+       "reversed": 12,
+       "any_tie": 0
+      }
+     }
+    },
+    "signal_contrasts": {
+     "except_swap_vs_low": {
+      "wins": 22,
+      "losses": 0,
+      "ties": 17
+     },
+     "only_labels_vs_only_td": {
+      "wins": 39,
+      "losses": 0,
+      "ties": 0
+     },
+     "only_swap_vs_low": {
+      "wins": 31,
+      "losses": 8,
+      "ties": 0
+     },
+     "only_td_vs_low": {
+      "wins": 23,
+      "losses": 16,
+      "ties": 0
+     }
+    },
+    "swap_nonzero_blocks": 22
+   },
+   "N10": {
+    "methods": {
+     "low": {
+      "ppo32": {
+       "median": 34.43157053087859,
+       "worst": 79.16950482373497,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 33.402481642449466,
+        "worst": 94.70109802114986,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 39.900663479209335,
+        "worst": 71.13626405914924,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 3.3335673746295416,
+       "worst": 40.03418703396321,
+       "worst_offset_block": [
+        64,
+        2
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "high": {
+      "ppo32": {
+       "median": 10.097096925068428,
+       "worst": 47.62204387765475,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 11.637302921975945,
+        "worst": 51.98199217243285,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 5.170639524536601,
+        "worst": 47.19447458910846,
+        "worst_offset_block": [
+         48,
+         2
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.1296313612526371,
+       "worst": 0.5357293897554783,
+       "worst_offset_block": [
+        64,
+        0
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "event": {
+      "ppo32": {
+       "median": 22.360245927518292,
+       "worst": 64.90748149419615,
+       "worst_offset_block": [
+        32,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 18.539767771016898,
+        "worst": 73.48066573743198,
+        "worst_offset_block": [
+         32,
+         1
+        ]
+       },
+       {
+        "median": 21.71780738596363,
+        "worst": 56.33429725096032,
+        "worst_offset_block": [
+         32,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.8326787425362657,
+       "worst": 19.128756621872743,
+       "worst_offset_block": [
+        32,
+        1
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "velocity": {
+      "ppo32": {
+       "median": 30.102063277524998,
+       "worst": 83.65271101403717,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 28.332780061040598,
+        "worst": 93.60045860359475,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 30.86017380296277,
+        "worst": 105.39664967809667,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 1.2351209946245933,
+       "worst": 39.79177056615146,
+       "worst_offset_block": [
+        64,
+        2
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "td": {
+      "ppo32": {
+       "median": 25.55989394958715,
+       "worst": 84.82759699442873,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 25.816018595350574,
+        "worst": 96.7379214630914,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 25.078489930203446,
+        "worst": 97.56030493005605,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.8732027764197814,
+       "worst": 28.025999684659247,
+       "worst_offset_block": [
+        64,
+        2
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "score": {
+      "ppo32": {
+       "median": 24.83877486237383,
+       "worst": 82.61057453640132,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "per_order": [
+       {
+        "median": 25.536904583369495,
+        "worst": 95.19163390662939,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 26.292584819084812,
+        "worst": 103.85875079816822,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 0.8522453178648405,
+       "worst": 28.1925911784918,
+       "worst_offset_block": [
+        64,
+        2
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "signed": {
+      "ppo32": {
+       "median": 30.459643546365573,
+       "worst": 70.2909095215967,
+       "worst_offset_block": [
+        64,
+        10
+       ]
+      },
+      "per_order": [
+       {
+        "median": 26.19437786742933,
+        "worst": 75.82792030187967,
+        "worst_offset_block": [
+         64,
+         10
+        ]
+       },
+       {
+        "median": 29.086527731574208,
+        "worst": 70.61815421102875,
+        "worst_offset_block": [
+         48,
+         1
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 1.4296862382579634,
+       "worst": 31.54292183730274,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "no_boundary": {
+      "ppo32": {
+       "median": 24.086109843574473,
+       "worst": 72.72797251561283,
+       "worst_offset_block": [
+        64,
+        2
+       ]
+      },
+      "per_order": [
+       {
+        "median": 22.229459335439362,
+        "worst": 70.35026268474029,
+        "worst_offset_block": [
+         48,
+         12
+        ]
+       },
+       {
+        "median": 29.52178285027784,
+        "worst": 76.16369201705068,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 1.3147069456138625,
+       "worst": 31.45752075895933,
+       "worst_offset_block": [
+        48,
+        1
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "random": {
+      "ppo32": {
+       "median": 34.583235310138534,
+       "worst": 78.10967028734757,
+       "worst_offset_block": [
+        64,
+        10
+       ]
+      },
+      "per_order": [
+       {
+        "median": 34.53599984141391,
+        "worst": 88.91318679579166,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 33.124989293698945,
+        "worst": 71.41703420215455,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       }
+      ],
+      "virtual": {
+       "median": 3.100555087632465,
+       "worst": 39.84951367458917,
+       "worst_offset_block": [
+        64,
+        2
+       ]
+      },
+      "ppo32_smaller_than_virtual": {
+       "wins": 0,
+       "losses": 39,
+       "ties": 0
+      }
+     },
+     "only_labels": {
+      "ppo32": {
+       "median": 0.47970589078999837,
+       "worst": 30.631882188204976,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.5128636852723565,
+        "worst": 33.232706212381764,
+        "worst_offset_block": [
+         32,
+         2
+        ]
+       },
+       {
+        "median": 0.263473038184088,
+        "worst": 37.46628397826266,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       }
+      ]
+     },
+     "only_td": {
+      "ppo32": {
+       "median": 34.64368586334656,
+       "worst": 79.19741870711289,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 33.38435915792255,
+        "worst": 94.70578958837304,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 39.89810412702152,
+        "worst": 71.26783320860368,
+        "worst_offset_block": [
+         64,
+         2
+        ]
+       }
+      ]
+     },
+     "only_swap": {
+      "ppo32": {
+       "median": 26.088280888960483,
+       "worst": 79.9987257408426,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 27.518172749696294,
+        "worst": 97.82304058805065,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 30.12019028632436,
+        "worst": 77.14553577747655,
+        "worst_offset_block": [
+         64,
+         0
+        ]
+       }
+      ]
+     },
+     "except_swap": {
+      "ppo32": {
+       "median": 21.61599114161477,
+       "worst": 47.790432728259084,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 20.67018943851043,
+        "worst": 49.520420769539,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       },
+       {
+        "median": 22.27294481518175,
+        "worst": 46.06044468697917,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       }
+      ]
+     },
+     "N12": {
+      "ppo32": {
+       "median": 0.07292511530653438,
+       "worst": 30.936206535670955,
+       "worst_offset_block": [
+        32,
+        11
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.0720650181837938,
+        "worst": 33.24155342565063,
+        "worst_offset_block": [
+         32,
+         2
+        ]
+       },
+       {
+        "median": 0.04286278349441066,
+        "worst": 38.04333775142402,
+        "worst_offset_block": [
+         32,
+         11
+        ]
+       }
+      ]
+     },
+     "N10": {
+      "ppo32": {
+       "median": 0.0,
+       "worst": 0.0,
+       "worst_offset_block": [
+        32,
+        0
+       ]
+      },
+      "per_order": [
+       {
+        "median": 0.0,
+        "worst": 0.0,
+        "worst_offset_block": [
+         32,
+         0
+        ]
+       },
+       {
+        "median": 0.0,
+        "worst": 0.0,
+        "worst_offset_block": [
+         32,
+         0
+        ]
+       }
+      ]
+     }
+    },
+    "contrasts": {
+     "signed_vs_td": {
+      "virtual": {
+       "wins": 14,
+       "losses": 25,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 21,
+       "losses": 18,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 24,
+        "losses": 15,
+        "ties": 0
+       },
+       {
+        "wins": 20,
+        "losses": 19,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 27,
+       "reversed": 12,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 26,
+       "reversed": 13,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_event": {
+      "virtual": {
+       "wins": 16,
+       "losses": 23,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 17,
+       "losses": 22,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 19,
+        "losses": 20,
+        "ties": 0
+       },
+       {
+        "wins": 15,
+        "losses": 24,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 29,
+       "reversed": 10,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 30,
+       "reversed": 9,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_random": {
+      "virtual": {
+       "wins": 27,
+       "losses": 12,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 26,
+       "losses": 13,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 26,
+        "losses": 13,
+        "ties": 0
+       },
+       {
+        "wins": 24,
+        "losses": 15,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 21,
+       "reversed": 18,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 30,
+       "reversed": 9,
+       "any_tie": 0
+      }
+     },
+     "signed_vs_no_boundary": {
+      "virtual": {
+       "wins": 19,
+       "losses": 20,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 21,
+       "losses": 18,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 18,
+        "losses": 21,
+        "ties": 0
+       },
+       {
+        "wins": 22,
+        "losses": 17,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 17,
+       "reversed": 22,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 23,
+       "reversed": 16,
+       "any_tie": 0
+      }
+     },
+     "event_vs_td": {
+      "virtual": {
+       "wins": 16,
+       "losses": 23,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 26,
+       "losses": 13,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 25,
+        "losses": 14,
+        "ties": 0
+       },
+       {
+        "wins": 24,
+        "losses": 15,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 22,
+       "reversed": 17,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 29,
+       "reversed": 10,
+       "any_tie": 0
+      }
+     },
+     "event_vs_velocity": {
+      "virtual": {
+       "wins": 19,
+       "losses": 20,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 27,
+       "losses": 12,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 23,
+        "losses": 16,
+        "ties": 0
+       },
+       {
+        "wins": 28,
+        "losses": 11,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 26,
+       "reversed": 13,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 31,
+       "reversed": 8,
+       "any_tie": 0
+      }
+     },
+     "td_vs_velocity": {
+      "virtual": {
+       "wins": 22,
+       "losses": 17,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 25,
+       "losses": 14,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 16,
+        "losses": 23,
+        "ties": 0
+       },
+       {
+        "wins": 26,
+        "losses": 13,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 23,
+       "reversed": 16,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 24,
+       "reversed": 15,
+       "any_tie": 0
+      }
+     },
+     "td_vs_score": {
+      "virtual": {
+       "wins": 18,
+       "losses": 21,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 19,
+       "losses": 20,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 16,
+        "losses": 23,
+        "ties": 0
+       },
+       {
+        "wins": 24,
+        "losses": 15,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 21,
+       "reversed": 18,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 24,
+       "reversed": 15,
+       "any_tie": 0
+      }
+     },
+     "td_vs_low": {
+      "virtual": {
+       "wins": 36,
+       "losses": 3,
+       "ties": 0
+      },
+      "ppo32": {
+       "wins": 24,
+       "losses": 15,
+       "ties": 0
+      },
+      "per_order": [
+       {
+        "wins": 23,
+        "losses": 16,
+        "ties": 0
+       },
+       {
+        "wins": 27,
+        "losses": 12,
+        "ties": 0
+       }
+      ],
+      "order_agreement": {
+       "same": 23,
+       "reversed": 16,
+       "any_tie": 0
+      },
+      "virtual_agreement": {
+       "same": 25,
+       "reversed": 14,
+       "any_tie": 0
+      }
+     }
+    },
+    "signal_contrasts": {
+     "except_swap_vs_low": {
+      "wins": 22,
+      "losses": 0,
+      "ties": 17
+     },
+     "only_labels_vs_only_td": {
+      "wins": 39,
+      "losses": 0,
+      "ties": 0
+     },
+     "only_swap_vs_low": {
+      "wins": 31,
+      "losses": 8,
+      "ties": 0
+     },
+     "only_td_vs_low": {
+      "wins": 21,
+      "losses": 18,
+      "ties": 0
+     }
+    },
+    "swap_nonzero_blocks": 39
+   },
+   "reference_agreement": {
+    "signed_vs_td": {
+     "same": 39,
+     "reversed": 0,
+     "any_tie": 0
+    },
+    "signed_vs_event": {
+     "same": 39,
+     "reversed": 0,
+     "any_tie": 0
+    },
+    "signed_vs_random": {
+     "same": 38,
+     "reversed": 1,
+     "any_tie": 0
+    },
+    "signed_vs_no_boundary": {
+     "same": 37,
+     "reversed": 2,
+     "any_tie": 0
+    },
+    "event_vs_td": {
+     "same": 39,
+     "reversed": 0,
+     "any_tie": 0
+    },
+    "event_vs_velocity": {
+     "same": 38,
+     "reversed": 1,
+     "any_tie": 0
+    },
+    "td_vs_velocity": {
+     "same": 37,
+     "reversed": 2,
+     "any_tie": 0
+    },
+    "td_vs_score": {
+     "same": 38,
+     "reversed": 1,
+     "any_tie": 0
+    },
+    "td_vs_low": {
+     "same": 37,
+     "reversed": 2,
+     "any_tie": 0
+    }
+   }
+  }
+ }
+}
