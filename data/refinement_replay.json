@@ -1,0 +1,93 @@
+{
+  "seed": 8011,
+  "update": 512,
+  "steps": 320,
+  "held_out_worlds": 16,
+  "quota": 4,
+  "step_ms": {
+    "L": 0.4,
+    "H": 0.2,
+    "F": 0.1,
+    "Q": 0.05
+  },
+  "scope": "One-action branches from H prefixes. Binary training signal only.",
+  "coupled": {
+    "panel": "sensitivity_sync.npz",
+    "sha256": "87b934f3c9699eeb47ff027635b9b2731255c8b1732564e5e28895e9eecf123d",
+    "choices_sha256": "b306eca6388b82dc5eb783f5f137a6d7019313debdfbb5619fe709d6412e3493",
+    "by_reference": {
+      "H": {
+        "positions": 5120,
+        "all_low_mismatch": 38,
+        "all_high_mismatch": 0,
+        "both_mismatch": 0,
+        "selected_toward": 37,
+        "selected_away": 0,
+        "mixed_mismatch": 1
+      },
+      "F": {
+        "positions": 5120,
+        "all_low_mismatch": 38,
+        "all_high_mismatch": 44,
+        "both_mismatch": 22,
+        "selected_toward": 15,
+        "selected_away": 22,
+        "mixed_mismatch": 45
+      },
+      "Q": {
+        "positions": 5120,
+        "all_low_mismatch": 44,
+        "all_high_mismatch": 40,
+        "both_mismatch": 23,
+        "selected_toward": 20,
+        "selected_away": 17,
+        "mixed_mismatch": 41
+      },
+      "Q_where_F_equals_Q": {
+        "positions": 5088,
+        "all_low_mismatch": 25,
+        "all_high_mismatch": 26,
+        "both_mismatch": 11,
+        "selected_toward": 13,
+        "selected_away": 15,
+        "mixed_mismatch": 27
+      }
+    }
+  },
+  "peak": {
+    "panel": "sensitivity_check.npz",
+    "sha256": "627a48bdcb9fdf1a77bf70375068e6bc5db20da2a0f1f754e24643b143f87bad",
+    "choices_sha256": "7df4e4e57186c873b1013cb260e92a449ac58213d217681a790c6d427229693f",
+    "by_reference": {
+      "H": {
+        "positions": 5120,
+        "all_low_mismatch": 12,
+        "all_high_mismatch": 0,
+        "both_mismatch": 0,
+        "selected_toward": 11,
+        "selected_away": 0,
+        "mixed_mismatch": 1
+      },
+      "F": {
+        "positions": 5120,
+        "all_low_mismatch": 13,
+        "all_high_mismatch": 11,
+        "both_mismatch": 6,
+        "selected_toward": 7,
+        "selected_away": 4,
+        "mixed_mismatch": 10
+      }
+    }
+  },
+  "global_changed_steps_by_peer_shift": {
+    "32": 179,
+    "64": 192,
+    "96": 209,
+    "128": 200,
+    "160": 193,
+    "192": 204,
+    "224": 183,
+    "256": 183,
+    "288": 180
+  }
+}
