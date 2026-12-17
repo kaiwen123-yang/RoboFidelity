@@ -1,0 +1,250 @@
+{
+  "scope": "Eight matched first PPO updates. Base matches archived seeds. No convergence claim.",
+  "rows": [
+    {
+      "seed": 8231,
+      "mode": "periodic",
+      "swap": 5,
+      "advantage_flips": 41,
+      "actor_delta_pct": 0.8510717745287204,
+      "actor_delta_cos": 0.9999638050376582,
+      "warnings": 0
+    },
+    {
+      "seed": 8231,
+      "mode": "clustered",
+      "swap": 6,
+      "advantage_flips": 42,
+      "actor_delta_pct": 0.8717833688401776,
+      "actor_delta_cos": 0.9999620094621146,
+      "warnings": 0
+    },
+    {
+      "seed": 8231,
+      "mode": "low",
+      "swap": 5,
+      "advantage_flips": 41,
+      "actor_delta_pct": 0.894743310030674,
+      "actor_delta_cos": 0.99996011639131,
+      "warnings": 0
+    },
+    {
+      "seed": 8232,
+      "mode": "periodic",
+      "swap": 2,
+      "advantage_flips": 38,
+      "actor_delta_pct": 0.7641702011987028,
+      "actor_delta_cos": 0.9999708842730736,
+      "warnings": 0
+    },
+    {
+      "seed": 8232,
+      "mode": "clustered",
+      "swap": 2,
+      "advantage_flips": 37,
+      "actor_delta_pct": 0.7990071619638045,
+      "actor_delta_cos": 0.9999681048961464,
+      "warnings": 0
+    },
+    {
+      "seed": 8232,
+      "mode": "low",
+      "swap": 2,
+      "advantage_flips": 40,
+      "actor_delta_pct": 0.8388304187922564,
+      "actor_delta_cos": 0.9999648301107371,
+      "warnings": 0
+    },
+    {
+      "seed": 8233,
+      "mode": "clustered",
+      "swap": 2,
+      "advantage_flips": 44,
+      "actor_delta_pct": 0.783064874203023,
+      "actor_delta_cos": 0.9999694618108279,
+      "warnings": 0
+    },
+    {
+      "seed": 8233,
+      "mode": "low",
+      "swap": 1,
+      "advantage_flips": 44,
+      "actor_delta_pct": 0.8773799723302954,
+      "actor_delta_cos": 0.9999615095600692,
+      "warnings": 0
+    },
+    {
+      "seed": 8233,
+      "mode": "periodic",
+      "swap": 4,
+      "advantage_flips": 40,
+      "actor_delta_pct": 0.8147859732956153,
+      "actor_delta_cos": 0.999966828244721,
+      "warnings": 0
+    },
+    {
+      "seed": 8234,
+      "mode": "low",
+      "swap": 0,
+      "advantage_flips": 46,
+      "actor_delta_pct": 0.8235486678846474,
+      "actor_delta_cos": 0.9999661149142584,
+      "warnings": 0
+    },
+    {
+      "seed": 8234,
+      "mode": "periodic",
+      "swap": 1,
+      "advantage_flips": 47,
+      "actor_delta_pct": 0.776822295664627,
+      "actor_delta_cos": 0.9999698273637061,
+      "warnings": 0
+    },
+    {
+      "seed": 8234,
+      "mode": "clustered",
+      "swap": 1,
+      "advantage_flips": 38,
+      "actor_delta_pct": 0.8739556106499387,
+      "actor_delta_cos": 0.9999618788733873,
+      "warnings": 0
+    },
+    {
+      "seed": 8235,
+      "mode": "periodic",
+      "swap": 2,
+      "advantage_flips": 36,
+      "actor_delta_pct": 0.8968033987190405,
+      "actor_delta_cos": 0.9999599156771548,
+      "warnings": 1
+    },
+    {
+      "seed": 8235,
+      "mode": "clustered",
+      "swap": 1,
+      "advantage_flips": 30,
+      "actor_delta_pct": 0.8435938563649402,
+      "actor_delta_cos": 0.9999644258622759,
+      "warnings": 0
+    },
+    {
+      "seed": 8235,
+      "mode": "low",
+      "swap": 1,
+      "advantage_flips": 28,
+      "actor_delta_pct": 0.9020144710795501,
+      "actor_delta_cos": 0.9999593268850852,
+      "warnings": 0
+    },
+    {
+      "seed": 8236,
+      "mode": "periodic",
+      "swap": 6,
+      "advantage_flips": 55,
+      "actor_delta_pct": 0.8709632185439242,
+      "actor_delta_cos": 0.9999627670588865,
+      "warnings": 0
+    },
+    {
+      "seed": 8236,
+      "mode": "clustered",
+      "swap": 8,
+      "advantage_flips": 54,
+      "actor_delta_pct": 0.9704525163942421,
+      "actor_delta_cos": 0.9999538014877921,
+      "warnings": 0
+    },
+    {
+      "seed": 8236,
+      "mode": "low",
+      "swap": 4,
+      "advantage_flips": 56,
+      "actor_delta_pct": 1.0214475943667778,
+      "actor_delta_cos": 0.9999478432150009,
+      "warnings": 0
+    },
+    {
+      "seed": 8237,
+      "mode": "clustered",
+      "swap": 0,
+      "advantage_flips": 38,
+      "actor_delta_pct": 0.6699616161034756,
+      "actor_delta_cos": 0.9999778322501259,
+      "warnings": 0
+    },
+    {
+      "seed": 8237,
+      "mode": "low",
+      "swap": 1,
+      "advantage_flips": 45,
+      "actor_delta_pct": 0.8111038067094449,
+      "actor_delta_cos": 0.9999675194629462,
+      "warnings": 0
+    },
+    {
+      "seed": 8237,
+      "mode": "periodic",
+      "swap": 0,
+      "advantage_flips": 28,
+      "actor_delta_pct": 0.6538945781067315,
+      "actor_delta_cos": 0.9999786695935714,
+      "warnings": 0
+    },
+    {
+      "seed": 8238,
+      "mode": "low",
+      "swap": 3,
+      "advantage_flips": 38,
+      "actor_delta_pct": 0.8773160646979323,
+      "actor_delta_cos": 0.9999615320588511,
+      "warnings": 0
+    },
+    {
+      "seed": 8238,
+      "mode": "periodic",
+      "swap": 7,
+      "advantage_flips": 25,
+      "actor_delta_pct": 0.824781507380469,
+      "actor_delta_cos": 0.9999659862769892,
+      "warnings": 0
+    },
+    {
+      "seed": 8238,
+      "mode": "clustered",
+      "swap": 4,
+      "advantage_flips": 29,
+      "actor_delta_pct": 0.8843622589776352,
+      "actor_delta_cos": 0.9999608997599967,
+      "warnings": 0
+    }
+  ],
+  "groups": {
+    "periodic": {
+      "median_pct": 0.8197837403380421,
+      "min_pct": 0.6538945781067315,
+      "max_pct": 0.8968033987190405,
+      "wins_over_low": 8,
+      "exchange_changes": 27,
+      "sign_changes": 310,
+      "warning_windows": 1
+    },
+    "clustered": {
+      "median_pct": 0.8576886126025589,
+      "min_pct": 0.6699616161034756,
+      "max_pct": 0.9704525163942421,
+      "wins_over_low": 6,
+      "exchange_changes": 24,
+      "sign_changes": 312,
+      "warning_windows": 0
+    },
+    "low": {
+      "median_pct": 0.8773480185141138,
+      "min_pct": 0.8111038067094449,
+      "max_pct": 1.0214475943667778,
+      "wins_over_low": 0,
+      "exchange_changes": 17,
+      "sign_changes": 338,
+      "warning_windows": 0
+    }
+  }
+}

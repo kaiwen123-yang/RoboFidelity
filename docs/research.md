@@ -1,5 +1,7 @@
 # RoboFidelity 的核心研究决策
 
+**执行更新。** 参阅 [D54 前三阶段判断](rf-review.md)。本页保留最初假设与技术依据。后来的多起点证据、8015 失稳、32 步更新回放和按时刻切换的实测分别归档。
+
 [首页](../README.md) · [先导实验](../studies/adaptive/02_先导实验与推导.md) · [RF 计划](plan.md) · [已知先例](systems-literature.md)
 
 [12 月 17 日的创新判断](innovation-review.md)和[事件时刻与预算复算](event-evidence.md)补充了两个检验。简单的足力历史规则能否达到相同效果？奖励提前或推迟一拍，是否恰好越过策略更新的分段边界？

@@ -6,11 +6,21 @@
 
 RoboFidelity 研究**以学习质量为约束的可复现并行物理仿真**。核心目标是让多个独立的机器人策略共享 GPU，以更少的实际 GPU 时间达到同一外部评测标准。动作预算、物理可信度和失败率同时报告。
 
-[核心研究问题与创新判据](docs/research.md) · [单卡 48–72 小时详细计划](docs/plan.md) · [代码与数据复现](docs/reproduce.md) · [研究数据发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-basis-20261216)
+[核心研究问题与创新判据](docs/research.md) · [已审核规划](docs/go2-review-plan.md) · [代码与数据复现](docs/reproduce.md) · [D54 归档清单](docs/rf-archive.md) · [最初输入包](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-basis-20261216)
 
-## 12 月 17 日 · 开始验证前三个研究问题
+## 12 月 17 日 · 前三阶段结果
 
-首轮聚焦 Go2。先用同一训练器区分求解路径与自身波动，再追踪接触和奖励如何改变更新，最后检查固定名额下有没有可预测的精算收益。已有固定布局吞吐单独报告。原 RF 计划中的时限不再适用。
+**可复现性和学习敏感性有实测支持。现有精算收益预测器未稳定胜过简单规则。** 下一轮优先核对整批时间预算在实际训练中的效果。原计划的两天时限已取消。
+
+| 研究问题 | 主要结果 | 复核入口 |
+|---|---|---|
+| 一　已有控制差距来自哪里 | 六对历史模型两升四降。8015 末轮控制器在合批、单跑和换回原评测器后均 384/384 跌倒。失稳方向随策略镜像反转，两前膝实际动作生成方式明显影响结果。仍未确认哪次训练改动造成这种依赖 | [六起点](docs/rf-long-eval.md) · [8015 失稳](docs/rf-8015.md) · [九个训练时点](docs/rf-curve15.md) · [严格评分](docs/rf-curve-score.md) |
+| 二　哪些数值误差影响学习 | 八个新起点的首轮定序复跑均匹配。接触标签、换支奖励及其时刻均可改变策略更新，影响大小随训练阶段、数值干预及更新方式变化 | [训练消融](docs/rf-train.md) · [八起点](docs/rf-first8.md) · [容差](docs/rf-tolerance.md) · [奖励时刻](docs/rf-clock-phase.md) |
+| 三　自适应计算有没有可利用的收益 | 在相同名额下，事后可改善，事前选点未稳定胜出。有符号法在整轮回放中对简单 TD 分别胜 9/39、19/39 块。按世界拆批变慢，整批按时刻切换物理段节时 33%–34%，尚未证明训练提速 | [步长换席](docs/rf-swap.md) · [容差换席](docs/rf-swap-newton.md) · [32 步优化](docs/rf-ppo32.md) · [时刻选择](docs/rf-temporal.md) · [拆批代价](docs/rf-gpu.md) · [开环计时](docs/rf-time-gpu.md) |
+
+[阶段判断与下一步](docs/rf-review.md) · [本轮原始训练与面板](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-go2-20261217) · [8015 首次失稳时序](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-8015-20261217)
+
+**最新复核。** [12 份冻结控制器](docs/rf-time-quality.md)在三种替代时间表下的通过总数接近，但各有 43–54 个位置改变判定。[8 个起点的 32 次实际首轮训练](docs/rf-temporal-ppo.md)中，固定周期比全粗档更接近项目原档的策略更新，仍需验证长期训练质量与达标耗时。
 
 [已审核规划与范围](docs/go2-review-plan.md) · [创新判断](docs/innovation-review.md) · [奖励时刻和私有配额](docs/event-evidence.md) · [工作日志](logs/daily/2026-12-17.md)
 
