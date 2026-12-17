@@ -1,0 +1,3865 @@
+{
+  "schema": "rf.tolerance.aggregate.v1",
+  "receipts_sha256": {
+    "coupled.json": "85a14b19d05ef31bc6bcb353825ca200eafbfa7d61001ca1cc98dc314f8ad204",
+    "peak.json": "04913e5a7b3f19468f683a7c254e2a217993dbec266e344a73c2367acd5effaf",
+    "d54/coupled-16.json": "d7dc3b49d7447a81d52207571816d7a85397d73c68c8f718b5d6ac7d51cf4fca",
+    "d54/coupled-32.json": "31615785c9b99b0429ada01da3a3a89057ee49d1b951749b66b43dbfbfa00f96",
+    "d54/coupled-48.json": "63d3cf736ae12cb2ccb4a10bb3f115be03331666a41884155207dcfc34c67b67",
+    "d54/coupled-64.json": "3cb1d4d6cd9b9fc97409f87dd5f2b19086d310fdf88f87a054b937bf1f9e1a63",
+    "d54/peak-16.json": "bacc5a2b7c13030852eec30ccaef1d015594ff06e41c2587fbecc07a70361701",
+    "d54/peak-32.json": "a486d4cf152f22325fde370990d986da3791c545bc50dfe14e5a2f1191b242a8",
+    "d54/peak-48.json": "7ddb7d26b3031c9e577c2b86aeac9f2840ed52f8cf97f333db91c2ccda50ced8",
+    "d54/peak-64.json": "0ffa94f05a02bbad41a4f10ae888bd7098dee5344f6eb532c98295b863f55e6d"
+  },
+  "local": {
+    "coupled": {
+      "versions": {
+        "mujoco": "4.0.0",
+        "torch": "2.13.0+cu130",
+        "numpy": "2.5.5"
+      },
+      "offsets": [
+        0
+      ],
+      "actions": 6656,
+      "newton_grid_steps_per_arm": 665600,
+      "endpoint_probes_per_arm": 66560,
+      "statistics": {
+        "N12": {
+          "newton": 1366508,
+          "neval": 8309734,
+          "swaps": 532,
+          "locked": 427,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": 6.0229036062317665,
+          "neval_change_pct_vs_N8": 8.39204322150422
+        },
+        "N10": {
+          "newton": 1333174,
+          "neval": 7999949,
+          "swaps": 532,
+          "locked": 427,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": 3.43662714915276,
+          "neval_change_pct_vs_N8": 4.3512124188126
+        },
+        "N7": {
+          "newton": 1263911,
+          "neval": 7486763,
+          "swaps": 532,
+          "locked": 427,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -1.9372633604369693,
+          "neval_change_pct_vs_N8": -2.3427779174208796
+        },
+        "N6": {
+          "newton": 1240594,
+          "neval": 7332140,
+          "swaps": 535,
+          "locked": 427,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -3.746353423127058,
+          "neval_change_pct_vs_N8": -4.3596779648879425
+        },
+        "N4": {
+          "newton": 1262198,
+          "neval": 8608428,
+          "swaps": 531,
+          "locked": 427,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -2.070169449444481,
+          "neval_change_pct_vs_N8": 12.288203189802104
+        },
+        "N7fix": {
+          "newton": 1263911,
+          "neval": 7607662,
+          "swaps": 532,
+          "locked": 427,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -1.9372633604369693,
+          "neval_change_pct_vs_N8": -0.7657732102381187
+        },
+        "N6fix": {
+          "newton": 1240595,
+          "neval": 7582704,
+          "swaps": 535,
+          "locked": 427,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -3.7462758363850823,
+          "neval_change_pct_vs_N8": -1.0913249805742486
+        },
+        "repeat": {
+          "newton": 1288880,
+          "neval": 7666369,
+          "swaps": 532,
+          "locked": 427,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": 0.0,
+          "neval_change_pct_vs_N8": 0.0
+        },
+        "N8": {
+          "newton": 1288880,
+          "neval": 7666369,
+          "swaps": 532,
+          "locked": 427,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": 0.0,
+          "neval_change_pct_vs_N8": 0.0
+        },
+        "mix": {
+          "newton": 1252707,
+          "neval": 7414550,
+          "swaps": 535,
+          "locked": 427,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -2.8065452175532246,
+          "neval_change_pct_vs_N8": -3.2847231851219294
+        }
+      },
+      "warnings": 0,
+      "repeat_errors": 0,
+      "event_direction_N6_to_N8": {
+        "stable": 6656,
+        "improve": 14,
+        "harm": 0,
+        "mixed_improve": 3,
+        "mixed_harm": 0
+      },
+      "versus_N12": {
+        "N10": {
+          "swap": 0,
+          "locked": 0,
+          "support": 0,
+          "terminal": 0,
+          "any_event": 0,
+          "less_equal_more": [
+            3618,
+            3038,
+            0
+          ],
+          "abs_mean_max": {
+            "td": [
+              3.4983341510479267e-06,
+              0.00897216796875
+            ],
+            "force_N": [
+              0.024558887073698524,
+              91.68923950195312
+            ],
+            "impulse_Ns": [
+              3.1123064369995665e-06,
+              0.016895956947659663
+            ],
+            "pos_m": [
+              3.4087986275668725e-10,
+              1.8228207636639127e-06
+            ],
+            "velocity": [
+              1.7340114639626178e-05,
+              0.08330792188644409
+            ]
+          },
+          "max_td_example": {
+            "t": 245,
+            "id": 28,
+            "task": "delay_30",
+            "td_pair": [
+              -0.395477294921875,
+              -0.386505126953125
+            ],
+            "newton_pair": [
+              343,
+              404
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 0,
+              "td_sum": 0.001983642578125
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 0,
+              "td_sum": 0.00921630859375
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 0,
+              "td_sum": 0.0120849609375
+            }
+          }
+        },
+        "N7": {
+          "swap": 0,
+          "locked": 0,
+          "support": 2,
+          "terminal": 0,
+          "any_event": 2,
+          "less_equal_more": [
+            4372,
+            2281,
+            3
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.00026320952635545,
+              0.110931396484375
+            ],
+            "force_N": [
+              1.2293566662119702,
+              169.84873962402344
+            ],
+            "impulse_Ns": [
+              0.00016104061598931776,
+              0.041713419785720074
+            ],
+            "pos_m": [
+              7.445381481331029e-09,
+              1.8228207636639127e-06
+            ],
+            "velocity": [
+              0.001118075418542429,
+              0.26434794068336487
+            ]
+          },
+          "max_td_example": {
+            "t": 259,
+            "id": 8,
+            "task": "immediate_turn",
+            "td_pair": [
+              0.66961669921875,
+              0.558685302734375
+            ],
+            "newton_pair": [
+              240,
+              309
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 1,
+              "td_sum": 0.550140380859375
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 0,
+              "td_sum": 0.6925048828125
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 1,
+              "td_sum": 0.50927734375
+            }
+          }
+        },
+        "N6": {
+          "swap": 3,
+          "locked": 0,
+          "support": 12,
+          "terminal": 0,
+          "any_event": 15,
+          "less_equal_more": [
+            4825,
+            1816,
+            15
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0013109720670259916,
+              1.608001708984375
+            ],
+            "force_N": [
+              3.1150340332757107,
+              226.621826171875
+            ],
+            "impulse_Ns": [
+              0.0004373300761190907,
+              0.053452042224115814
+            ],
+            "pos_m": [
+              2.2181793992197083e-08,
+              4.698499196820194e-06
+            ],
+            "velocity": [
+              0.002873283967021042,
+              0.27460744976997375
+            ]
+          },
+          "max_td_example": {
+            "t": 329,
+            "id": 10,
+            "task": "delay_30",
+            "td_pair": [
+              1.2318115234375,
+              -0.376190185546875
+            ],
+            "newton_pair": [
+              231,
+              251
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 5,
+              "td_sum": 1.245361328125
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 3,
+              "td_sum": 2.979888916015625
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 7,
+              "td_sum": 4.500579833984375
+            }
+          }
+        },
+        "N4": {
+          "swap": 25,
+          "locked": 0,
+          "support": 45,
+          "terminal": 0,
+          "any_event": 68,
+          "less_equal_more": [
+            4107,
+            897,
+            1652
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.008138720805828389,
+              1.629608154296875
+            ],
+            "force_N": [
+              11.710197184552761,
+              321.530517578125
+            ],
+            "impulse_Ns": [
+              0.0015003892229863965,
+              0.051232609256282924
+            ],
+            "pos_m": [
+              1.4250157351352606e-07,
+              8.181594239431433e-06
+            ],
+            "velocity": [
+              0.009969764043414724,
+              0.31583255529403687
+            ]
+          },
+          "max_td_example": {
+            "t": 40,
+            "id": 8,
+            "task": "immediate_turn",
+            "td_pair": [
+              1.16558837890625,
+              -0.464019775390625
+            ],
+            "newton_pair": [
+              256,
+              307
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 35,
+              "td_sum": 29.06597900390625
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 14,
+              "td_sum": 11.214019775390625
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 19,
+              "td_sum": 13.891326904296875
+            }
+          }
+        },
+        "N7fix": {
+          "swap": 0,
+          "locked": 0,
+          "support": 2,
+          "terminal": 0,
+          "any_event": 2,
+          "less_equal_more": [
+            4372,
+            2281,
+            3
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.000263214111328125,
+              0.110931396484375
+            ],
+            "force_N": [
+              1.2293566634180024,
+              169.84873962402344
+            ],
+            "impulse_Ns": [
+              0.00016104027786720035,
+              0.04171341977630494
+            ],
+            "pos_m": [
+              7.445381481331029e-09,
+              1.8228207636639127e-06
+            ],
+            "velocity": [
+              0.00111807418021597,
+              0.26434794068336487
+            ]
+          },
+          "max_td_example": {
+            "t": 259,
+            "id": 8,
+            "task": "immediate_turn",
+            "td_pair": [
+              0.66961669921875,
+              0.558685302734375
+            ],
+            "newton_pair": [
+              240,
+              309
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 1,
+              "td_sum": 0.550140380859375
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 0,
+              "td_sum": 0.6925048828125
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 1,
+              "td_sum": 0.509307861328125
+            }
+          }
+        },
+        "N6fix": {
+          "swap": 3,
+          "locked": 0,
+          "support": 12,
+          "terminal": 0,
+          "any_event": 15,
+          "less_equal_more": [
+            4825,
+            1816,
+            15
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0013109812369713415,
+              1.608001708984375
+            ],
+            "force_N": [
+              3.1150347716712323,
+              226.621826171875
+            ],
+            "impulse_Ns": [
+              0.0004373318234391977,
+              0.053452042059777494
+            ],
+            "pos_m": [
+              2.218164969736459e-08,
+              4.698499196820194e-06
+            ],
+            "velocity": [
+              0.002873293334205917,
+              0.27460744976997375
+            ]
+          },
+          "max_td_example": {
+            "t": 329,
+            "id": 10,
+            "task": "delay_30",
+            "td_pair": [
+              1.2318115234375,
+              -0.376190185546875
+            ],
+            "newton_pair": [
+              231,
+              251
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 5,
+              "td_sum": 1.245391845703125
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 3,
+              "td_sum": 2.97991943359375
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 7,
+              "td_sum": 4.500579833984375
+            }
+          }
+        },
+        "N8": {
+          "swap": 0,
+          "locked": 0,
+          "support": 1,
+          "terminal": 0,
+          "any_event": 1,
+          "less_equal_more": [
+            4068,
+            2586,
+            2
+          ],
+          "abs_mean_max": {
+            "td": [
+              8.629377071674053e-05,
+              0.077392578125
+            ],
+            "force_N": [
+              0.42690250057225615,
+              98.60704040527344
+            ],
+            "impulse_Ns": [
+              5.100613395841832e-05,
+              0.02286588398109446
+            ],
+            "pos_m": [
+              2.3285567667992316e-09,
+              1.8228207636639127e-06
+            ],
+            "velocity": [
+              0.00034142115556460775,
+              0.15649917721748352
+            ]
+          },
+          "max_td_example": {
+            "t": 212,
+            "id": 2,
+            "task": "immediate_turn",
+            "td_pair": [
+              -0.11395263671875,
+              -0.03656005859375
+            ],
+            "newton_pair": [
+              294,
+              336
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 0,
+              "td_sum": 0.16876220703125
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 0,
+              "td_sum": 0.238983154296875
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 1,
+              "td_sum": 0.1666259765625
+            }
+          }
+        },
+        "mix": {
+          "swap": 3,
+          "locked": 0,
+          "support": 9,
+          "terminal": 0,
+          "any_event": 12,
+          "less_equal_more": [
+            4648,
+            1998,
+            10
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0011925284679119403,
+              1.608001708984375
+            ],
+            "force_N": [
+              2.553406812071514,
+              226.621826171875
+            ],
+            "impulse_Ns": [
+              0.00034696062527776977,
+              0.053452042224115814
+            ],
+            "pos_m": [
+              1.733462936871152e-08,
+              3.4301488085475285e-06
+            ],
+            "velocity": [
+              0.002300555609052971,
+              0.27460744976997375
+            ]
+          },
+          "max_td_example": {
+            "t": 329,
+            "id": 10,
+            "task": "delay_30",
+            "td_pair": [
+              1.2318115234375,
+              -0.376190185546875
+            ],
+            "newton_pair": [
+              231,
+              251
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 5,
+              "td_sum": 0.934844970703125
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 2,
+              "td_sum": 2.707794189453125
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 5,
+              "td_sum": 4.294830322265625
+            }
+          }
+        }
+      },
+      "controls": {
+        "N6_vs_N8": {
+          "swap": 3,
+          "locked": 0,
+          "support": 11,
+          "terminal": 0,
+          "any_event": 14,
+          "less_equal_more": [
+            4458,
+            2131,
+            67
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0012583228257986216,
+              1.608001708984375
+            ],
+            "force_N": [
+              2.844455770834779,
+              226.621826171875
+            ],
+            "impulse_Ns": [
+              0.00040605654300372143,
+              0.053452197130723356
+            ],
+            "pos_m": [
+              2.096767086312827e-08,
+              4.698499196820194e-06
+            ],
+            "velocity": [
+              0.0026769734415332935,
+              0.2746076285839081
+            ]
+          },
+          "max_td_example": {
+            "t": 329,
+            "id": 10,
+            "task": "delay_30",
+            "td_pair": [
+              1.2318115234375,
+              -0.376190185546875
+            ],
+            "newton_pair": [
+              231,
+              235
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 5,
+              "td_sum": 1.09271240234375
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 3,
+              "td_sum": 2.906494140625
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 6,
+              "td_sum": 4.376190185546875
+            }
+          }
+        },
+        "N7_vs_N8": {
+          "swap": 0,
+          "locked": 0,
+          "support": 1,
+          "terminal": 0,
+          "any_event": 1,
+          "less_equal_more": [
+            3710,
+            2912,
+            34
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.00018891004415658803,
+              0.110931396484375
+            ],
+            "force_N": [
+              0.872304251184687,
+              169.84869384765625
+            ],
+            "impulse_Ns": [
+              0.00011784384900381582,
+              0.04171345101823487
+            ],
+            "pos_m": [
+              5.677676844543417e-09,
+              1.800776203708665e-06
+            ],
+            "velocity": [
+              0.0008298905722550743,
+              0.2643480598926544
+            ]
+          },
+          "max_td_example": {
+            "t": 259,
+            "id": 8,
+            "task": "immediate_turn",
+            "td_pair": [
+              0.66961669921875,
+              0.558685302734375
+            ],
+            "newton_pair": [
+              240,
+              279
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 1,
+              "td_sum": 0.386932373046875
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 0,
+              "td_sum": 0.522247314453125
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 0,
+              "td_sum": 0.34820556640625
+            }
+          }
+        },
+        "N6_vs_N6fix": {
+          "swap": 0,
+          "locked": 0,
+          "support": 0,
+          "terminal": 0,
+          "any_event": 0,
+          "less_equal_more": [
+            3,
+            6650,
+            3
+          ],
+          "abs_mean_max": {
+            "td": [
+              5.501967210036058e-08,
+              3.0517578125e-05
+            ],
+            "force_N": [
+              2.632723548091375e-06,
+              0.0062541961669921875
+            ],
+            "impulse_Ns": [
+              2.8465288588781565e-09,
+              1.3307671002493748e-05
+            ],
+            "pos_m": [
+              2.453012152377946e-12,
+              7.450580596923828e-09
+            ],
+            "velocity": [
+              1.6037819844168907e-08,
+              2.509347177692689e-05
+            ]
+          },
+          "max_td_example": {
+            "t": 79,
+            "id": 12,
+            "task": "straight",
+            "td_pair": [
+              -0.2801513671875,
+              -0.280120849609375
+            ],
+            "newton_pair": [
+              284,
+              284
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 0,
+              "td_sum": 0.000213623046875
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 0,
+              "td_sum": 9.1552734375e-05
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 0,
+              "td_sum": 6.103515625e-05
+            }
+          }
+        },
+        "N7_vs_N7fix": {
+          "swap": 0,
+          "locked": 0,
+          "support": 0,
+          "terminal": 0,
+          "any_event": 0,
+          "less_equal_more": [
+            1,
+            6654,
+            1
+          ],
+          "abs_mean_max": {
+            "td": [
+              4.584972675030048e-09,
+              3.0517578125e-05
+            ],
+            "force_N": [
+              2.1585191671664899e-07,
+              0.00083160400390625
+            ],
+            "impulse_Ns": [
+              3.9511122375348723e-10,
+              2.440054784891288e-06
+            ],
+            "pos_m": [
+              0.0,
+              0.0
+            ],
+            "velocity": [
+              2.0719465482597685e-09,
+              1.1117539543192834e-05
+            ]
+          },
+          "max_td_example": {
+            "t": 110,
+            "id": 28,
+            "task": "delay_30",
+            "td_pair": [
+              0.3709716796875,
+              0.371002197265625
+            ],
+            "newton_pair": [
+              306,
+              306
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 0,
+              "td_sum": 0.0
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 0,
+              "td_sum": 0.0
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 0,
+              "td_sum": 3.0517578125e-05
+            }
+          }
+        },
+        "mix_vs_N8": {
+          "swap": 3,
+          "locked": 0,
+          "support": 8,
+          "terminal": 0,
+          "any_event": 11,
+          "less_equal_more": [
+            3360,
+            3249,
+            47
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0011294805086576021,
+              1.608001708984375
+            ],
+            "force_N": [
+              2.2401546065946323,
+              226.621826171875
+            ],
+            "impulse_Ns": [
+              0.0003091167615844244,
+              0.053452197130723356
+            ],
+            "pos_m": [
+              1.6026743043189782e-08,
+              3.4301488085475285e-06
+            ],
+            "velocity": [
+              0.002055089747333368,
+              0.2746076285839081
+            ]
+          },
+          "max_td_example": {
+            "t": 329,
+            "id": 10,
+            "task": "delay_30",
+            "td_pair": [
+              1.2318115234375,
+              -0.376190185546875
+            ],
+            "newton_pair": [
+              231,
+              235
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 5,
+              "td_sum": 0.780792236328125
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 2,
+              "td_sum": 2.59002685546875
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 4,
+              "td_sum": 4.147003173828125
+            }
+          }
+        }
+      }
+    },
+    "peak": {
+      "versions": {
+        "mujoco": "4.0.0",
+        "torch": "2.13.0+cu130",
+        "numpy": "2.5.5"
+      },
+      "offsets": [
+        0
+      ],
+      "actions": 6656,
+      "newton_grid_steps_per_arm": 665600,
+      "endpoint_probes_per_arm": 66560,
+      "statistics": {
+        "N12": {
+          "newton": 1481119,
+          "neval": 8978182,
+          "swaps": 531,
+          "locked": 300,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": 7.361461564277971,
+          "neval_change_pct_vs_N8": 9.788703218463102
+        },
+        "N10": {
+          "newton": 1438193,
+          "neval": 8581364,
+          "swaps": 531,
+          "locked": 300,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": 4.249896525204,
+          "neval_change_pct_vs_N8": 4.936258298796292
+        },
+        "N7": {
+          "newton": 1349215,
+          "neval": 7958758,
+          "swaps": 532,
+          "locked": 300,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -2.1998270466807246,
+          "neval_change_pct_vs_N8": -2.6772101468238274
+        },
+        "N6": {
+          "newton": 1321025,
+          "neval": 7739985,
+          "swaps": 530,
+          "locked": 300,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -4.2432277467574835,
+          "neval_change_pct_vs_N8": -5.352451522996948
+        },
+        "N4": {
+          "newton": 1317050,
+          "neval": 8585281,
+          "swaps": 532,
+          "locked": 300,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -4.531362467679978,
+          "neval_change_pct_vs_N8": 4.98415689903704
+        },
+        "N7fix": {
+          "newton": 1349216,
+          "neval": 8105950,
+          "swaps": 532,
+          "locked": 300,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -2.199754559958478,
+          "neval_change_pct_vs_N8": -0.8772890933040789
+        },
+        "N6fix": {
+          "newton": 1321029,
+          "neval": 8054045,
+          "swaps": 530,
+          "locked": 300,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -4.242937799868507,
+          "neval_change_pct_vs_N8": -1.51200363134244
+        },
+        "repeat": {
+          "newton": 1379563,
+          "neval": 8177692,
+          "swaps": 531,
+          "locked": 300,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": 0.0,
+          "neval_change_pct_vs_N8": 0.0
+        },
+        "N8": {
+          "newton": 1379563,
+          "neval": 8177692,
+          "swaps": 531,
+          "locked": 300,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": 0.0,
+          "neval_change_pct_vs_N8": 0.0
+        },
+        "mix": {
+          "newton": 1335246,
+          "neval": 7848939,
+          "swaps": 531,
+          "locked": 300,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -3.2123940697162845,
+          "neval_change_pct_vs_N8": -4.020119613211159
+        }
+      },
+      "warnings": 0,
+      "repeat_errors": 0,
+      "event_direction_N6_to_N8": {
+        "stable": 6656,
+        "improve": 12,
+        "harm": 0,
+        "mixed_improve": 3,
+        "mixed_harm": 0
+      },
+      "versus_N12": {
+        "N10": {
+          "swap": 0,
+          "locked": 0,
+          "support": 0,
+          "terminal": 0,
+          "any_event": 0,
+          "less_equal_more": [
+            4144,
+            2511,
+            1
+          ],
+          "abs_mean_max": {
+            "td": [
+              7.102122673621545e-06,
+              0.014251708984375
+            ],
+            "force_N": [
+              0.030418815010657105,
+              84.19702911376953
+            ],
+            "impulse_Ns": [
+              7.387504074430092e-06,
+              0.015440249211348345
+            ],
+            "pos_m": [
+              2.2873404338820114e-10,
+              1.2028476703562774e-06
+            ],
+            "velocity": [
+              4.8453962013224336e-05,
+              0.10523355007171631
+            ]
+          },
+          "max_td_example": {
+            "t": 229,
+            "id": 22,
+            "task": "delay_30",
+            "td_pair": [
+              -0.505401611328125,
+              -0.5196533203125
+            ],
+            "newton_pair": [
+              548,
+              536
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 0,
+              "td_sum": 0.00616455078125
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 0,
+              "td_sum": 0.01129150390625
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 0,
+              "td_sum": 0.029815673828125
+            }
+          }
+        },
+        "N7": {
+          "swap": 1,
+          "locked": 0,
+          "support": 5,
+          "terminal": 0,
+          "any_event": 6,
+          "less_equal_more": [
+            4840,
+            1814,
+            2
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0004949157054607684,
+              1.60455322265625
+            ],
+            "force_N": [
+              1.6216524593048514,
+              123.57543182373047
+            ],
+            "impulse_Ns": [
+              0.00023774169302455465,
+              0.09340606969520326
+            ],
+            "pos_m": [
+              1.014778800792451e-08,
+              4.5290598791325465e-06
+            ],
+            "velocity": [
+              0.0015045949680639271,
+              0.3110498785972595
+            ]
+          },
+          "max_td_example": {
+            "t": 256,
+            "id": 28,
+            "task": "delay_30",
+            "td_pair": [
+              1.284393310546875,
+              -0.320159912109375
+            ],
+            "newton_pair": [
+              269,
+              299
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 2,
+              "td_sum": 0.401824951171875
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 1,
+              "td_sum": 0.44171142578125
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 3,
+              "td_sum": 2.45062255859375
+            }
+          }
+        },
+        "N6": {
+          "swap": 3,
+          "locked": 0,
+          "support": 11,
+          "terminal": 0,
+          "any_event": 13,
+          "less_equal_more": [
+            5150,
+            1486,
+            20
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0013440572298490084,
+              1.6121826171875
+            ],
+            "force_N": [
+              4.362751553356737,
+              189.1420135498047
+            ],
+            "impulse_Ns": [
+              0.000557902151972421,
+              0.04356479074821795
+            ],
+            "pos_m": [
+              2.6634049428592134e-08,
+              4.5290598791325465e-06
+            ],
+            "velocity": [
+              0.0038088983367309047,
+              0.28347450494766235
+            ]
+          },
+          "max_td_example": {
+            "t": 245,
+            "id": 10,
+            "task": "delay_30",
+            "td_pair": [
+              -0.25592041015625,
+              1.35626220703125
+            ],
+            "newton_pair": [
+              194,
+              223
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 5,
+              "td_sum": 2.7501220703125
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 2,
+              "td_sum": 1.365509033203125
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 6,
+              "td_sum": 4.830413818359375
+            }
+          }
+        },
+        "N4": {
+          "swap": 13,
+          "locked": 0,
+          "support": 52,
+          "terminal": 0,
+          "any_event": 62,
+          "less_equal_more": [
+            4614,
+            809,
+            1233
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.005012374657850999,
+              1.610626220703125
+            ],
+            "force_N": [
+              15.598133847746514,
+              221.66563415527344
+            ],
+            "impulse_Ns": [
+              0.0019397621116838577,
+              0.05809839565338848
+            ],
+            "pos_m": [
+              1.5478642246680043e-07,
+              8.434903065790422e-06
+            ],
+            "velocity": [
+              0.013275313856926109,
+              0.31760895252227783
+            ]
+          },
+          "max_td_example": {
+            "t": 89,
+            "id": 18,
+            "task": "straight",
+            "td_pair": [
+              -0.268218994140625,
+              1.3424072265625
+            ],
+            "newton_pair": [
+              202,
+              244
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 22,
+              "td_sum": 12.0732421875
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 16,
+              "td_sum": 7.51263427734375
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 24,
+              "td_sum": 13.7764892578125
+            }
+          }
+        },
+        "N7fix": {
+          "swap": 1,
+          "locked": 0,
+          "support": 5,
+          "terminal": 0,
+          "any_event": 6,
+          "less_equal_more": [
+            4840,
+            1814,
+            2
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0004949202904334435,
+              1.60455322265625
+            ],
+            "force_N": [
+              1.621652455937762,
+              123.57543182373047
+            ],
+            "impulse_Ns": [
+              0.00023774180951690249,
+              0.09340606973341892
+            ],
+            "pos_m": [
+              1.0147927930186321e-08,
+              4.5290598791325465e-06
+            ],
+            "velocity": [
+              0.00150459578034407,
+              0.3110498785972595
+            ]
+          },
+          "max_td_example": {
+            "t": 256,
+            "id": 28,
+            "task": "delay_30",
+            "td_pair": [
+              1.284393310546875,
+              -0.320159912109375
+            ],
+            "newton_pair": [
+              269,
+              299
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 2,
+              "td_sum": 0.40185546875
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 1,
+              "td_sum": 0.44171142578125
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 3,
+              "td_sum": 2.45062255859375
+            }
+          }
+        },
+        "N6fix": {
+          "swap": 3,
+          "locked": 0,
+          "support": 11,
+          "terminal": 0,
+          "any_event": 13,
+          "less_equal_more": [
+            5149,
+            1486,
+            21
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0013440939096304087,
+              1.6121826171875
+            ],
+            "force_N": [
+              4.362749050648954,
+              189.1420135498047
+            ],
+            "impulse_Ns": [
+              0.000557896895225354,
+              0.04356479055058937
+            ],
+            "pos_m": [
+              2.6608860225081736e-08,
+              4.5290598791325465e-06
+            ],
+            "velocity": [
+              0.0038088868495570177,
+              0.28347450494766235
+            ]
+          },
+          "max_td_example": {
+            "t": 245,
+            "id": 10,
+            "task": "delay_30",
+            "td_pair": [
+              -0.25592041015625,
+              1.35626220703125
+            ],
+            "newton_pair": [
+              194,
+              223
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 5,
+              "td_sum": 2.750244140625
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 2,
+              "td_sum": 1.365692138671875
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 6,
+              "td_sum": 4.830352783203125
+            }
+          }
+        },
+        "N8": {
+          "swap": 0,
+          "locked": 0,
+          "support": 1,
+          "terminal": 0,
+          "any_event": 1,
+          "less_equal_more": [
+            4596,
+            2058,
+            2
+          ],
+          "abs_mean_max": {
+            "td": [
+              6.776131116426908e-05,
+              0.031097412109375
+            ],
+            "force_N": [
+              0.531173490301276,
+              122.95272064208984
+            ],
+            "impulse_Ns": [
+              7.237153879493779e-05,
+              0.029170864112480155
+            ],
+            "pos_m": [
+              2.303863958474635e-09,
+              1.6635705151202274e-06
+            ],
+            "velocity": [
+              0.000470355660537148,
+              0.20035779476165771
+            ]
+          },
+          "max_td_example": {
+            "t": 150,
+            "id": 10,
+            "task": "delay_30",
+            "td_pair": [
+              0.194488525390625,
+              0.2255859375
+            ],
+            "newton_pair": [
+              522,
+              551
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 0,
+              "td_sum": 0.16595458984375
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 0,
+              "td_sum": 0.13128662109375
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 1,
+              "td_sum": 0.153778076171875
+            }
+          }
+        },
+        "mix": {
+          "swap": 2,
+          "locked": 0,
+          "support": 8,
+          "terminal": 0,
+          "any_event": 10,
+          "less_equal_more": [
+            5018,
+            1620,
+            18
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0009706433002765363,
+              1.6121826171875
+            ],
+            "force_N": [
+              3.5692902929351056,
+              189.1420135498047
+            ],
+            "impulse_Ns": [
+              0.00044881174877159797,
+              0.04356479074821795
+            ],
+            "pos_m": [
+              2.162078634801169e-08,
+              4.5290598791325465e-06
+            ],
+            "velocity": [
+              0.0030447061568264927,
+              0.28347450494766235
+            ]
+          },
+          "max_td_example": {
+            "t": 245,
+            "id": 10,
+            "task": "delay_30",
+            "td_pair": [
+              -0.25592041015625,
+              1.35626220703125
+            ],
+            "newton_pair": [
+              194,
+              223
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 3,
+              "td_sum": 0.930328369140625
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 2,
+              "td_sum": 1.0328369140625
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 5,
+              "td_sum": 4.4974365234375
+            }
+          }
+        }
+      },
+      "controls": {
+        "N6_vs_N8": {
+          "swap": 3,
+          "locked": 0,
+          "support": 10,
+          "terminal": 0,
+          "any_event": 12,
+          "less_equal_more": [
+            4733,
+            1822,
+            101
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0012938380241394043,
+              1.6121826171875
+            ],
+            "force_N": [
+              3.985640826605959,
+              189.1420135498047
+            ],
+            "impulse_Ns": [
+              0.0005125958944734783,
+              0.043564632739201414
+            ],
+            "pos_m": [
+              2.4902493223979627e-08,
+              4.5290598791325465e-06
+            ],
+            "velocity": [
+              0.0034931915115973657,
+              0.2834748327732086
+            ]
+          },
+          "max_td_example": {
+            "t": 245,
+            "id": 10,
+            "task": "delay_30",
+            "td_pair": [
+              -0.25592041015625,
+              1.35626220703125
+            ],
+            "newton_pair": [
+              194,
+              213
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 5,
+              "td_sum": 2.65228271484375
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 2,
+              "td_sum": 1.240692138671875
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 5,
+              "td_sum": 4.71881103515625
+            }
+          }
+        },
+        "N7_vs_N8": {
+          "swap": 1,
+          "locked": 0,
+          "support": 4,
+          "terminal": 0,
+          "any_event": 5,
+          "less_equal_more": [
+            4053,
+            2559,
+            44
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0004358841822697566,
+              1.60455322265625
+            ],
+            "force_N": [
+              1.133806822611055,
+              123.57543182373047
+            ],
+            "impulse_Ns": [
+              0.00017495955583125367,
+              0.09340575739358847
+            ],
+            "pos_m": [
+              8.005054989038727e-09,
+              4.5290598791325465e-06
+            ],
+            "velocity": [
+              0.0010852452581526283,
+              0.31104981899261475
+            ]
+          },
+          "max_td_example": {
+            "t": 256,
+            "id": 28,
+            "task": "delay_30",
+            "td_pair": [
+              1.284393310546875,
+              -0.320159912109375
+            ],
+            "newton_pair": [
+              269,
+              291
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 2,
+              "td_sum": 0.276336669921875
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 1,
+              "td_sum": 0.31640625
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 2,
+              "td_sum": 2.308502197265625
+            }
+          }
+        },
+        "N6_vs_N6fix": {
+          "swap": 0,
+          "locked": 0,
+          "support": 0,
+          "terminal": 0,
+          "any_event": 0,
+          "less_equal_more": [
+            7,
+            6643,
+            6
+          ],
+          "abs_mean_max": {
+            "td": [
+              7.335956280048077e-08,
+              3.0517578125e-05
+            ],
+            "force_N": [
+              1.0195257625757502e-05,
+              0.01650238037109375
+            ],
+            "impulse_Ns": [
+              1.3440253402973798e-08,
+              2.27021273864203e-05
+            ],
+            "pos_m": [
+              3.406314600043267e-11,
+              1.2287812012345967e-07
+            ],
+            "velocity": [
+              6.735951809216088e-08,
+              8.786503894953057e-05
+            ]
+          },
+          "max_td_example": {
+            "t": 1,
+            "id": 14,
+            "task": "immediate_turn",
+            "td_pair": [
+              -1.25567626953125,
+              -1.255645751953125
+            ],
+            "newton_pair": [
+              123,
+              123
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 0,
+              "td_sum": 0.0001220703125
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 0,
+              "td_sum": 0.000244140625
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 0,
+              "td_sum": 0.0001220703125
+            }
+          }
+        },
+        "N7_vs_N7fix": {
+          "swap": 0,
+          "locked": 0,
+          "support": 0,
+          "terminal": 0,
+          "any_event": 0,
+          "less_equal_more": [
+            2,
+            6653,
+            1
+          ],
+          "abs_mean_max": {
+            "td": [
+              4.584972675030048e-09,
+              3.0517578125e-05
+            ],
+            "force_N": [
+              8.542780191279375e-07,
+              0.0039520263671875
+            ],
+            "impulse_Ns": [
+              2.0402822572121554e-10,
+              4.932947934577214e-07
+            ],
+            "pos_m": [
+              1.3992226181121974e-13,
+              9.313225746154785e-10
+            ],
+            "velocity": [
+              1.319623623949382e-09,
+              2.649632961038151e-06
+            ]
+          },
+          "max_td_example": {
+            "t": 114,
+            "id": 24,
+            "task": "straight",
+            "td_pair": [
+              1.679931640625,
+              1.679901123046875
+            ],
+            "newton_pair": [
+              118,
+              118
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 0,
+              "td_sum": 3.0517578125e-05
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 0,
+              "td_sum": 0.0
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 0,
+              "td_sum": 0.0
+            }
+          }
+        },
+        "mix_vs_N8": {
+          "swap": 2,
+          "locked": 0,
+          "support": 7,
+          "terminal": 0,
+          "any_event": 9,
+          "less_equal_more": [
+            3552,
+            3024,
+            80
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0009132440273578351,
+              1.6121826171875
+            ],
+            "force_N": [
+              3.132865817937552,
+              189.1420135498047
+            ],
+            "impulse_Ns": [
+              0.000389934130308781,
+              0.043564632739201414
+            ],
+            "pos_m": [
+              1.965780616950785e-08,
+              4.5290598791325465e-06
+            ],
+            "velocity": [
+              0.0026542847369088315,
+              0.2834748327732086
+            ]
+          },
+          "max_td_example": {
+            "t": 245,
+            "id": 10,
+            "task": "delay_30",
+            "td_pair": [
+              -0.25592041015625,
+              1.35626220703125
+            ],
+            "newton_pair": [
+              194,
+              213
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 2496,
+              "events": 3,
+              "td_sum": 0.797271728515625
+            },
+            "immediate_turn": {
+              "actions": 2080,
+              "events": 2,
+              "td_sum": 0.90655517578125
+            },
+            "delay_30": {
+              "actions": 2080,
+              "events": 4,
+              "td_sum": 4.374725341796875
+            }
+          }
+        }
+      }
+    }
+  },
+  "d54": {
+    "coupled": {
+      "versions": {
+        "mujoco": "4.0.0",
+        "torch": "2.8.0+cu128",
+        "numpy": "2.3.2"
+      },
+      "offsets": [
+        16,
+        32,
+        48,
+        64
+      ],
+      "actions": 26624,
+      "newton_grid_steps_per_arm": 2662400,
+      "endpoint_probes_per_arm": 266240,
+      "statistics": {
+        "N12": {
+          "newton": 5392189,
+          "neval": 32849353,
+          "swaps": 2128,
+          "locked": 1418,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": 5.782481410734142,
+          "neval_change_pct_vs_N8": 8.16421106022409
+        },
+        "N10": {
+          "newton": 5268705,
+          "neval": 31668367,
+          "swaps": 2127,
+          "locked": 1418,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": 3.3600062462836755,
+          "neval_change_pct_vs_N8": 4.2755372418030735
+        },
+        "N7": {
+          "newton": 5000220,
+          "neval": 29674846,
+          "swaps": 2129,
+          "locked": 1418,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -1.9070586732807149,
+          "neval_change_pct_vs_N8": -2.288598928458452
+        },
+        "N6": {
+          "newton": 4910313,
+          "neval": 29058480,
+          "swaps": 2122,
+          "locked": 1418,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -3.6708294825373855,
+          "neval_change_pct_vs_N8": -4.318128767732487
+        },
+        "N4": {
+          "newton": 5005956,
+          "neval": 34341902,
+          "swaps": 2135,
+          "locked": 1418,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -1.7945314021906356,
+          "neval_change_pct_vs_N8": 13.078779242243566
+        },
+        "N7fix": {
+          "newton": 5000219,
+          "neval": 30141009,
+          "swaps": 2129,
+          "locked": 1418,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -1.9070782910058037,
+          "neval_change_pct_vs_N8": -0.753647749344899
+        },
+        "N6fix": {
+          "newton": 4910299,
+          "neval": 30023923,
+          "swaps": 2122,
+          "locked": 1418,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -3.671104130688574,
+          "neval_change_pct_vs_N8": -1.1391809078274306
+        },
+        "repeat": {
+          "newton": 5097431,
+          "neval": 30369891,
+          "swaps": 2129,
+          "locked": 1418,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": 0.0,
+          "neval_change_pct_vs_N8": 0.0
+        },
+        "N8": {
+          "newton": 5097431,
+          "neval": 30369891,
+          "swaps": 2129,
+          "locked": 1418,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": 0.0,
+          "neval_change_pct_vs_N8": 0.0
+        },
+        "mix": {
+          "newton": 4956809,
+          "neval": 29381167,
+          "swaps": 2124,
+          "locked": 1418,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -2.758683736964762,
+          "neval_change_pct_vs_N8": -3.255606021108204
+        }
+      },
+      "warnings": 0,
+      "repeat_errors": 0,
+      "event_direction_N6_to_N8": {
+        "stable": 26622,
+        "improve": 64,
+        "harm": 2,
+        "mixed_improve": 16,
+        "mixed_harm": 0
+      },
+      "versus_N12": {
+        "N10": {
+          "swap": 1,
+          "locked": 0,
+          "support": 1,
+          "terminal": 0,
+          "any_event": 2,
+          "less_equal_more": [
+            14233,
+            12391,
+            0
+          ],
+          "abs_mean_max": {
+            "td": [
+              6.344914436340332e-05,
+              1.600982666015625
+            ],
+            "force_N": [
+              0.025902936559689876,
+              86.93065643310547
+            ],
+            "impulse_Ns": [
+              2.72412997762142e-06,
+              0.015807958931541854
+            ],
+            "pos_m": [
+              1.9506786805133471e-10,
+              1.215792281072936e-06
+            ],
+            "velocity": [
+              1.8286019418471287e-05,
+              0.09790164977312088
+            ]
+          },
+          "max_td_example": {
+            "t": 263,
+            "id": 134,
+            "task": "immediate_turn",
+            "td_pair": [
+              -0.8974609375,
+              0.703521728515625
+            ],
+            "newton_pair": [
+              283,
+              292
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 0,
+              "td_sum": 0.049163818359375
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 1,
+              "td_sum": 1.623748779296875
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 1,
+              "td_sum": 0.016357421875
+            }
+          }
+        },
+        "N7": {
+          "swap": 13,
+          "locked": 0,
+          "support": 12,
+          "terminal": 0,
+          "any_event": 24,
+          "less_equal_more": [
+            17214,
+            9401,
+            9
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0009956061840057373,
+              1.62921142578125
+            ],
+            "force_N": [
+              1.1215913571325542,
+              168.4470977783203
+            ],
+            "impulse_Ns": [
+              0.00014824051851139477,
+              0.05156446702063011
+            ],
+            "pos_m": [
+              7.000912481291311e-09,
+              3.1241306714946404e-06
+            ],
+            "velocity": [
+              0.0009851432106204362,
+              0.3023342490196228
+            ]
+          },
+          "max_td_example": {
+            "t": 295,
+            "id": 96,
+            "task": "straight",
+            "td_pair": [
+              -0.709747314453125,
+              0.919464111328125
+            ],
+            "newton_pair": [
+              182,
+              190
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 9,
+              "td_sum": 11.29339599609375
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 5,
+              "td_sum": 6.655975341796875
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 10,
+              "td_sum": 8.557647705078125
+            }
+          }
+        },
+        "N6": {
+          "swap": 30,
+          "locked": 0,
+          "support": 41,
+          "terminal": 0,
+          "any_event": 69,
+          "less_equal_more": [
+            19082,
+            7468,
+            74
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.002359851048542903,
+              1.623077392578125
+            ],
+            "force_N": [
+              3.050106698062826,
+              248.82081604003906
+            ],
+            "impulse_Ns": [
+              0.000401293822826317,
+              0.056254954780693645
+            ],
+            "pos_m": [
+              2.0400023434936038e-08,
+              1.0801193639053963e-05
+            ],
+            "velocity": [
+              0.0026715949475658255,
+              0.30991658568382263
+            ]
+          },
+          "max_td_example": {
+            "t": 192,
+            "id": 42,
+            "task": "straight",
+            "td_pair": [
+              -0.212249755859375,
+              1.41082763671875
+            ],
+            "newton_pair": [
+              288,
+              349
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 24,
+              "td_sum": 28.382476806640625
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 24,
+              "td_sum": 14.795318603515625
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 21,
+              "td_sum": 19.65087890625
+            }
+          }
+        },
+        "N4": {
+          "swap": 107,
+          "locked": 0,
+          "support": 158,
+          "terminal": 0,
+          "any_event": 252,
+          "less_equal_more": [
+            16234,
+            3540,
+            6850
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.008321815958389869,
+              1.644439697265625
+            ],
+            "force_N": [
+              11.113125869667924,
+              316.0835266113281
+            ],
+            "impulse_Ns": [
+              0.0013833772337148347,
+              0.07015627990352069
+            ],
+            "pos_m": [
+              1.3984955597141103e-07,
+              1.0772851965157315e-05
+            ],
+            "velocity": [
+              0.009231023623909354,
+              0.48565706610679626
+            ]
+          },
+          "max_td_example": {
+            "t": 46,
+            "id": 34,
+            "task": "delay_30",
+            "td_pair": [
+              -0.647125244140625,
+              0.997314453125
+            ],
+            "newton_pair": [
+              256,
+              337
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 85,
+              "td_sum": 79.064453125
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 85,
+              "td_sum": 75.19781494140625
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 82,
+              "td_sum": 67.29776000976562
+            }
+          }
+        },
+        "N7fix": {
+          "swap": 13,
+          "locked": 0,
+          "support": 12,
+          "terminal": 0,
+          "any_event": 24,
+          "less_equal_more": [
+            17214,
+            9401,
+            9
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.000995602745276231,
+              1.62921142578125
+            ],
+            "force_N": [
+              1.1215913727322073,
+              168.4470977783203
+            ],
+            "impulse_Ns": [
+              0.00014824050585998818,
+              0.051564467000090985
+            ],
+            "pos_m": [
+              7.000946931698581e-09,
+              3.1241306714946404e-06
+            ],
+            "velocity": [
+              0.000985141847916008,
+              0.3023342490196228
+            ]
+          },
+          "max_td_example": {
+            "t": 295,
+            "id": 96,
+            "task": "straight",
+            "td_pair": [
+              -0.709747314453125,
+              0.919464111328125
+            ],
+            "newton_pair": [
+              182,
+              190
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 9,
+              "td_sum": 11.29339599609375
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 5,
+              "td_sum": 6.65594482421875
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 10,
+              "td_sum": 8.557586669921875
+            }
+          }
+        },
+        "N6fix": {
+          "swap": 30,
+          "locked": 0,
+          "support": 41,
+          "terminal": 0,
+          "any_event": 69,
+          "less_equal_more": [
+            19082,
+            7468,
+            74
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.002359888874567472,
+              1.623077392578125
+            ],
+            "force_N": [
+              3.0505412892576156,
+              248.82081604003906
+            ],
+            "impulse_Ns": [
+              0.00040137217918328913,
+              0.05625495463590857
+            ],
+            "pos_m": [
+              2.0413153581745594e-08,
+              1.0801193639053963e-05
+            ],
+            "velocity": [
+              0.0026717723398227418,
+              0.30991658568382263
+            ]
+          },
+          "max_td_example": {
+            "t": 192,
+            "id": 42,
+            "task": "straight",
+            "td_pair": [
+              -0.212249755859375,
+              1.41082763671875
+            ],
+            "newton_pair": [
+              288,
+              349
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 24,
+              "td_sum": 28.3834228515625
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 24,
+              "td_sum": 14.79547119140625
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 21,
+              "td_sum": 19.650787353515625
+            }
+          }
+        },
+        "N8": {
+          "swap": 5,
+          "locked": 0,
+          "support": 2,
+          "terminal": 0,
+          "any_event": 7,
+          "less_equal_more": [
+            16024,
+            10593,
+            7
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0003757430956913875,
+              1.62921142578125
+            ],
+            "force_N": [
+              0.3739843092704317,
+              154.8898162841797
+            ],
+            "impulse_Ns": [
+              5.4126626424966495e-05,
+              0.03550417768231551
+            ],
+            "pos_m": [
+              2.2207355180668233e-09,
+              2.4209300590882776e-06
+            ],
+            "velocity": [
+              0.0003626086759678243,
+              0.23584377765655518
+            ]
+          },
+          "max_td_example": {
+            "t": 295,
+            "id": 96,
+            "task": "straight",
+            "td_pair": [
+              -0.709747314453125,
+              0.919464111328125
+            ],
+            "newton_pair": [
+              188,
+              190
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 1,
+              "td_sum": 2.162384033203125
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 3,
+              "td_sum": 5.4954833984375
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 3,
+              "td_sum": 2.345916748046875
+            }
+          }
+        },
+        "mix": {
+          "swap": 26,
+          "locked": 0,
+          "support": 29,
+          "terminal": 0,
+          "any_event": 53,
+          "less_equal_more": [
+            18333,
+            8237,
+            54
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.002002972822922927,
+              1.623077392578125
+            ],
+            "force_N": [
+              2.4290130505933822,
+              168.44766235351562
+            ],
+            "impulse_Ns": [
+              0.00031671190690716624,
+              0.056254954780693645
+            ],
+            "pos_m": [
+              1.5971810068046115e-08,
+              1.0801193639053963e-05
+            ],
+            "velocity": [
+              0.0021096144741702934,
+              0.30991658568382263
+            ]
+          },
+          "max_td_example": {
+            "t": 192,
+            "id": 42,
+            "task": "straight",
+            "td_pair": [
+              -0.212249755859375,
+              1.41082763671875
+            ],
+            "newton_pair": [
+              288,
+              349
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 21,
+              "td_sum": 24.429931640625
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 15,
+              "td_sum": 13.7662353515625
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 17,
+              "td_sum": 15.1309814453125
+            }
+          }
+        }
+      },
+      "controls": {
+        "N6_vs_N8": {
+          "swap": 29,
+          "locked": 0,
+          "support": 39,
+          "terminal": 0,
+          "any_event": 66,
+          "less_equal_more": [
+            17672,
+            8725,
+            227
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.002256044974693885,
+              1.62921142578125
+            ],
+            "force_N": [
+              2.827969806821784,
+              248.82196044921875
+            ],
+            "impulse_Ns": [
+              0.00037221910461779747,
+              0.05625367086036759
+            ],
+            "pos_m": [
+              1.9112953338971232e-08,
+              1.0801193639053963e-05
+            ],
+            "velocity": [
+              0.0024767009886494037,
+              0.3099157214164734
+            ]
+          },
+          "max_td_example": {
+            "t": 295,
+            "id": 96,
+            "task": "straight",
+            "td_pair": [
+              0.919464111328125,
+              -0.709747314453125
+            ],
+            "newton_pair": [
+              176,
+              188
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 25,
+              "td_sum": 29.71429443359375
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 23,
+              "td_sum": 12.787933349609375
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 18,
+              "td_sum": 17.562713623046875
+            }
+          }
+        },
+        "N7_vs_N8": {
+          "swap": 8,
+          "locked": 0,
+          "support": 10,
+          "terminal": 0,
+          "any_event": 17,
+          "less_equal_more": [
+            14564,
+            11960,
+            100
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0006330150824326735,
+              1.6123046875
+            ],
+            "force_N": [
+              0.7905155117310082,
+              168.4470977783203
+            ],
+            "impulse_Ns": [
+              0.00010169415806807192,
+              0.051565092180819505
+            ],
+            "pos_m": [
+              5.139390028893523e-09,
+              3.1241306714946404e-06
+            ],
+            "velocity": [
+              0.000672200939083538,
+              0.3023345172405243
+            ]
+          },
+          "max_td_example": {
+            "t": 192,
+            "id": 42,
+            "task": "straight",
+            "td_pair": [
+              -0.201507568359375,
+              1.410797119140625
+            ],
+            "newton_pair": [
+              311,
+              308
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 8,
+              "td_sum": 9.197052001953125
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 2,
+              "td_sum": 1.235870361328125
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 7,
+              "td_sum": 6.42047119140625
+            }
+          }
+        },
+        "N6_vs_N6fix": {
+          "swap": 0,
+          "locked": 0,
+          "support": 0,
+          "terminal": 0,
+          "any_event": 0,
+          "less_equal_more": [
+            11,
+            26600,
+            13
+          ],
+          "abs_mean_max": {
+            "td": [
+              6.533586061917819e-08,
+              0.0008544921875
+            ],
+            "force_N": [
+              0.0015087329806052505,
+              40.098419189453125
+            ],
+            "impulse_Ns": [
+              8.775909242851127e-08,
+              0.00229681622290423
+            ],
+            "pos_m": [
+              1.5996124296941288e-11,
+              3.520152915825747e-07
+            ],
+            "velocity": [
+              2.2588408343702056e-07,
+              0.005446820054203272
+            ]
+          },
+          "max_td_example": {
+            "t": 201,
+            "id": 90,
+            "task": "straight",
+            "td_pair": [
+              -0.507537841796875,
+              -0.508392333984375
+            ],
+            "newton_pair": [
+              358,
+              351
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 0,
+              "td_sum": 0.001251220703125
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 0,
+              "td_sum": 0.000274658203125
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 0,
+              "td_sum": 0.000213623046875
+            }
+          }
+        },
+        "N7_vs_N7fix": {
+          "swap": 0,
+          "locked": 0,
+          "support": 0,
+          "terminal": 0,
+          "any_event": 0,
+          "less_equal_more": [
+            1,
+            26622,
+            1
+          ],
+          "abs_mean_max": {
+            "td": [
+              3.4387295062725362e-09,
+              6.103515625e-05
+            ],
+            "force_N": [
+              1.1458401926434956e-07,
+              0.000370025634765625
+            ],
+            "impulse_Ns": [
+              3.5441368635775856e-11,
+              1.5743091230646655e-07
+            ],
+            "pos_m": [
+              2.7984452362243947e-13,
+              7.450580596923828e-09
+            ],
+            "velocity": [
+              2.0808148291651628e-09,
+              4.488203921937384e-05
+            ]
+          },
+          "max_td_example": {
+            "t": 213,
+            "id": 52,
+            "task": "delay_30",
+            "td_pair": [
+              -0.23150634765625,
+              -0.2314453125
+            ],
+            "newton_pair": [
+              345,
+              345
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 0,
+              "td_sum": 0.0
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 0,
+              "td_sum": 3.0517578125e-05
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 0,
+              "td_sum": 6.103515625e-05
+            }
+          }
+        },
+        "mix_vs_N8": {
+          "swap": 25,
+          "locked": 0,
+          "support": 27,
+          "terminal": 0,
+          "any_event": 50,
+          "less_equal_more": [
+            13248,
+            13202,
+            174
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.001894827072436993,
+              1.62921142578125
+            ],
+            "force_N": [
+              2.1692140897212084,
+              168.44766235351562
+            ],
+            "impulse_Ns": [
+              0.00028264014008173887,
+              0.05625367086036759
+            ],
+            "pos_m": [
+              1.4579468258980112e-08,
+              1.0801193639053963e-05
+            ],
+            "velocity": [
+              0.001876654841487555,
+              0.3099157214164734
+            ]
+          },
+          "max_td_example": {
+            "t": 295,
+            "id": 96,
+            "task": "straight",
+            "td_pair": [
+              0.919464111328125,
+              -0.709747314453125
+            ],
+            "newton_pair": [
+              176,
+              188
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 22,
+              "td_sum": 25.675140380859375
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 14,
+              "td_sum": 11.73724365234375
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 14,
+              "td_sum": 13.035491943359375
+            }
+          }
+        }
+      }
+    },
+    "peak": {
+      "versions": {
+        "mujoco": "4.0.0",
+        "torch": "2.8.0+cu128",
+        "numpy": "2.3.2"
+      },
+      "offsets": [
+        16,
+        32,
+        48,
+        64
+      ],
+      "actions": 26624,
+      "newton_grid_steps_per_arm": 2662400,
+      "endpoint_probes_per_arm": 266240,
+      "statistics": {
+        "N12": {
+          "newton": 5926004,
+          "neval": 36056475,
+          "swaps": 2120,
+          "locked": 1222,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": 7.295821223482957,
+          "neval_change_pct_vs_N8": 9.823185356134978
+        },
+        "N10": {
+          "newton": 5753375,
+          "neval": 34454735,
+          "swaps": 2120,
+          "locked": 1222,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": 4.170212411543472,
+          "neval_change_pct_vs_N8": 4.944500212555747
+        },
+        "N7": {
+          "newton": 5402387,
+          "neval": 31953778,
+          "swaps": 2118,
+          "locked": 1222,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -2.1847521986032348,
+          "neval_change_pct_vs_N8": -2.6730792701508466
+        },
+        "N6": {
+          "newton": 5289597,
+          "neval": 31067563,
+          "swaps": 2120,
+          "locked": 1222,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -4.226920188330652,
+          "neval_change_pct_vs_N8": -5.3723712616832175
+        },
+        "N4": {
+          "newton": 5266100,
+          "neval": 34260828,
+          "swaps": 2123,
+          "locked": 1223,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -4.652355255753527,
+          "neval_change_pct_vs_N8": 4.353885505964161
+        },
+        "N7fix": {
+          "newton": 5402388,
+          "neval": 32542474,
+          "swaps": 2118,
+          "locked": 1222,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -2.184734092671947,
+          "neval_change_pct_vs_N8": -0.8799902361724787
+        },
+        "N6fix": {
+          "newton": 5289601,
+          "neval": 32322347,
+          "swaps": 2120,
+          "locked": 1222,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -4.2268477646055125,
+          "neval_change_pct_vs_N8": -1.5504675449745653
+        },
+        "repeat": {
+          "newton": 5523052,
+          "neval": 32831387,
+          "swaps": 2120,
+          "locked": 1222,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": 0.0,
+          "neval_change_pct_vs_N8": 0.0
+        },
+        "N8": {
+          "newton": 5523052,
+          "neval": 32831387,
+          "swaps": 2120,
+          "locked": 1222,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": 0.0,
+          "neval_change_pct_vs_N8": 0.0
+        },
+        "mix": {
+          "newton": 5346915,
+          "neval": 31501428,
+          "swaps": 2121,
+          "locked": 1222,
+          "terminal": 0,
+          "at_cap": 0,
+          "newton_change_pct_vs_N8": -3.1891244188901324,
+          "neval_change_pct_vs_N8": -4.050876680902937
+        }
+      },
+      "warnings": 0,
+      "repeat_errors": 0,
+      "event_direction_N6_to_N8": {
+        "stable": 26624,
+        "improve": 59,
+        "harm": 0,
+        "mixed_improve": 16,
+        "mixed_harm": 0
+      },
+      "versus_N12": {
+        "N10": {
+          "swap": 0,
+          "locked": 0,
+          "support": 0,
+          "terminal": 0,
+          "any_event": 0,
+          "less_equal_more": [
+            16140,
+            10482,
+            2
+          ],
+          "abs_mean_max": {
+            "td": [
+              6.010899176964393e-06,
+              0.0406494140625
+            ],
+            "force_N": [
+              0.03739431835464739,
+              131.01429748535156
+            ],
+            "impulse_Ns": [
+              5.011702664456725e-06,
+              0.04787507648945155
+            ],
+            "pos_m": [
+              1.454333012149932e-10,
+              6.976544568715326e-07
+            ],
+            "velocity": [
+              3.375565477437616e-05,
+              0.27621421217918396
+            ]
+          },
+          "max_td_example": {
+            "t": 219,
+            "id": 72,
+            "task": "straight",
+            "td_pair": [
+              -0.152679443359375,
+              -0.112030029296875
+            ],
+            "newton_pair": [
+              385,
+              387
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 0,
+              "td_sum": 0.071136474609375
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 0,
+              "td_sum": 0.04412841796875
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 0,
+              "td_sum": 0.044769287109375
+            }
+          }
+        },
+        "N7": {
+          "swap": 2,
+          "locked": 0,
+          "support": 24,
+          "terminal": 0,
+          "any_event": 26,
+          "less_equal_more": [
+            18800,
+            7811,
+            13
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.00031438011389512283,
+              1.60113525390625
+            ],
+            "force_N": [
+              1.5753813361549804,
+              180.29434204101562
+            ],
+            "impulse_Ns": [
+              0.00020136270036194597,
+              0.04787353103247938
+            ],
+            "pos_m": [
+              9.571441009799518e-09,
+              1.0248868420603685e-05
+            ],
+            "velocity": [
+              0.0013492157004604591,
+              0.27621349692344666
+            ]
+          },
+          "max_td_example": {
+            "t": 36,
+            "id": 82,
+            "task": "delay_30",
+            "td_pair": [
+              -0.58929443359375,
+              1.0118408203125
+            ],
+            "newton_pair": [
+              273,
+              317
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 8,
+              "td_sum": 1.70452880859375
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 10,
+              "td_sum": 3.315185546875
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 8,
+              "td_sum": 3.350341796875
+            }
+          }
+        },
+        "N6": {
+          "swap": 10,
+          "locked": 0,
+          "support": 58,
+          "terminal": 0,
+          "any_event": 67,
+          "less_equal_more": [
+            20185,
+            6372,
+            67
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0010782915812272292,
+              1.6077880859375
+            ],
+            "force_N": [
+              3.889733734240648,
+              180.2944793701172
+            ],
+            "impulse_Ns": [
+              0.00048589841201543036,
+              0.056049600925863974
+            ],
+            "pos_m": [
+              2.4122971712568913e-08,
+              6.433161161112366e-06
+            ],
+            "velocity": [
+              0.0033419752327349906,
+              0.32489049434661865
+            ]
+          },
+          "max_td_example": {
+            "t": 77,
+            "id": 140,
+            "task": "immediate_turn",
+            "td_pair": [
+              1.147857666015625,
+              -0.459930419921875
+            ],
+            "newton_pair": [
+              195,
+              189
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 24,
+              "td_sum": 6.99273681640625
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 21,
+              "td_sum": 7.614654541015625
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 22,
+              "td_sum": 14.101043701171875
+            }
+          }
+        },
+        "N4": {
+          "swap": 47,
+          "locked": 1,
+          "support": 207,
+          "terminal": 0,
+          "any_event": 248,
+          "less_equal_more": [
+            18259,
+            3502,
+            4863
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.004670163759818444,
+              1.637298583984375
+            ],
+            "force_N": [
+              14.939533393785286,
+              245.02078247070312
+            ],
+            "impulse_Ns": [
+              0.001848735264738891,
+              0.07587039798902406
+            ],
+            "pos_m": [
+              1.527865196549957e-07,
+              1.6846281141624786e-05
+            ],
+            "velocity": [
+              0.012698275722606256,
+              0.48758456110954285
+            ]
+          },
+          "max_td_example": {
+            "t": 386,
+            "id": 32,
+            "task": "immediate_turn",
+            "td_pair": [
+              1.30474853515625,
+              -0.332550048828125
+            ],
+            "newton_pair": [
+              216,
+              251
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 88,
+              "td_sum": 42.695709228515625
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 75,
+              "td_sum": 40.762115478515625
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 85,
+              "td_sum": 40.880615234375
+            }
+          }
+        },
+        "N7fix": {
+          "swap": 2,
+          "locked": 0,
+          "support": 24,
+          "terminal": 0,
+          "any_event": 26,
+          "less_equal_more": [
+            18800,
+            7811,
+            13
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.00031438011389512283,
+              1.60113525390625
+            ],
+            "force_N": [
+              1.5753811336057528,
+              180.29434204101562
+            ],
+            "impulse_Ns": [
+              0.00020136284701038573,
+              0.04787353102463099
+            ],
+            "pos_m": [
+              9.571441009799518e-09,
+              1.0248868420603685e-05
+            ],
+            "velocity": [
+              0.0013492164071586845,
+              0.27621349692344666
+            ]
+          },
+          "max_td_example": {
+            "t": 36,
+            "id": 82,
+            "task": "delay_30",
+            "td_pair": [
+              -0.58929443359375,
+              1.0118408203125
+            ],
+            "newton_pair": [
+              273,
+              317
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 8,
+              "td_sum": 1.70452880859375
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 10,
+              "td_sum": 3.315155029296875
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 8,
+              "td_sum": 3.350372314453125
+            }
+          }
+        },
+        "N6fix": {
+          "swap": 10,
+          "locked": 0,
+          "support": 58,
+          "terminal": 0,
+          "any_event": 67,
+          "less_equal_more": [
+            20186,
+            6371,
+            67
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0010782938737135667,
+              1.6077880859375
+            ],
+            "force_N": [
+              3.889734130862612,
+              180.2944793701172
+            ],
+            "impulse_Ns": [
+              0.000485900848018011,
+              0.056049600900455854
+            ],
+            "pos_m": [
+              2.4125103911950577e-08,
+              6.433161161112366e-06
+            ],
+            "velocity": [
+              0.0033419730442817964,
+              0.32489049434661865
+            ]
+          },
+          "max_td_example": {
+            "t": 77,
+            "id": 140,
+            "task": "immediate_turn",
+            "td_pair": [
+              1.147857666015625,
+              -0.459930419921875
+            ],
+            "newton_pair": [
+              195,
+              189
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 24,
+              "td_sum": 6.99285888671875
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 21,
+              "td_sum": 7.614593505859375
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 22,
+              "td_sum": 14.101043701171875
+            }
+          }
+        },
+        "N8": {
+          "swap": 0,
+          "locked": 0,
+          "support": 8,
+          "terminal": 0,
+          "any_event": 8,
+          "less_equal_more": [
+            17844,
+            8775,
+            5
+          ],
+          "abs_mean_max": {
+            "td": [
+              6.388357052436241e-05,
+              0.051422119140625
+            ],
+            "force_N": [
+              0.5531916192983493,
+              159.04246520996094
+            ],
+            "impulse_Ns": [
+              6.799664884887782e-05,
+              0.03865373692586127
+            ],
+            "pos_m": [
+              3.387094238970222e-09,
+              1.0248868420603685e-05
+            ],
+            "velocity": [
+              0.00044706231316524213,
+              0.17852653563022614
+            ]
+          },
+          "max_td_example": {
+            "t": 4,
+            "id": 128,
+            "task": "immediate_turn",
+            "td_pair": [
+              0.211669921875,
+              0.160247802734375
+            ],
+            "newton_pair": [
+              540,
+              582
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 1,
+              "td_sum": 0.4368896484375
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 6,
+              "td_sum": 0.593719482421875
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 1,
+              "td_sum": 0.67022705078125
+            }
+          }
+        },
+        "mix": {
+          "swap": 9,
+          "locked": 0,
+          "support": 43,
+          "terminal": 0,
+          "any_event": 51,
+          "less_equal_more": [
+            19610,
+            6960,
+            54
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0009209112479136541,
+              1.6077880859375
+            ],
+            "force_N": [
+              3.1069243216043105,
+              180.2944793701172
+            ],
+            "impulse_Ns": [
+              0.00038604022308675484,
+              0.051111276011845064
+            ],
+            "pos_m": [
+              1.9254829904466216e-08,
+              6.433161161112366e-06
+            ],
+            "velocity": [
+              0.0026629156491091255,
+              0.27621588110923767
+            ]
+          },
+          "max_td_example": {
+            "t": 77,
+            "id": 140,
+            "task": "immediate_turn",
+            "td_pair": [
+              1.147857666015625,
+              -0.459930419921875
+            ],
+            "newton_pair": [
+              195,
+              189
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 18,
+              "td_sum": 4.554779052734375
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 17,
+              "td_sum": 6.65130615234375
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 16,
+              "td_sum": 13.312255859375
+            }
+          }
+        }
+      },
+      "controls": {
+        "N6_vs_N8": {
+          "swap": 10,
+          "locked": 0,
+          "support": 50,
+          "terminal": 0,
+          "any_event": 59,
+          "less_equal_more": [
+            18566,
+            7734,
+            324
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0010345039459375236,
+              1.607818603515625
+            ],
+            "force_N": [
+              3.5090045514494146,
+              180.2944793701172
+            ],
+            "impulse_Ns": [
+              0.00043935362460025354,
+              0.05604988369245101
+            ],
+            "pos_m": [
+              2.2487162542789086e-08,
+              1.0349567673983984e-05
+            ],
+            "velocity": [
+              0.0030328310085750584,
+              0.3248884081840515
+            ]
+          },
+          "max_td_example": {
+            "t": 77,
+            "id": 140,
+            "task": "immediate_turn",
+            "td_pair": [
+              1.147857666015625,
+              -0.4599609375
+            ],
+            "newton_pair": [
+              195,
+              180
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 23,
+              "td_sum": 6.75396728515625
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 15,
+              "td_sum": 7.1640625
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 21,
+              "td_sum": 13.624603271484375
+            }
+          }
+        },
+        "N7_vs_N8": {
+          "swap": 2,
+          "locked": 0,
+          "support": 16,
+          "terminal": 0,
+          "any_event": 18,
+          "less_equal_more": [
+            15839,
+            10606,
+            179
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.00026040008434882533,
+              1.60113525390625
+            ],
+            "force_N": [
+              1.1038026556399507,
+              180.29434204101562
+            ],
+            "impulse_Ns": [
+              0.0001439514523614205,
+              0.047873346299354136
+            ],
+            "pos_m": [
+              6.696659477553924e-09,
+              3.9557462514494546e-06
+            ],
+            "velocity": [
+              0.0009638060710860864,
+              0.2762130796909332
+            ]
+          },
+          "max_td_example": {
+            "t": 36,
+            "id": 82,
+            "task": "delay_30",
+            "td_pair": [
+              -0.58929443359375,
+              1.0118408203125
+            ],
+            "newton_pair": [
+              273,
+              290
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 7,
+              "td_sum": 1.33013916015625
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 4,
+              "td_sum": 2.788787841796875
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 7,
+              "td_sum": 2.81396484375
+            }
+          }
+        },
+        "N6_vs_N6fix": {
+          "swap": 0,
+          "locked": 0,
+          "support": 0,
+          "terminal": 0,
+          "any_event": 0,
+          "less_equal_more": [
+            14,
+            26596,
+            14
+          ],
+          "abs_mean_max": {
+            "td": [
+              7.106707646296574e-08,
+              0.00018310546875
+            ],
+            "force_N": [
+              4.372324418419828e-06,
+              0.015079498291015625
+            ],
+            "impulse_Ns": [
+              6.87587297145928e-09,
+              0.00011521843931827647
+            ],
+            "pos_m": [
+              1.3399443447165149e-11,
+              8.940696716308594e-08
+            ],
+            "velocity": [
+              4.0864698597952274e-08,
+              0.0002474542416166514
+            ]
+          },
+          "max_td_example": {
+            "t": 138,
+            "id": 62,
+            "task": "immediate_turn",
+            "td_pair": [
+              -0.05316162109375,
+              -0.0533447265625
+            ],
+            "newton_pair": [
+              151,
+              152
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 0,
+              "td_sum": 0.00054931640625
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 0,
+              "td_sum": 0.000732421875
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 0,
+              "td_sum": 0.0006103515625
+            }
+          }
+        },
+        "N7_vs_N7fix": {
+          "swap": 0,
+          "locked": 0,
+          "support": 0,
+          "terminal": 0,
+          "any_event": 0,
+          "less_equal_more": [
+            2,
+            26621,
+            1
+          ],
+          "abs_mean_max": {
+            "td": [
+              2.292486337515024e-09,
+              3.0517578125e-05
+            ],
+            "force_N": [
+              3.8557148120442156e-07,
+              0.005138397216796875
+            ],
+            "impulse_Ns": [
+              3.6445597225000156e-10,
+              4.096843969847441e-06
+            ],
+            "pos_m": [
+              0.0,
+              0.0
+            ],
+            "velocity": [
+              3.571962575167358e-09,
+              7.398863090202212e-05
+            ]
+          },
+          "max_td_example": {
+            "t": 324,
+            "id": 70,
+            "task": "delay_30",
+            "td_pair": [
+              0.099578857421875,
+              0.099609375
+            ],
+            "newton_pair": [
+              239,
+              239
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 0,
+              "td_sum": 0.0
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 0,
+              "td_sum": 3.0517578125e-05
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 0,
+              "td_sum": 3.0517578125e-05
+            }
+          }
+        },
+        "mix_vs_N8": {
+          "swap": 9,
+          "locked": 0,
+          "support": 35,
+          "terminal": 0,
+          "any_event": 43,
+          "less_equal_more": [
+            13939,
+            12435,
+            250
+          ],
+          "abs_mean_max": {
+            "td": [
+              0.0008705946115347055,
+              1.607818603515625
+            ],
+            "force_N": [
+              2.6799550019495655,
+              180.2944793701172
+            ],
+            "impulse_Ns": [
+              0.00033374733790791065,
+              0.05111138044665475
+            ],
+            "pos_m": [
+              1.7277298823730683e-08,
+              1.0349567673983984e-05
+            ],
+            "velocity": [
+              0.002314541006614359,
+              0.27621549367904663
+            ]
+          },
+          "max_td_example": {
+            "t": 77,
+            "id": 140,
+            "task": "immediate_turn",
+            "td_pair": [
+              1.147857666015625,
+              -0.4599609375
+            ],
+            "newton_pair": [
+              195,
+              180
+            ]
+          },
+          "per_task": {
+            "straight": {
+              "actions": 8736,
+              "events": 17,
+              "td_sum": 4.282257080078125
+            },
+            "immediate_turn": {
+              "actions": 9152,
+              "events": 11,
+              "td_sum": 6.165435791015625
+            },
+            "delay_30": {
+              "actions": 8736,
+              "events": 15,
+              "td_sum": 12.73101806640625
+            }
+          }
+        }
+      }
+    }
+  }
+}
