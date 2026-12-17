@@ -8,6 +8,12 @@ RoboFidelity 研究**以学习质量为约束的可复现并行物理仿真**。
 
 [核心研究问题与创新判据](docs/research.md) · [已审核规划](docs/go2-review-plan.md) · [代码与数据复现](docs/reproduce.md) · [D54 归档清单](docs/rf-archive.md) · [最初输入包](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-basis-20261216)
 
+## 12 月 17 日 · 六组 512 轮完整训练
+
+同一批八个新起点，比较原步长、全粗、周期、随机、接触事件和学习感知分配。四个混合组每 32 拍恰好保留 8 个原步长时刻。各策略独立更新，同一组策略共享物理时间表。按组独占 GPU 训练，每 64 轮保留检查点，随后在统一原档的三种停走工况下外评。
+
+[实验设计与判断标准](docs/six-design.md) · [短测与输入签名](data/six/preflight.json) · [训练收据](data/six/) · [每日工作日志](logs/daily/2026-12-17.md)
+
 ## 12 月 17 日 · 前三阶段结果
 
 **可复现性和学习敏感性有实测支持。现有精算收益预测器未稳定胜过简单规则。** 下一轮优先核对整批时间预算在实际训练中的效果。原计划的两天时限已取消。
