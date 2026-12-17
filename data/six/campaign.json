@@ -1,0 +1,24 @@
+{
+  "order": [
+    "learning",
+    "periodic",
+    "high",
+    "low",
+    "event",
+    "random"
+  ],
+  "seeds": [
+    8441,
+    8442,
+    8443,
+    8444,
+    8445,
+    8446,
+    8447,
+    8448
+  ],
+  "engine": "e2fd716ebdf50aded9c1903f716cb066c7c689c62de0f3e30e9304a9dda56982",
+  "launcher": "0f0dbbb454f9297c503ef668340ec7711b2a133ec2f6f0f4e061f7fda2956424",
+  "update_count": 512,
+  "started": 1797490887.1828096
+}
