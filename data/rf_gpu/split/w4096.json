@@ -1,0 +1,449 @@
+{
+ "schema": "rf.split.v1",
+ "n": 4096,
+ "fine": 1024,
+ "source": "f9915a9f19df9747f0422701cec4ae69be0f6bce449e979398bd27ad4dc42146",
+ "input_code": "6359d7c820b06ab6cba7f09a59ddaddd299479719b425d55c88d808a6e98e278",
+ "solver": "11929d0d6a07161efd6ed1bf978ddb5fbeabfca19a916d8f5e056d82a46a14ae",
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "inputs": "41d28e816e1f6ac97418c1e3df79d93f9db93f034afa897420630efa8044f020",
+ "mask": "934d08b54c7ca349dcfb1aef81c43b55a0fa8fb297e08b7748923c87ffe78f9c",
+ "versions": [
+  "4.2.0",
+  "4.2.0",
+  "1.20.0"
+ ],
+ "flags": 2,
+ "tolerance": 1e-08,
+ "diagnostics": {
+  "qpos": {
+   "split_vs_scatter": 0,
+   "same_step_split_vs_base": 0,
+   "coarse_vs_base": 4096
+  },
+  "qvel": {
+   "split_vs_scatter": 0,
+   "same_step_split_vs_base": 0,
+   "coarse_vs_base": 4096
+  },
+  "qacc_warmstart": {
+   "split_vs_scatter": 0,
+   "same_step_split_vs_base": 0,
+   "coarse_vs_base": 4096
+  },
+  "qfrc_constraint": {
+   "split_vs_scatter": 0,
+   "same_step_split_vs_base": 0,
+   "coarse_vs_base": 4096
+  },
+  "nefc": {
+   "split_vs_scatter": 0,
+   "same_step_split_vs_base": 0,
+   "coarse_vs_base": 629
+  },
+  "solver_niter": {
+   "split_vs_scatter": 0,
+   "same_step_split_vs_base": 0,
+   "coarse_vs_base": 1397
+  },
+  "overflow": {
+   "split_vs_scatter": 0,
+   "same_step_split_vs_base": 0,
+   "coarse_vs_base": 0
+  }
+ },
+ "endpoint": {
+  "base": "d580c96164dcbda4f550584cd314c928a60e35bc35a46c59019e482546c53a17",
+  "low": "d2d458f724b4abf809fa87a79c9086e54f413abccc74328489b12970e6563e6c",
+  "split_full": "d580c96164dcbda4f550584cd314c928a60e35bc35a46c59019e482546c53a17",
+  "split": "d909ee8ea23de115ececc41e22745db3eff44286d2e50f44c9d3682d277add24"
+ },
+ "warnings": {
+  "base": 0,
+  "low": 0,
+  "split_full": 0,
+  "split": 0
+ },
+ "timings": {
+  "base": {
+   "median_ms": 67.72299899999999,
+   "median_saving_pct": 0.0,
+   "faster_blocks": 0
+  },
+  "low": {
+   "median_ms": 37.0721845,
+   "median_saving_pct": 45.21242659720504,
+   "faster_blocks": 16
+  },
+  "split_full": {
+   "median_ms": 108.6179775,
+   "median_saving_pct": -60.576867296886725,
+   "faster_blocks": 0
+  },
+  "split": {
+   "median_ms": 80.51760099999998,
+   "median_saving_pct": -18.885685713483838,
+   "faster_blocks": 0
+  }
+ },
+ "columns": [
+  "name",
+  "ms",
+  "endpoint_matches_untimed"
+ ],
+ "blocks": [
+  [
+   [
+    "base",
+    67.659061,
+    true
+   ],
+   [
+    "low",
+    37.120436999999995,
+    true
+   ],
+   [
+    "split",
+    80.478302,
+    true
+   ],
+   [
+    "split_full",
+    108.57578,
+    true
+   ]
+  ],
+  [
+   [
+    "low",
+    36.9905,
+    true
+   ],
+   [
+    "split_full",
+    108.535827,
+    true
+   ],
+   [
+    "base",
+    67.722045,
+    true
+   ],
+   [
+    "split",
+    80.55313,
+    true
+   ]
+  ],
+  [
+   [
+    "split_full",
+    108.27121799999999,
+    true
+   ],
+   [
+    "split",
+    80.260425,
+    true
+   ],
+   [
+    "low",
+    37.131935999999996,
+    true
+   ],
+   [
+    "base",
+    67.778916,
+    true
+   ]
+  ],
+  [
+   [
+    "split",
+    80.195877,
+    true
+   ],
+   [
+    "base",
+    67.634231,
+    true
+   ],
+   [
+    "split_full",
+    108.869602,
+    true
+   ],
+   [
+    "low",
+    37.057635999999995,
+    true
+   ]
+  ],
+  [
+   [
+    "base",
+    67.606563,
+    true
+   ],
+   [
+    "low",
+    37.106224,
+    true
+   ],
+   [
+    "split",
+    80.562776,
+    true
+   ],
+   [
+    "split_full",
+    108.550219,
+    true
+   ]
+  ],
+  [
+   [
+    "low",
+    36.952605,
+    true
+   ],
+   [
+    "split_full",
+    108.791703,
+    true
+   ],
+   [
+    "base",
+    67.744129,
+    true
+   ],
+   [
+    "split",
+    80.610006,
+    true
+   ]
+  ],
+  [
+   [
+    "split_full",
+    108.182779,
+    true
+   ],
+   [
+    "split",
+    80.19382499999999,
+    true
+   ],
+   [
+    "low",
+    37.185721,
+    true
+   ],
+   [
+    "base",
+    67.723953,
+    true
+   ]
+  ],
+  [
+   [
+    "split",
+    80.25039199999999,
+    true
+   ],
+   [
+    "base",
+    67.700228,
+    true
+   ],
+   [
+    "split_full",
+    108.85439699999999,
+    true
+   ],
+   [
+    "low",
+    37.136423,
+    true
+   ]
+  ],
+  [
+   [
+    "base",
+    67.646537,
+    true
+   ],
+   [
+    "low",
+    37.066872,
+    true
+   ],
+   [
+    "split",
+    80.532862,
+    true
+   ],
+   [
+    "split_full",
+    108.646549,
+    true
+   ]
+  ],
+  [
+   [
+    "low",
+    36.924237999999995,
+    true
+   ],
+   [
+    "split_full",
+    108.839806,
+    true
+   ],
+   [
+    "base",
+    67.745137,
+    true
+   ],
+   [
+    "split",
+    80.54706399999999,
+    true
+   ]
+  ],
+  [
+   [
+    "split_full",
+    108.176532,
+    true
+   ],
+   [
+    "split",
+    79.904377,
+    true
+   ],
+   [
+    "low",
+    37.062720999999996,
+    true
+   ],
+   [
+    "base",
+    67.699862,
+    true
+   ]
+  ],
+  [
+   [
+    "split",
+    80.50233999999999,
+    true
+   ],
+   [
+    "base",
+    67.735158,
+    true
+   ],
+   [
+    "split_full",
+    108.810312,
+    true
+   ],
+   [
+    "low",
+    37.150096999999995,
+    true
+   ]
+  ],
+  [
+   [
+    "base",
+    67.574317,
+    true
+   ],
+   [
+    "low",
+    37.142399,
+    true
+   ],
+   [
+    "split",
+    80.547558,
+    true
+   ],
+   [
+    "split_full",
+    108.589406,
+    true
+   ]
+  ],
+  [
+   [
+    "low",
+    36.937706,
+    true
+   ],
+   [
+    "split_full",
+    108.761566,
+    true
+   ],
+   [
+    "base",
+    67.792189,
+    true
+   ],
+   [
+    "split",
+    80.58740999999999,
+    true
+   ]
+  ],
+  [
+   [
+    "split_full",
+    108.463572,
+    true
+   ],
+   [
+    "split",
+    80.177323,
+    true
+   ],
+   [
+    "low",
+    37.077497,
+    true
+   ],
+   [
+    "base",
+    67.781472,
+    true
+   ]
+  ],
+  [
+   [
+    "split",
+    80.62251599999999,
+    true
+   ],
+   [
+    "base",
+    67.773986,
+    true
+   ],
+   [
+    "split_full",
+    108.904884,
+    true
+   ],
+   [
+    "low",
+    37.046492,
+    true
+   ]
+  ]
+ ],
+ "scope": "20ms cold start action; serial 2ms buckets on one stream. Excludes assignment, packing, observation readback, policy and update. No training or quality claim."
+}
