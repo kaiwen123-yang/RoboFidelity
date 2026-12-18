@@ -29,3 +29,19 @@ python -B tools/rf_quality_report.py DIRECTORY
 [回测](../../tools/rf_quality_forecast.py)以历史六组与四个开发种子的 24 行拟合，在八个新方案与另外四个种子的 32 行评测。每个起点时刻和目标时刻单独拟合。固定历史和未来预算比例按开工计划取值，不使用未来实际命中时刻。主基线使用当前成功率、跌倒率、已用及计划使用的粗算比例。主预测器增加求解前估计的价值、动作、优势、裁剪和事件候选比例。对比当前成绩直接延用、训练集均值与单独指标。拟合前仅从开发样本计算标准化参数，截幅为正负四，岭系数为开发样本数的四分之一。样本很小，因此另报逐种子、逐方法与去一法结果。
 
 [优势尺度](../../tools/rf_quality_scale.py)与[同幅扰动实验](../../tools/rf_quality_stress.py)是在看到探测结果后追加的探索。只用更早的完整窗口估计优势波动，以前一窗口标准差的倒数和误差除以该标准差作为附加输入。探测场景本身为原档，使用早先的真实运动信息；不能把只读取求解前特征等同于完全不需要历史模拟。
+
+## 连续试验与附加诊断
+
+[动作前预测](../../docs/quality-signals.md)和[连续干预](../../docs/quality-branches.md)分别列出数据和限制。第 16、32 轮与初始策略的评测独立启动。连续分支不从中点评测状态继续。动态预留与数量随机以逐拍名额表的哈希和逐项相等检查配对，所有分支核对共同噪声流、小批次置乱、起点权重、完整初始物理状态以及每轮物理子步。新分支评估借用原三工况的子集，初始状态另生成，不从旧 GPU 作业中途恢复。
+
+- training.zip 包含[连续训练队列](train.json)、共同起点、每轮名额与评测细项。weights-128.zip 和 weights-448.zip 分别包含 100 份分支终点的网络与优化器，权重复查只计算散列，无需反序列化。
+- [附加实验](exploratory.json)用 extra.zip。原始指标、滞后窗口和探索量用 follow.zip 及全部 16 个 panel 输入包。以下命令从压缩包内读取，不覆盖本地文件。需 NumPy。
+
+~~~bash
+python -B tools/rf_quality_trajectory.py DIRECTORY --weights
+python -B tools/rf_quality_extra.py DIRECTORY
+python -B tools/rf_quality_scale.py DIRECTORY
+python -B tools/rf_quality_radius.py
+~~~
+
+[控制评测](../../tools/rf_quality_behavior.py) · [连续更新](../../tools/rf_quality_branch.py) · [按依赖派发与起点专用入口](../../tools/rf_quality_dispatch.py) · [后期复测](../../tools/rf_quality_extend.py) · [滚动门槛](../../tools/rf_quality_feedback.py) · [成绩复算](../../tools/rf_quality_trajectory.py)
