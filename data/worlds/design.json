@@ -1,0 +1,244 @@
+{
+  "schema": "rf.world.design.v1",
+  "identity": "2026-12-18",
+  "baseline": "abf726f11ef7c0957c9ae23b1f64fb9342a737c1",
+  "checkpoint_source": "aa41b85bfcf4a9ceb86c94c00b33a01594ebe04cec847b4da3b0a185a306dc25",
+  "checkpoints": {
+    "8441": {
+      "64": {
+        "actor": "3de0e475a4101445ea8d70bca6316e784de8ad9138398a1b124c3b4912d01a7a",
+        "checkpoint": "b72e1d7c0b5d4c3c7aea4e90f11db0f88e2144d5694408e31b2c551286e213ee"
+      },
+      "256": {
+        "actor": "37f6a83dbc805dbcc3b4408ecb0ea65b45f9afa2eb4a40f70f5ec0f015f26898",
+        "checkpoint": "099f7530f5c82aa89e8200ccaba00c5455a8d74385fe095a60b199d4ecbf37c4"
+      },
+      "384": {
+        "actor": "9800946b3c88e98db8d1414d9c13a09745f21038f01aa2f4846735a4edd5dec2",
+        "checkpoint": "a6c5d13066ce769ed6bf8a5874e1cd99d672534c2dff5436d97beaf27a0af36f"
+      },
+      "512": {
+        "actor": "dee16a6f580b224ef7956270cb4953ab7ef8c7ebbf85376aa26c170f40e83059",
+        "checkpoint": "504c913ff2d761bc140172cf400c431774aa9afca6cbf242f73323c71ed0b6bf"
+      }
+    },
+    "8442": {
+      "64": {
+        "actor": "afc918b283820129a7b5498b8e972d0c32043734f9b49d55c94ad0e1fa73d7ee",
+        "checkpoint": "df5a51978e8059277bf52b20b00e0cf5c7b50254e55ba851cffa600b9851ad09"
+      },
+      "256": {
+        "actor": "1b517662c94da4d141a76d29b675be19afcb19dd0f36b8851c6d9149985859fe",
+        "checkpoint": "f2851bd1ce3b90a282e0af8c641f530dd09915fb17c32757071147ea42525029"
+      },
+      "384": {
+        "actor": "279ceaf474e8974e443fe4dc307abdcb1167d8d2b1b0740d591b2f8e158485ba",
+        "checkpoint": "15f1c8e9eff94172d57730ed4f107cb0ef7727d5d75898bbff5cc704e1f7ce55"
+      },
+      "512": {
+        "actor": "f05d0177186a895350002be09743465051689df31de5a676213f4ea261a3f802",
+        "checkpoint": "73224b76139b435c9e590833c239c3f47f725da29eab184e47c5e2c5e2690b34"
+      }
+    },
+    "8443": {
+      "64": {
+        "actor": "743605a12fbb7c2ed65cdd6661e985755568d93455477909c8aebff15a726e32",
+        "checkpoint": "e5d68bb249370571e56eb50466a3dd26e07ca274ea1de1c5857e2c74dc75b337"
+      },
+      "256": {
+        "actor": "29dc457c66ec78f9ccdee2ae99d9822a8a55ddbdfca2acffe5f0e34bd049b55d",
+        "checkpoint": "c993da108460a85c566bf3447f873e7d6f280eb6db6a490cb1bce33ac40e7db8"
+      },
+      "384": {
+        "actor": "8ba65050835e1f3309f62331c9413785a94946adb76f6d178594dfe2e5020f67",
+        "checkpoint": "6607c15636820c631aef370f4b1de2cc9ae5186e64133e4021e0d14a0dc9544b"
+      },
+      "512": {
+        "actor": "bce0379610490e406f8494cb7713e932aaf99eeaeabe9c3961c6c53fedf0eb01",
+        "checkpoint": "a7d5034753ad67c54a47ee97022ff3721580febb103d2d3b7685df591cc977b3"
+      }
+    },
+    "8444": {
+      "64": {
+        "actor": "009d487441c9cdf01890d8818f29e55ac18d7ddd350819910e300e41ccd0f94b",
+        "checkpoint": "6a8a5aa378e8d4be6fa73c2ff27a71955e4370170abe1ec21aca42511270c70a"
+      },
+      "256": {
+        "actor": "cdd6ba766dd08257b40d71ce83346ae12745a249a78c50df76dde2ce7758aad4",
+        "checkpoint": "6e9c55308931c098d6667c11f030b29f64683359ce509463838b9afe6f5dab27"
+      },
+      "384": {
+        "actor": "220438c2382a675f2551f00f6d324f73166ee3117d97dc0bb4bbe38a98f71e34",
+        "checkpoint": "f73e4ec97dfb612ff2d78257c6c355d0d621b1ae85d4ed294672ef7d0a688648"
+      },
+      "512": {
+        "actor": "126ce1d93220a027a0a31e9b952448c9fab04ee9190ed3f3ae359a9dcd7fca71",
+        "checkpoint": "1e3fbe94036aec358c74fbcd80cfcfce51076eace56cde37d6d3a57f994b3dfc"
+      }
+    },
+    "8445": {
+      "64": {
+        "actor": "02fe4ebea3dc6ab3cfb6d0bd99a01b28edf3d5a195b1e4ce51b5062be67e72bf",
+        "checkpoint": "fb566b7d2086e17b0a3674a08a15eef4c21dc51715d70c1d6e09af3ec7728dcc"
+      },
+      "256": {
+        "actor": "0a586327af0c6f05f38313a51a228c90239382bff83dc3faec2f3c9e6deac671",
+        "checkpoint": "219a270e74ec88c135c473fe7f1524ae7ebb593fe0db3e2cbfff26a2cc97c2fa"
+      },
+      "384": {
+        "actor": "7cfcec112b7ca297362be1b2a45e9643b687178841147655a17f87e933c42a52",
+        "checkpoint": "b69245b414a72d6082087cd5fde8b1b240841dfe98468a01eb985370dbe48364"
+      },
+      "512": {
+        "actor": "cbc74b5d12dedf0e1579f389b7335b70e4a8745d2a041d061017b1c8ee6f7887",
+        "checkpoint": "691e2cc0f2d500e0149e8cb6d0806ee55867481164b46fcb6233fa8e923c15e4"
+      }
+    },
+    "8446": {
+      "64": {
+        "actor": "d67b99925bfb0fec548806230a53bf1196d8ddb6d465cefabcb6a0ed8aef2bb7",
+        "checkpoint": "6d7192ff5f11faf76864e374ef912354cea39757aa3a583f40e7828d8b787821"
+      },
+      "256": {
+        "actor": "9f19c76a9a0b571eed38bbee481ab3a2ead50a774d64ed9fe1017c5981c58d7d",
+        "checkpoint": "ec3c0f794eff3bfa324eb9b872a5acea5779283c3466740e0f4cd6ed776b4601"
+      },
+      "384": {
+        "actor": "b6f7eaa82b73b2c73c6745731e065eb3a366d2f48a0b95d252c372a90c1c91b9",
+        "checkpoint": "5fb2f4ef0a1397eb259549ee099ebe6f42b4a72e39d46124b611cd4a994258a2"
+      },
+      "512": {
+        "actor": "0612b33b74423f879688426f009eb769779480fff9fa3035c957d91fb83d3761",
+        "checkpoint": "8a29ffe92dd3749be782a45b6acdf3b245b5232a67c3c17fe71d4af297591505"
+      }
+    },
+    "8447": {
+      "64": {
+        "actor": "599faae6fefae6484c3a37e3d872168089c458d1853e7333f79fa9c3ec1cd556",
+        "checkpoint": "78f8911045ba4665193826c8475505224bd1cb57a4fb5f8dd7d010f76bb2c61d"
+      },
+      "256": {
+        "actor": "10ef655eac51c919068af4024ebd52a3bf69fe66234feb074787e88f3c984181",
+        "checkpoint": "efa8f4c576044c3fef6b39b96b2da0272009d345918f466d905b41820fd2255d"
+      },
+      "384": {
+        "actor": "396b178a50a3c54ed9f7dd9cc039fcaeee087fcf84417d9f1070fb64709655eb",
+        "checkpoint": "8eb80c27fd63c30b7003d51b919bb731d09375c380438c8fc8aedf3b601e40e9"
+      },
+      "512": {
+        "actor": "060a40b7ad7058867dd567dd3ce65c1de948cf214917aa6de8ca7dce9a073d27",
+        "checkpoint": "6ffa8fa993a1216d4896d05002071b320a0a6db59668aeb7b1f4645a55b0df28"
+      }
+    },
+    "8448": {
+      "64": {
+        "actor": "7417cdf72a2d508effc0c33cc0ec518a853150ae260e2e1bdac7f2a672624028",
+        "checkpoint": "65df5c09aebfb0d50ba4ad70695703ff1e60f3f53e336df004dcc217a4e9d755"
+      },
+      "256": {
+        "actor": "97ee313bce9a63070c038414367178270bd7057115c3204317e2c8150198ae33",
+        "checkpoint": "08e0ab13d9308ba5b919beb1bd463cfe67478e7fb6ec86ce315736f357f67491"
+      },
+      "384": {
+        "actor": "8e97c6a9e535015a6dd654b067a90d0f39c0a6ebeab6600375d482cdc05edb71",
+        "checkpoint": "1bcfe52eb2583f8514e18b591a3f5a372a13fb70372f4db171179b1f5b627cd5"
+      },
+      "512": {
+        "actor": "363629d10f6128d225007231d70909dbb243651c93aa9b2758fc13c69db0c68c",
+        "checkpoint": "20f97cbdf731a585561cca335e0eb605bcbb067afab682ce287a806fbfca317f"
+      }
+    }
+  },
+  "inputs": {
+    "tools/rf_world_state.py": "c99b848d38bd6e02bea8d625d71020c882875b4259cbf0b33a051b38e7dec343",
+    "studies/adaptive/collect.py": "1e336e528ba219fc01e72a8b99903f6d3ffea625b079e192c61e65505ce44c09",
+    "scripts/p03/cmd_common.py": "4d9aa4aae22fa7b56c37977d738fbc5f909af815e65c012e983d04cca5af78ff",
+    "scripts/p06/train.py": "3699b19d85bbe5f4ce9ee5403eee9fbfa9d188ab82d364080b81d17e00e3fa63",
+    "scripts/p06/support.py": "5054df14bf3a9a379716e9d01bf5a2c6a99e1633bb195ae6f24f0ccad39486e7",
+    "scripts/p07/objectives.py": "28e7bdfea6a010d42fe010585bee663893c361c9c1cc2a955eb2b219dfaeb33d",
+    "scripts/p08/v3_solver_test.py": "3e7b93ccf2da2b66f57a90ebf9bbebe95ac9a373ac54346401a921e1eff5a61d",
+    "robofidelity/six.py": "04e04586a1defc4d70e3a35a828a48437c62bca0ed1cd3a491ca35f9403ac0c6"
+  },
+  "seeds": [
+    8441,
+    8442,
+    8443,
+    8444,
+    8445,
+    8446,
+    8447,
+    8448
+  ],
+  "dev": [
+    8441,
+    8442,
+    8443,
+    8444
+  ],
+  "test": [
+    8445,
+    8446,
+    8447,
+    8448
+  ],
+  "updates": [
+    64,
+    256,
+    384,
+    512
+  ],
+  "starts": [
+    64,
+    160,
+    224,
+    288,
+    352
+  ],
+  "physics": {
+    "H": [
+      10,
+      1e-08
+    ],
+    "L": [
+      5,
+      1e-08
+    ],
+    "F": [
+      20,
+      1e-08
+    ],
+    "Q": [
+      40,
+      1e-08
+    ],
+    "N": [
+      10,
+      1e-06
+    ],
+    "T": [
+      10,
+      1e-12
+    ]
+  },
+  "panels": [
+    0,
+    1
+  ],
+  "worlds": 16,
+  "selected": 4,
+  "primary": "L/H, aligned 2 ms endpoints, Q reference",
+  "secondary": "N/H, T reference",
+  "components": [
+    "tracking",
+    "exchange",
+    "hold",
+    "termination",
+    "bootstrap",
+    "labels"
+  ],
+  "permutations": [
+    27101,
+    27102
+  ],
+  "scope": "New CPU rollouts from GPU weights. Frozen single-action interventions and PPO replay. No simulation speed claim."
+}
