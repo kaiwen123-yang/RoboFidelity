@@ -23,6 +23,9 @@ INPUTS={
  "pre_boundary":MAIN+("p_sign","p_clip"),
  "pre_force":MAIN+("p_force","p_motion"),
  "lag_inverse_exploratory":MAIN+("lag_inv",),
+ "radius_exploratory":MAIN+("inv_radius",),
+ "combined_exploratory":MAIN+("combined_scale",),
+ "td_ratio_exploratory":MAIN+("td_ratio",),
  "lag_adjusted_exploratory":MAIN+("lag_td","lag_value"),
  "pre_all":MAIN+("p_value","p_action","p_adv","p_clip","p_eligible"),
  "pre_all_exposure":MAIN+("x_value","x_action","x_adv","x_clip","x_eligible"),
@@ -45,6 +48,8 @@ def features(folder):
           and set(panel["records"])==set(data["records"]) and len(panel["mapping"])==448,"coverage")
     check(panel["source"]==digest(probe.__file__) and data["source"]==digest(ROOT/"tools/rf_quality_impact.py"),"source")
     entries={}
+    from tools.rf_quality_radius import features as scales
+    trial=scales()
     lag=load(BASE/"scale.json")["panels"]
     with qr.bundle(folder,"follow") as z:
         for name in ("impact.json","probe.json","models/quality.json"):
@@ -65,7 +70,7 @@ def features(folder):
             check(qr.sha(raw)==data["records"][name] and x["receipt"]==panel["records"][name] and
                   (x["arm"],x["seed"],x["update"])==group[0] and x["model"]==digest(BASE/"models/quality.json")
                   and [w["start"] for w in x["windows"]]==list(STARTS),"features")
-            row=dict(resets=x["resets"],lag_inv=ss.mean(z["inv_sigma"] for z in lag[name]),
+            row=dict(**trial[name],resets=x["resets"],lag_inv=ss.mean(z["inv_sigma"] for z in lag[name]),
                      lag_td=ss.mean(z["normalized_td"] for z in lag[name]),
                      lag_value=ss.mean(z["normalized_value"] for z in lag[name]))
             for k,n in (("pre","p_"),("measured","m_")):
