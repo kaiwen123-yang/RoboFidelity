@@ -51,3 +51,14 @@ python -B tools/rf_quality_radius.py
 ~~~bash
 python -B tools/rf_quality_confidence.py DIRECTORY
 ~~~
+
+## 复测、后续预测和完整控制表
+
+late.zip 与 late-weights.zip 包含后期 64 轮复测的起点与 100 份分支。本批从 448 轮开始，在每轮 16 个训练环境的缩小窗口上做 64 次更新。噪声、动力学状态、命令、优化顺序与测试子集均独立于第一次 32 轮队列。固定控制器检查在第 32 次更新后用 18 个场景，终点用 36 个场景，后续分母以各次实际检查为准。分支只读取第一窗口的早期指标，与当前方法之后的控制结果配对。预测值由冻结父轨迹上的每一拍求解前特征计算，不能把整个窗口内的后续观察当作首拍就已知。
+
+~~~bash
+python -B tools/rf_quality_trajectory.py DIRECTORY --late --weights
+python -B tools/rf_quality_forecast.py DIRECTORY
+~~~
+
+[32 轮复算](interventions.json) · [64 轮复算](late-summary.json) · [小批次控制结果](../../docs/quality-branches.md) · [动作探索尺度](radius-summary.json) · [补充消融](exploratory.json)
