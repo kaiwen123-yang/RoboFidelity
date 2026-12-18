@@ -40,6 +40,13 @@ INPUTS={
 }
 
 
+# Additional sensitivity check after inspecting the pre-specified comparison.
+# Omit planned and historical budget features from both paths to isolate the added signal.
+EXTRA=("pre_all","pre_boundary","pre_force","pre_value","measured_all","lag_inverse_exploratory")
+for name in EXTRA:
+    INPUTS["paired_"+name]=INPUTS["now"]+INPUTS[name][len(MAIN):]
+
+
 def features(folder):
     panel=load(BASE/"probe.json")
     data=load(BASE/"impact.json")

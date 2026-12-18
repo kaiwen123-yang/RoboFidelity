@@ -1,0 +1,44 @@
+{
+ "schema": "rf.stage.reference.v1",
+ "method": "late128",
+ "update": 384,
+ "parent": "low",
+ "sha256": "7219f233a558b828c228bea580264392183967f39b0cd26fbeb3d238cf5fd7de",
+ "equivalent_s": 140.85613441839814,
+ "new_simulation_s": 0,
+ "checkpoints": {
+  "8441": {
+   "actor": "93f6f51248cc94db36f6d39a2efde471c5b4c18a09519fe7cd772f1d0db2f853",
+   "checkpoint": "0ec85ea81f325855fb9d80e4b1360e8f0278c77fd87e8bb05f21e799bde9ae7b"
+  },
+  "8442": {
+   "actor": "9ae4b34ab3c467963d3e779242e5dda54b6bc5d1e954986224935454ac1b8e08",
+   "checkpoint": "9bc43d76796368fee2b2c5f328f5afe6119428d93df28885f556ac3d856861b8"
+  },
+  "8443": {
+   "actor": "d6973989c6739bcc31b5ac40d79c9072892f1289a2eb66a3d25833a0ca1cac8f",
+   "checkpoint": "587fe7fd8f04ba184e3c2535f642b13c88ae4f9981e71370ce39186cdad760b5"
+  },
+  "8444": {
+   "actor": "a09d3882bb12c4efda73afddba3ba63abb386e38aaa13aeb8eb994b496fc09a7",
+   "checkpoint": "326fd99ff88d335387f65d3c41c52f81e1d719ee021e0e54d4b2b514e07e7caf"
+  },
+  "8445": {
+   "actor": "35deaaad5e8803aa5b926dec0dd91d524cfe37c4fa5676a9dd36fe34e317a66a",
+   "checkpoint": "4b07b3345708f9744445d4eae7c25c4b68f4fa8505e3008158653539ffe5334f"
+  },
+  "8446": {
+   "actor": "86c77da8149d01ae30404802775e435572a2da8c76e218987043c451fe44114c",
+   "checkpoint": "d42905a0830b9ad6a7d0d5e8bc35f6195635e81f07c6ea2bb9c378a900c2dd86"
+  },
+  "8447": {
+   "actor": "ec19e44d9dd451eeca11a32042438cb5d56a3b4789f6766e45ab79b607725fc0",
+   "checkpoint": "4ab637f2b9a955a4518246e447d5c7c98cfa9162e2eeddb302b15c3d6fead48f"
+  },
+  "8448": {
+   "actor": "a49a33f08da51f161e90f850312ba2a254f04784f7304c95b560c4f16a5f2d06",
+   "checkpoint": "1433dcc8e63f8ce7c3c1350c4e4622a34d7e88ce739130dbaf6c5f5da78e42f8"
+  }
+ },
+ "adapter": "e5ed9a5b064d49d765cad154779797b1ba096d69caea846f16e482b1f718aa9a"
+}

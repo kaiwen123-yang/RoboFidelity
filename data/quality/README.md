@@ -2,6 +2,10 @@
 
 [开工设计](../../docs/quality-design.md) · [完整输入指纹](design.json) · [分批发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-quality-20261218) · [当天工作日志](../../logs/daily/2026-12-18.md)
 
+**全部完成。** [长期回测报告](../../docs/quality-results.md) · [留出预测及逐条误差](forecast.json) · [离线交互表](../../docs/quality-explorer.html) · [原 GPU 队列终验](../../docs/stage-complete.md) · [数据包摘要](bundles/)
+
+每个实验发布包按清单核对文件名、大小和 SHA-256。原始面板文件较大，若只复算预测排名与续训可单独下载 measures.zip、labels.zip、training.zip、late.zip 和权重分包。只读命令不会修改归档。回测输出包括补充的 paired_ 系列，在当前成绩模型上直接增加一个误差指标或一组分量，去掉预算特征，核查基准选择的影响。
+
 ## 如何复算动作前预测
 
 基准模型和输入分别取[逐环境共同状态](../worlds/README.md)与[跨顺序验证](../gain/README.md)。每种干预 81,920 个开发位置和 61,440 个验证位置。开发种子 8441–8444，留出种子 8445–8448。沿用旧留出面板，方法是看到前一轮结果后设计的。因此本轮定位为进一步筛选，不能当作新队列上的盲测。

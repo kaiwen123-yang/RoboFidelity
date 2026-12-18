@@ -1,5 +1,7 @@
 # 分阶段实验的输入与查证
 
+**18:00 全部完成。** [长期训练与连续达标分析](../../docs/stage-complete.md) · [896 行逐种子成绩](scores.csv) · [达标与失败分解](learning.json) · [配对统计](summary.json) · [全部评测节点索引](scores/finished.json)。下文按时间保留运行中核查记录。
+
 [七个主组与等预算比较](../../docs/stage-design.md) · [12 月 18 日工作记录](../../logs/daily/2026-12-18.md) · [上轮完整数据](../six/README.md)
 
 - [试验矩阵](design.json)绑定种子、训练器、步长规则、起点和复用结果的 SHA-256。复用上轮两组端点及四组四分之一精算预算的结果，逐组检查见[复用清单](checks/reuse.json)。
@@ -13,6 +15,14 @@
 
 ~~~bash
 python -B -m unittest discover -s tests -p "test_rf_stages.py" -v
+~~~
+
+在完整仓库上可用下面两条命令复算全量轨迹与连续达标表。仅验证末评时使用第三条。均无需访问服务器。
+
+~~~bash
+python -B tools/rf_stage_report.py data/stages
+python -B tools/rf_stage_learning.py
+python -B tools/rf_stage_endpoints.py
 ~~~
 
 ## 切换与离线诊断
@@ -37,7 +47,7 @@ python -B tools/rf_stage_replay.py path/to/learning.tar.zst
 
 [传输程序](../../tools/rf_stage_publish.py)只读取本批指定文件。每组完成后核对训练收据、压缩包字节数、SHA-256 及 100 个成员名称，再上传 GitHub Release 并读回摘要。已存在的不同内容一律保留并报错。由具备 SSH 与 GitHub 授权的本机运行。全部交付或 12 小时后退出，不写每日工作日志。中断不影响 D54 的训练和评测。
 
-全部结果通过后，stage-evidence.zip 内提供 full/finished.json、records、scores、summary.json 和 scores.csv。分开报告控制质量、整组训练用时、按原价折算的评测时间和新增评测时间。14 个方法 × 8 个时点 × 8 个种子共 896 行。取得完整包后将其解压到空目录，执行下列命令，将目录参数替换为实际路径。无需显卡或下载权重。
+现已通过全部核验，stage-evidence.zip 内提供 full/finished.json、records、scores、summary.json 和 scores.csv。分开报告控制质量、整组训练用时、按原价折算的评测时间和新增评测时间。14 个方法 × 8 个时点 × 8 个种子共 896 行。取得完整包后将其解压到空目录，执行下列命令，将目录参数替换为实际路径。无需显卡或下载权重。
 
 ~~~bash
 python -B tools/rf_stage_report.py path/to/extracted-evidence
