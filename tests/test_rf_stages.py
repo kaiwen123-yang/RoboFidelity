@@ -153,6 +153,19 @@ class Stages(unittest.TestCase):
             self.assertEqual(v["prefix"],dict(parent="high",end=8,first_mismatch=None,
                                              unequal_records=0,different_actors=[]))
 
+    def test_transfer_waits_for_client_and_keeps_binary(self):
+        payload=b"\x00\x04\r\n\x80\xff"
+        def client(cmd,*,stdin,stdout,timeout,check):
+            self.assertEqual(stdin,publish.subprocess.DEVNULL)
+            self.assertEqual(timeout,10)
+            self.assertTrue(check)
+            stdout.write(payload)
+        with patch.object(publish.subprocess,"run",side_effect=client):
+            self.assertEqual(publish.remote("fixture","/fixture/stages18","cat sample",10),payload)
+        with patch.object(publish.subprocess,"run",side_effect=publish.subprocess.TimeoutExpired("ssh",10)):
+            with self.assertRaises(publish.subprocess.TimeoutExpired):
+                publish.remote("fixture","/fixture/stages18","cat sample",10)
+
     def test_release_never_replaces(self):
         path=BASE/"design.json"
         match=(path.stat().st_size,"sha256:"+digest(path))
