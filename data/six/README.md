@@ -4,6 +4,17 @@
 
 每个处理有八份独立的策略、随机数和优化器。八份共享物理批次，每个决策选一个全批精度。每组只运行一波。训练、归档和末评分别有时钟，分时执行各组训练，全部训练完成后统一外评。以下命令以完成后的目录为输入。任何中间收据都不代表控制达标。
 
+## 已完成的结果
+
+[六组对照报告](../../docs/six-results.md) · [总表](summary.json) · [384 行成绩](scores.csv) · [训练收据](training/) · [外评结果和计时](evaluation/) · [完成标记](finished.json) · [12 月 18 日的复算记录](../../logs/daily/2026-12-18.md)
+
+[六份归档](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-six-20261217)按方法命名，每包 100 个成员。各自的字节数和 SHA-256 见 training/ 下对应 JSON 的 archive 字段。压缩位图按字节低位优先存放，首位对应第 64 号世界。以下命令在仓库根目录运行。第一条不需要训练包；第二条需要 zstd，ARCHIVES 为包含六个 .tar.zst 文件的目录，不解压到磁盘。
+
+~~~bash
+python -B tools/rf_six_receipts.py
+python -B tools/rf_six_receipts.py --archives "$ARCHIVES"
+~~~
+
 ## 核验范围
 
 - [训练导出](../../tools/rf_six_export.py)按单个处理读取指定更新之前的进度，包括起点、每 64 轮指标、每份检查点、精算总数、按位置的频数、被配额强制的选择和警告。在 D54 用 CPU 重新读权重，核 Adam 步数及控制网络指纹，验证分值回放能重建整份名单。训练完成后另存每组 100 文件的原始证据包。
@@ -13,7 +24,7 @@
 
 ## 复算命令
 
-在仓库根目录用 Python 3.10+ 可做不需要显卡的检查。对照尚未全部完成时，前两项测试仍可用，最后的汇总需要训练和评分收据齐备。
+在仓库根目录用 Python 3.10+ 可做不需要显卡的检查。最后一条命令重算所有指标并逐项核对已签入的汇总和表格。
 
 ~~~bash
 python -B -m unittest discover -s tests -p 'test_rf_six*.py'
