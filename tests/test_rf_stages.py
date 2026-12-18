@@ -2,10 +2,12 @@
 import copy
 from pathlib import Path
 import unittest
+from unittest.mock import patch
 
 from robofidelity import stages as s
 from robofidelity.six import digest
-from tools import rf_stage_eval, rf_stage_finish, rf_stage_train
+from tools import rf_stage_eval, rf_stage_finish, rf_stage_train, rf_stage_report as report
+from tools import rf_stage_publish as publish
 from tools.rf_six_campaign import load
 from tools.rf_stage_audit import check_blocks
 
@@ -94,6 +96,41 @@ class Stages(unittest.TestCase):
         bad["learners"]["8444"]["prefix"]["first_mismatch"]=100
         self.assertFalse(rf_stage_eval.reusable("late128",128,bad,y))
         self.assertTrue(rf_stage_eval.reusable("late128",64,bad,y))
+
+    def test_score_equivalence(self):
+        rec=report.historical("learning")
+        data=load(report.old.BASE/"evaluation/learning-512.json")
+        timer=load(report.old.BASE/"evaluation/learning-512.time")
+        clock=dict(timer,source=digest(ROOT/"tools/rf_stage_eval.py"))
+        self.assertEqual(report.fresh(data,clock,rec,512),report.old.evaluate(report.old.BASE,rec,512))
+        data["rows"][0]["checkpoint"]="changed"
+        with self.assertRaises(ValueError):
+            report.fresh(data,clock,rec,512)
+
+    def test_historical_cost_and_confirmation(self):
+        rec=report.historical("learning")
+        obs,clocks={},{}
+        for u in report.STEPS:
+            obs[u],clocks[u]=report.old.evaluate(report.old.BASE,rec,u)
+        g=report.group(rec,obs,clocks,0.)
+        self.assertEqual(g["new_eval_s"],0)
+        self.assertEqual(g["confirmed"],1)
+        self.assertEqual(g["hits"][8444],[448,512])
+        self.assertEqual(g["first_and_confirmation_s"][8444][-1],g["train_and_eval_s"])
+        self.assertEqual(g["train_and_eval_s"],load(report.old.BASE/"summary.json")
+                         ["groups"]["learning"]["train_and_eval_s"])
+
+    def test_release_never_replaces(self):
+        path=BASE/"design.json"
+        match=(path.stat().st_size,"sha256:"+digest(path))
+        with patch.object(publish,"asset_state",return_value={path.name:match}), \
+             patch.object(publish.subprocess,"run") as cmd, patch.object(publish,"say"):
+            publish.upload(path)
+            cmd.assert_not_called()
+        with patch.object(publish,"asset_state",return_value={path.name:(1,"wrong")}), \
+             patch.object(publish.subprocess,"run") as cmd, self.assertRaises(ValueError):
+            publish.upload(path)
+            cmd.assert_not_called()
 
 
 if __name__=="__main__":
