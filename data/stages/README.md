@@ -15,7 +15,23 @@
 python -B -m unittest discover -s tests -p "test_rf_stages.py" -v
 ~~~
 
+## 切换与离线诊断
+
+[320 轮](checks/late128-320.json)和[384 轮](checks/late128-384.json)继续与旧全粗组逐份匹配。384 轮以前共有 3,072 对逐轮结果、56 对策略指纹，均相同。第 385 轮进入末段全精。
+
+[切换后的八轮](checks/switch-late128.json)用[同起点比较程序](../../tools/rf_stage_switch.py)对照继续全粗的轨迹。8 份学习器均在第 385 轮首次出现指标差异。每份每轮的物理子步从 819,200 增到 1,638,400，动作数和优化次数保持一致。第 385–392 轮两组训练跌倒均为零，提精组有 3 次警告，全粗组为零。提精后 7 个起点的训练速度绝对误差略增，1 个略减。窗口短且行为会随训练更新，不能据此取代外评。
+
+[离线分配回放](checks/replay.json)只读旧学习感知组的历史分数，不调用物理求解器或更新 PPO。第一阶段两种规则都精算 1,024 次。新版有 103 轮调整了原档次数，8 轮合计均为 64。分段名额也让必须补齐的选择由 199 次升到 267 次。这里的强制是剩余拍数等于剩余名额，并不等于选错。若实训也大量补齐且不如固定递增，可优先检验是否该放宽八拍一段的限制。其他阶段精算比例不同，强制次数不能直接比较。
+
+要复算这项诊断，从[上轮归档](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-six-20261217)取得 learning.tar.zst，使用支持 zstd 的 tar。
+
+~~~bash
+python -B tools/rf_stage_replay.py path/to/learning.tar.zst
+~~~
+
 ## 分批发布和末次复算
+
+[本批发布页](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-stages-20261218)按组增加文件，等全部外评核实后解读。
 
 [传输程序](../../tools/rf_stage_publish.py)只读取本批指定文件。每组完成后核对训练收据、压缩包字节数、SHA-256 及 100 个成员名称，再上传 GitHub Release 并读回摘要。已存在的不同内容一律保留并报错。由具备 SSH 与 GitHub 授权的本机运行。全部交付或 12 小时后退出，不写每日工作日志。中断不影响 D54 的训练和评测。
 

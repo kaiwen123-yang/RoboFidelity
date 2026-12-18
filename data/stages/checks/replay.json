@@ -1,0 +1,113 @@
+{
+ "schema": "rf.stage.offline.v1",
+ "note": "Only replayed the previous learning wave's scalar scores, without a new physical trajectory or PPO. Not a quality evaluation.",
+ "origin": "2d1ff64b2623b633a6028f600da0fe6d915162b64ce3d5617c9872f9b9357d2e",
+ "scheduler": "2fab30737967b6771a54c4857e8e981cc84ab4f71de0959a3401b9161f94148c",
+ "phases": [
+  {
+   "phase": 1,
+   "reference": {
+    "fine": 1024,
+    "forced": 199,
+    "quarters": [
+     318,
+     222,
+     165,
+     319
+    ]
+   },
+   "schedule": {
+    "fine": 1024,
+    "forced": 267,
+    "quarters": [
+     207,
+     276,
+     237,
+     304
+    ]
+   },
+   "shifted": 103,
+   "minimum": 4,
+   "maximum": 12
+  },
+  {
+   "phase": 2,
+   "reference": {
+    "fine": 1024,
+    "forced": 179,
+    "quarters": [
+     319,
+     214,
+     201,
+     290
+    ]
+   },
+   "schedule": {
+    "fine": 2048,
+    "forced": 561,
+    "quarters": [
+     464,
+     529,
+     498,
+     557
+    ]
+   },
+   "shifted": 97,
+   "minimum": 12,
+   "maximum": 20
+  },
+  {
+   "phase": 3,
+   "reference": {
+    "fine": 1024,
+    "forced": 126,
+    "quarters": [
+     193,
+     305,
+     244,
+     282
+    ]
+   },
+   "schedule": {
+    "fine": 3072,
+    "forced": 1118,
+    "quarters": [
+     728,
+     772,
+     761,
+     811
+    ]
+   },
+   "shifted": 83,
+   "minimum": 22,
+   "maximum": 26
+  },
+  {
+   "phase": 4,
+   "reference": {
+    "fine": 1024,
+    "forced": 80,
+    "quarters": [
+     104,
+     356,
+     294,
+     270
+    ]
+   },
+   "schedule": {
+    "fine": 4096,
+    "forced": 0,
+    "quarters": [
+     1024,
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "shifted": 0,
+   "minimum": 32,
+   "maximum": 32
+  }
+ ],
+ "decision_count": 16384
+}
