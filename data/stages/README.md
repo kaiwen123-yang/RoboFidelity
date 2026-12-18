@@ -33,6 +33,8 @@ python -B tools/rf_stage_replay.py path/to/learning.tar.zst
 
 [本批发布页](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-stages-20261218)按组增加文件，等全部外评核实后解读。
 
+12 月 18 日首组 late128 的[448 轮检查](checks/late128-448.json)与[完整训练收据](records/late128-512.json)已通过。首组整批 1,899.73 秒，比历史全精少 28.22%，比同预算的固定周期多 0.29%。计时不含外评。切换后的 128 轮与继续全粗相比，训练跌倒计数 21 对 26，线搜索警告计数 14 对 6。两边的世界轨迹已从第 385 轮开始分开。第 448、512 轮的八个策略指纹均已改变，需新做外评。第二组 early128 自动接续，[最初八轮](checks/early128-8.json)和历史全精的 64 对进度一致。它与首组同预算，精算集中在开头，能够检验末段精算有无额外收益。
+
 [传输程序](../../tools/rf_stage_publish.py)只读取本批指定文件。每组完成后核对训练收据、压缩包字节数、SHA-256 及 100 个成员名称，再上传 GitHub Release 并读回摘要。已存在的不同内容一律保留并报错。由具备 SSH 与 GitHub 授权的本机运行。全部交付或 12 小时后退出，不写每日工作日志。中断不影响 D54 的训练和评测。
 
 全部结果通过后，stage-evidence.zip 内提供 full/finished.json、records、scores、summary.json 和 scores.csv。分开报告控制质量、整组训练用时、按原价折算的评测时间和新增评测时间。14 个方法 × 8 个时点 × 8 个种子共 896 行。取得完整包后将其解压到空目录，执行下列命令，将目录参数替换为实际路径。无需显卡或下载权重。

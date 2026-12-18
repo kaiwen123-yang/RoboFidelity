@@ -136,6 +136,23 @@ class Stages(unittest.TestCase):
         self.assertEqual(g["train_and_eval_s"],load(report.old.BASE/"summary.json")
                          ["groups"]["learning"]["train_and_eval_s"])
 
+    def test_completed_wave(self):
+        r=report.training(BASE/"records/late128-512.json","late128")
+        ref=report.historical("low")
+        self.assertEqual(r["by_phase"],[0,0,0,4096])
+        self.assertEqual(r["physics_per_lane"],report.historical("periodic")["physics_per_lane"])
+        self.assertTrue(all(report.reusable("late128",u,r,ref) for u in report.STEPS[:6]))
+        self.assertFalse(any(report.reusable("late128",u,r,ref) for u in report.STEPS[6:]))
+        for seed,d in r["learners"].items():
+            for u in ("448","512"):
+                self.assertNotEqual(d["checkpoints"][u]["actor"],ref["learners"][seed]["checkpoints"][u]["actor"])
+        next_wave=load(BASE/"checks/early128-8.json")
+        self.assertEqual(next_wave["fine"],256)
+        self.assertEqual(next_wave["physics_per_lane"],s.expected_steps("early128",8))
+        for v in next_wave["learners"].values():
+            self.assertEqual(v["prefix"],dict(parent="high",end=8,first_mismatch=None,
+                                             unequal_records=0,different_actors=[]))
+
     def test_release_never_replaces(self):
         path=BASE/"design.json"
         match=(path.stat().st_size,"sha256:"+digest(path))
