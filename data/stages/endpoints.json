@@ -1,0 +1,2390 @@
+{
+ "schema": "rf.stage.endpoint.v1",
+ "update": 512,
+ "methods": {
+  "high": {
+   "train_s": 2646.724491290748,
+   "endpoint_s": 165.53907980769873,
+   "sha256": "419ec94eb466b111c6e607fd331c5bad1eb7e4cb5f72d03c215b52d98309bdf0",
+   "steps": 838860800,
+   "passed": 6273,
+   "falls": 718,
+   "per_seed": {
+    "8441": {
+     "now": 193,
+     "lag30": 218,
+     "straight": 220,
+     "fall": 223,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 631,
+     "settled": 656,
+     "attained": false
+    },
+    "8442": {
+     "now": 284,
+     "lag30": 298,
+     "straight": 298,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 880,
+     "settled": 894,
+     "attained": true
+    },
+    "8443": {
+     "now": 268,
+     "lag30": 286,
+     "straight": 286,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 840,
+     "settled": 873,
+     "attained": true
+    },
+    "8444": {
+     "now": 293,
+     "lag30": 294,
+     "straight": 292,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 879,
+     "settled": 882,
+     "attained": true
+    },
+    "8445": {
+     "now": 314,
+     "lag30": 314,
+     "straight": 286,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 2,
+     "passed": 914,
+     "settled": 942,
+     "attained": true
+    },
+    "8446": {
+     "now": 210,
+     "lag30": 211,
+     "straight": 241,
+     "fall": 160,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 662,
+     "settled": 662,
+     "attained": false
+    },
+    "8447": {
+     "now": 249,
+     "lag30": 253,
+     "straight": 227,
+     "fall": 143,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 729,
+     "settled": 733,
+     "attained": false
+    },
+    "8448": {
+     "now": 246,
+     "lag30": 246,
+     "straight": 246,
+     "fall": 192,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 738,
+     "settled": 738,
+     "attained": false
+    }
+   },
+   "success_pct": 81.6796875,
+   "fall_pct": 7.790798611111111,
+   "hits": 4
+  },
+  "low": {
+   "train_s": 1636.4129312038422,
+   "endpoint_s": 163.26533203199506,
+   "sha256": "5999c9c7457e969ba61017a724c8c17b6603a3edea88598d397ff10589a65b2a",
+   "steps": 419430400,
+   "passed": 3648,
+   "falls": 1236,
+   "per_seed": {
+    "8441": {
+     "now": 273,
+     "lag30": 280,
+     "straight": 244,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 4,
+     "passed": 797,
+     "settled": 909,
+     "attained": false
+    },
+    "8442": {
+     "now": 14,
+     "lag30": 19,
+     "straight": 3,
+     "fall": 776,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 36,
+     "settled": 80,
+     "attained": false
+    },
+    "8443": {
+     "now": 31,
+     "lag30": 31,
+     "straight": 31,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 93,
+     "settled": 114,
+     "attained": false
+    },
+    "8444": {
+     "now": 146,
+     "lag30": 157,
+     "straight": 157,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 460,
+     "settled": 477,
+     "attained": false
+    },
+    "8445": {
+     "now": 230,
+     "lag30": 243,
+     "straight": 216,
+     "fall": 144,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 689,
+     "settled": 699,
+     "attained": false
+    },
+    "8446": {
+     "now": 83,
+     "lag30": 83,
+     "straight": 99,
+     "fall": 67,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 265,
+     "settled": 268,
+     "attained": false
+    },
+    "8447": {
+     "now": 167,
+     "lag30": 199,
+     "straight": 170,
+     "fall": 127,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 536,
+     "settled": 701,
+     "attained": false
+    },
+    "8448": {
+     "now": 249,
+     "lag30": 260,
+     "straight": 263,
+     "fall": 122,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 772,
+     "settled": 772,
+     "attained": false
+    }
+   },
+   "success_pct": 47.5,
+   "fall_pct": 13.411458333333334,
+   "hits": 0
+  },
+  "periodic": {
+   "train_s": 1894.222539935261,
+   "endpoint_s": 165.05841663107276,
+   "sha256": "4119a17dfc5762b76544830d83a00432d8a1c9c2896763f01c96c78a701409ed",
+   "steps": 524288000,
+   "passed": 4204,
+   "falls": 1150,
+   "per_seed": {
+    "8441": {
+     "now": 244,
+     "lag30": 212,
+     "straight": 189,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 1,
+     "passed": 645,
+     "settled": 933,
+     "attained": false
+    },
+    "8442": {
+     "now": 16,
+     "lag30": 50,
+     "straight": 32,
+     "fall": 469,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 98,
+     "settled": 244,
+     "attained": false
+    },
+    "8443": {
+     "now": 129,
+     "lag30": 131,
+     "straight": 131,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 391,
+     "settled": 396,
+     "attained": false
+    },
+    "8444": {
+     "now": 293,
+     "lag30": 293,
+     "straight": 293,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 879,
+     "settled": 879,
+     "attained": true
+    },
+    "8445": {
+     "now": 213,
+     "lag30": 231,
+     "straight": 202,
+     "fall": 258,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 646,
+     "settled": 648,
+     "attained": false
+    },
+    "8446": {
+     "now": 106,
+     "lag30": 106,
+     "straight": 122,
+     "fall": 73,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 334,
+     "settled": 358,
+     "attained": false
+    },
+    "8447": {
+     "now": 116,
+     "lag30": 145,
+     "straight": 120,
+     "fall": 350,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 381,
+     "settled": 489,
+     "attained": false
+    },
+    "8448": {
+     "now": 277,
+     "lag30": 276,
+     "straight": 277,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 830,
+     "settled": 831,
+     "attained": true
+    }
+   },
+   "success_pct": 54.739583333333336,
+   "fall_pct": 12.47829861111111,
+   "hits": 2
+  },
+  "event": {
+   "train_s": 1896.3088840208948,
+   "endpoint_s": 165.60914527624846,
+   "sha256": "68fc25ec2889be44d2ab6039647e913eca7de3008b06977e7dba2a8b4a928bdd",
+   "steps": 524288000,
+   "passed": 4342,
+   "falls": 1344,
+   "per_seed": {
+    "8441": {
+     "now": 1,
+     "lag30": 1,
+     "straight": 1,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 3,
+     "settled": 471,
+     "attained": false
+    },
+    "8442": {
+     "now": 97,
+     "lag30": 98,
+     "straight": 88,
+     "fall": 165,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 283,
+     "settled": 319,
+     "attained": false
+    },
+    "8443": {
+     "now": 313,
+     "lag30": 313,
+     "straight": 312,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 938,
+     "settled": 939,
+     "attained": true
+    },
+    "8444": {
+     "now": 313,
+     "lag30": 313,
+     "straight": 313,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 939,
+     "settled": 939,
+     "attained": true
+    },
+    "8445": {
+     "now": 34,
+     "lag30": 41,
+     "straight": 45,
+     "fall": 862,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 120,
+     "settled": 178,
+     "attained": false
+    },
+    "8446": {
+     "now": 188,
+     "lag30": 185,
+     "straight": 152,
+     "fall": 87,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 525,
+     "settled": 601,
+     "attained": false
+    },
+    "8447": {
+     "now": 232,
+     "lag30": 239,
+     "straight": 221,
+     "fall": 166,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 692,
+     "settled": 692,
+     "attained": false
+    },
+    "8448": {
+     "now": 270,
+     "lag30": 270,
+     "straight": 302,
+     "fall": 64,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 842,
+     "settled": 842,
+     "attained": false
+    }
+   },
+   "success_pct": 56.536458333333336,
+   "fall_pct": 14.583333333333334,
+   "hits": 2
+  },
+  "random": {
+   "train_s": 1874.6751628778875,
+   "endpoint_s": 161.80025957152247,
+   "sha256": "ff24f6681efce896377363bf548561673e44bb639fe71b802e1ca9fbb12753cb",
+   "steps": 524288000,
+   "passed": 3550,
+   "falls": 3284,
+   "per_seed": {
+    "8441": {
+     "now": 226,
+     "lag30": 231,
+     "straight": 226,
+     "fall": 233,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 683,
+     "settled": 688,
+     "attained": false
+    },
+    "8442": {
+     "now": 9,
+     "lag30": 16,
+     "straight": 0,
+     "fall": 1018,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 25,
+     "settled": 39,
+     "attained": false
+    },
+    "8443": {
+     "now": 114,
+     "lag30": 174,
+     "straight": 175,
+     "fall": 207,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 463,
+     "settled": 624,
+     "attained": false
+    },
+    "8444": {
+     "now": 286,
+     "lag30": 286,
+     "straight": 286,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 858,
+     "settled": 858,
+     "attained": true
+    },
+    "8445": {
+     "now": 0,
+     "lag30": 0,
+     "straight": 0,
+     "fall": 423,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 0,
+     "settled": 167,
+     "attained": false
+    },
+    "8446": {
+     "now": 0,
+     "lag30": 0,
+     "straight": 0,
+     "fall": 1109,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 0,
+     "settled": 12,
+     "attained": false
+    },
+    "8447": {
+     "now": 268,
+     "lag30": 268,
+     "straight": 265,
+     "fall": 102,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 801,
+     "settled": 801,
+     "attained": false
+    },
+    "8448": {
+     "now": 240,
+     "lag30": 240,
+     "straight": 240,
+     "fall": 192,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 720,
+     "settled": 720,
+     "attained": false
+    }
+   },
+   "success_pct": 46.223958333333336,
+   "fall_pct": 35.63368055555556,
+   "hits": 1
+  },
+  "learning": {
+   "train_s": 1979.570327281952,
+   "endpoint_s": 163.87468579784036,
+   "sha256": "02f1af05372361cda620e902e0f8d82aab5edd08a6b7d0e3aae1d980d2f52024",
+   "steps": 524288000,
+   "passed": 4313,
+   "falls": 1189,
+   "per_seed": {
+    "8441": {
+     "now": 252,
+     "lag30": 252,
+     "straight": 252,
+     "fall": 192,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 756,
+     "settled": 756,
+     "attained": false
+    },
+    "8442": {
+     "now": 234,
+     "lag30": 234,
+     "straight": 265,
+     "fall": 114,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 733,
+     "settled": 738,
+     "attained": false
+    },
+    "8443": {
+     "now": 7,
+     "lag30": 7,
+     "straight": 7,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 21,
+     "settled": 366,
+     "attained": false
+    },
+    "8444": {
+     "now": 315,
+     "lag30": 315,
+     "straight": 315,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 945,
+     "settled": 945,
+     "attained": true
+    },
+    "8445": {
+     "now": 200,
+     "lag30": 200,
+     "straight": 203,
+     "fall": 225,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 603,
+     "settled": 603,
+     "attained": false
+    },
+    "8446": {
+     "now": 32,
+     "lag30": 43,
+     "straight": 34,
+     "fall": 1,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 109,
+     "settled": 309,
+     "attained": false
+    },
+    "8447": {
+     "now": 79,
+     "lag30": 89,
+     "straight": 61,
+     "fall": 657,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 1,
+     "passed": 229,
+     "settled": 285,
+     "attained": false
+    },
+    "8448": {
+     "now": 305,
+     "lag30": 306,
+     "straight": 306,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 917,
+     "settled": 918,
+     "attained": true
+    }
+   },
+   "success_pct": 56.158854166666664,
+   "fall_pct": 12.901475694444445,
+   "hits": 2
+  },
+  "late128": {
+   "train_s": 1899.7326262108982,
+   "endpoint_s": 172.3117720335722,
+   "sha256": "551b602a39bc1433b5f6ffd473601496c09a6c2cb2872d39d491f9d59b4f938b",
+   "steps": 524288000,
+   "passed": 4653,
+   "falls": 945,
+   "per_seed": {
+    "8441": {
+     "now": 262,
+     "lag30": 267,
+     "straight": 247,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 776,
+     "settled": 894,
+     "attained": false
+    },
+    "8442": {
+     "now": 45,
+     "lag30": 54,
+     "straight": 44,
+     "fall": 490,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 143,
+     "settled": 218,
+     "attained": false
+    },
+    "8443": {
+     "now": 109,
+     "lag30": 110,
+     "straight": 110,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 329,
+     "settled": 381,
+     "attained": false
+    },
+    "8444": {
+     "now": 251,
+     "lag30": 253,
+     "straight": 253,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 757,
+     "settled": 777,
+     "attained": false
+    },
+    "8445": {
+     "now": 195,
+     "lag30": 249,
+     "straight": 222,
+     "fall": 144,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 666,
+     "settled": 717,
+     "attained": false
+    },
+    "8446": {
+     "now": 199,
+     "lag30": 199,
+     "straight": 231,
+     "fall": 67,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 629,
+     "settled": 641,
+     "attained": false
+    },
+    "8447": {
+     "now": 184,
+     "lag30": 223,
+     "straight": 198,
+     "fall": 116,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 605,
+     "settled": 728,
+     "attained": false
+    },
+    "8448": {
+     "now": 244,
+     "lag30": 248,
+     "straight": 256,
+     "fall": 128,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 748,
+     "settled": 748,
+     "attained": false
+    }
+   },
+   "success_pct": 60.5859375,
+   "fall_pct": 10.25390625,
+   "hits": 0
+  },
+  "early128": {
+   "train_s": 1926.7069042399526,
+   "endpoint_s": 171.96127089112997,
+   "sha256": "d13b1236d2cff567b9c2f019c71042ac271c77972c61b66dab8d3e3fc55ad84b",
+   "steps": 524288000,
+   "passed": 3561,
+   "falls": 2668,
+   "per_seed": {
+    "8441": {
+     "now": 255,
+     "lag30": 261,
+     "straight": 271,
+     "fall": 93,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 1,
+     "passed": 787,
+     "settled": 795,
+     "attained": false
+    },
+    "8442": {
+     "now": 280,
+     "lag30": 294,
+     "straight": 304,
+     "fall": 17,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 878,
+     "settled": 895,
+     "attained": false
+    },
+    "8443": {
+     "now": 79,
+     "lag30": 79,
+     "straight": 79,
+     "fall": 6,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 237,
+     "settled": 351,
+     "attained": false
+    },
+    "8444": {
+     "now": 0,
+     "lag30": 0,
+     "straight": 0,
+     "fall": 670,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 0,
+     "settled": 124,
+     "attained": false
+    },
+    "8445": {
+     "now": 286,
+     "lag30": 275,
+     "straight": 259,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 820,
+     "settled": 957,
+     "attained": true
+    },
+    "8446": {
+     "now": 27,
+     "lag30": 41,
+     "straight": 27,
+     "fall": 788,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 95,
+     "settled": 151,
+     "attained": false
+    },
+    "8447": {
+     "now": 10,
+     "lag30": 10,
+     "straight": 2,
+     "fall": 913,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 22,
+     "settled": 103,
+     "attained": false
+    },
+    "8448": {
+     "now": 237,
+     "lag30": 248,
+     "straight": 237,
+     "fall": 181,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 722,
+     "settled": 722,
+     "attained": false
+    }
+   },
+   "success_pct": 46.3671875,
+   "fall_pct": 28.94965277777778,
+   "hits": 1
+  },
+  "late256": {
+   "train_s": 2145.9199823588133,
+   "endpoint_s": 162.47554060816765,
+   "sha256": "220dc6a117e40f38e5fbf51af4ecc0a16ff1d43a7889da649d39ab4eada20a96",
+   "steps": 629145600,
+   "passed": 3751,
+   "falls": 2713,
+   "per_seed": {
+    "8441": {
+     "now": 190,
+     "lag30": 191,
+     "straight": 210,
+     "fall": 309,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 591,
+     "settled": 594,
+     "attained": false
+    },
+    "8442": {
+     "now": 18,
+     "lag30": 27,
+     "straight": 0,
+     "fall": 849,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 45,
+     "settled": 77,
+     "attained": false
+    },
+    "8443": {
+     "now": 6,
+     "lag30": 7,
+     "straight": 7,
+     "fall": 287,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 20,
+     "settled": 228,
+     "attained": false
+    },
+    "8444": {
+     "now": 289,
+     "lag30": 289,
+     "straight": 289,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 867,
+     "settled": 867,
+     "attained": true
+    },
+    "8445": {
+     "now": 201,
+     "lag30": 216,
+     "straight": 192,
+     "fall": 264,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 609,
+     "settled": 609,
+     "attained": false
+    },
+    "8446": {
+     "now": 236,
+     "lag30": 236,
+     "straight": 242,
+     "fall": 12,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 714,
+     "settled": 732,
+     "attained": false
+    },
+    "8447": {
+     "now": 47,
+     "lag30": 58,
+     "straight": 15,
+     "fall": 880,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 120,
+     "settled": 131,
+     "attained": false
+    },
+    "8448": {
+     "now": 259,
+     "lag30": 259,
+     "straight": 267,
+     "fall": 112,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 785,
+     "settled": 785,
+     "attained": false
+    }
+   },
+   "success_pct": 48.841145833333336,
+   "fall_pct": 29.43793402777778,
+   "hits": 1
+  },
+  "early256": {
+   "train_s": 2177.5257504805923,
+   "endpoint_s": 170.17971043661237,
+   "sha256": "4bdea3218fa46a149e246b2cf0cfa4def8d9dabb0ddadf6e547908663230d90d",
+   "steps": 629145600,
+   "passed": 5293,
+   "falls": 816,
+   "per_seed": {
+    "8441": {
+     "now": 224,
+     "lag30": 222,
+     "straight": 227,
+     "fall": 186,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 673,
+     "settled": 693,
+     "attained": false
+    },
+    "8442": {
+     "now": 293,
+     "lag30": 302,
+     "straight": 302,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 897,
+     "settled": 906,
+     "attained": true
+    },
+    "8443": {
+     "now": 281,
+     "lag30": 293,
+     "straight": 293,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 3,
+     "passed": 867,
+     "settled": 879,
+     "attained": true
+    },
+    "8444": {
+     "now": 2,
+     "lag30": 1,
+     "straight": 0,
+     "fall": 126,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 3,
+     "settled": 834,
+     "attained": false
+    },
+    "8445": {
+     "now": 311,
+     "lag30": 311,
+     "straight": 308,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 930,
+     "settled": 933,
+     "attained": true
+    },
+    "8446": {
+     "now": 148,
+     "lag30": 168,
+     "straight": 169,
+     "fall": 127,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 485,
+     "settled": 533,
+     "attained": false
+    },
+    "8447": {
+     "now": 226,
+     "lag30": 238,
+     "straight": 224,
+     "fall": 185,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 688,
+     "settled": 688,
+     "attained": false
+    },
+    "8448": {
+     "now": 250,
+     "lag30": 250,
+     "straight": 250,
+     "fall": 192,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 750,
+     "settled": 750,
+     "attained": false
+    }
+   },
+   "success_pct": 68.91927083333333,
+   "fall_pct": 8.854166666666666,
+   "hits": 3
+  },
+  "adaptive": {
+   "train_s": 2315.1217753998935,
+   "endpoint_s": 167.33945571631193,
+   "sha256": "2d2641c3fff7008c15727c2c10610f16431a7901da82760feee31e663911dfcc",
+   "steps": 681574400,
+   "passed": 4099,
+   "falls": 1749,
+   "per_seed": {
+    "8441": {
+     "now": 121,
+     "lag30": 143,
+     "straight": 120,
+     "fall": 241,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 3,
+     "passed": 384,
+     "settled": 394,
+     "attained": false
+    },
+    "8442": {
+     "now": 267,
+     "lag30": 267,
+     "straight": 299,
+     "fall": 64,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 833,
+     "settled": 833,
+     "attained": false
+    },
+    "8443": {
+     "now": 79,
+     "lag30": 83,
+     "straight": 63,
+     "fall": 162,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 2,
+     "passed": 225,
+     "settled": 392,
+     "attained": false
+    },
+    "8444": {
+     "now": 26,
+     "lag30": 23,
+     "straight": 18,
+     "fall": 261,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 67,
+     "settled": 339,
+     "attained": false
+    },
+    "8445": {
+     "now": 257,
+     "lag30": 256,
+     "straight": 234,
+     "fall": 134,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 747,
+     "settled": 769,
+     "attained": false
+    },
+    "8446": {
+     "now": 289,
+     "lag30": 295,
+     "straight": 295,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 879,
+     "settled": 888,
+     "attained": true
+    },
+    "8447": {
+     "now": 63,
+     "lag30": 89,
+     "straight": 34,
+     "fall": 762,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 186,
+     "settled": 235,
+     "attained": false
+    },
+    "8448": {
+     "now": 267,
+     "lag30": 274,
+     "straight": 237,
+     "fall": 125,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 778,
+     "settled": 778,
+     "attained": false
+    }
+   },
+   "success_pct": 53.372395833333336,
+   "fall_pct": 18.977864583333332,
+   "hits": 1
+  },
+  "ramp": {
+   "train_s": 2283.2602169290185,
+   "endpoint_s": 161.5593419186771,
+   "sha256": "32ef22d11f3dee54e9d92357b7918926a5fc2b62f9c3955bae499b56367686d1",
+   "steps": 681574400,
+   "passed": 3982,
+   "falls": 2558,
+   "per_seed": {
+    "8441": {
+     "now": 0,
+     "lag30": 0,
+     "straight": 0,
+     "fall": 882,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 0,
+     "settled": 50,
+     "attained": false
+    },
+    "8442": {
+     "now": 222,
+     "lag30": 222,
+     "straight": 254,
+     "fall": 115,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 698,
+     "settled": 698,
+     "attained": false
+    },
+    "8443": {
+     "now": 0,
+     "lag30": 0,
+     "straight": 0,
+     "fall": 377,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 0,
+     "settled": 205,
+     "attained": false
+    },
+    "8444": {
+     "now": 301,
+     "lag30": 301,
+     "straight": 301,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 903,
+     "settled": 903,
+     "attained": true
+    },
+    "8445": {
+     "now": 246,
+     "lag30": 264,
+     "straight": 248,
+     "fall": 111,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 758,
+     "settled": 783,
+     "attained": false
+    },
+    "8446": {
+     "now": 12,
+     "lag30": 12,
+     "straight": 59,
+     "fall": 875,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 83,
+     "settled": 147,
+     "attained": false
+    },
+    "8447": {
+     "now": 209,
+     "lag30": 220,
+     "straight": 208,
+     "fall": 198,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 637,
+     "settled": 666,
+     "attained": false
+    },
+    "8448": {
+     "now": 301,
+     "lag30": 301,
+     "straight": 301,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 903,
+     "settled": 903,
+     "attained": true
+    }
+   },
+   "success_pct": 51.848958333333336,
+   "fall_pct": 27.75607638888889,
+   "hits": 2
+  },
+  "uniform20": {
+   "train_s": 2279.8193055689335,
+   "endpoint_s": 163.863206256181,
+   "sha256": "72b521ba0f7f5253589b78d3045f4471285bc475e77263b280f60ad6cf9f116e",
+   "steps": 681574400,
+   "passed": 3879,
+   "falls": 1757,
+   "per_seed": {
+    "8441": {
+     "now": 212,
+     "lag30": 225,
+     "straight": 222,
+     "fall": 203,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 659,
+     "settled": 687,
+     "attained": false
+    },
+    "8442": {
+     "now": 14,
+     "lag30": 27,
+     "straight": 6,
+     "fall": 499,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 47,
+     "settled": 237,
+     "attained": false
+    },
+    "8443": {
+     "now": 203,
+     "lag30": 233,
+     "straight": 171,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 607,
+     "settled": 942,
+     "attained": false
+    },
+    "8444": {
+     "now": 110,
+     "lag30": 135,
+     "straight": 119,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 364,
+     "settled": 795,
+     "attained": false
+    },
+    "8445": {
+     "now": 65,
+     "lag30": 70,
+     "straight": 66,
+     "fall": 570,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 201,
+     "settled": 244,
+     "attained": false
+    },
+    "8446": {
+     "now": 181,
+     "lag30": 194,
+     "straight": 168,
+     "fall": 143,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 543,
+     "settled": 592,
+     "attained": false
+    },
+    "8447": {
+     "now": 259,
+     "lag30": 250,
+     "straight": 240,
+     "fall": 163,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 749,
+     "settled": 749,
+     "attained": false
+    },
+    "8448": {
+     "now": 233,
+     "lag30": 245,
+     "straight": 231,
+     "fall": 179,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 709,
+     "settled": 724,
+     "attained": false
+    }
+   },
+   "success_pct": 50.5078125,
+   "fall_pct": 19.06467013888889,
+   "hits": 0
+  },
+  "reverse": {
+   "train_s": 2269.240998286754,
+   "endpoint_s": 166.43819573149085,
+   "sha256": "88a169ec3790171e9ef6206f8b4d5879a3716934e3ce4ca8277c8cf9c9db50a0",
+   "steps": 681574400,
+   "passed": 5539,
+   "falls": 1290,
+   "per_seed": {
+    "8441": {
+     "now": 274,
+     "lag30": 279,
+     "straight": 270,
+     "fall": 105,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 1,
+     "passed": 823,
+     "settled": 828,
+     "attained": false
+    },
+    "8442": {
+     "now": 264,
+     "lag30": 266,
+     "straight": 284,
+     "fall": 82,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 814,
+     "settled": 815,
+     "attained": false
+    },
+    "8443": {
+     "now": 293,
+     "lag30": 304,
+     "straight": 304,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 901,
+     "settled": 912,
+     "attained": true
+    },
+    "8444": {
+     "now": 252,
+     "lag30": 252,
+     "straight": 252,
+     "fall": 0,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 756,
+     "settled": 756,
+     "attained": false
+    },
+    "8445": {
+     "now": 110,
+     "lag30": 117,
+     "straight": 117,
+     "fall": 470,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 344,
+     "settled": 399,
+     "attained": false
+    },
+    "8446": {
+     "now": 199,
+     "lag30": 202,
+     "straight": 231,
+     "fall": 61,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 632,
+     "settled": 707,
+     "attained": false
+    },
+    "8447": {
+     "now": 166,
+     "lag30": 177,
+     "straight": 136,
+     "fall": 438,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 479,
+     "settled": 480,
+     "attained": false
+    },
+    "8448": {
+     "now": 272,
+     "lag30": 274,
+     "straight": 244,
+     "fall": 134,
+     "joint_limit": 0,
+     "nonfinite": 0,
+     "warnings": 0,
+     "passed": 790,
+     "settled": 790,
+     "attained": false
+    }
+   },
+   "success_pct": 72.12239583333333,
+   "fall_pct": 13.997395833333334,
+   "hits": 1
+  }
+ },
+ "pairs": {
+  "late256-early256": {
+   "delta_pp": {
+    "mean": -20.078125,
+    "median": -20.989583333333332,
+    "min": -88.75,
+    "max": 90.0,
+    "sd": 60.721770408459754
+   },
+   "fall_delta_pp": {
+    "mean": 20.58376736111111,
+    "median": 16.796875,
+    "min": -10.9375,
+    "max": 73.69791666666667,
+    "sd": 32.091145871908665
+   },
+   "won": 3,
+   "tied": 0,
+   "lost": 5,
+   "bootstrap_95_pp": [
+    -57.122395833333336,
+    21.263020833333332
+   ],
+   "leave_one_out_pp": [
+    -21.726190476190478,
+    -10.267857142857142,
+    -10.342261904761903,
+    -35.80357142857143,
+    -18.169642857142858,
+    -26.354166666666664,
+    -14.49404761904762,
+    -23.467261904761905
+   ],
+   "differences_pp": [
+    -8.541666666666666,
+    -88.75,
+    -88.22916666666667,
+    90.0,
+    -33.4375,
+    23.854166666666668,
+    -59.166666666666664,
+    3.6458333333333335
+   ],
+   "equal_steps": true,
+   "train_saving_pct": 1.451453242966394
+  },
+  "late128-early128": {
+   "delta_pp": {
+    "mean": 14.21875,
+    "median": 6.145833333333334,
+    "min": -76.5625,
+    "max": 78.85416666666667,
+    "sd": 50.146084954954596
+   },
+   "fall_delta_pp": {
+    "mean": -18.69574652777778,
+    "median": -6.336805555555555,
+    "min": -69.18402777777777,
+    "max": 41.05902777777778,
+    "sd": 40.03310614732244
+   },
+   "won": 5,
+   "tied": 0,
+   "lost": 3,
+   "bootstrap_95_pp": [
+    -19.700520833333332,
+    45.989583333333336
+   ],
+   "leave_one_out_pp": [
+    16.413690476190474,
+    27.1875,
+    14.880952380952381,
+    4.985119047619047,
+    18.541666666666664,
+    8.303571428571429,
+    7.574404761904762,
+    15.863095238095239
+   ],
+   "differences_pp": [
+    -1.1458333333333333,
+    -76.5625,
+    9.583333333333334,
+    78.85416666666667,
+    -16.041666666666668,
+    55.625,
+    60.729166666666664,
+    2.7083333333333335
+   ],
+   "equal_steps": true,
+   "train_saving_pct": 1.40001979386144
+  },
+  "ramp-reverse": {
+   "delta_pp": {
+    "mean": -20.2734375,
+    "median": -0.15625,
+    "min": -93.85416666666667,
+    "max": 43.125,
+    "sd": 51.81020460563037
+   },
+   "fall_delta_pp": {
+    "mean": 13.758680555555557,
+    "median": 1.4322916666666667,
+    "min": -31.163194444444443,
+    "max": 70.65972222222223,
+    "sd": 39.000474345137434
+   },
+   "won": 4,
+   "tied": 0,
+   "lost": 4,
+   "bootstrap_95_pp": [
+    -54.75260416666667,
+    11.2890625
+   ],
+   "leave_one_out_pp": [
+    -10.922619047619047,
+    -21.44345238095238,
+    -9.761904761904761,
+    -25.357142857142858,
+    -29.330357142857142,
+    -15.0,
+    -25.520833333333336,
+    -24.851190476190478
+   ],
+   "differences_pp": [
+    -85.72916666666667,
+    -12.083333333333334,
+    -93.85416666666667,
+    15.3125,
+    43.125,
+    -57.1875,
+    16.458333333333332,
+    11.770833333333334
+   ],
+   "equal_steps": true,
+   "train_saving_pct": -0.6177932909218864
+  },
+  "ramp-uniform20": {
+   "delta_pp": {
+    "mean": 1.341145833333335,
+    "median": 4.270833333333333,
+    "min": -68.64583333333333,
+    "max": 67.8125,
+    "sd": 56.88784733833041
+   },
+   "fall_delta_pp": {
+    "mean": 8.69140625,
+    "median": 1.5190972222222223,
+    "min": -39.84375,
+    "max": 63.541666666666664,
+    "sd": 39.510450665576364
+   },
+   "won": 4,
+   "tied": 0,
+   "lost": 4,
+   "bootstrap_95_pp": [
+    -35.846354166666664,
+    37.3046875
+   ],
+   "leave_one_out_pp": [
+    11.339285714285717,
+    -8.154761904761903,
+    10.565476190476192,
+    -6.488095238095236,
+    -6.75595238095238,
+    8.377976190476192,
+    3.1994047619047636,
+    -1.3541666666666645
+   ],
+   "differences_pp": [
+    -68.64583333333333,
+    67.8125,
+    -63.229166666666664,
+    56.145833333333336,
+    58.020833333333336,
+    -47.916666666666664,
+    -11.666666666666666,
+    20.208333333333332
+   ],
+   "equal_steps": true,
+   "train_saving_pct": -0.1509291263426027
+  },
+  "adaptive-ramp": {
+   "delta_pp": {
+    "mean": 1.5234375000000013,
+    "median": 6.458333333333333,
+    "min": -87.08333333333333,
+    "max": 82.91666666666667,
+    "sd": 52.324647441227064
+   },
+   "fall_delta_pp": {
+    "mean": -8.778211805555555,
+    "median": -1.2152777777777777,
+    "min": -75.95486111111111,
+    "max": 48.958333333333336,
+    "sd": 40.79323982869106
+   },
+   "won": 4,
+   "tied": 0,
+   "lost": 4,
+   "bootstrap_95_pp": [
+    -33.671875,
+    34.765625
+   ],
+   "leave_one_out_pp": [
+    -3.9732142857142843,
+    -0.26785714285714135,
+    -1.6071428571428557,
+    14.18154761904762,
+    1.9047619047619064,
+    -10.104166666666666,
+    8.452380952380953,
+    3.6011904761904776
+   ],
+   "differences_pp": [
+    40.0,
+    14.0625,
+    23.4375,
+    -87.08333333333333,
+    -1.1458333333333333,
+    82.91666666666667,
+    -46.979166666666664,
+    -13.020833333333334
+   ],
+   "equal_steps": true,
+   "train_saving_pct": -1.395441405873954
+  },
+  "adaptive-reverse": {
+   "delta_pp": {
+    "mean": -18.75,
+    "median": -15.885416666666666,
+    "min": -71.77083333333333,
+    "max": 41.979166666666664,
+    "sd": 42.67728982103074
+   },
+   "fall_delta_pp": {
+    "mean": 4.98046875,
+    "median": 5.512152777777778,
+    "min": -29.166666666666668,
+    "max": 28.125,
+    "sd": 18.223965710959387
+   },
+   "won": 3,
+   "tied": 0,
+   "lost": 5,
+   "bootstrap_95_pp": [
+    -46.484375,
+    8.697916666666668
+   ],
+   "leave_one_out_pp": [
+    -14.895833333333334,
+    -21.711309523809522,
+    -11.369047619047619,
+    -11.175595238095239,
+    -27.425595238095237,
+    -25.104166666666664,
+    -17.068452380952383,
+    -21.25
+   ],
+   "differences_pp": [
+    -45.729166666666664,
+    1.9791666666666667,
+    -70.41666666666667,
+    -71.77083333333333,
+    41.979166666666664,
+    25.729166666666668,
+    -30.520833333333332,
+    -1.25
+   ],
+   "equal_steps": true,
+   "train_saving_pct": -2.0218556401800925
+  },
+  "adaptive-uniform20": {
+   "delta_pp": {
+    "mean": 2.8645833333333335,
+    "median": -10.729166666666666,
+    "min": -58.645833333333336,
+    "max": 81.875,
+    "sd": 50.638378841609345
+   },
+   "fall_delta_pp": {
+    "mean": -0.08680555555555508,
+    "median": -0.6944444444444444,
+    "min": -37.84722222222222,
+    "max": 51.99652777777778,
+    "sd": 30.378188543352696
+   },
+   "won": 4,
+   "tied": 0,
+   "lost": 4,
+   "bootstrap_95_pp": [
+    -28.919270833333332,
+    36.263020833333336
+   ],
+   "leave_one_out_pp": [
+    7.366071428571429,
+    -8.422619047619047,
+    8.958333333333332,
+    7.693452380952381,
+    -4.851190476190475,
+    -1.726190476190476,
+    11.651785714285714,
+    2.2470238095238098
+   ],
+   "differences_pp": [
+    -28.645833333333332,
+    81.875,
+    -39.791666666666664,
+    -30.9375,
+    56.875,
+    35.0,
+    -58.645833333333336,
+    7.1875
+   ],
+   "equal_steps": true,
+   "train_saving_pct": -1.548476659739051
+  },
+  "late128-periodic": {
+   "delta_pp": {
+    "mean": 5.846354166666667,
+    "median": 3.385416666666667,
+    "min": -12.708333333333334,
+    "max": 30.729166666666668,
+    "sd": 15.602109969599375
+   },
+   "fall_delta_pp": {
+    "mean": -2.224392361111111,
+    "median": 0.0,
+    "min": -20.3125,
+    "max": 11.11111111111111,
+    "sd": 9.242702799351145
+   },
+   "won": 5,
+   "tied": 0,
+   "lost": 3,
+   "bootstrap_95_pp": [
+    -3.7760416666666665,
+    16.236979166666668
+   ],
+   "leave_one_out_pp": [
+    4.732142857142857,
+    6.011904761904762,
+    7.604166666666667,
+    8.49702380952381,
+    6.383928571428571,
+    2.291666666666667,
+    3.348214285714286,
+    7.901785714285714
+   ],
+   "differences_pp": [
+    13.645833333333334,
+    4.6875,
+    -6.458333333333333,
+    -12.708333333333334,
+    2.0833333333333335,
+    30.729166666666668,
+    23.333333333333332,
+    -8.541666666666666
+   ],
+   "equal_steps": true,
+   "train_saving_pct": -0.2908890671222464
+  },
+  "late128-event": {
+   "delta_pp": {
+    "mean": 4.049479166666666,
+    "median": -9.427083333333332,
+    "min": -63.4375,
+    "max": 80.52083333333333,
+    "sd": 45.47991573546569
+   },
+   "fall_delta_pp": {
+    "mean": -4.329427083333333,
+    "median": 0.0,
+    "min": -62.326388888888886,
+    "max": 28.211805555555557,
+    "sd": 25.588081779787203
+   },
+   "won": 3,
+   "tied": 0,
+   "lost": 5,
+   "bootstrap_95_pp": [
+    -24.114583333333332,
+    34.5703125
+   ],
+   "leave_one_out_pp": [
+    -6.875,
+    6.711309523809524,
+    13.69047619047619,
+    7.336309523809523,
+    -3.49702380952381,
+    3.080357142857142,
+    5.922619047619047,
+    6.0267857142857135
+   ],
+   "differences_pp": [
+    80.52083333333333,
+    -14.583333333333334,
+    -63.4375,
+    -18.958333333333332,
+    56.875,
+    10.833333333333334,
+    -9.0625,
+    -9.791666666666666
+   ],
+   "equal_steps": true,
+   "train_saving_pct": -0.1805477060648375
+  },
+  "late128-random": {
+   "delta_pp": {
+    "mean": 14.361979166666666,
+    "median": 6.302083333333333,
+    "min": -20.416666666666668,
+    "max": 69.375,
+    "sd": 34.70599292097052
+   },
+   "fall_delta_pp": {
+    "mean": -25.379774305555554,
+    "median": -19.09722222222222,
+    "min": -90.45138888888889,
+    "max": 1.2152777777777777,
+    "sd": 30.425384813763205
+   },
+   "won": 5,
+   "tied": 0,
+   "lost": 3,
+   "bootstrap_95_pp": [
+    -6.367187500000001,
+    38.37239583333333
+   ],
+   "leave_one_out_pp": [
+    15.029761904761903,
+    14.657738095238093,
+    18.407738095238095,
+    17.916666666666664,
+    6.50297619047619,
+    7.053571428571429,
+    19.330357142857142,
+    15.997023809523808
+   ],
+   "differences_pp": [
+    9.6875,
+    12.291666666666666,
+    -13.958333333333334,
+    -10.520833333333334,
+    69.375,
+    65.52083333333333,
+    -20.416666666666668,
+    2.9166666666666665
+   ],
+   "equal_steps": true,
+   "train_saving_pct": -1.3366296107824915
+  },
+  "late128-learning": {
+   "delta_pp": {
+    "mean": 4.427083333333333,
+    "median": 4.322916666666667,
+    "min": -61.458333333333336,
+    "max": 54.166666666666664,
+    "sd": 37.52818054898825
+   },
+   "fall_delta_pp": {
+    "mean": -2.647569444444445,
+    "median": 0.0,
+    "min": -46.96180555555556,
+    "max": 32.638888888888886,
+    "sd": 22.984863504961492
+   },
+   "won": 5,
+   "tied": 0,
+   "lost": 3,
+   "bootstrap_95_pp": [
+    -20.559895833333332,
+    27.591145833333332
+   ],
+   "leave_one_out_pp": [
+    4.761904761904761,
+    13.839285714285714,
+    0.4761904761904755,
+    7.857142857142857,
+    4.122023809523809,
+    -2.6785714285714284,
+    -0.5357142857142857,
+    7.574404761904761
+   ],
+   "differences_pp": [
+    2.0833333333333335,
+    -61.458333333333336,
+    32.083333333333336,
+    -19.583333333333332,
+    6.5625,
+    54.166666666666664,
+    39.166666666666664,
+    -17.604166666666668
+   ],
+   "equal_steps": true,
+   "train_saving_pct": 4.0330823295717355
+  },
+  "late128-high": {
+   "delta_pp": {
+    "mean": -21.09375,
+    "median": -12.8125,
+    "min": -76.77083333333333,
+    "max": 15.104166666666666,
+    "sd": 30.247255303134793
+   },
+   "fall_delta_pp": {
+    "mean": 2.463107638888889,
+    "median": -1.171875,
+    "min": -19.35763888888889,
+    "max": 42.53472222222222,
+    "sd": 18.490016337196348
+   },
+   "won": 2,
+   "tied": 0,
+   "lost": 6,
+   "bootstrap_95_pp": [
+    -42.109375,
+    -2.8255208333333335
+   ],
+   "leave_one_out_pp": [
+    -26.264880952380953,
+    -13.139880952380953,
+    -16.502976190476193,
+    -22.291666666666664,
+    -20.416666666666664,
+    -23.616071428571427,
+    -22.261904761904763,
+    -24.25595238095238
+   ],
+   "differences_pp": [
+    15.104166666666666,
+    -76.77083333333333,
+    -53.229166666666664,
+    -12.708333333333334,
+    -25.833333333333332,
+    -3.4375,
+    -12.916666666666666,
+    1.0416666666666667
+   ],
+   "equal_steps": false,
+   "train_saving_pct": 28.223257371059386
+  },
+  "early128-high": {
+   "delta_pp": {
+    "mean": -35.3125,
+    "median": -34.427083333333336,
+    "min": -91.5625,
+    "max": 16.25,
+    "sd": 40.75741545636254
+   },
+   "fall_delta_pp": {
+    "mean": 21.158854166666664,
+    "median": 0.9982638888888888,
+    "min": -11.284722222222221,
+    "max": 66.84027777777777,
+    "sd": 32.45011310529536
+   },
+   "won": 1,
+   "tied": 0,
+   "lost": 7,
+   "bootstrap_95_pp": [
+    -61.692708333333336,
+    -9.2578125
+   ],
+   "leave_one_out_pp": [
+    -42.67857142857143,
+    -40.327380952380956,
+    -31.383928571428573,
+    -27.276785714285715,
+    -38.95833333333333,
+    -31.919642857142858,
+    -29.836309523809526,
+    -40.11904761904761
+   ],
+   "differences_pp": [
+    16.25,
+    -0.20833333333333334,
+    -62.8125,
+    -91.5625,
+    -9.791666666666666,
+    -59.0625,
+    -73.64583333333333,
+    -1.6666666666666667
+   ],
+   "equal_steps": false,
+   "train_saving_pct": 27.204100367078976
+  },
+  "late256-high": {
+   "delta_pp": {
+    "mean": -32.838541666666664,
+    "median": -17.96875,
+    "min": -86.97916666666667,
+    "max": 5.416666666666667,
+    "sd": 40.24986097222859
+   },
+   "fall_delta_pp": {
+    "mean": 21.647135416666668,
+    "median": 15.190972222222223,
+    "min": -12.847222222222221,
+    "max": 73.69791666666667,
+    "sd": 32.04981010637339
+   },
+   "won": 2,
+   "tied": 0,
+   "lost": 6,
+   "bootstrap_95_pp": [
+    -59.505208333333336,
+    -7.929687500000001
+   ],
+   "leave_one_out_pp": [
+    -36.9345238095238,
+    -25.10416666666666,
+    -25.327380952380945,
+    -37.351190476190474,
+    -32.99107142857142,
+    -38.30357142857143,
+    -28.4672619047619,
+    -38.229166666666664
+   ],
+   "differences_pp": [
+    -4.166666666666667,
+    -86.97916666666667,
+    -85.41666666666667,
+    -1.25,
+    -31.770833333333332,
+    5.416666666666667,
+    -63.4375,
+    4.895833333333333
+   ],
+   "equal_steps": false,
+   "train_saving_pct": 18.92167131788257
+  },
+  "early256-high": {
+   "delta_pp": {
+    "mean": -12.760416666666666,
+    "median": 1.4583333333333335,
+    "min": -91.25,
+    "max": 4.375,
+    "sd": 32.55027971193791
+   },
+   "fall_delta_pp": {
+    "mean": 1.0633680555555556,
+    "median": 0.0,
+    "min": -3.2118055555555554,
+    "max": 10.9375,
+    "sd": 4.510250651446976
+   },
+   "won": 5,
+   "tied": 0,
+   "lost": 3,
+   "bootstrap_95_pp": [
+    -36.458333333333336,
+    1.9921875
+   ],
+   "leave_one_out_pp": [
+    -15.208333333333332,
+    -14.836309523809522,
+    -14.985119047619047,
+    -1.547619047619047,
+    -14.821428571428571,
+    -11.949404761904761,
+    -13.973214285714286,
+    -14.761904761904761
+   ],
+   "differences_pp": [
+    4.375,
+    1.7708333333333333,
+    2.8125,
+    -91.25,
+    1.6666666666666667,
+    -18.4375,
+    -4.270833333333333,
+    1.25
+   ],
+   "equal_steps": false,
+   "train_saving_pct": 17.727524808648976
+  },
+  "adaptive-high": {
+   "delta_pp": {
+    "mean": -28.307291666666664,
+    "median": -21.5625,
+    "min": -84.58333333333333,
+    "max": 22.604166666666668,
+    "sd": 36.96353836421478
+   },
+   "fall_delta_pp": {
+    "mean": 11.187065972222221,
+    "median": 8.59375,
+    "min": -13.88888888888889,
+    "max": 53.732638888888886,
+    "sd": 20.6756827302665
+   },
+   "won": 2,
+   "tied": 0,
+   "lost": 6,
+   "bootstrap_95_pp": [
+    -52.70833333333333,
+    -5.013020833333333
+   ],
+   "leave_one_out_pp": [
+    -28.675595238095237,
+    -31.65178571428571,
+    -23.19940476190476,
+    -20.267857142857142,
+    -29.866071428571423,
+    -35.58035714285714,
+    -24.270833333333332,
+    -32.94642857142857
+   ],
+   "differences_pp": [
+    -25.729166666666668,
+    -4.895833333333333,
+    -64.0625,
+    -84.58333333333333,
+    -17.395833333333332,
+    22.604166666666668,
+    -56.5625,
+    4.166666666666667
+   ],
+   "equal_steps": false,
+   "train_saving_pct": 12.528796139606479
+  },
+  "ramp-high": {
+   "delta_pp": {
+    "mean": -29.830729166666668,
+    "median": -17.604166666666664,
+    "min": -87.5,
+    "max": 17.1875,
+    "sd": 36.86301499728393
+   },
+   "fall_delta_pp": {
+    "mean": 19.96527777777778,
+    "median": 9.809027777777779,
+    "min": -16.666666666666668,
+    "max": 62.06597222222222,
+    "sd": 28.029881224949712
+   },
+   "won": 2,
+   "tied": 0,
+   "lost": 6,
+   "bootstrap_95_pp": [
+    -54.479166666666664,
+    -7.369791666666667
+   ],
+   "leave_one_out_pp": [
+    -24.702380952380956,
+    -31.383928571428573,
+    -21.592261904761905,
+    -34.449404761904766,
+    -31.770833333333336,
+    -25.476190476190478,
+    -32.723214285714285,
+    -36.54761904761905
+   ],
+   "differences_pp": [
+    -65.72916666666667,
+    -18.958333333333332,
+    -87.5,
+    2.5,
+    -16.25,
+    -60.3125,
+    -9.583333333333334,
+    17.1875
+   ],
+   "equal_steps": false,
+   "train_saving_pct": 13.732607060452906
+  },
+  "uniform20-high": {
+   "delta_pp": {
+    "mean": -31.171875,
+    "median": -18.333333333333332,
+    "min": -86.77083333333333,
+    "max": 2.9166666666666665,
+    "sd": 35.685983639566565
+   },
+   "fall_delta_pp": {
+    "mean": 11.273871527777777,
+    "median": 0.0,
+    "min": -1.7361111111111112,
+    "max": 49.479166666666664,
+    "sd": 21.76871686295115
+   },
+   "won": 2,
+   "tied": 0,
+   "lost": 6,
+   "bootstrap_95_pp": [
+    -54.85677083333333,
+    -9.140625
+   ],
+   "leave_one_out_pp": [
+    -36.041666666666664,
+    -23.229166666666668,
+    -32.157738095238095,
+    -27.961309523809522,
+    -25.014880952380956,
+    -33.854166666666664,
+    -35.92261904761905,
+    -35.19345238095238
+   ],
+   "differences_pp": [
+    2.9166666666666665,
+    -86.77083333333333,
+    -24.270833333333332,
+    -53.645833333333336,
+    -74.27083333333333,
+    -12.395833333333334,
+    2.0833333333333335,
+    -3.0208333333333335
+   ],
+   "equal_steps": false,
+   "train_saving_pct": 13.862613465403918
+  },
+  "reverse-high": {
+   "delta_pp": {
+    "mean": -9.557291666666666,
+    "median": -5.0,
+    "min": -59.375,
+    "max": 20.0,
+    "sd": 24.38890717934647
+   },
+   "fall_delta_pp": {
+    "mean": 6.206597222222222,
+    "median": 0.0,
+    "min": -10.243055555555555,
+    "max": 40.798611111111114,
+    "sd": 17.99559832828911
+   },
+   "won": 3,
+   "tied": 0,
+   "lost": 5,
+   "bootstrap_95_pp": [
+    -26.341145833333332,
+    4.6875
+   ],
+   "leave_one_out_pp": [
+    -13.779761904761903,
+    -9.94047619047619,
+    -11.830357142857142,
+    -9.092261904761903,
+    -2.44047619047619,
+    -10.476190476190476,
+    -7.202380952380951,
+    -11.696428571428571
+   ],
+   "differences_pp": [
+    20.0,
+    -6.875,
+    6.354166666666667,
+    -12.8125,
+    -59.375,
+    -3.125,
+    -26.041666666666668,
+    5.416666666666667
+   ],
+   "equal_steps": false,
+   "train_saving_pct": 14.262288887495956
+  }
+ },
+ "warning": "One evaluation point per seed. No confirmation time or time-to-quality inference."
+}

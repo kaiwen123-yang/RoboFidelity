@@ -13,7 +13,7 @@ import zipfile
 ROOT=Path(__file__).resolve().parents[1]
 sys.path[:0]=[str(ROOT),str(ROOT/"tools")]
 from tools.rf_gain_queue import tasks,UNSEEN
-from tools.rf_world_state import check,load,digest,key,DEV,TEST,STARTS
+from tools.rf_world_state import check,load,save,digest,key,DEV,TEST,STARTS
 
 BASE=ROOT/"data/gain"
 RANDOM=("rnd0","rnd1","rnd2","rnd3")

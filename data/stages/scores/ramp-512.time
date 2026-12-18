@@ -1,0 +1,7 @@
+{
+ "job": "ramp-512",
+ "returncode": 0,
+ "wall_s": 161.5593419186771,
+ "source": "e5ed9a5b064d49d765cad154779797b1ba096d69caea846f16e482b1f718aa9a",
+ "sha256": "32ef22d11f3dee54e9d92357b7918926a5fc2b62f9c3955bae499b56367686d1"
+}

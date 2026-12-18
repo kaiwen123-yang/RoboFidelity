@@ -8,6 +8,12 @@ RoboFidelity 研究**以学习质量为约束的可复现并行物理仿真**。
 
 [核心研究问题与创新判据](docs/research.md) · [已审核规划](docs/go2-review-plan.md) · [代码与数据复现](docs/reproduce.md) · [D54 归档清单](docs/rf-archive.md) · [最初输入包](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-basis-20261216)
 
+## 12 月 18 日 · 跨优化顺序与整份名单验证
+
+**新方法仍不能稳定预测一次精算换位是否有益。** 联合选择在部分同预算实验中优于逐只加分，但未稳定胜过事件或预计 TD 规则。另六份历史策略上的迁移复测保留了反例。原 8 组分阶段训练的第 512 轮均已独立评测，精算放在前期或后期的结果随预算反转。
+
+[收益预测与联合效应](docs/gain-results.md) · [设计和独立验收](docs/gain-design.md) · [复算步骤](data/gain/README.md) · [发布数据](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-gain-20261218) · [分阶段末轮对照](docs/stage-endpoints.md)
+
 ## 12 月 18 日 · 第二阶段逐环境对照已复算
 
 **能筛出换支风险，尚未可靠预测精算对策略更新的收益。** 每拍 16 只狗选 4 只精算。留出集 81,920 个位置中，动作前的足力历史和支撑方向把换支候选缩小到 6,264 个，覆盖 235 次步长引起的判据变化。新预测器在步长和求解容差对照中的换位方向正确率分别为 49.38%、50.18%。短闭环也没有稳定胜过简单事件规则。
