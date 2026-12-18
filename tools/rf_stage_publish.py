@@ -10,6 +10,7 @@ import re
 import subprocess
 import sys
 import tarfile
+import tempfile
 import time
 import zipfile
 
@@ -35,7 +36,13 @@ def say(*args):
 def remote(host,root,cmd,timeout=300):
     check(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]+",host) and
           re.fullmatch(r"/[A-Za-z0-9._/-]+/stages18",root) and ".." not in root,"invalid source")
-    return subprocess.check_output([*SSH,host,"cd "+root+" && "+cmd],timeout=timeout)
+    # A jump-host helper can inherit a pipe writer on Windows. Wait only on
+    # the SSH client, so its timeout does not also wait for a pipe reader.
+    with tempfile.TemporaryFile() as dest:
+        subprocess.run([*SSH,host,"cd "+root+" && "+cmd],stdin=subprocess.DEVNULL,
+                       stdout=dest,timeout=timeout,check=True)
+        dest.seek(0)
+        return dest.read()
 
 
 def asset_state():
