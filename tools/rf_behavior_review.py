@@ -76,6 +76,13 @@ def review(root,w):
                           first_s=cumulative[hit[0]] if hit else None)
     item=dict(wave=w,arm=record["method"],cohort=record["cohort"],seeds=scored,train_s=result["training_s"],
         cost_s=cumulative[512],confirmed=sum(x["hits"] is not None for x in scored.values()),source=digest(__file__))
+    view=root/"evaluation/records"/rfile.name
+    if view.is_file():
+        converted=load(view)
+        conversion=converted["conversion"]
+        check(conversion["original"]==digest(rfile) and conversion["updates"]==512 and
+              converted==dict(record,physics=512*record["physics"],conversion=conversion),"receipt mapping")
+        item.update(receipt_conversion=conversion,evaluation_record=digest(view))
     folder=root/"review"
     output=folder/(w+".json")
     if not output.exists():save(output,item)
@@ -117,7 +124,7 @@ def cohort(root,i,arms,records):
               comparisons=comparisons,forecast_mae_pp=forecast,source=digest(__file__))
 
 
-def follow(root):
+def follow(root,rcfile=None,supplement=None):
     (root/"review").mkdir(exist_ok=True)
     plan=load(root/"design.json")
     records={};blocks={}
@@ -139,12 +146,15 @@ def follow(root):
                 if not out.exists():save(out,b)
                 check(load(out)==b,"cohort")
                 blocks[p.stem]=digest(out)
-        rc=root.parent/"log/rfb_long.rc"
+        rc=rcfile or root.parent/"log/rfb_long.rc"
         if rc.exists() and rc.stat().st_size:
             check(int(rc.read_text())==0,"training queue failure; inspect the original logs")
             complete=load(root/"finished.json")
-            if set(complete["waves"])!=set(records):continue
-            save(root/"review/complete.json",dict(blocks=blocks,verified=sorted(records),end=digest(root/"finished.json")))
+            if set(complete["waves"])!=set(records):
+                time.sleep(2)
+                continue
+            extra=supplement() if supplement else {}
+            save(root/"review/complete.json",dict(blocks=blocks,verified=sorted(records),end=digest(root/"finished.json"),**extra))
             return
         if time.time()>plan["latest_planned"]+86400:raise TimeoutError("review time")
         time.sleep(45)

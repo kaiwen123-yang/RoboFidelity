@@ -46,7 +46,7 @@ def snapshot(root,wave,u):
               f["step"]==k<=f["at_update"]<512 and
               all(f["rows"][str(s)]["checkpoint"]==rows[k-1]["checkpoint"][str(s)] for s in meta["seeds"]),
               "prospective prediction")
-        predictions[k]=digest(path)
+        predictions[str(k)]=digest(path)
     for s in map(str,meta["seeds"]):
         base=d/s
         logs=audit.read_rows(base/"progress.jsonl",u)
@@ -88,10 +88,16 @@ if __name__=="__main__":
     parser.add_argument("root",type=Path)
     parser.add_argument("wave")
     parser.add_argument("step",type=int)
+    parser.add_argument("--recheck",action="store_true")
     a=parser.parse_args()
     check(os.environ.get("CUDA_VISIBLE_DEVICES")=="-1","CPU")
     result=snapshot(a.root,a.wave,a.step)
     path=a.root/"checks"/f"{a.wave}-{a.step}.json"
+    if a.recheck:
+        original=load(path)
+        check(dict(result,source=original["source"])==original,"changed scientific data")
+        result["original"]=digest(path)
+        path=path.with_suffix(".rechecked.json")
     if not path.exists():save(path,result)
     check(load(path)==result,"changed prefix")
     print({k:v for k,v in result.items() if k not in ("learners","source","design","run","masks","blocks")})
