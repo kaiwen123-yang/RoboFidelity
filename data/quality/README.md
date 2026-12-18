@@ -45,3 +45,9 @@ python -B tools/rf_quality_radius.py
 ~~~
 
 [控制评测](../../tools/rf_quality_behavior.py) · [连续更新](../../tools/rf_quality_branch.py) · [按依赖派发与起点专用入口](../../tools/rf_quality_dispatch.py) · [后期复测](../../tools/rf_quality_extend.py) · [滚动门槛](../../tools/rf_quality_feedback.py) · [成绩复算](../../tools/rf_quality_trajectory.py)
+
+[置信门槛对照](../../tools/rf_quality_abstain.py)的 abstain.zip 保持同一个事件与 TD 填充的起点，比较拒绝交换、四个模型一致同意时的不同阈值，以及恰好在相同拍数随机换位。以下命令验证高门槛的换位集合嵌套于低门槛的集合，复查原门槛每一份名单和优化结果与主实验一致。
+
+~~~bash
+python -B tools/rf_quality_confidence.py DIRECTORY
+~~~
