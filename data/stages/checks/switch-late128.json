@@ -1,0 +1,253 @@
+{
+ "schema": "rf.stage.switch.v1",
+ "arm": "late128",
+ "reference": "low",
+ "update": 384,
+ "end": 392,
+ "receipt": "831fe0e2deaf328235387871a2a64b0e1a27d11cf0f2453c654a23a054040fb2",
+ "audit": "1faddbc529690cab8fdafe6a34f90d801255ebf9b15f36d6839cc13e0d9e4e37",
+ "same_prefix_pairs": 3072,
+ "window": [
+  {
+   "update": 384,
+   "fine": 0,
+   "physics": 314572800,
+   "process_s": 1255.6254908256233
+  },
+  {
+   "update": 385,
+   "fine": 32,
+   "physics": 316211200,
+   "process_s": 1260.7010361105204
+  },
+  {
+   "update": 386,
+   "fine": 32,
+   "physics": 317849600,
+   "process_s": 1265.8635775968432
+  },
+  {
+   "update": 387,
+   "fine": 32,
+   "physics": 319488000,
+   "process_s": 1271.00941054523
+  },
+  {
+   "update": 388,
+   "fine": 32,
+   "physics": 321126400,
+   "process_s": 1276.1743835955858
+  },
+  {
+   "update": 389,
+   "fine": 32,
+   "physics": 322764800,
+   "process_s": 1281.3271175846457
+  },
+  {
+   "update": 390,
+   "fine": 32,
+   "physics": 324403200,
+   "process_s": 1286.3929452560842
+  },
+  {
+   "update": 391,
+   "fine": 32,
+   "physics": 326041600,
+   "process_s": 1291.5320641808212
+  },
+  {
+   "update": 392,
+   "fine": 32,
+   "physics": 327680000,
+   "process_s": 1296.638820566237
+  }
+ ],
+ "learners": {
+  "8441": {
+   "actor": "93f6f51248cc94db36f6d39a2efde471c5b4c18a09519fe7cd772f1d0db2f853",
+   "first_change": 385,
+   "after_minus_parent": {
+    "mean_reward": 0.001183241605758667,
+    "speed_mae": 0.00026275962591171265,
+    "abs_lateral": -6.613787263631821e-06,
+    "heading_mae": -0.0005395961925387383,
+    "grad_norm": 14.809890806674957,
+    "actor_delta": 0.00023074448108673096,
+    "actor_loss": -0.004041980602778494,
+    "critic_loss": 0.09044072031974792,
+    "auxiliary_loss": 0.00016113277524709702
+   },
+   "falls": [
+    0,
+    0
+   ],
+   "warnings": [
+    0,
+    0
+   ]
+  },
+  "8442": {
+   "actor": "9ae4b34ab3c467963d3e779242e5dda54b6bc5d1e954986224935454ac1b8e08",
+   "first_change": 385,
+   "after_minus_parent": {
+    "mean_reward": 0.0010429024696350098,
+    "speed_mae": 0.00011038710363209248,
+    "abs_lateral": -0.00014156615361571312,
+    "heading_mae": -0.00027130357921123505,
+    "grad_norm": -7.233338832855225,
+    "actor_delta": -0.0040357112884521484,
+    "actor_loss": -4.4018146581947803e-05,
+    "critic_loss": -0.06337818503379822,
+    "auxiliary_loss": -8.59391875565052e-05
+   },
+   "falls": [
+    0,
+    0
+   ],
+   "warnings": [
+    0,
+    0
+   ]
+  },
+  "8443": {
+   "actor": "d6973989c6739bcc31b5ac40d79c9072892f1289a2eb66a3d25833a0ca1cac8f",
+   "first_change": 385,
+   "after_minus_parent": {
+    "mean_reward": 0.0010363757610321045,
+    "speed_mae": 0.00010379217565059662,
+    "abs_lateral": 0.00016029132530093193,
+    "heading_mae": -0.0014420240186154842,
+    "grad_norm": -3.947654902935028,
+    "actor_delta": -0.0002782493829727173,
+    "actor_loss": -0.0032537340885028243,
+    "critic_loss": -0.04330547899007797,
+    "auxiliary_loss": 0.0005994508974254131
+   },
+   "falls": [
+    0,
+    0
+   ],
+   "warnings": [
+    1,
+    0
+   ]
+  },
+  "8444": {
+   "actor": "a09d3882bb12c4efda73afddba3ba63abb386e38aaa13aeb8eb994b496fc09a7",
+   "first_change": 385,
+   "after_minus_parent": {
+    "mean_reward": -0.000881582498550415,
+    "speed_mae": 0.0001299944706261158,
+    "abs_lateral": -0.0001561623066663742,
+    "heading_mae": 0.0008764592930674553,
+    "grad_norm": 5.8894259333610535,
+    "actor_delta": -0.002385064959526062,
+    "actor_loss": 0.0017569787451066077,
+    "critic_loss": 0.014476731419563293,
+    "auxiliary_loss": 1.6944948583841324e-05
+   },
+   "falls": [
+    0,
+    0
+   ],
+   "warnings": [
+    2,
+    0
+   ]
+  },
+  "8445": {
+   "actor": "35deaaad5e8803aa5b926dec0dd91d524cfe37c4fa5676a9dd36fe34e317a66a",
+   "first_change": 385,
+   "after_minus_parent": {
+    "mean_reward": 0.0002129673957824707,
+    "speed_mae": 0.00023060082457959652,
+    "abs_lateral": -0.00013905693776905537,
+    "heading_mae": -0.00046153459697961807,
+    "grad_norm": 10.974789559841156,
+    "actor_delta": -0.0033621937036514282,
+    "actor_loss": 0.009358872950542718,
+    "critic_loss": 0.036091938614845276,
+    "auxiliary_loss": 0.0002692197449505329
+   },
+   "falls": [
+    0,
+    0
+   ],
+   "warnings": [
+    0,
+    0
+   ]
+  },
+  "8446": {
+   "actor": "86c77da8149d01ae30404802775e435572a2da8c76e218987043c451fe44114c",
+   "first_change": 385,
+   "after_minus_parent": {
+    "mean_reward": 0.0005779564380645752,
+    "speed_mae": 0.0001722474116832018,
+    "abs_lateral": 0.0002381959930062294,
+    "heading_mae": 0.0013113878667354584,
+    "grad_norm": 15.627677321434021,
+    "actor_delta": -0.003093048930168152,
+    "actor_loss": 0.004863377631409094,
+    "critic_loss": 0.027235090732574463,
+    "auxiliary_loss": 0.00036447029560804367
+   },
+   "falls": [
+    0,
+    0
+   ],
+   "warnings": [
+    0,
+    0
+   ]
+  },
+  "8447": {
+   "actor": "ec19e44d9dd451eeca11a32042438cb5d56a3b4789f6766e45ab79b607725fc0",
+   "first_change": 385,
+   "after_minus_parent": {
+    "mean_reward": -0.004167228937149048,
+    "speed_mae": 0.00030172429978847504,
+    "abs_lateral": 0.0003623133525252342,
+    "heading_mae": 0.0001799110323190689,
+    "grad_norm": -2.8304511308670044,
+    "actor_delta": -0.002447172999382019,
+    "actor_loss": 0.003231555863749236,
+    "critic_loss": 0.0010990798473358154,
+    "auxiliary_loss": 0.00013444572687149048
+   },
+   "falls": [
+    0,
+    0
+   ],
+   "warnings": [
+    0,
+    0
+   ]
+  },
+  "8448": {
+   "actor": "a49a33f08da51f161e90f850312ba2a254f04784f7304c95b560c4f16a5f2d06",
+   "first_change": 385,
+   "after_minus_parent": {
+    "mean_reward": 0.0008241832256317139,
+    "speed_mae": -0.00048490636982023716,
+    "abs_lateral": 0.00013386132195591927,
+    "heading_mae": 0.00024115212727338076,
+    "grad_norm": 1.8427737951278687,
+    "actor_delta": -0.00042444467544555664,
+    "actor_loss": 0.004565074574202299,
+    "critic_loss": -0.004390150308609009,
+    "auxiliary_loss": -0.0004821252077817917
+   },
+   "falls": [
+    0,
+    0
+   ],
+   "warnings": [
+    0,
+    0
+   ]
+  }
+ },
+ "warning": "Training dynamics only. Wait for independent E12 evaluation."
+}

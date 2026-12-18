@@ -107,6 +107,22 @@ class Stages(unittest.TestCase):
         with self.assertRaises(ValueError):
             report.fresh(data,clock,rec,512)
 
+    def test_observed_switch(self):
+        v=load(BASE/"checks/switch-late128.json")
+        self.assertEqual(v["receipt"],digest(BASE/"checks/late128-384.json"))
+        self.assertEqual(v["audit"],digest(ROOT/"tools/rf_stage_switch.py"))
+        self.assertEqual(v["same_prefix_pairs"],3072)
+        self.assertEqual(set(map(int,v["learners"])),set(s.SEEDS))
+        self.assertEqual([x["update"] for x in v["window"]],list(range(384,393)))
+        self.assertEqual([x["fine"] for x in v["window"]],[0]+[32]*8)
+        self.assertTrue(all(z["first_change"]==385 for z in v["learners"].values()))
+        for x in v["window"]:
+            self.assertEqual(x["physics"],s.expected_steps("late128",x["update"]))
+        replay=load(BASE/"checks/replay.json")
+        self.assertEqual(replay["origin"],report.historical("learning")["verified"]["schedule_hash"])
+        self.assertEqual(replay["scheduler"],digest(ROOT/"robofidelity/stages.py"))
+        self.assertEqual([z["schedule"]["fine"] for z in replay["phases"]],[1024,2048,3072,4096])
+
     def test_historical_cost_and_confirmation(self):
         rec=report.historical("learning")
         obs,clocks={},{}
