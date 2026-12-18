@@ -8,6 +8,12 @@ RoboFidelity 研究**以学习质量为约束的可复现并行物理仿真**。
 
 [核心研究问题与创新判据](docs/research.md) · [已审核规划](docs/go2-review-plan.md) · [代码与数据复现](docs/reproduce.md) · [D54 归档清单](docs/rf-archive.md) · [最初输入包](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-basis-20261216)
 
+## 12 月 18 日 · 第二阶段逐环境对照已复算
+
+**能筛出换支风险，尚未可靠预测精算对策略更新的收益。** 每拍 16 只狗选 4 只精算。留出集 81,920 个位置中，动作前的足力历史和支撑方向把换支候选缩小到 6,264 个，覆盖 235 次步长引起的判据变化。新预测器在步长和求解容差对照中的换位方向正确率分别为 49.38%、50.18%。短闭环也没有稳定胜过简单事件规则。
+
+[结果及反例](docs/worlds-results.md) · [实验设计](docs/worlds.md) · [原始数据与复算](data/worlds/README.md) · [逐环境数据包](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-worlds-20261218)
+
 ## 12 月 18 日 · 同样多的物理子步，用在训练后期会更好吗
 
 已启动[七个主组与三组附加对照](docs/stage-design.md)。复用全精、全粗及四组等额对照，新训八组，每组八个种子跑满 512 轮。先对比前半精算和后半精算，再看学习感知能否胜过简单的逐步增精。[矩阵和训练中途查验](data/stages/README.md)记录的是执行状态，控制效果以统一外评为准。

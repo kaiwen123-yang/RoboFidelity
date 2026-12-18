@@ -71,6 +71,39 @@ class Design(unittest.TestCase):
             if row["step_ms"]<=.05:
                 self.assertEqual((row["flag"],row["following_flag"]),(0,1))
 
+    def test_balanced_design_and_held_out_records(self):
+        for name,n in (("states",64),("swaps",64),("results",32),("paths",32)):
+            data=st.load(BASE/(name+".json"))
+            self.assertEqual(data["failed"],[])
+            self.assertEqual(len(data["records"]),n)
+            self.assertEqual(set(data["records"]),{st.key(s,u,p) for p in (0,1) for u in st.UPDATES
+                                                  for s in (st.SEEDS if n==64 else st.TEST)})
+        model=st.load(BASE/"models/signed.json")
+        self.assertEqual(model["source"],st.digest(ROOT/"tools/rf_world_rank.py"))
+        self.assertEqual(model["inputs"],st.digest(BASE/"design.json"))
+        self.assertEqual(set(model["receipts"]),{st.key(s,u,p) for p in (0,1) for u in st.UPDATES
+                                               for s in st.DEV})
+        swap=st.load(BASE/"swaps.json")["records"]
+        self.assertTrue(all(h==swap[k] for k,h in model["receipts"].items()))
+        for x in model["models"].values():
+            self.assertEqual((x["exchange_examples"],x["td_examples"]),(5120,81920))
+
+    def test_summary_denominators(self):
+        report=st.load(BASE/"summary.json")
+        loc=st.load(BASE/"locations.json")
+        signals=st.load(BASE/"signals.json")["records"]["test"]
+        for k,x in report["axes"].items():
+            self.assertEqual((x["windows"],x["closed_windows"]),(160,80))
+            self.assertEqual(sum(x["swaps"][n] for n in ("improve","worse","negligible")),5120)
+            gate=loc["axes"][k]["pre_action_gate"]
+            self.assertEqual((gate["actions"],gate["opportunities"],gate["missed"]),(81920,6264,0))
+            self.assertEqual(gate["differing"],signals[k+"-H_swap"])
+            self.assertEqual(sum(loc["axes"][k]["eligible"].values()),gate["differing"])
+            for m,z in loc["axes"][k]["selected"].items():
+                self.assertTrue(all(v<=loc["axes"][k]["eligible"][f] for f,v in z.items()))
+            self.assertEqual(x["effects"]["original"]["metrics"]["high"]["delta_pct"]["maximum"],0)
+            self.assertEqual(set(x["swaps"]["accuracy"]["signed"]["by_seed"]),set(map(str,st.TEST)))
+
 
 @unittest.skipUnless(t is not None,"Torch unavailable")
 class Quotas(unittest.TestCase):
