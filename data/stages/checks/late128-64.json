@@ -1,0 +1,627 @@
+{
+ "schema": "rf.stage.record.v1",
+ "method": "late128",
+ "update": 64,
+ "trial": false,
+ "source": {
+  "adapter": "a18e8547fc67346addaeeefe0601b224e345e33ee1bb6a60e13a728beda1809e",
+  "cli": "58623c592a0d48a4fcaec21f6278cb587d896edbb22b95586cf75606f1715f3e",
+  "frozen": "3ae68421af29ebf2884a30bfa7b9813e993b8c2c",
+  "go2_bundle": "b70cf226209f1c0cb7ebf9f2d4741617df7f62693375428a4d03b14f08d7d550",
+  "go2_members": 34,
+  "learner": "8854829fd6367797f9b6cca2b14b48ba7465de0ad97128b87a5a808770bff613",
+  "observation": "training-only contact history; identical policy inputs",
+  "parent": "e2fd716ebdf50aded9c1903f716cb066c7c689c62de0f3e30e9304a9dda56982",
+  "rule": "2fab30737967b6771a54c4857e8e981cc84ab4f71de0959a3401b9161f94148c",
+  "signal": "04e04586a1defc4d70e3a35a828a48437c62bca0ed1cd3a491ca35f9403ac0c6",
+  "source": "c0f51fe0feeee17d94263710e104924ed092a513927a2a2a3d4b322596313f45",
+  "source_count": 97,
+  "source_manifest": "0635a7c2b5548980f81df7603531e0b276054c3abc52866008d5e86cf7f06447"
+ },
+ "run": "37e684e22a8565794aa514aeaa88f48486e9f6de6c3866e505c41c6d845dd240",
+ "design": "2ad469a143c1d7bce46dc6521982c1fe581001347816c008f66ec7f201b0433b",
+ "worlds": 4096,
+ "total_decisions": 8388608,
+ "physics_per_lane": 52428800,
+ "fine": 0,
+ "forced": 0,
+ "quota": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "by_phase": [
+  0
+ ],
+ "timing": {
+  "1": {
+   "from_loop_s": 5.611038040369749,
+   "from_process_s": 9.959081035107374
+  },
+  "64": {
+   "from_loop_s": 218.2413127757609,
+   "from_process_s": 222.58935587853193
+  }
+ },
+ "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "torch": "2.8.0+cu128",
+ "warp": "1.20.0",
+ "mjwarp": "4.0.0",
+ "calibration_s": 7.338821887969971e-07,
+ "elapsed_s": 222.58935587853193,
+ "learners": {
+  "8441": {
+   "init": {
+    "initial_sha256": "10e97a8b9165326e3427e06b840faaaabfafee0bb70623f8adee22f16bc62b23",
+    "initial_state_sha256": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "schedule_sha256": "d836d9cf82ddbd8910788b9cc4329b776010bf841fe762e46210e13cedf86d6d"
+   },
+   "counts": {
+    "falls": 0,
+    "joint_limit_events": 0,
+    "complete": 1024,
+    "partial": 512,
+    "stop": 112502,
+    "recovery": 60006,
+    "cue": 16142,
+    "left": 277095,
+    "right": 277095,
+    "warn_linesearch": 1,
+    "warn_solver": 0,
+    "warn_other": 0,
+    "warn_any": 1,
+    "exchange_events": 819,
+    "supported": 7035,
+    "locked_windows": 43
+   },
+   "checkpoints": {
+    "1": {
+     "actor": "9398e7a30f7e6806f43c726680775862c17ae3c6135d90238a9e2a1c8fe6c872",
+     "checkpoint": "cc76d15199341d4c07eee315d47d26e793cbf041e7291db006ab144917378f9d"
+    },
+    "64": {
+     "actor": "d252344b6e387647fda22fbcada75ad20c541de493b543f2cfacc614e26fbcab",
+     "checkpoint": "305cfdec34b5347cff437ecaf081c8f60b616dbcb2108227239d00758d544b44"
+    }
+   },
+   "prefix": {
+    "parent": "low",
+    "end": 64,
+    "first_mismatch": null,
+    "unequal_records": 0,
+    "different_actors": []
+   },
+   "windows": [
+    {
+     "end": 64,
+     "mean_reward": 1.664870297536254,
+     "speed_mae": 0.15300381323322654,
+     "abs_lateral": 0.046324677765369415,
+     "heading_mae": 0.2808928597078193,
+     "grad_norm": 32.83475390821695,
+     "actor_delta": 0.6413374829571694,
+     "falls": 0,
+     "joint_limit_events": 0,
+     "warn_any": 1,
+     "warn_solver": 0,
+     "warn_linesearch": 1,
+     "warn_other": 0,
+     "complete": 1024,
+     "partial": 512,
+     "exchange_events": 819,
+     "locked_windows": 43,
+     "supported": 7035
+    }
+   ]
+  },
+  "8442": {
+   "init": {
+    "initial_sha256": "5681b957f81b0dbfa3a1684b036f440ed4adad9fb21992bdb18f90dd42219f4a",
+    "initial_state_sha256": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "schedule_sha256": "cd6ce70fae52376dbc0807b7a6202610e45a2cafb832374e71ac70083a9ea7d1"
+   },
+   "counts": {
+    "falls": 0,
+    "joint_limit_events": 0,
+    "complete": 1024,
+    "partial": 512,
+    "stop": 111122,
+    "recovery": 59070,
+    "cue": 15892,
+    "left": 277465,
+    "right": 277465,
+    "warn_linesearch": 0,
+    "warn_solver": 0,
+    "warn_other": 0,
+    "warn_any": 0,
+    "exchange_events": 1049,
+    "supported": 5267,
+    "locked_windows": 47
+   },
+   "checkpoints": {
+    "1": {
+     "actor": "4c661a0ea9f9980d4c7ef6af4db1ce680282b9844b411fafeb48a927edb32650",
+     "checkpoint": "20c60ddb1ea9c5db9794fb317852207a3c9dbb8fd6b85a5eeec3864e786de776"
+    },
+    "64": {
+     "actor": "fd277c662bc3d1a27a96a7845bc53ca138f4bc6f1325edd849aa39ffb952c2e7",
+     "checkpoint": "080410e946b0982af4a6dbfe0d7d06421a385749c66cc2d1d560ac45bb200717"
+    }
+   },
+   "prefix": {
+    "parent": "low",
+    "end": 64,
+    "first_mismatch": null,
+    "unequal_records": 0,
+    "different_actors": []
+   },
+   "windows": [
+    {
+     "end": 64,
+     "mean_reward": 1.7028096858412027,
+     "speed_mae": 0.1481929178116843,
+     "abs_lateral": 0.04661468043923378,
+     "heading_mae": 0.2749303584860172,
+     "grad_norm": 33.429900884628296,
+     "actor_delta": 0.619507449795492,
+     "falls": 0,
+     "joint_limit_events": 0,
+     "warn_any": 0,
+     "warn_solver": 0,
+     "warn_linesearch": 0,
+     "warn_other": 0,
+     "complete": 1024,
+     "partial": 512,
+     "exchange_events": 1049,
+     "locked_windows": 47,
+     "supported": 5267
+    }
+   ]
+  },
+  "8443": {
+   "init": {
+    "initial_sha256": "060645f0db9b82fcd6e8808fdabd8e2e4ddd2e369ae400e6f3f166c1c98084cb",
+    "initial_state_sha256": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "schedule_sha256": "026b0bd2e88b42e97c02e38f41486f1d36891ed71412da2a18238c614ee3d3d9"
+   },
+   "counts": {
+    "falls": 0,
+    "joint_limit_events": 0,
+    "complete": 1024,
+    "partial": 512,
+    "stop": 111074,
+    "recovery": 59234,
+    "cue": 15964,
+    "left": 278251,
+    "right": 278251,
+    "warn_linesearch": 0,
+    "warn_solver": 0,
+    "warn_other": 0,
+    "warn_any": 0,
+    "exchange_events": 976,
+    "supported": 5368,
+    "locked_windows": 25
+   },
+   "checkpoints": {
+    "1": {
+     "actor": "0fc1baf6be5806fb08ff50108247d4af33463c24b8f7e0aebf7f383453c266bb",
+     "checkpoint": "00cfe08d9ca543d9f501f31bb6fe1a3ad2c366cd6bee34e167cb2fd4fcbe1762"
+    },
+    "64": {
+     "actor": "388d4ae47969af97e9e0ad50a9bf4b71d9e2a9835489425c8bf50bad094040be",
+     "checkpoint": "acd0ca9e0064c25e80ba0d023682d8203427363c70cabf0030254fba802f21a6"
+    }
+   },
+   "prefix": {
+    "parent": "low",
+    "end": 64,
+    "first_mismatch": null,
+    "unequal_records": 0,
+    "different_actors": []
+   },
+   "windows": [
+    {
+     "end": 64,
+     "mean_reward": 1.6488105710595846,
+     "speed_mae": 0.1544113743584603,
+     "abs_lateral": 0.04644541413290426,
+     "heading_mae": 0.2903438002686016,
+     "grad_norm": 34.247011445462704,
+     "actor_delta": 0.622550455853343,
+     "falls": 0,
+     "joint_limit_events": 0,
+     "warn_any": 0,
+     "warn_solver": 0,
+     "warn_linesearch": 0,
+     "warn_other": 0,
+     "complete": 1024,
+     "partial": 512,
+     "exchange_events": 976,
+     "locked_windows": 25,
+     "supported": 5368
+    }
+   ]
+  },
+  "8444": {
+   "init": {
+    "initial_sha256": "d2e298ee282440392e58b0d6ea8957eedeb7d129a3f23ac8984bc9406f871b8d",
+    "initial_state_sha256": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "schedule_sha256": "1458e537e82f94ddd241c3aa4bdf874fed36235b4c1eb7c50c110e9a527dcf3c"
+   },
+   "counts": {
+    "falls": 0,
+    "joint_limit_events": 0,
+    "complete": 1024,
+    "partial": 512,
+    "stop": 112836,
+    "recovery": 59480,
+    "cue": 16034,
+    "left": 275695,
+    "right": 275695,
+    "warn_linesearch": 1,
+    "warn_solver": 0,
+    "warn_other": 0,
+    "warn_any": 1,
+    "exchange_events": 1028,
+    "supported": 5771,
+    "locked_windows": 36
+   },
+   "checkpoints": {
+    "1": {
+     "actor": "e75cce775a69ca4ee12bf499bb498e2a49dac592710a5321b8fb00eef6f1b1da",
+     "checkpoint": "11f38ff8542dc38fe1cd9cabbf2f1b9e47e81dea7ee3c3e6f50505682532becc"
+    },
+    "64": {
+     "actor": "2d00703cfac1fa96550c900df98a74d90275a04272e642e35b5189085b40e3b1",
+     "checkpoint": "e8ef27903866b7d2773940504340f595594f5521793d6f8a03acaf5f858123e4"
+    }
+   },
+   "prefix": {
+    "parent": "low",
+    "end": 64,
+    "first_mismatch": null,
+    "unequal_records": 0,
+    "different_actors": []
+   },
+   "windows": [
+    {
+     "end": 64,
+     "mean_reward": 1.6682469509541988,
+     "speed_mae": 0.15247717092279345,
+     "abs_lateral": 0.046257193956989795,
+     "heading_mae": 0.28026907693129033,
+     "grad_norm": 30.729191802442074,
+     "actor_delta": 0.6292573816608638,
+     "falls": 0,
+     "joint_limit_events": 0,
+     "warn_any": 1,
+     "warn_solver": 0,
+     "warn_linesearch": 1,
+     "warn_other": 0,
+     "complete": 1024,
+     "partial": 512,
+     "exchange_events": 1028,
+     "locked_windows": 36,
+     "supported": 5771
+    }
+   ]
+  },
+  "8445": {
+   "init": {
+    "initial_sha256": "c48c04c81f0be42fa2f0c6d207d9e4eb61eebe5baec697a197c2bb4147ff61be",
+    "initial_state_sha256": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "schedule_sha256": "f75d97e006a1fa64f62345eab7b2034334aa9838ccff3595bfbbf9f6e93b6ce4"
+   },
+   "counts": {
+    "falls": 0,
+    "joint_limit_events": 0,
+    "complete": 1024,
+    "partial": 512,
+    "stop": 111112,
+    "recovery": 58958,
+    "cue": 15854,
+    "left": 275815,
+    "right": 275815,
+    "warn_linesearch": 1,
+    "warn_solver": 0,
+    "warn_other": 0,
+    "warn_any": 1,
+    "exchange_events": 1173,
+    "supported": 6033,
+    "locked_windows": 16
+   },
+   "checkpoints": {
+    "1": {
+     "actor": "a7485d7609d4dd0db4cc0676950495cbb3d119295ad91bee07f1ae965cd51a1f",
+     "checkpoint": "ba32d1a27c16d72c2bb1200165c495145838089e37de9302247c516b350eca30"
+    },
+    "64": {
+     "actor": "d34e8da892de8cbff1565e11617f52bd27e672024edb69fa3563002ece1b1944",
+     "checkpoint": "bf99cd6704390d6e2ee1ce19ae1644d2fda760bf9674393d2057d386516ad3a8"
+    }
+   },
+   "prefix": {
+    "parent": "low",
+    "end": 64,
+    "first_mismatch": null,
+    "unequal_records": 0,
+    "different_actors": []
+   },
+   "windows": [
+    {
+     "end": 64,
+     "mean_reward": 1.6854971665889025,
+     "speed_mae": 0.14928870741277933,
+     "abs_lateral": 0.046555635577533394,
+     "heading_mae": 0.283177296660142,
+     "grad_norm": 33.52720192819834,
+     "actor_delta": 0.6268893532687798,
+     "falls": 0,
+     "joint_limit_events": 0,
+     "warn_any": 1,
+     "warn_solver": 0,
+     "warn_linesearch": 1,
+     "warn_other": 0,
+     "complete": 1024,
+     "partial": 512,
+     "exchange_events": 1173,
+     "locked_windows": 16,
+     "supported": 6033
+    }
+   ]
+  },
+  "8446": {
+   "init": {
+    "initial_sha256": "cc924c9756ab902ed44e16b52becbe725ce679cdd6115ba791be793639a626d2",
+    "initial_state_sha256": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "schedule_sha256": "e08dfd595202a41d3fd16399fd63914de0b7b614416b4d7ec9d1ed79eb93d5b9"
+   },
+   "counts": {
+    "falls": 0,
+    "joint_limit_events": 0,
+    "complete": 1024,
+    "partial": 512,
+    "stop": 112012,
+    "recovery": 59260,
+    "cue": 15968,
+    "left": 277375,
+    "right": 277375,
+    "warn_linesearch": 0,
+    "warn_solver": 0,
+    "warn_other": 0,
+    "warn_any": 0,
+    "exchange_events": 965,
+    "supported": 5270,
+    "locked_windows": 41
+   },
+   "checkpoints": {
+    "1": {
+     "actor": "5f9cfd8b320e23de275f702b4025f84c3e39fa3fcac780d39cef460097f42f60",
+     "checkpoint": "4115d57d6ee687f8360b4e13e68748ae948bd60df41560426a26e980a969d15f"
+    },
+    "64": {
+     "actor": "8da1eb3e65ce7dbc4e1880ec4f06769a3b0fa4a833a0e859ed363bd25c22de9f",
+     "checkpoint": "24b926a590bc59bae56a62b00500fcf88dbefc90d4d9b0e5b1b642407935a7e8"
+    }
+   },
+   "prefix": {
+    "parent": "low",
+    "end": 64,
+    "first_mismatch": null,
+    "unequal_records": 0,
+    "different_actors": []
+   },
+   "windows": [
+    {
+     "end": 64,
+     "mean_reward": 1.6858630403876305,
+     "speed_mae": 0.1506117976969108,
+     "abs_lateral": 0.04601180896861479,
+     "heading_mae": 0.27210384942009114,
+     "grad_norm": 35.458463191986084,
+     "actor_delta": 0.6383070793235675,
+     "falls": 0,
+     "joint_limit_events": 0,
+     "warn_any": 0,
+     "warn_solver": 0,
+     "warn_linesearch": 0,
+     "warn_other": 0,
+     "complete": 1024,
+     "partial": 512,
+     "exchange_events": 965,
+     "locked_windows": 41,
+     "supported": 5270
+    }
+   ]
+  },
+  "8447": {
+   "init": {
+    "initial_sha256": "8e1fe73321410ef1d0f191be7481aabf4966f355b9ade35440df6d81072094a1",
+    "initial_state_sha256": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "schedule_sha256": "25cb5c0819cbccaa4314199e8f1cb187f7c2274761dec6777799345093291b3e"
+   },
+   "counts": {
+    "falls": 0,
+    "joint_limit_events": 0,
+    "complete": 1024,
+    "partial": 512,
+    "stop": 112422,
+    "recovery": 59626,
+    "cue": 16032,
+    "left": 278749,
+    "right": 278749,
+    "warn_linesearch": 1,
+    "warn_solver": 0,
+    "warn_other": 0,
+    "warn_any": 1,
+    "exchange_events": 1120,
+    "supported": 5905,
+    "locked_windows": 12
+   },
+   "checkpoints": {
+    "1": {
+     "actor": "d8bfc91d01d3119c9e77ea54018f90f383aa6bde7ec63bafd9c5b626c92f84ca",
+     "checkpoint": "cd2464dd2dd163bb0d97b10d8e6f29855323e23bfaf13b53bc16404a2f532c20"
+    },
+    "64": {
+     "actor": "36578207714f3d2b7534cf7dc5b83095156f2edac90c2f9e6804b5d32fabbe98",
+     "checkpoint": "4d70c41438781f276798b113025003e0a2c732be6ff01ddd057135fdf2dc0069"
+    }
+   },
+   "prefix": {
+    "parent": "low",
+    "end": 64,
+    "first_mismatch": null,
+    "unequal_records": 0,
+    "different_actors": []
+   },
+   "windows": [
+    {
+     "end": 64,
+     "mean_reward": 1.6568988524377346,
+     "speed_mae": 0.15366340684704483,
+     "abs_lateral": 0.04559457866707817,
+     "heading_mae": 0.2932739255775232,
+     "grad_norm": 32.09562239795923,
+     "actor_delta": 0.6563746856991202,
+     "falls": 0,
+     "joint_limit_events": 0,
+     "warn_any": 1,
+     "warn_solver": 0,
+     "warn_linesearch": 1,
+     "warn_other": 0,
+     "complete": 1024,
+     "partial": 512,
+     "exchange_events": 1120,
+     "locked_windows": 12,
+     "supported": 5905
+    }
+   ]
+  },
+  "8448": {
+   "init": {
+    "initial_sha256": "abbadb601a6009baa81d0021e6ed44e49d06224127d1ad9aab99497a00697c2f",
+    "initial_state_sha256": "3ff865fa3c9dd69bfb8cc0477a419126e737af0dbb6089ffbda35a27a6aa5546",
+    "schedule_sha256": "40775dc2518df895a0fd76f83b34143c7d0c57617f2ea81b086429596069c2b2"
+   },
+   "counts": {
+    "falls": 0,
+    "joint_limit_events": 0,
+    "complete": 1024,
+    "partial": 512,
+    "stop": 112074,
+    "recovery": 59280,
+    "cue": 15970,
+    "left": 277124,
+    "right": 277124,
+    "warn_linesearch": 4,
+    "warn_solver": 0,
+    "warn_other": 0,
+    "warn_any": 4,
+    "exchange_events": 1114,
+    "supported": 6174,
+    "locked_windows": 39
+   },
+   "checkpoints": {
+    "1": {
+     "actor": "486a715bfa19d51175d43585aec98f9b904fb42a097d71c944471dd0541cd353",
+     "checkpoint": "dc0f8124db3b6a6659c86d8741a6eb3ac95ff3f734f19f63796e06ca440b1ba5"
+    },
+    "64": {
+     "actor": "8b02bbcea364a50a34f498a616ea0e739a8d11dcfecd3e8630d117c21700ddcd",
+     "checkpoint": "19f47066b72504b0c1f1e662567ab329e8399d718c1376a983df451ce13c48a0"
+    }
+   },
+   "prefix": {
+    "parent": "low",
+    "end": 64,
+    "first_mismatch": null,
+    "unequal_records": 0,
+    "different_actors": []
+   },
+   "windows": [
+    {
+     "end": 64,
+     "mean_reward": 1.6602376364171505,
+     "speed_mae": 0.152694356511347,
+     "abs_lateral": 0.04661558708176017,
+     "heading_mae": 0.292456866329303,
+     "grad_norm": 32.97052204608917,
+     "actor_delta": 0.6334524858975783,
+     "falls": 0,
+     "joint_limit_events": 0,
+     "warn_any": 4,
+     "warn_solver": 0,
+     "warn_linesearch": 4,
+     "warn_other": 0,
+     "complete": 1024,
+     "partial": 512,
+     "exchange_events": 1114,
+     "locked_windows": 39,
+     "supported": 6174
+    }
+   ]
+  }
+ }
+}
