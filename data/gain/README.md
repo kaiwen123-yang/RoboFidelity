@@ -35,3 +35,21 @@ python -B tools/rf_gain_locations.py DIRECTORY
 ~~~
 
 [同额交换](../../tools/rf_gain_labels.py) · [拟合](../../tools/rf_gain_fit.py) · [分配器](../../tools/rf_gain_rules.py) · [独立交换](../../tools/rf_gain_hold.py) · [完整名单](../../tools/rf_gain_score.py) · [短闭环](../../tools/rf_gain_closed.py)
+
+## 短闭环、精确枚举与迁移检查
+
+[研究结论](../../docs/gain-results.md) · [主结果](summary.json) · [精确枚举](enumeration.json) · [冻结模型迁移](replication.json)
+
+- gain-closed.zip 保留 24 个任务的 60 个闭环窗口。面板 2 取从 64 和 224 开始的两段，面板 3 取从 160、288 和 352 开始的三段。每拍 20 ms，每段 0.64 秒。策略按自身的实际状态和相同的高斯扰动行走，实际求解前重新决策。原档必须逐拍复现父轨迹。每份闭环数据在六种顺序下重算更新。为控制离线计算费用，闭环只使用第一条随机流。决策计时包含 CPU 诊断代码、填充和重复计算特征，未做 GPU 生产优化。
+- gain-exact.zip 包含 16 份分片。按字典序枚举环境编号 0–15 的四元组合。用同一个随机前缀给候选打分，除目标拍以外的 31 拍保持不变。相同偏差的名次保留区间。离线最佳名单不可用作在线算法。
+- gain-transfer.zip 在看到主数据的冻结结果后追加。使用[另六份历史定序模型](../rf_long_eval/inputs.json)的第 512 轮，冻结预测器、面板 4、六个未用的优化顺序。独立生成父轨迹，五个窗口共 30 份。该检查验证跨策略迁移，不作超参数选择。它与前面四个留出种子的主比较分开报告。
+- 各压缩包以[摘要清单](bundles/)中对应的 SHA-256 校验。部分文件使用场景相对路径，在压缩包内部读取即可，无需互相覆盖。下列指令只需 Python 标准库。验证原始物理量还需上面的 NumPy 检验。
+
+~~~bash
+python -B tools/rf_gain_report.py DIRECTORY
+python -B tools/rf_gain_followup.py DIRECTORY enumeration
+python -B tools/rf_gain_followup.py DIRECTORY replication
+python -B -m unittest discover -s tests -p "test_rf_gain*.py"
+~~~
+
+[枚举执行器](../../tools/rf_gain_exact.py) · [迁移执行器](../../tools/rf_gain_transfer.py) · [统计复算](../../tools/rf_gain_report.py) · [补充检验](../../tools/rf_gain_followup.py)

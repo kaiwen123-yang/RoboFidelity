@@ -1,0 +1,7 @@
+{
+ "job": "adaptive-512",
+ "returncode": 0,
+ "wall_s": 167.33945571631193,
+ "source": "e5ed9a5b064d49d765cad154779797b1ba096d69caea846f16e482b1f718aa9a",
+ "sha256": "2d2641c3fff7008c15727c2c10610f16431a7901da82760feee31e663911dfcc"
+}
