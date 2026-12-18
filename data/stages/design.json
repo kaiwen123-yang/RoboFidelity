@@ -1,0 +1,273 @@
+{
+  "schema": "rf.stages.design.v1",
+  "date": "2026-12-18",
+  "source": "2fc77336087d9034af5b7f4d4551efef8709a3a0",
+  "initial": "ffaae73df8217e49a0e8bf52dfa6c11042e4309569581df0ec13aa84001bf254",
+  "seeds": [
+    8441,
+    8442,
+    8443,
+    8444,
+    8445,
+    8446,
+    8447,
+    8448
+  ],
+  "main": [
+    "high",
+    "low",
+    "late256",
+    "late128",
+    "early256",
+    "ramp",
+    "adaptive"
+  ],
+  "order": [
+    "late128",
+    "early128",
+    "late256",
+    "early256",
+    "adaptive",
+    "ramp",
+    "uniform20",
+    "reverse"
+  ],
+  "reuse": {
+    "high": {
+      "record": "aa41b85bfcf4a9ceb86c94c00b33a01594ebe04cec847b4da3b0a185a306dc25",
+      "evals": {
+        "64": "db32064cfcb79127870af4e0e6725e1a7c4b136349f3ba5ad33fab20d4f0cb23",
+        "128": "bf613e8f4515fa7c99d44b01299be5483024e76f453b5937653ce008afaa3c92",
+        "192": "00a884639fe610b01aadedded27959bf654f9472fe5f21c95c4473e521e870b3",
+        "256": "2f7752b354c804cc8165b6d2ab699c5ceb4feb35b8a389dbf103f44a5123f2c7",
+        "320": "e4e9700ab6b1978fcb5f53c85ba8dd2dc870dcd10433506d508564091b274213",
+        "384": "dd1cc3a6f44012ce7c4f95cfbe31665c3f16261071821532bb77751a9f4f6cb9",
+        "448": "9b3d453eae6dc5d9283e8e3927d2e9ee45848335e550d319fa7013d06c450bb4",
+        "512": "419ec94eb466b111c6e607fd331c5bad1eb7e4cb5f72d03c215b52d98309bdf0"
+      }
+    },
+    "low": {
+      "record": "b19006ac6cbb319c577d5cf1d2362d0c290868b043347d250ee324ba6deb28f7",
+      "evals": {
+        "64": "368aac9d0fab2cfecc1b7e5d711f7bc6dbb7aac6cff9f2d569dc46e32be6a76d",
+        "128": "03ec648c751e2c463ea85a58fa37abf54bdece8c6bcad3d108c373365fc078b8",
+        "192": "fba000eed535dde3a7de2c99e35de6c03fcc879dba927b4bdafcb528298a2bf1",
+        "256": "bb580adea580e9880a21914957db08650f8c20940c43ad3f4686cf237ff94da2",
+        "320": "2b12a5b7062a651f81ec6682249310f4fef7dfff1ec6fbf17cfbd16a2fad402d",
+        "384": "7219f233a558b828c228bea580264392183967f39b0cd26fbeb3d238cf5fd7de",
+        "448": "deb40c103fb50bb901a902905087f6418322af1b0b68ff62c1f162064ed7c9f8",
+        "512": "5999c9c7457e969ba61017a724c8c17b6603a3edea88598d397ff10589a65b2a"
+      }
+    },
+    "periodic": {
+      "record": "7ab9cdb2a7da82bebfebc16a3faf26ac0d96d48e304d4e6f282c6b59b1459021",
+      "evals": {
+        "64": "0941a1fd95fae93f8848279b7e0770b00a78c71f844a7ecc6defe02843b76590",
+        "128": "ae19798766ddb57b254e15e1763b4848cd2ce8710f5a03001193b706ca96aa53",
+        "192": "6eff47f0edb7c0e25dca9fbb88285fdad6af7329a8ec4f1429c64750bc3c5c22",
+        "256": "b2dd728cdf303eb602ee654d5a821ebbd6401feb0e4a73d5e3a0f9be9e0d4b9e",
+        "320": "95830b1001a635cc4b3b8fdc62fa63aeb8b47fb24fb0f15cbf6a8a40e80b0bd6",
+        "384": "ef1413a4c70656044050156e0d2fd68afc6606cdc64af2bb82b4249c1df6b6aa",
+        "448": "309a8d59371ea11ba28d3319b19d29c59817cb2b8ddfd70a6599ef22e3e5c302",
+        "512": "4119a17dfc5762b76544830d83a00432d8a1c9c2896763f01c96c78a701409ed"
+      }
+    },
+    "event": {
+      "record": "9f37c61ed9e1fc1dea0d2882c477828cc09ab1e24f6eb9297c76edbb851b7a29",
+      "evals": {
+        "64": "cb83339e1b9a43c635359ef8b4cafe7d7de848d0164538d960fd01f1e45ddfc0",
+        "128": "33cbcdb276f314e405968bc08817a39c6a99c8dc042571638e7b73cd4fa09343",
+        "192": "bb4c7bd7706d40b06b2d51ddcea0c7f1003d65c8b037424373d4d801d58b5cda",
+        "256": "1b9723088204fb66c9f019463766109b7c074ff10b4013d5e504abc2c1e0c4e2",
+        "320": "bc7568a470c305aad0ba18c604ea5562d9e597c8b2c37476a5f2a620ef653d0d",
+        "384": "1c21bfb42a7d3e190d6d52878d457097fbd881c88362ce2e128408bfcd5891a8",
+        "448": "ac4e5d10066fe764a7bdbac931a443598b6e158e9b83419029e16c7d0a721bd2",
+        "512": "68fc25ec2889be44d2ab6039647e913eca7de3008b06977e7dba2a8b4a928bdd"
+      }
+    },
+    "random": {
+      "record": "106ecf4beb504005c6e19cac3f8fe275dab8bcdbbe71803b093a757b6bba1e37",
+      "evals": {
+        "64": "1ce4eb38ad98a09a8cf7c91eaa2ccdf0d2595ae361f139a23d21531c5599c425",
+        "128": "8f227083959c4e5c198c787e688eec1154407573cbf54acc9c229fb14811726e",
+        "192": "f3f64f862692bd6158c80e7fcbf28a0d41725043088e59fdac151a54bb7e00d0",
+        "256": "119b9e07cdf1fa654665842ec621a8f1291264a67f9dc36ceb6c947cda5afaaf",
+        "320": "08de507bc40bc71f778cd1ca06a0385b0a7382c81e30fd0e466aee8a92ca42a8",
+        "384": "40fbe79abfbaf35cc75ac426e3178048b700442f1f5330f7b8537f1fe356c407",
+        "448": "59b6e49aaf74de4a5db220380f593dcade8f004929f314f674e6fc7f25afea3e",
+        "512": "ff24f6681efce896377363bf548561673e44bb639fe71b802e1ca9fbb12753cb"
+      }
+    },
+    "learning": {
+      "record": "e83978bf3d6955106f90e778359d33a0286e8a32f9f5f50d349c0ee11ff940b5",
+      "evals": {
+        "64": "453d778871e7a3834ae2ee16d5d1a8dec902141aae880246838ffcf4653cfa54",
+        "128": "74b32cea68945d8721919d6c728c32c1c9f6b7be40eb5c47cd2210064f8d9c7f",
+        "192": "a87ab1081dd84d39de102bea0b5b9f8187733e2b6c42ec16b826fd0bcc5ae5f7",
+        "256": "d62793581ef4e4791b0e5a637fd0d12ea7a8db00747f6ce65133a2a06c7e20c5",
+        "320": "d4814f35a9af0ed06aedf66c9759527697c7bf81151441de67765e5a1b3b9cfa",
+        "384": "a164b6aaa32a7785ab6444d92601dac4051e3f971679ccc3226cd6f2380ce416",
+        "448": "37f08663d163a294ff878590bca480d7119e0b78156746d8f71b469b2ab570af",
+        "512": "02f1af05372361cda620e902e0f8d82aab5edd08a6b7d0e3aae1d980d2f52024"
+      }
+    }
+  },
+  "counts": {
+    "high": {
+      "profile": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "high_times": 16384,
+      "physics_per_seed": 838860800
+    },
+    "low": {
+      "profile": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "high_times": 0,
+      "physics_per_seed": 419430400
+    },
+    "late256": {
+      "profile": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "high_times": 8192,
+      "physics_per_seed": 629145600
+    },
+    "late128": {
+      "profile": [
+        0,
+        0,
+        0,
+        32
+      ],
+      "high_times": 4096,
+      "physics_per_seed": 524288000
+    },
+    "early256": {
+      "profile": [
+        32,
+        32,
+        0,
+        0
+      ],
+      "high_times": 8192,
+      "physics_per_seed": 629145600
+    },
+    "ramp": {
+      "profile": [
+        8,
+        16,
+        24,
+        32
+      ],
+      "high_times": 10240,
+      "physics_per_seed": 681574400
+    },
+    "adaptive": {
+      "profile": [
+        8,
+        16,
+        24,
+        32
+      ],
+      "high_times": 10240,
+      "physics_per_seed": 681574400
+    },
+    "early128": {
+      "profile": [
+        32,
+        0,
+        0,
+        0
+      ],
+      "high_times": 4096,
+      "physics_per_seed": 524288000
+    },
+    "uniform20": {
+      "profile": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "high_times": 10240,
+      "physics_per_seed": 681574400
+    },
+    "reverse": {
+      "profile": [
+        32,
+        24,
+        16,
+        8
+      ],
+      "high_times": 10240,
+      "physics_per_seed": 681574400
+    }
+  },
+  "programs": {
+    "tools/rf_stage_wave.py": "a56b58138a66d242e4ce29e0fcb23a3e7ab08fc7bc65b88eeaa68fb256dabd61",
+    "tools/rf_stage_train.py": "c0f51fe0feeee17d94263710e104924ed092a513927a2a2a3d4b322596313f45",
+    "robofidelity/stages.py": "2fab30737967b6771a54c4857e8e981cc84ab4f71de0959a3401b9161f94148c",
+    "tools/rf_six_train.py": "e2fd716ebdf50aded9c1903f716cb066c7c689c62de0f3e30e9304a9dda56982",
+    "robofidelity/six.py": "04e04586a1defc4d70e3a35a828a48437c62bca0ed1cd3a491ca35f9403ac0c6",
+    "tools/rf_six_evaluate.py": "c56ee505978077f8cfda4e965727b494622fe0b74f513ef79c29b6fb07e45537",
+    "tools/rf_long_eval.py": "1010cd55e974853a563046748e79899ebe32dfb122f5554c30ab2df97dbc3184",
+    "tools/rf_six_campaign.py": "0f0dbbb454f9297c503ef668340ec7711b2a133ec2f6f0f4e061f7fda2956424",
+    "tools/rf_six_export.py": "a4371166f6812dcaa8cd4e4a8a46046eaf195c70e70e5a17c37efc353c5e2eac",
+    "tools/rf_six_finish.py": "c6ff7ca7bf6db06e2b8beb15dab374e16bd8065db46edc7f2afff4eff36e1415",
+    "tools/rf_train.py": "58623c592a0d48a4fcaec21f6278cb587d896edbb22b95586cf75606f1715f3e",
+    "robofidelity/rf_train.py": "a18e8547fc67346addaeeefe0601b224e345e33ee1bb6a60e13a728beda1809e"
+  },
+  "checkpoints": [
+    64,
+    128,
+    192,
+    256,
+    320,
+    384,
+    448,
+    512
+  ],
+  "cohort_worlds": 4096,
+  "updates": 512,
+  "per_update_decisions": 16384,
+  "stage_length": 128,
+  "panels": [
+    "now",
+    "lag30",
+    "straight"
+  ],
+  "criterion": {
+    "strict_min": 816,
+    "panel_min": 256,
+    "max_falls": 11,
+    "consecutive": 2
+  },
+  "main_late_contrast": [
+    "late256",
+    "early256"
+  ],
+  "backup_late_contrast": [
+    "late128",
+    "early128"
+  ],
+  "progressive_contrasts": [
+    "ramp",
+    "reverse",
+    "uniform20"
+  ],
+  "adaptive_contrast": [
+    "adaptive",
+    "ramp"
+  ]
+}
