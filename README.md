@@ -8,6 +8,12 @@ RoboFidelity 研究**以学习质量为约束的可复现并行物理仿真**。
 
 [核心研究问题与创新判据](docs/research.md) · [已审核规划](docs/go2-review-plan.md) · [代码与数据复现](docs/reproduce.md) · [D54 归档清单](docs/rf-archive.md) · [最初输入包](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-basis-20261216)
 
+## 12 月 18 日 · 物理风险、真实续训与长期回测
+
+**可以提前发现部分大误差，未找到可靠预示长期控制质量的单一指标。** 步长组的后续价值差整体 AUC 为 0.808，同一时刻只在 16 个环境中比较为 0.632。在 384 轮预测 512 轮的主检验中，加入动作前风险分量后成功率预测误差从 21.68 升至 22.28 个百分点。原 14 种训练方案现已完成全部评测，112 份策略仅两份连续达标，均来自同一种子。
+
+[研究判断](docs/quality-results.md) · [同拍风险与放大机制](docs/quality-signals.md) · [300 条连续训练分支](docs/quality-branches.md) · [原 512 轮完整分析](docs/stage-complete.md) · [数据与复算](data/quality/README.md) · [离线交互表](docs/quality-explorer.html) · [原始发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-quality-20261218)
+
 ## 12 月 18 日 · 跨优化顺序与整份名单验证
 
 **新方法仍不能稳定预测一次精算换位是否有益。** 联合选择在部分同预算实验中优于逐只加分，但未稳定胜过事件或预计 TD 规则。另六份历史策略上的迁移复测保留了反例。原 8 组分阶段训练的第 512 轮均已独立评测，精算放在前期或后期的结果随预算反转。
