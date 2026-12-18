@@ -37,6 +37,40 @@ class Design(unittest.TestCase):
         self.assertEqual(len(ids),64)
         self.assertEqual(len(ids)*st.N*32*len(st.STARTS),163840)
 
+    def test_observed_signal_counts(self):
+        data=st.load(BASE/"signals.json")["records"]
+        for tag in ("development","test"):
+            r=data[tag]
+            self.assertEqual(r["decisions"],81920)
+            self.assertEqual(r["repeats"],10240)
+            for k in ("L","N"):
+                self.assertEqual(sum(r[k+"_switch_"+p] for p in ("improved","worsened","uncertain")),
+                                 r[k+"-H_swap"])
+                self.assertLessEqual(r[k+"-H_td2_on_swap"],r[k+"-H_td2"])
+        self.assertEqual(data["test"]["L-H_swap"],235)
+        self.assertEqual(data["test"]["N-H_swap"],26)
+
+    def test_held_out_terminal_case(self):
+        root=BASE/"boundary"
+        zoom=st.load(root/"zoom.json")
+        self.assertEqual(zoom["source"],st.digest(ROOT/"tools/rf_world_zoom.py"))
+        diff=[]
+        for arm,count in (("fixed",29),("stock",2)):
+            events=0
+            for panel in (0,1):
+                orig=st.load(root/f"{arm}-{panel}.json")
+                self.assertEqual(orig["source"],st.digest(ROOT/"tools/rf_world_limit.py"))
+                self.assertEqual(len(orig["rows"]),512)
+                events+=sum(w is not None for w in orig["first"])
+                diff.extend(v["parent"] for v in orig["rows"] if len({x["term"] for x in v["arms"].values()})>1)
+            self.assertEqual(events,count)
+        self.assertEqual(diff,[zoom["parent"]])
+        self.assertEqual(len(zoom["rows"]),20)
+        for row in zoom["rows"]:
+            self.assertEqual(row["flag"],int(row["up"]<.36))
+            if row["step_ms"]<=.05:
+                self.assertEqual((row["flag"],row["following_flag"]),(0,1))
+
 
 @unittest.skipUnless(t is not None,"Torch unavailable")
 class Quotas(unittest.TestCase):
