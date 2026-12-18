@@ -12,6 +12,10 @@
 
 ## 复算方式
 
+[完整结果](../../docs/worlds-results.md) · [逐指标汇总](summary.json) · [选中位置](locations.json) · [开发集拟合参数](models/signed.json) · [验证数据包摘要](bundles/world-evidence.json)
+
+四份完成记录分别对应[状态](states.json)、[单名额交换](swaps.json)、[同轨迹回放](results.json)和[闭环](paths.json)。每个阶段均保留原始收据散列。下列复算使用仓库当前版本配合发布资产。
+
 将发布资产原名保存到同一目录，将下列命令的 DIRECTORY 换成该目录。第一条用 NumPy 读取八个原始输入包。第二条用 Python 标准库验证 world-evidence.zip 的逐拍交换、拟合名单、验证指标和闭环结果。第三条结合二者，按名单复查选中哪些换支变化。命令只读，不解压到仓库，也不启动训练。
 
 ~~~bash

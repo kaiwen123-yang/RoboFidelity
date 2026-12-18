@@ -42,7 +42,7 @@ def aggregate(rows,pins,methods):
         cells={}
         for method in methods:
             cells[method]={}
-            for metric in ("delta_pct","kl"):
+            for metric in ("delta_pct","absolute","kl"):
                 z=[s.mean(perm[pin][method][metric] for perm in perms) for _,_,_,perms in rows]
                 by_seed={str(k):s.median(v for (seed,_,_,_),v in zip(rows,z) if seed==k) for k in TEST}
                 by_u={str(u):s.median(v for (_,step,_,_),v in zip(rows,z) if step==u) for u in UPDATES}
@@ -69,6 +69,7 @@ def read_evidence(path):
     else:
         reader=zipfile.ZipFile(path)
         check(len(reader.namelist())==len(set(reader.namelist()))==198,"evidence size")
+        check(digest(path)==load(BASE/"bundles/world-evidence.json")["sha256"],"release integrity")
         read=reader.read
     def get(file):return json.loads(read(file))
     def sha(file):return hashlib.sha256(read(file)).hexdigest()
@@ -82,6 +83,7 @@ def read_evidence(path):
     for k,folder,seeds,script in (("states","receipts",SEEDS,"state"),("swaps","swaps",SEEDS,"ppo"),
                                   ("results","results",TEST,"rank"),("paths","paths",TEST,"paths")):
         index=get(k+".json")
+        check(index==load(BASE/(k+".json")),"queue record changed")
         check(not index["failed"] and len(index["records"])==8*len(seeds),"incomplete")
         for seed in seeds:
             for u in UPDATES:
@@ -104,6 +106,7 @@ def read_evidence(path):
                             if seed in DEV:check(model["receipts"][name]==sha(filename),"labels")
                         else:check(r["model"]==sha("models/signed.json"),"frozen scorer")
     check(len(model["receipts"])==32,"training data")
+    check(model==load(BASE/"models/signed.json"),"model mismatch")
     return get
 
 
