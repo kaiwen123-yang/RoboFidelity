@@ -1,0 +1,583 @@
+{
+  "active": {
+    "actions": 19922944,
+    "elapsed_s": 511.88568932563066,
+    "forecast128_sha256": "63a57f74d6fd3b85d31f6531f68699dbfa8fd73e99bb4239b65dfdd37a741cc9",
+    "mask_sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+    "optimizer_steps_each": 4864,
+    "recent_checkpoint": 128,
+    "seeds": [
+      941001,
+      941002,
+      941003,
+      941004,
+      941005,
+      941006,
+      941007,
+      941008
+    ],
+    "update": 152,
+    "wave": "c01-coarse",
+    "worlds": 4096
+  },
+  "checked": "2026-12-19T21:13:11+08:00",
+  "complete": {
+    "c01-L_guard": {
+      "analysis_sha256": "91a0e60194a523c0e33e5175408482c600e2525f1f30e698d2c9138cfec3041f",
+      "eval_s": 1153.6776356250048,
+      "evaluation": {
+        "bytes": 192360,
+        "files": 19,
+        "name": "c01-L_guard-eval.zip",
+        "sha256": "2c59deac66a3d82f8e9977f370a4c76809d9a1fd49ede5140f0d403b3e5ce790"
+      },
+      "forecast384_sha256": "2702fa2872e60fd28de9cce5c835f35f1d3300ca2a6cc04b204f80eac27b4f53",
+      "probes": [
+        {
+          "bytes": 3633850,
+          "files": 25,
+          "name": "c01-L_guard-probe128.zip",
+          "sha256": "5fd3dc18afdc66821229b1fe3e7e712da600efbe6bc7229eab84d41742aa6092"
+        },
+        {
+          "bytes": 3267057,
+          "files": 25,
+          "name": "c01-L_guard-probe384.zip",
+          "sha256": "da97f15b9c77def217a09d2641093b1287d4b9d9dc5645f4cabac8fbe7774ead"
+        }
+      ],
+      "review_sha256": "a1db8d6215e99285edd21c0f4c9cd8009ed928cf2f5234aa572a214b14b85f66",
+      "seeds": [
+        941001,
+        941002,
+        941003,
+        941004,
+        941005,
+        941006,
+        941007,
+        941008
+      ],
+      "steps": [
+        64,
+        128,
+        192,
+        256,
+        320,
+        384,
+        448,
+        512
+      ],
+      "total_decisions": 67108864,
+      "train_s": 3260.15541851148,
+      "training": {
+        "bytes": 59061785,
+        "files": 104,
+        "name": "c01-L_guard.tar.zst",
+        "sha256": "8f1120a4ba5b920f888f3e14963c3e4259a56d40b6a6c48df7b189c3914a70d1"
+      },
+      "training_sha256": "3a0088e61b5233abcdb4de8f511b5206a00e8b4381749abb6f3b83bac2c9f797"
+    },
+    "c01-L_outcome": {
+      "analysis_sha256": "43c9239f8ad4341eb9d093bf6402b59f05874b4cebf33b574a32b1ca9cf8db89",
+      "eval_s": 1138.632911849767,
+      "evaluation": {
+        "bytes": 191331,
+        "files": 19,
+        "name": "c01-L_outcome-eval.zip",
+        "sha256": "89a6fa6dad5e0523d14aaef38213c275a0fae8818cf83f7bd567d18ba596d8e8"
+      },
+      "forecast384_sha256": "93bcabb064fb5c73aa42bc4e4b7577204c2640b804f1f90453dc8140ee2199eb",
+      "probes": [
+        {
+          "bytes": 3652622,
+          "files": 25,
+          "name": "c01-L_outcome-probe128.zip",
+          "sha256": "2f639e011a7ec30c4035909ee465427fa270f5f94ae1a6e3e03c88137479d53f"
+        },
+        {
+          "bytes": 3269803,
+          "files": 25,
+          "name": "c01-L_outcome-probe384.zip",
+          "sha256": "29bc405ec3c4afd119f1d945d9241579a51181af8294e5d3ee8684d1c43d7134"
+        }
+      ],
+      "review_sha256": "b9e424db058e957c3c08e998cb9cf7ed135377a6e350386915a28bb739bfed26",
+      "seeds": [
+        941001,
+        941002,
+        941003,
+        941004,
+        941005,
+        941006,
+        941007,
+        941008
+      ],
+      "steps": [
+        64,
+        128,
+        192,
+        256,
+        320,
+        384,
+        448,
+        512
+      ],
+      "total_decisions": 67108864,
+      "train_s": 3276.041770853102,
+      "training": {
+        "bytes": 59002631,
+        "files": 104,
+        "name": "c01-L_outcome.tar.zst",
+        "sha256": "32c8a9da019ca8bf2f243cb185c3263bc204f0d87e36865996bd97d779ab07af"
+      },
+      "training_sha256": "e518813434cb6ecdced0dac2d14180f89ba1fb5e1e97e3c783a8f70b108f7cbc"
+    },
+    "c01-L_random": {
+      "analysis_sha256": "7efd040c01f62e83074119eaed5f24cf07359674f3f75af88fd5f0124a3a37f6",
+      "eval_s": 1128.8037234470248,
+      "evaluation": {
+        "bytes": 188724,
+        "files": 19,
+        "name": "c01-L_random-eval.zip",
+        "sha256": "04edefb92ad51f1476df88804f37716e63c86b74680eab1f2f7f9ef7c6ed7e68"
+      },
+      "forecast384_sha256": "a29b11ffebdba4b019bed985f71e639c1f349192c2cf39098070b54a6658d7bc",
+      "probes": [
+        {
+          "bytes": 3652055,
+          "files": 25,
+          "name": "c01-L_random-probe128.zip",
+          "sha256": "ce3eebac36ca13911496acefa45042e3323edc4b2627f544b740d985537a01fb"
+        },
+        {
+          "bytes": 3283421,
+          "files": 25,
+          "name": "c01-L_random-probe384.zip",
+          "sha256": "41f450bea20e01b9cb39c99b212ac8b067eb478864a44b2bd302b00c1df8ff1b"
+        }
+      ],
+      "review_sha256": "48144612ca7d30397b07920e4209de1da8fe303d3f06428a3972aca1320b594a",
+      "seeds": [
+        941001,
+        941002,
+        941003,
+        941004,
+        941005,
+        941006,
+        941007,
+        941008
+      ],
+      "steps": [
+        64,
+        128,
+        192,
+        256,
+        320,
+        384,
+        448,
+        512
+      ],
+      "total_decisions": 67108864,
+      "train_s": 3258.1014005728066,
+      "training": {
+        "bytes": 59109148,
+        "files": 104,
+        "name": "c01-L_random.tar.zst",
+        "sha256": "352af5edcd524068db94620b9877caba9b84721a51daf0a5aa87d9e1e1fa03aa"
+      },
+      "training_sha256": "eb74be5ca1e954e5b4c141e3cf1f321802ea08880c85b9b64439b6fc8521b8b3"
+    },
+    "c01-L_td": {
+      "analysis_sha256": "1339530b0ccdf05de24595de0fa988c07481e26091e7e8a543d49bd791cc9036",
+      "eval_s": 1132.6034739166498,
+      "evaluation": {
+        "bytes": 198069,
+        "files": 19,
+        "name": "c01-L_td-eval.zip",
+        "sha256": "997ee11c22d3c2371024cd48b6995476a9c844895d6a3b5a75f03df2807481cd"
+      },
+      "forecast384_sha256": "8c32a5eb9b530bf337ed046100c9e0c2fa86d96721e3c1352586174a7ffd50a4",
+      "probes": [
+        {
+          "bytes": 3655853,
+          "files": 25,
+          "name": "c01-L_td-probe128.zip",
+          "sha256": "e8a242ac2a69935ca0ddc8321f823e8239949ff4cf454f6b98c93516f1786b2e"
+        },
+        {
+          "bytes": 3326322,
+          "files": 25,
+          "name": "c01-L_td-probe384.zip",
+          "sha256": "54abe9e68a220f5ec42b0f7b3e5c63aaa74ffa0430815e63595c64554e632102"
+        }
+      ],
+      "review_sha256": "edf32c40cc640c52ab7527f7ef63be34e4e41186b8d1b0baa9970560c25f6c9f",
+      "seeds": [
+        941001,
+        941002,
+        941003,
+        941004,
+        941005,
+        941006,
+        941007,
+        941008
+      ],
+      "steps": [
+        64,
+        128,
+        192,
+        256,
+        320,
+        384,
+        448,
+        512
+      ],
+      "total_decisions": 67108864,
+      "train_s": 3282.736868213862,
+      "training": {
+        "bytes": 59079852,
+        "files": 104,
+        "name": "c01-L_td.tar.zst",
+        "sha256": "1f323a9986ed9f10e154e1cca6e88c68317a3023afb139692e93c544ede01956"
+      },
+      "training_sha256": "fd976d4e283e5d6e52e2bc7d07fc8dafb733ef46c10b6e5c37f293ebeb8bab88"
+    },
+    "c01-N_event": {
+      "analysis_sha256": "a9cd29767a9f164fe715befb56f976d7590c2f2e7babda0fb785be7c75077306",
+      "eval_s": 1156.415404200554,
+      "evaluation": {
+        "bytes": 189658,
+        "files": 19,
+        "name": "c01-N_event-eval.zip",
+        "sha256": "b6ca64f07a93df7a5fb14eb75c11d068f830c911114d86dbf71b23d750e24f56"
+      },
+      "forecast384_sha256": "f1cf828edd4ccd11321449283fdbfd020fe4895ea13c183150d1bd242f3e6215",
+      "probes": [
+        {
+          "bytes": 3650815,
+          "files": 25,
+          "name": "c01-N_event-probe128.zip",
+          "sha256": "de90dcc877373496aab11d6733a74fd0dfc1dbad44112d3b8cffaebeabce92b4"
+        },
+        {
+          "bytes": 3245351,
+          "files": 25,
+          "name": "c01-N_event-probe384.zip",
+          "sha256": "59989f8a19d8d72f97ecdc1f27d28c5e91cfdf0c3e3ed87a8167b2896df3c0c6"
+        }
+      ],
+      "review_sha256": "d0df8676d38551f2b818607f32500480826a573205bee5f68afa038400b86aec",
+      "seeds": [
+        941001,
+        941002,
+        941003,
+        941004,
+        941005,
+        941006,
+        941007,
+        941008
+      ],
+      "steps": [
+        64,
+        128,
+        192,
+        256,
+        320,
+        384,
+        448,
+        512
+      ],
+      "total_decisions": 67108864,
+      "train_s": 2648.880878806114,
+      "training": {
+        "bytes": 59102345,
+        "files": 104,
+        "name": "c01-N_event.tar.zst",
+        "sha256": "1f3e48d9f961654e8ff870379b2fc55576ce6148515049ae667f3e448f444d4d"
+      },
+      "training_sha256": "3aae1411f0f11d6d820a2333660181f83ea2d5c218779d98f5f61cc99c9022f0"
+    },
+    "c01-N_guard": {
+      "analysis_sha256": "b13b0e2f5f634ef0434e61468a70a49c8d661be09bf9d5661be86b23556cd804",
+      "eval_s": 1136.3192835487425,
+      "evaluation": {
+        "bytes": 184031,
+        "files": 19,
+        "name": "c01-N_guard-eval.zip",
+        "sha256": "2f2561064f2a48545b4b93124784ed76b792e9854e2149fd875a0344de90472f"
+      },
+      "forecast384_sha256": "6a4fe78c7a5b0b49151cb2be5cd86dd8a675716edd3ac23463fb5464b3ba1f05",
+      "probes": [
+        {
+          "bytes": 3684675,
+          "files": 25,
+          "name": "c01-N_guard-probe128.zip",
+          "sha256": "daf50a792c830832a98b5a76dfacbbcf3b3ba97863569dca6c1b1f57d1722345"
+        },
+        {
+          "bytes": 3261633,
+          "files": 25,
+          "name": "c01-N_guard-probe384.zip",
+          "sha256": "1006847f39b5b789c2e57a8eb9256c086aee8b39460206be7926f665da90599c"
+        }
+      ],
+      "review_sha256": "054c63360f722324fb79f903fa9cb90f93e9f8c8011ebd977ebaaef8aab4390e",
+      "seeds": [
+        941001,
+        941002,
+        941003,
+        941004,
+        941005,
+        941006,
+        941007,
+        941008
+      ],
+      "steps": [
+        64,
+        128,
+        192,
+        256,
+        320,
+        384,
+        448,
+        512
+      ],
+      "total_decisions": 67108864,
+      "train_s": 2650.0624127723277,
+      "training": {
+        "bytes": 59090438,
+        "files": 104,
+        "name": "c01-N_guard.tar.zst",
+        "sha256": "40a5153c563840e50669b400f431b57b44ed5214d1fb384379bd84e854a44dd9"
+      },
+      "training_sha256": "29f45ea8f4e9c2bf4d1408f517ed390f59c0b36d187d73eff35d61f0e56665eb"
+    },
+    "c01-N_random": {
+      "analysis_sha256": "42ecaa075d8a1b31dfe95033a2e009d7f9d40f347927030b2df5bfea8a74b039",
+      "eval_s": 1144.0287238806486,
+      "evaluation": {
+        "bytes": 191341,
+        "files": 19,
+        "name": "c01-N_random-eval.zip",
+        "sha256": "6b37ec9ac0f789043f59ea867bc6a9decec9a7a21533f8db038f72dcbaa0c663"
+      },
+      "forecast384_sha256": "8a12c77dac4eec08fce3be281d6d207da7e6fa2bee0fcf2748201d05ead4da44",
+      "probes": [
+        {
+          "bytes": 3636126,
+          "files": 25,
+          "name": "c01-N_random-probe128.zip",
+          "sha256": "f027a457201eb73bb49ba03a5e88d26eefadd3c51abe248d631b12166035942d"
+        },
+        {
+          "bytes": 3306463,
+          "files": 25,
+          "name": "c01-N_random-probe384.zip",
+          "sha256": "e336f6a9ea8f009ed47ee09ecb01355ead8cfa37123dcfd59edc1c6912a6bfca"
+        }
+      ],
+      "review_sha256": "4799cd54c983caade0c302fcd507f3b7db0e3ede2fd12687e90c8f4a1f763cbf",
+      "seeds": [
+        941001,
+        941002,
+        941003,
+        941004,
+        941005,
+        941006,
+        941007,
+        941008
+      ],
+      "steps": [
+        64,
+        128,
+        192,
+        256,
+        320,
+        384,
+        448,
+        512
+      ],
+      "total_decisions": 67108864,
+      "train_s": 2647.532625824213,
+      "training": {
+        "bytes": 59106076,
+        "files": 104,
+        "name": "c01-N_random.tar.zst",
+        "sha256": "aba45d1d1794c9b3bbf2d7e85614094c6028f5688bb51e61740893fd85d16497"
+      },
+      "training_sha256": "b682129e9904ddacbba221e61fca719dc5aec5f6be73e63ca7c71c974fe88849"
+    },
+    "c01-N_td": {
+      "analysis_sha256": "d64f7dbbbfba0777200743b7885d7cb2422f425205ddd12af3d6d84c593970ab",
+      "eval_s": 1144.4791781529784,
+      "evaluation": {
+        "bytes": 190329,
+        "files": 19,
+        "name": "c01-N_td-eval.zip",
+        "sha256": "f722f4770c6d8f538d1e9dfce0c11dbbed34770e08dd717acd54206bfb1a0631"
+      },
+      "forecast384_sha256": "6efa404c24eb0c431c8d828dae811c9d224c2cad07af7d3e936140ba854f7834",
+      "probes": [
+        {
+          "bytes": 3666221,
+          "files": 25,
+          "name": "c01-N_td-probe128.zip",
+          "sha256": "5234e08af6d69fe728d7ad870a61093ff5b60d720d9261acb24c883e49586063"
+        },
+        {
+          "bytes": 3256468,
+          "files": 25,
+          "name": "c01-N_td-probe384.zip",
+          "sha256": "9ba3994dd0d14e477f368d9ea1ac0c7b2dd4aa10eb666a5ea2f36402bed32ca5"
+        }
+      ],
+      "review_sha256": "74967369bbd34932fdc57ca5bdb3d07eab8a66e7b100e855cb3b6a227a08248d",
+      "seeds": [
+        941001,
+        941002,
+        941003,
+        941004,
+        941005,
+        941006,
+        941007,
+        941008
+      ],
+      "steps": [
+        64,
+        128,
+        192,
+        256,
+        320,
+        384,
+        448,
+        512
+      ],
+      "total_decisions": 67108864,
+      "train_s": 2626.9142684079707,
+      "training": {
+        "bytes": 59108135,
+        "files": 104,
+        "name": "c01-N_td.tar.zst",
+        "sha256": "134a1feab54ef762587812bbe5a2f13dabec41fe4fdbea6b71b836b23f6e7b92"
+      },
+      "training_sha256": "0d6f1c05fade813f6c2d599cc357a3b664fcd79f4895aead11049d87ca9fa61e"
+    },
+    "c01-high": {
+      "analysis_sha256": "303baefff01d70535d7d7126504984c02694ecb1fc3833cea3f6bee70ada835e",
+      "eval_s": 1141.1640610583127,
+      "evaluation": {
+        "bytes": 190722,
+        "files": 19,
+        "name": "c01-high-eval.zip",
+        "sha256": "62f612fa75ca84c876ecaa585aa67a59a477193c702a1f66dd4d8a95d6ff1f9a"
+      },
+      "forecast384_sha256": "89ebcdee5fe919dfa3db43cc791f63472698214bae780a97ba732492e4a5ebd6",
+      "probes": [
+        {
+          "bytes": 3660190,
+          "files": 25,
+          "name": "c01-high-probe128.zip",
+          "sha256": "438c74ec26d41230e9b93dcec1bb78baf6274182dace09ff6e4bef15778a21b6"
+        },
+        {
+          "bytes": 3270835,
+          "files": 25,
+          "name": "c01-high-probe384.zip",
+          "sha256": "86b92d2253225e66384afc8d02eaa6ab9bc8f3fe743360965a6dca794b9f2358"
+        }
+      ],
+      "review_sha256": "1bf05bd6baa41356d11d790ef18ce0f57f8b5eeb1434dcea2574dbe05f4b0e60",
+      "seeds": [
+        941001,
+        941002,
+        941003,
+        941004,
+        941005,
+        941006,
+        941007,
+        941008
+      ],
+      "steps": [
+        64,
+        128,
+        192,
+        256,
+        320,
+        384,
+        448,
+        512
+      ],
+      "total_decisions": 67108864,
+      "train_s": 2676.3908996619284,
+      "training": {
+        "bytes": 52182110,
+        "files": 104,
+        "name": "c01-high.tar.zst",
+        "sha256": "4d5bfdc79eb6973f2673552f4075580e8bce251cb2ffc721496779223d6f7302"
+      },
+      "training_sha256": "73e7165192d4b40e3059c4e6955ddf71af0505d3a456e99526de7a5fabcac7e4"
+    },
+    "c01-loose": {
+      "analysis_sha256": "944d60bdea62df8b908efe6102c0c5a4004a10f0f3602c423c39ba7073916e4d",
+      "eval_s": 1123.4147940203547,
+      "evaluation": {
+        "bytes": 186119,
+        "files": 19,
+        "name": "c01-loose-eval.zip",
+        "sha256": "37ffa1daff38d41fda637c01c7412f201f0591ebaf2eab4dee839c7a51c9a40d"
+      },
+      "forecast384_sha256": "66883c43d812234db9086108157e28e4658404fdce80e81027576d0c3f83d42c",
+      "probes": [
+        {
+          "bytes": 3672336,
+          "files": 25,
+          "name": "c01-loose-probe128.zip",
+          "sha256": "2a223653f4ae0a11c8aca33ca6d1dd26a6aa4869305d53f1c6900bc67cbe45ee"
+        },
+        {
+          "bytes": 3306601,
+          "files": 25,
+          "name": "c01-loose-probe384.zip",
+          "sha256": "8fc085f4f26723a66e577462a8b60d9668425523f6ce8006c028d3743b06c7ba"
+        }
+      ],
+      "review_sha256": "5a0e6455b32c5720a4e831e92cae91df6fd5d33a012c5d6446ed5c787aa781d3",
+      "seeds": [
+        941001,
+        941002,
+        941003,
+        941004,
+        941005,
+        941006,
+        941007,
+        941008
+      ],
+      "steps": [
+        64,
+        128,
+        192,
+        256,
+        320,
+        384,
+        448,
+        512
+      ],
+      "total_decisions": 67108864,
+      "train_s": 2588.9337055906653,
+      "training": {
+        "bytes": 52137518,
+        "files": 104,
+        "name": "c01-loose.tar.zst",
+        "sha256": "37acb6890f3c9d0458994728989a3585748ed20a89fd19444c81d56b34c6a9f1"
+      },
+      "training_sha256": "76b0feebb0256520190b4d2ac1860c6c00ab8924a39158fd29388ec6f2f8518f"
+    }
+  },
+  "design_sha256": "3d4975e6049486cb489a33e94afdaffe4964dff157a88d27e4c0a19da79234eb",
+  "launcher_sha256": "ec12806d45a78b3c3e2a0074e97a817e44aa7c21ee7f935cbd3cf234f43d9dc1",
+  "plan_sha256": "79356ec386059d6da1748adb8296fc730ee3b036289667f994468fd07c0696c8",
+  "workers": [
+    "rfb_resume",
+    "rfb_recheck"
+  ]
+}
