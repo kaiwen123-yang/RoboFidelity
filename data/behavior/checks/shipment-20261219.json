@@ -1,0 +1,1209 @@
+{
+  "archival_receipt_sha256": "ef5e55e60248df25df593fe9a3534455efec66568f7d730beff3afeaace914d1",
+  "checked_at": "2026-12-19T21:44:42+08:00",
+  "committed_waves": {
+    "c01-L_guard": {
+      "archive_local": false,
+      "done": "2026-12-19T21:42:25+08:00",
+      "record": "3a0088e61b5233abcdb4de8f511b5206a00e8b4381749abb6f3b83bac2c9f797"
+    },
+    "c01-L_outcome": {
+      "archive_local": false,
+      "done": "2026-12-19T21:36:42+08:00",
+      "record": "e518813434cb6ecdced0dac2d14180f89ba1fb5e1e97e3c783a8f70b108f7cbc"
+    },
+    "c01-L_random": {
+      "archive_local": false,
+      "done": "2026-12-19T21:38:38+08:00",
+      "record": "eb74be5ca1e954e5b4c141e3cf1f321802ea08880c85b9b64439b6fc8521b8b3"
+    },
+    "c01-L_td": {
+      "archive_local": false,
+      "done": "2026-12-19T21:40:30+08:00",
+      "record": "fd976d4e283e5d6e52e2bc7d07fc8dafb733ef46c10b6e5c37f293ebeb8bab88"
+    },
+    "c01-N_event": {
+      "archive_local": true,
+      "done": "2026-12-19T21:35:48+08:00",
+      "record": "3aae1411f0f11d6d820a2333660181f83ea2d5c218779d98f5f61cc99c9022f0"
+    },
+    "c01-N_guard": {
+      "archive_local": false,
+      "done": "2026-12-19T21:39:31+08:00",
+      "record": "29f45ea8f4e9c2bf4d1408f517ed390f59c0b36d187d73eff35d61f0e56665eb"
+    },
+    "c01-N_random": {
+      "archive_local": false,
+      "done": "2026-12-19T21:43:25+08:00",
+      "record": "b682129e9904ddacbba221e61fca719dc5aec5f6be73e63ca7c71c974fe88849"
+    },
+    "c01-N_td": {
+      "archive_local": false,
+      "done": "2026-12-19T21:41:28+08:00",
+      "record": "0d6f1c05fade813f6c2d599cc357a3b664fcd79f4895aead11049d87ca9fa61e"
+    },
+    "c01-high": {
+      "archive_local": true,
+      "done": "2026-12-19T21:35:07+08:00",
+      "record": "73e7165192d4b40e3059c4e6955ddf71af0505d3a456e99526de7a5fabcac7e4"
+    },
+    "c01-loose": {
+      "archive_local": false,
+      "done": "2026-12-19T21:37:36+08:00",
+      "record": "76b0feebb0256520190b4d2ac1860c6c00ab8924a39158fd29388ec6f2f8518f"
+    }
+  },
+  "design_sha256": "3d4975e6049486cb489a33e94afdaffe4964dff157a88d27e4c0a19da79234eb",
+  "free_bytes_at_check": 432725807104,
+  "originals_removed": 978,
+  "publisher_sha256": "a740a4e72b890adde98f1f4908f1475e8948afeda18e7034a89312e71963ef29",
+  "release_id": 487974694,
+  "removed_bytes_by_directory": {
+    "bundles": 465695583,
+    "run": 573651840,
+    "shadow": 1186790807,
+    "shipping": 1117427121
+  },
+  "removed_bytes_excluding_staging": 2226138230,
+  "verified_assets": {
+    "behavior-inputs.zip": {
+      "bytes": 19570741,
+      "downloaded": false,
+      "id": 901350700,
+      "sha256": "c41a00517b28883f19bbb8ff2c44bea7f8709fb85b367690144ceb772db8c19e",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:24:00+08:00"
+    },
+    "c01-L_guard-eval.zip": {
+      "bytes": 192360,
+      "downloaded": false,
+      "id": 906143644,
+      "sha256": "2c59deac66a3d82f8e9977f370a4c76809d9a1fd49ede5140f0d403b3e5ce790",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:41:30+08:00"
+    },
+    "c01-L_guard-forecast384.json": {
+      "bytes": 17090,
+      "downloaded": false,
+      "id": 906119285,
+      "sha256": "2702fa2872e60fd28de9cce5c835f35f1d3300ca2a6cc04b204f80eac27b4f53",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:34:24+08:00"
+    },
+    "c01-L_guard-probe128-parents.zip": {
+      "bytes": 55296730,
+      "downloaded": true,
+      "id": 906145038,
+      "sha256": "e85a8a69179b7e6ff3cf861ba553c00ab39e7b26da9c3474c924b396ac146742",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          27644269,
+          55288538
+        ]
+      },
+      "verified": "2026-12-19T21:42:11+08:00"
+    },
+    "c01-L_guard-probe128.zip": {
+      "bytes": 3633850,
+      "downloaded": true,
+      "id": 906143718,
+      "sha256": "5fd3dc18afdc66821229b1fe3e7e712da600efbe6bc7229eab84d41742aa6092",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          1812829,
+          3625658
+        ]
+      },
+      "verified": "2026-12-19T21:41:37+08:00"
+    },
+    "c01-L_guard-probe384-parents.zip": {
+      "bytes": 56488736,
+      "downloaded": true,
+      "id": 906145489,
+      "sha256": "75c529a6f1e7f76d1b6ae2c362ff36cadd8f9654b10e11c69e3d2be388d6b7bf",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          28240272,
+          56480544
+        ]
+      },
+      "verified": "2026-12-19T21:42:25+08:00"
+    },
+    "c01-L_guard-probe384.zip": {
+      "bytes": 3267057,
+      "downloaded": true,
+      "id": 906144056,
+      "sha256": "da97f15b9c77def217a09d2641093b1287d4b9d9dc5645f4cabac8fbe7774ead",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          1629432,
+          3258865
+        ]
+      },
+      "verified": "2026-12-19T21:41:44+08:00"
+    },
+    "c01-L_guard.json": {
+      "bytes": 88147,
+      "downloaded": false,
+      "id": 906144949,
+      "sha256": "3a0088e61b5233abcdb4de8f511b5206a00e8b4381749abb6f3b83bac2c9f797",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:41:57+08:00"
+    },
+    "c01-L_guard.tar.zst": {
+      "bytes": 59061785,
+      "downloaded": true,
+      "id": 906144426,
+      "sha256": "8f1120a4ba5b920f888f3e14963c3e4259a56d40b6a6c48df7b189c3914a70d1",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          29526796,
+          59053593
+        ]
+      },
+      "verified": "2026-12-19T21:41:55+08:00"
+    },
+    "c01-L_outcome-eval.zip": {
+      "bytes": 191331,
+      "downloaded": false,
+      "id": 906124324,
+      "sha256": "89a6fa6dad5e0523d14aaef38213c275a0fae8818cf83f7bd567d18ba596d8e8",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:35:50+08:00"
+    },
+    "c01-L_outcome-forecast384.json": {
+      "bytes": 16987,
+      "downloaded": false,
+      "id": 906119447,
+      "sha256": "93bcabb064fb5c73aa42bc4e4b7577204c2640b804f1f90453dc8140ee2199eb",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:34:26+08:00"
+    },
+    "c01-L_outcome-probe128-parents.zip": {
+      "bytes": 55414523,
+      "downloaded": true,
+      "id": 906126071,
+      "sha256": "e70c9e395b5aa6951db3816c35d554d39d130e2d430e526d817c74a5f28b4ec9",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          27703165,
+          55406331
+        ]
+      },
+      "verified": "2026-12-19T21:36:27+08:00"
+    },
+    "c01-L_outcome-probe128.zip": {
+      "bytes": 3652622,
+      "downloaded": true,
+      "id": 906124433,
+      "sha256": "2f639e011a7ec30c4035909ee465427fa270f5f94ae1a6e3e03c88137479d53f",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          1822215,
+          3644430
+        ]
+      },
+      "verified": "2026-12-19T21:35:55+08:00"
+    },
+    "c01-L_outcome-probe384-parents.zip": {
+      "bytes": 56269254,
+      "downloaded": true,
+      "id": 906126920,
+      "sha256": "81f372d4a864d169b37b6f5396c036760b3d2f47749ea57c5928a74106417e62",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          28130531,
+          56261062
+        ]
+      },
+      "verified": "2026-12-19T21:36:42+08:00"
+    },
+    "c01-L_outcome-probe384.zip": {
+      "bytes": 3269803,
+      "downloaded": true,
+      "id": 906124766,
+      "sha256": "29bc405ec3c4afd119f1d945d9241579a51181af8294e5d3ee8684d1c43d7134",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          1630805,
+          3261611
+        ]
+      },
+      "verified": "2026-12-19T21:36:02+08:00"
+    },
+    "c01-L_outcome.json": {
+      "bytes": 88680,
+      "downloaded": false,
+      "id": 906125920,
+      "sha256": "e518813434cb6ecdced0dac2d14180f89ba1fb5e1e97e3c783a8f70b108f7cbc",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:36:15+08:00"
+    },
+    "c01-L_outcome.tar.zst": {
+      "bytes": 59002631,
+      "downloaded": true,
+      "id": 906125209,
+      "sha256": "32c8a9da019ca8bf2f243cb185c3263bc204f0d87e36865996bd97d779ab07af",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          29497219,
+          58994439
+        ]
+      },
+      "verified": "2026-12-19T21:36:13+08:00"
+    },
+    "c01-L_random-eval.zip": {
+      "bytes": 188724,
+      "downloaded": false,
+      "id": 906130808,
+      "sha256": "04edefb92ad51f1476df88804f37716e63c86b74680eab1f2f7f9ef7c6ed7e68",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:37:38+08:00"
+    },
+    "c01-L_random-forecast384.json": {
+      "bytes": 17127,
+      "downloaded": false,
+      "id": 906119547,
+      "sha256": "a29b11ffebdba4b019bed985f71e639c1f349192c2cf39098070b54a6658d7bc",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:34:27+08:00"
+    },
+    "c01-L_random-probe128-parents.zip": {
+      "bytes": 55432471,
+      "downloaded": true,
+      "id": 906132427,
+      "sha256": "00718418268c75c2583586c6f5b26e9e57edfd2e96507792bca7301ed7c64652",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          27712139,
+          55424279
+        ]
+      },
+      "verified": "2026-12-19T21:38:20+08:00"
+    },
+    "c01-L_random-probe128.zip": {
+      "bytes": 3652055,
+      "downloaded": true,
+      "id": 906130877,
+      "sha256": "ce3eebac36ca13911496acefa45042e3323edc4b2627f544b740d985537a01fb",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          1821931,
+          3643863
+        ]
+      },
+      "verified": "2026-12-19T21:37:44+08:00"
+    },
+    "c01-L_random-probe384-parents.zip": {
+      "bytes": 56312809,
+      "downloaded": true,
+      "id": 906133336,
+      "sha256": "06e36add685ff80216cf93c051d85cd8464b0708e4c44fa119411d47ae411935",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          28152308,
+          56304617
+        ]
+      },
+      "verified": "2026-12-19T21:38:38+08:00"
+    },
+    "c01-L_random-probe384.zip": {
+      "bytes": 3283421,
+      "downloaded": true,
+      "id": 906131223,
+      "sha256": "41f450bea20e01b9cb39c99b212ac8b067eb478864a44b2bd302b00c1df8ff1b",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          1637614,
+          3275229
+        ]
+      },
+      "verified": "2026-12-19T21:37:52+08:00"
+    },
+    "c01-L_random.json": {
+      "bytes": 88730,
+      "downloaded": false,
+      "id": 906132275,
+      "sha256": "eb74be5ca1e954e5b4c141e3cf1f321802ea08880c85b9b64439b6fc8521b8b3",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:38:07+08:00"
+    },
+    "c01-L_random.tar.zst": {
+      "bytes": 59109148,
+      "downloaded": true,
+      "id": 906131598,
+      "sha256": "352af5edcd524068db94620b9877caba9b84721a51daf0a5aa87d9e1e1fa03aa",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          29550478,
+          59100956
+        ]
+      },
+      "verified": "2026-12-19T21:38:06+08:00"
+    },
+    "c01-L_td-eval.zip": {
+      "bytes": 198069,
+      "downloaded": false,
+      "id": 906137278,
+      "sha256": "997ee11c22d3c2371024cd48b6995476a9c844895d6a3b5a75f03df2807481cd",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:39:33+08:00"
+    },
+    "c01-L_td-forecast384.json": {
+      "bytes": 17143,
+      "downloaded": false,
+      "id": 906119644,
+      "sha256": "8c32a5eb9b530bf337ed046100c9e0c2fa86d96721e3c1352586174a7ffd50a4",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:34:29+08:00"
+    },
+    "c01-L_td-probe128-parents.zip": {
+      "bytes": 55497010,
+      "downloaded": true,
+      "id": 906138965,
+      "sha256": "694081154e2b54e1ee3e38a682ea071995500e545ba71666ace5dad9425fe50d",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          27744409,
+          55488818
+        ]
+      },
+      "verified": "2026-12-19T21:40:17+08:00"
+    },
+    "c01-L_td-probe128.zip": {
+      "bytes": 3655853,
+      "downloaded": true,
+      "id": 906137362,
+      "sha256": "e8a242ac2a69935ca0ddc8321f823e8239949ff4cf454f6b98c93516f1786b2e",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          1823830,
+          3647661
+        ]
+      },
+      "verified": "2026-12-19T21:39:39+08:00"
+    },
+    "c01-L_td-probe384-parents.zip": {
+      "bytes": 56252358,
+      "downloaded": true,
+      "id": 906139761,
+      "sha256": "bc0dc1f390b53005376be5149dec95f07a25f203527c0e6100990944e4af3819",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          28122083,
+          56244166
+        ]
+      },
+      "verified": "2026-12-19T21:40:30+08:00"
+    },
+    "c01-L_td-probe384.zip": {
+      "bytes": 3326322,
+      "downloaded": true,
+      "id": 906137759,
+      "sha256": "54abe9e68a220f5ec42b0f7b3e5c63aaa74ffa0430815e63595c64554e632102",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          1659065,
+          3318130
+        ]
+      },
+      "verified": "2026-12-19T21:39:47+08:00"
+    },
+    "c01-L_td.json": {
+      "bytes": 88650,
+      "downloaded": false,
+      "id": 906138858,
+      "sha256": "fd976d4e283e5d6e52e2bc7d07fc8dafb733ef46c10b6e5c37f293ebeb8bab88",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:40:02+08:00"
+    },
+    "c01-L_td.tar.zst": {
+      "bytes": 59079852,
+      "downloaded": true,
+      "id": 906138213,
+      "sha256": "1f323a9986ed9f10e154e1cca6e88c68317a3023afb139692e93c544ede01956",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          29535830,
+          59071660
+        ]
+      },
+      "verified": "2026-12-19T21:40:01+08:00"
+    },
+    "c01-N_event-eval.zip": {
+      "bytes": 189658,
+      "downloaded": false,
+      "id": 906121950,
+      "sha256": "b6ca64f07a93df7a5fb14eb75c11d068f830c911114d86dbf71b23d750e24f56",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:35:09+08:00"
+    },
+    "c01-N_event-forecast384.json": {
+      "bytes": 17085,
+      "downloaded": false,
+      "id": 901743660,
+      "sha256": "f1cf828edd4ccd11321449283fdbfd020fe4895ea13c183150d1bd242f3e6215",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:24:00+08:00"
+    },
+    "c01-N_event-probe128-parents.zip": {
+      "bytes": 55447067,
+      "downloaded": true,
+      "id": 906122879,
+      "sha256": "1f334da2050e8f2494c9281663cf4c5388b99a3f88b057e3ce0ce76121f26583",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          27719437,
+          55438875
+        ]
+      },
+      "verified": "2026-12-19T21:35:35+08:00"
+    },
+    "c01-N_event-probe128.zip": {
+      "bytes": 3650815,
+      "downloaded": true,
+      "id": 901679384,
+      "sha256": "de90dcc877373496aab11d6733a74fd0dfc1dbad44112d3b8cffaebeabce92b4",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          1821311,
+          3642623
+        ]
+      },
+      "verified": "2026-12-19T21:35:14+08:00"
+    },
+    "c01-N_event-probe384-parents.zip": {
+      "bytes": 56433140,
+      "downloaded": true,
+      "id": 906123616,
+      "sha256": "94537841d65d278e5433058e84a2b235c32d9b58c920b90d4d902ca647b07c97",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          28212474,
+          56424948
+        ]
+      },
+      "verified": "2026-12-19T21:35:48+08:00"
+    },
+    "c01-N_event-probe384.zip": {
+      "bytes": 3245351,
+      "downloaded": true,
+      "id": 901756464,
+      "sha256": "59989f8a19d8d72f97ecdc1f27d28c5e91cfdf0c3e3ed87a8167b2896df3c0c6",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          1618579,
+          3237159
+        ]
+      },
+      "verified": "2026-12-19T21:35:18+08:00"
+    },
+    "c01-N_event.json": {
+      "bytes": 88536,
+      "downloaded": false,
+      "id": 901786793,
+      "sha256": "3aae1411f0f11d6d820a2333660181f83ea2d5c218779d98f5f61cc99c9022f0",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:35:23+08:00"
+    },
+    "c01-N_event.tar.zst": {
+      "bytes": 59102345,
+      "downloaded": true,
+      "id": 901786057,
+      "sha256": "1f3e48d9f961654e8ff870379b2fc55576ce6148515049ae667f3e448f444d4d",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          29547076,
+          59094153
+        ]
+      },
+      "verified": "2026-12-19T21:35:23+08:00"
+    },
+    "c01-N_guard-eval.zip": {
+      "bytes": 184031,
+      "downloaded": false,
+      "id": 906134320,
+      "sha256": "2f2561064f2a48545b4b93124784ed76b792e9854e2149fd875a0344de90472f",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:38:40+08:00"
+    },
+    "c01-N_guard-forecast384.json": {
+      "bytes": 17117,
+      "downloaded": false,
+      "id": 906119725,
+      "sha256": "6a4fe78c7a5b0b49151cb2be5cd86dd8a675716edd3ac23463fb5464b3ba1f05",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:34:30+08:00"
+    },
+    "c01-N_guard-probe128-parents.zip": {
+      "bytes": 55458436,
+      "downloaded": true,
+      "id": 906135741,
+      "sha256": "6493e0084b94ff3ae1e771a76a6523baf52f20c32b9a107188fb5383abdf3046",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          27725122,
+          55450244
+        ]
+      },
+      "verified": "2026-12-19T21:39:17+08:00"
+    },
+    "c01-N_guard-probe128.zip": {
+      "bytes": 3684675,
+      "downloaded": true,
+      "id": 906134384,
+      "sha256": "daf50a792c830832a98b5a76dfacbbcf3b3ba97863569dca6c1b1f57d1722345",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          1838241,
+          3676483
+        ]
+      },
+      "verified": "2026-12-19T21:38:46+08:00"
+    },
+    "c01-N_guard-probe384-parents.zip": {
+      "bytes": 56430058,
+      "downloaded": true,
+      "id": 906136372,
+      "sha256": "f6b5bf495b953db2fe945b12df0acf04cdb0d2ad6756d7052373386596ff13ad",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          28210933,
+          56421866
+        ]
+      },
+      "verified": "2026-12-19T21:39:31+08:00"
+    },
+    "c01-N_guard-probe384.zip": {
+      "bytes": 3261633,
+      "downloaded": true,
+      "id": 906134761,
+      "sha256": "1006847f39b5b789c2e57a8eb9256c086aee8b39460206be7926f665da90599c",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          1626720,
+          3253441
+        ]
+      },
+      "verified": "2026-12-19T21:38:51+08:00"
+    },
+    "c01-N_guard.json": {
+      "bytes": 88576,
+      "downloaded": false,
+      "id": 906135622,
+      "sha256": "29f45ea8f4e9c2bf4d1408f517ed390f59c0b36d187d73eff35d61f0e56665eb",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:39:04+08:00"
+    },
+    "c01-N_guard.tar.zst": {
+      "bytes": 59090438,
+      "downloaded": true,
+      "id": 906135022,
+      "sha256": "40a5153c563840e50669b400f431b57b44ed5214d1fb384379bd84e854a44dd9",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          29541123,
+          59082246
+        ]
+      },
+      "verified": "2026-12-19T21:39:02+08:00"
+    },
+    "c01-N_random-eval.zip": {
+      "bytes": 191341,
+      "downloaded": false,
+      "id": 906146109,
+      "sha256": "6b37ec9ac0f789043f59ea867bc6a9decec9a7a21533f8db038f72dcbaa0c663",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:42:28+08:00"
+    },
+    "c01-N_random-forecast384.json": {
+      "bytes": 17015,
+      "downloaded": false,
+      "id": 906119816,
+      "sha256": "8a12c77dac4eec08fce3be281d6d207da7e6fa2bee0fcf2748201d05ead4da44",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:34:32+08:00"
+    },
+    "c01-N_random-probe128-parents.zip": {
+      "bytes": 55479203,
+      "downloaded": true,
+      "id": 906147812,
+      "sha256": "5f949f7b7b8ee92e3b19173d973d4a7d4326707dbe01ee8b3d0bca99d4b8dc05",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          27735505,
+          55471011
+        ]
+      },
+      "verified": "2026-12-19T21:43:09+08:00"
+    },
+    "c01-N_random-probe128.zip": {
+      "bytes": 3636126,
+      "downloaded": true,
+      "id": 906146241,
+      "sha256": "f027a457201eb73bb49ba03a5e88d26eefadd3c51abe248d631b12166035942d",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          1813967,
+          3627934
+        ]
+      },
+      "verified": "2026-12-19T21:42:34+08:00"
+    },
+    "c01-N_random-probe384-parents.zip": {
+      "bytes": 56131896,
+      "downloaded": true,
+      "id": 906148544,
+      "sha256": "c3e73d1f4a42c7aa6ca3ae5fe2b5f181afcd771fcf53b5c6a1af438363abcf74",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          28061852,
+          56123704
+        ]
+      },
+      "verified": "2026-12-19T21:43:25+08:00"
+    },
+    "c01-N_random-probe384.zip": {
+      "bytes": 3306463,
+      "downloaded": true,
+      "id": 906146573,
+      "sha256": "e336f6a9ea8f009ed47ee09ecb01355ead8cfa37123dcfd59edc1c6912a6bfca",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          1649135,
+          3298271
+        ]
+      },
+      "verified": "2026-12-19T21:42:40+08:00"
+    },
+    "c01-N_random.json": {
+      "bytes": 88380,
+      "downloaded": false,
+      "id": 906147702,
+      "sha256": "b682129e9904ddacbba221e61fca719dc5aec5f6be73e63ca7c71c974fe88849",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:42:56+08:00"
+    },
+    "c01-N_random.tar.zst": {
+      "bytes": 59106076,
+      "downloaded": true,
+      "id": 906146919,
+      "sha256": "aba45d1d1794c9b3bbf2d7e85614094c6028f5688bb51e61740893fd85d16497",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          29548942,
+          59097884
+        ]
+      },
+      "verified": "2026-12-19T21:42:54+08:00"
+    },
+    "c01-N_td-eval.zip": {
+      "bytes": 190329,
+      "downloaded": false,
+      "id": 906140439,
+      "sha256": "f722f4770c6d8f538d1e9dfce0c11dbbed34770e08dd717acd54206bfb1a0631",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:40:32+08:00"
+    },
+    "c01-N_td-forecast384.json": {
+      "bytes": 16903,
+      "downloaded": false,
+      "id": 906119885,
+      "sha256": "6efa404c24eb0c431c8d828dae811c9d224c2cad07af7d3e936140ba854f7834",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:34:33+08:00"
+    },
+    "c01-N_td-probe128-parents.zip": {
+      "bytes": 55547778,
+      "downloaded": true,
+      "id": 906142335,
+      "sha256": "9ac4b19f02964d26d0504c248b92db32bbcdb8b8184221ca58338bfb9e866cc7",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          27769793,
+          55539586
+        ]
+      },
+      "verified": "2026-12-19T21:41:16+08:00"
+    },
+    "c01-N_td-probe128.zip": {
+      "bytes": 3666221,
+      "downloaded": true,
+      "id": 906140520,
+      "sha256": "5234e08af6d69fe728d7ad870a61093ff5b60d720d9261acb24c883e49586063",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          1829014,
+          3658029
+        ]
+      },
+      "verified": "2026-12-19T21:40:44+08:00"
+    },
+    "c01-N_td-probe384-parents.zip": {
+      "bytes": 56282850,
+      "downloaded": true,
+      "id": 906142973,
+      "sha256": "af2159fc5f34d1c639444ce3c460dd6885d808446eeb0872671570065df4651c",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          28137329,
+          56274658
+        ]
+      },
+      "verified": "2026-12-19T21:41:28+08:00"
+    },
+    "c01-N_td-probe384.zip": {
+      "bytes": 3256468,
+      "downloaded": true,
+      "id": 906141229,
+      "sha256": "9ba3994dd0d14e477f368d9ea1ac0c7b2dd4aa10eb666a5ea2f36402bed32ca5",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          1624138,
+          3248276
+        ]
+      },
+      "verified": "2026-12-19T21:40:49+08:00"
+    },
+    "c01-N_td.json": {
+      "bytes": 88217,
+      "downloaded": false,
+      "id": 906142202,
+      "sha256": "0d6f1c05fade813f6c2d599cc357a3b664fcd79f4895aead11049d87ca9fa61e",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:41:04+08:00"
+    },
+    "c01-N_td.tar.zst": {
+      "bytes": 59108135,
+      "downloaded": true,
+      "id": 906141514,
+      "sha256": "134a1feab54ef762587812bbe5a2f13dabec41fe4fdbea6b71b836b23f6e7b92",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          29549971,
+          59099943
+        ]
+      },
+      "verified": "2026-12-19T21:41:03+08:00"
+    },
+    "c01-coarse-forecast384.json": {
+      "bytes": 17224,
+      "downloaded": false,
+      "id": 906119992,
+      "sha256": "9f6dbbbfdfab76e3a57f7738639a787ee51047fb9591cd7a4ad589fc12a185e8",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:34:34+08:00"
+    },
+    "c01-high-eval.zip": {
+      "bytes": 190722,
+      "downloaded": false,
+      "id": 901612486,
+      "sha256": "62f612fa75ca84c876ecaa585aa67a59a477193c702a1f66dd4d8a95d6ff1f9a",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:24:00+08:00"
+    },
+    "c01-high-forecast384.json": {
+      "bytes": 17079,
+      "downloaded": false,
+      "id": 901467119,
+      "sha256": "89ebcdee5fe919dfa3db43cc791f63472698214bae780a97ba732492e4a5ebd6",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:24:00+08:00"
+    },
+    "c01-high-probe128-parents.zip": {
+      "bytes": 55362708,
+      "downloaded": true,
+      "id": 906120466,
+      "sha256": "3f55e93d797884b1d1d63e5394dd7a44a4204f50e51592791801803e1999f957",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          27677258,
+          55354516
+        ]
+      },
+      "verified": "2026-12-19T21:34:54+08:00"
+    },
+    "c01-high-probe128.zip": {
+      "bytes": 3660190,
+      "downloaded": true,
+      "id": 901401010,
+      "sha256": "438c74ec26d41230e9b93dcec1bb78baf6274182dace09ff6e4bef15778a21b6",
+      "verification": {
+        "method": "full-readback"
+      },
+      "verified": "2026-12-19T21:27:29+08:00"
+    },
+    "c01-high-probe384-parents.zip": {
+      "bytes": 56295014,
+      "downloaded": true,
+      "id": 906121271,
+      "sha256": "8cda9b47623063dc94d7be98f119df90aec159857e8a5a5fda0e6c4889455326",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          28143411,
+          56286822
+        ]
+      },
+      "verified": "2026-12-19T21:35:07+08:00"
+    },
+    "c01-high-probe384.zip": {
+      "bytes": 3270835,
+      "downloaded": true,
+      "id": 901489039,
+      "sha256": "86b92d2253225e66384afc8d02eaa6ab9bc8f3fe743360965a6dca794b9f2358",
+      "verification": {
+        "method": "full-readback"
+      },
+      "verified": "2026-12-19T21:30:28+08:00"
+    },
+    "c01-high.json": {
+      "bytes": 88445,
+      "downloaded": false,
+      "id": 901527223,
+      "sha256": "73e7165192d4b40e3059c4e6955ddf71af0505d3a456e99526de7a5fabcac7e4",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:34:41+08:00"
+    },
+    "c01-high.tar.zst": {
+      "bytes": 52182110,
+      "downloaded": true,
+      "id": 901526408,
+      "sha256": "4d5bfdc79eb6973f2673552f4075580e8bce251cb2ffc721496779223d6f7302",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          26086959,
+          52173918
+        ]
+      },
+      "verified": "2026-12-19T21:34:41+08:00"
+    },
+    "c01-loose-eval.zip": {
+      "bytes": 186119,
+      "downloaded": false,
+      "id": 906127806,
+      "sha256": "37ffa1daff38d41fda637c01c7412f201f0591ebaf2eab4dee839c7a51c9a40d",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:36:43+08:00"
+    },
+    "c01-loose-forecast384.json": {
+      "bytes": 17088,
+      "downloaded": false,
+      "id": 906120077,
+      "sha256": "66883c43d812234db9086108157e28e4658404fdce80e81027576d0c3f83d42c",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:34:36+08:00"
+    },
+    "c01-loose-probe128-parents.zip": {
+      "bytes": 55373500,
+      "downloaded": true,
+      "id": 906129438,
+      "sha256": "77bb3b9c4b21d4c15233ffa936e7fba01c1f4b60401fb427efde490047ab4c4b",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          27682654,
+          55365308
+        ]
+      },
+      "verified": "2026-12-19T21:37:24+08:00"
+    },
+    "c01-loose-probe128.zip": {
+      "bytes": 3672336,
+      "downloaded": true,
+      "id": 906127898,
+      "sha256": "2a223653f4ae0a11c8aca33ca6d1dd26a6aa4869305d53f1c6900bc67cbe45ee",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          1832072,
+          3664144
+        ]
+      },
+      "verified": "2026-12-19T21:36:51+08:00"
+    },
+    "c01-loose-probe384-parents.zip": {
+      "bytes": 56221580,
+      "downloaded": true,
+      "id": 906130158,
+      "sha256": "c486cef3901ed1cf41151616debebab84d5a02851c59f047426c0d47d7b44af3",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          28106694,
+          56213388
+        ]
+      },
+      "verified": "2026-12-19T21:37:36+08:00"
+    },
+    "c01-loose-probe384.zip": {
+      "bytes": 3306601,
+      "downloaded": true,
+      "id": 906128362,
+      "sha256": "8fc085f4f26723a66e577462a8b60d9668425523f6ce8006c028d3743b06c7ba",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          1649204,
+          3298409
+        ]
+      },
+      "verified": "2026-12-19T21:36:57+08:00"
+    },
+    "c01-loose.json": {
+      "bytes": 88340,
+      "downloaded": false,
+      "id": 906129313,
+      "sha256": "76b0feebb0256520190b4d2ac1860c6c00ab8924a39158fd29388ec6f2f8518f",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:37:08+08:00"
+    },
+    "c01-loose.tar.zst": {
+      "bytes": 52137518,
+      "downloaded": true,
+      "id": 906128701,
+      "sha256": "37acb6890f3c9d0458994728989a3585748ed20a89fd19444c81d56b34c6a9f1",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          26064663,
+          52129326
+        ]
+      },
+      "verified": "2026-12-19T21:37:07+08:00"
+    },
+    "design.json": {
+      "bytes": 17942,
+      "downloaded": false,
+      "id": 901349933,
+      "sha256": "3d4975e6049486cb489a33e94afdaffe4964dff157a88d27e4c0a19da79234eb",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:24:00+08:00"
+    },
+    "preflight.json": {
+      "bytes": 9757,
+      "downloaded": false,
+      "id": 901349931,
+      "sha256": "7aef2b53ba5df79f793415aeeccc81d19d4ae6a2bde0b004bbb8570349cf8acb",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:24:00+08:00"
+    },
+    "shadow-complete.json": {
+      "bytes": 65,
+      "downloaded": false,
+      "id": 901527692,
+      "sha256": "4d2963f86ff051459aaca290f0b0d7e3417680e385ceac1dcfb73a3be47133be",
+      "verification": {
+        "method": "github-sha256"
+      },
+      "verified": "2026-12-19T21:24:00+08:00"
+    }
+  },
+  "verified_bytes": 1786339604
+}
