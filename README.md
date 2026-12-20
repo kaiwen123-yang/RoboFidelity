@@ -8,6 +8,12 @@ RoboFidelity 研究**以学习质量为约束的可复现并行物理仿真**。
 
 [核心研究问题与创新判据](docs/research.md) · [已审核规划](docs/go2-review-plan.md) · [代码与数据复现](docs/reproduce.md) · [D54 归档清单](docs/rf-archive.md) · [最初输入包](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-basis-20261216)
 
+## 12 月 20 日 · 公共时钟与 Newton 活跃世界
+
+四组等量短训中，公共阈值相对置换少用 26.16% 循环时间，相对固定周期却多用 8.64%。改用同拍同策略的分组对照后，两轮合批把执行组数从 133 降到 68，训练状态逐项一致。保留原版 Cholesky 的尾部压缩在 4096 世界有小幅节时信号，半宽时变慢。组合已进入独立训练队列，控制质量与端到端节时仍待检验。
+
+[研究设计和反例](docs/joint20.md) · [本地交互表](docs/joint20.html) · [时钟预算推导](docs/clock20.md) · [训练、评测与回执](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-joint-20261220)
+
 ## 12 月 20 日 · 用同质量交付成本检验加速
 
 **当前最大开销在物理图和批内迭代尾部。** D54 的两组独立短程 PPO 复跑中，物理图占带计时标记的更新流时间约 77%–80%。每拍按世界拆成两种步长，即使合并不同学习器的同档请求，仍比整批全精慢。新的整拍方案让每个学习器独立投票，以共同的时钟减少拆批。首批四轮观察到了节时，尚未通过长期同质量验收。

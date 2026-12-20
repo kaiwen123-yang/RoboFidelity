@@ -1,0 +1,256 @@
+{
+  "assets": {
+    "kernel-combo.zip": {
+      "archive": "a65ae91a65e9cff053c93f46bad17a0052473e6dfb80ac84d4fc6101f616075a",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909546308,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "kernel-cone3.zip": {
+      "archive": "85d3ed8123514ba5f6f9d4268720118b1f2cf7e60464d97488f9c89e64f04475",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909546698,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "kernel-h64.zip": {
+      "archive": "cc0b0b54c5734ef85cab3d604843f0acfdd1860932aa4b6306307bf4d095fe28",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909548287,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "pilots.zip": {
+      "archive": "e3f2da0504b1d145e54d950523e2fa1d6b09a96cd216a6ceb78a1aa58c459927",
+      "bytes": 24494432,
+      "count": 32,
+      "id": 909335919,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-go2-balance-20261220"
+    },
+    "pulse-batch.zip": {
+      "archive": "01b6bae0b80d985c77c25e02c25660db7673318050db84bcd7e164b94f381770",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909538139,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "pulse-coarse.zip": {
+      "archive": "843c43e024c36a64193593a64b06f62caca307af340bc417991585c80a21dc42",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909539713,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "pulse-fine.zip": {
+      "archive": "7ba3786a01aefe6eeb34a65af450d1673f51ca2f40ff9e93604a884e191af871",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909541114,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "pulse-offset.zip": {
+      "archive": "0caabd84d43e101c689948a499d08f42f2e329dab6b93e4a7a7547ffece90455",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909543925,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "pulse-period.zip": {
+      "archive": "ed22be13b64d53fbbbdf68785a5c3cc295f8bd08e9172ed6038800294c02fe6a",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909542431,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "pulse-raw.zip": {
+      "archive": "9158c496ad41a708aa74d330a1e65734537c93f3814949274c7220124ca8e837",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909545313,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "pulse-solo.zip": {
+      "archive": "4eda19b8d8ac793d92327641d552dcf2664ea334f7051d4ea47ccf3e87a68720",
+      "bytes": 1530774,
+      "count": 2,
+      "id": 909531982,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "r1-coarse.zip": {
+      "archive": "eab5c6869180f14d96a0bc5e56a417b8fc45969fd3483f7748d7d932a6afe75d",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909555999,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "r1-fine.zip": {
+      "archive": "bff02df3792d752a0b1503993a613cd399aea2e1813b3475b0c6890a23da64f6",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909549389,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "r1-matched.zip": {
+      "archive": "c37b1b3bc469b8f5a2514be3db187ebc1d8f881d2404add5b4e608efd5da3a4f",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909563993,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "r1-period.zip": {
+      "archive": "5e2bce81d0b2056e7ee971c9d84c2e76acf404bd53e099f1c6a2623ad66e6dab",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909549736,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "r1-protected.zip": {
+      "archive": "3be54e737d99a212c2b127968df8b00db4b24947070485a7ab6708d83193f5a9",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909551487,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "r2-coarse.zip": {
+      "archive": "ce949dc786cfae625f782a9de4351e217e2e95ae8bd73fce79bcabd6a3e724b7",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909568109,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "r2-fine.zip": {
+      "archive": "0e2e13ea5b9c66852f83222244d218e77bc83b1f93e3d52cbc1bfa41551c51ed",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909584682,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "r2-matched.zip": {
+      "archive": "1e56a0f18623d24ffa0f6a3c4baca82db433a1b88c40181e4cadebe5eec504c6",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909590026,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "r2-period.zip": {
+      "archive": "6ceff5cdf22bd00b493afcf0dca912535bafdda86df83ee4c6f24e9032406530",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909576373,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "r2-protected.zip": {
+      "archive": "6a336f7d20a3bbc3368039a9adff70ec51a3bdcebbb3d910e7ae43c78d8070b0",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909571886,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "r3-coarse.zip": {
+      "archive": "6c726d97d9d2e419c2eb6c485d7fcdfaa98115d8d261a1e0c38d26ad9b919e42",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909609106,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "r3-fine.zip": {
+      "archive": "70ce636858433d2996968ee78c2f0c740f07bc24a1bed359470aec0d103f2d1b",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909595886,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "r3-matched.zip": {
+      "archive": "de9d68881ed3f358ae6104e72cd35c12c12fecfc886d08a9ba879c70cab060e4",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909616751,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "r3-period.zip": {
+      "archive": "c4e3dc48b00affafbb5705cdc2f352f5284b3fb118cac3c39a2b313071f3235e",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909600079,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "r3-protected.zip": {
+      "archive": "9798b6dba90cbfcc53a0a88507fa17fe0fd32840d495c54b4e465619972c633a",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909604806,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "r4-coarse.zip": {
+      "archive": "51edabaf3ed561491269158b03770338d9afb7a45049dbe5490e2053d89e8619",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909621876,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "r4-fine.zip": {
+      "archive": "8d9d6db1f21e21b647768ecb8f54b236903d3abafe210f3e8839563c93758c62",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909638769,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "r4-matched.zip": {
+      "archive": "e1d89a4abbeb59bee09e340184cd46b6c609d9002a605d86464d0c6a9c0f48a1",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909642919,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "r4-period.zip": {
+      "archive": "9962d94f2ebebd8d9e3b77943f29754e68a064eb7793abe2e1e8ec43f667b0ea",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909630861,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    },
+    "r4-protected.zip": {
+      "archive": "4b667b42c940e76771e51f2dec6fe6b31868c5aad100374c8a71ab5dbf3b1e95",
+      "bytes": 12246192,
+      "count": 16,
+      "id": 909625809,
+      "readback": "github-sha256-and-byte-ranges",
+      "tag": "rf-speed-20261220"
+    }
+  },
+  "files": 498,
+  "program": "989dadc155191130d5263f7a5f18cb053c1b13a18faac825491aa1a2c68123e1",
+  "size": 381164774,
+  "source": "a7411727a7be19cb057fa0249b7e3c85ba347faddb82ba529005754861d8f0df"
+}
