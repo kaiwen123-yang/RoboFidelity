@@ -18,7 +18,7 @@ def probe(root, label):
     for kind in ["fixed", *tail20.TARGETS.values(), "all"]:
         selected = {k:v for k,v in tail20.TARGETS.items() if kind in ("all", v)}
         with patch.object(tail20, "TARGETS", selected), fit.physics(gpu, base, "fixed"), \
-                tail20.install("fixed" if kind == "fixed" else "pack128"):
+                tail20.install("fixed" if kind == "fixed" else "pack128", isolate=True):
             sim = Plant(n, cfg)
             with wp.ScopedCapture() as step:
                 mw.step(sim.model, sim.data)

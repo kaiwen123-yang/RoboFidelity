@@ -19,7 +19,8 @@ TARGETS = {
     "_update_gradient_grad_tiled": "grad",
     "_kernel.<locals>.cone_by_world": "cone",
 }
-MODES = ("fixed", "gate128", "line128", "pack32", "pack128", "pack512", "pack1024")
+MODES = ("fixed", "gate128", "line128", "quad32", "quad128", "quad512", "quad1024",
+         "stride32", "stride64")
 
 
 @lru_cache(None)
@@ -79,19 +80,60 @@ def _mapped(kernel, kind):
     return ns[name]
 
 
+@lru_cache(None)
+def _strided(kernel, lanes):
+    """Amortize cone skip checks without an extra graph condition or any atomics."""
+    f = kernel.func
+    src = textwrap.dedent(inspect.getsource(f))
+    before, sep, after = src.partition("    a=rows[u]")
+    require(sep and before.count("w,u=wp.tid()") == 1 and "result[w,a,b]=value" in after,
+            "cone source drift")
+    name = "rf_cone_" + str(lanes)
+    src = before.replace("def cone_by_world(", "def " + name + "(").replace("w,u=", "w,lane=")
+    src += f"    for u in range(lane,171,{lanes}):\n" + textwrap.indent(sep + after, "    ")
+    path = "<rf-tail20-" + name + ">"
+    linecache.cache[path] = (len(src), None, src.splitlines(True), path)
+    ns = dict(f.__globals__, **inspect.getclosurevars(f).nonlocals)
+    exec(compile(src, path, "exec"), ns)
+    return ns[name]
+
+
 @contextmanager
-def install(mode):
+def install(mode, *, isolate=False):
     """Used only inside rf_train.physics(..., 'fixed') in a single GPU process."""
     import warp as wp
     from mujoco_warp._src import solver as s
-    require(mode in MODES, "unknown variant")
+    require(mode in MODES or (isolate and mode == "pack128"), "unknown or rejected variant")
     with guard("fixed"):
         if mode == "fixed":
             yield dict(mode=mode)
             return
         cap = int(re.search(r"\d+$", mode).group())
-        selected = set(TARGETS.values()) if mode.startswith("pack") else (
-            {"line"} if mode.startswith("line") else set())
+        if mode.startswith("stride"):
+            from p08 import v3_reduce
+            cone = v3_reduce._kernel()
+            compact = _strided(cone, cap)
+            launch = wp.launch
+            hooks = dict(mode=mode, calls=0)
+            def strided(kernel, *args, **params):
+                if kernel is cone:
+                    n, cols = params["dim"]
+                    require(cols == 171 and not args, "triangle")
+                    params["dim"] = (n, cap)
+                    kernel = compact
+                    hooks["calls"] += 1
+                return launch(kernel, *args, **params)
+            with patch.object(wp, "launch", strided):
+                yield hooks
+            require(hooks["calls"] > 0, "missing cone dispatch")
+            return
+        if mode.startswith("quad"):
+            # Cholesky indexing failed bitwise comparison on the pinned device.
+            selected = {"line", "hessian", "grad", "cone"}
+        elif mode == "pack128":
+            selected = set(TARGETS.values())
+        else:
+            selected = {"line"} if mode.startswith("line") else set()
         crossover, collect = _helpers()
         orig = wp.capture_while
         hooks = dict(mode=mode, cap=cap, solves=0, indexed={}, bypass=0)
