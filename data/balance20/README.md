@@ -41,3 +41,29 @@
 [训练选择器](../../robofidelity/balance20.py) · [模型拟合](../../tools/rf_balance_fit.py) · [完整训练](../../tools/rf_balance_train.py) · [主队列](../../tools/rf_balance_campaign.py) · [全身分叉](../../tools/rf_balance_probe.py) · [成对汇总](../../tools/rf_balance_report.py)
 
 正式目录独立于旧队列。旧的数值内核、控制网络训练变换、PPO 更新、原始评分和全程时钟换算原样复用。主队列启动时核对登记文件及程序摘要。预检对照种子 957001，独跑与八路合跑四轮，核对逐轮 17 类记录、状态、权重、优化器和精算位图。另跑动态配额、步长和固定事件基线。首轮试跑有一次线搜索上限告警，保留记录，不调参抹去。预检不计完整训练。
+
+## D54 自动执行与数据发布
+
+新任务在 balance20 目录分成三个独立 tmux 会话。rfbal_queue 等待旧筛选 screen.json 与第二块复核收据再开始。rfbal_probe 等待本轮各策略的预测文件，再按相同输入做 128、384 轮物理分叉。rfbal_ship 只面向[本次专用 Release](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-go2-balance-20261220)，按提交物和摘要判断可发布项，失败自动重试。原队列所有会话保留，未在其训练器上安装新逻辑。
+
+| 发布内容 | 核验入口 |
+|---|---|
+| 预检、登记、源代码 | [预检原件](https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-go2-balance-20261220/pilots.zip)和[冻结提交](https://github.com/kaiwen123-yang/RoboFidelity/commit/b8a7268e7e60b1095bab20f27a1ba9bd1b9d0bb6) |
+| 每波第 384 轮预测 | 各自的 forecast384.json，核对 checkpoint、预测时刻和输入摘要 |
+| 每波物理分叉、动作前风险 | 128 和 384 各一份探针、原始父状态和 exposure.json，分开报告无换支机会和出现机会时的误差 |
+| 每波权重、训练记录与统一外评 | 每波 104 个训练包成员，8 个 E12 节点，逐项门槛和检查点映射。核验远端 ID、大小、摘要与字节区间后清理冗余中间权重，保留末轮与后续依赖 |
+| 逐块和总表 | 每块齐全后分开汇总，首两块和末两块分别配对，最终保留共同起点对照。按 [report](../../tools/rf_balance_report.py) 与 [ship](../../tools/rf_balance_ship.py) 执行 |
+
+发布件会逐步出现。共用仓库已有的 D54 限定授权，不延长有效期、不复制密钥。当授权失效或原上传器完成后移除授权时，新任务仍保留尚未验证的原件并重试，需以回执判断实际上传覆盖。主队列不受网络重试影响。旧评测中与预检重叠的计时、新旧训练并行期都不作独占加速声明。
+
+### 启动和核验说明
+
+本轮原始登记锁定的预测器为 decision.json。复用的旧完整性检查读取同目录的 forecast.json。首次启动遇到该入口不存在，在没有签发任何新训练前退出。D54 已在新目录添加 forecast.json 指向 decision.json 的相对符号链接，两者摘要相同。源代码和方法参数未变化。正式主会话名称为 rfbal_full，原 rfbal_queue 的退出记录保留。下列是针对全新复现实验目录的模型绑定检查，不能在已占用的实验根目录重复运行主队列。
+
+~~~bash
+cd "$W/models"
+test -e forecast.json || ln -s decision.json forecast.json
+test "$(sha256sum forecast.json | cut -d' ' -f1)" = "$(sha256sum decision.json | cut -d' ' -f1)"
+~~~
+
+[当前启动收据](live.json)只验证截至记录轮次的掩码、动作数、物理子步与每策略优化器时钟。[旧筛选完整表](screening.json)对应 941001–941016，不包含任何本轮新方法成绩。用于生成交互表的脚本为 [explorer](../../tools/rf_go2_explorer.py)，执行时添加 `--complete`。脚本 [live](../../tools/rf_balance_live.py) 在 D54 只读取记录，不控制进程。

@@ -74,15 +74,21 @@ def build(source):
     data=json.loads(source.read_bytes())
     slim=dict(summary={k:data["summary"][k] for k in ("waves","table","seeds")},
               rows=[{k:r[k] for k in ("arm","seed","final","confirmed")} for r in data["rows"]])
-    return HTML.replace("__PAYLOAD__",json.dumps(slim,separators=(",",":")))
+    template=HTML
+    if slim["summary"]["waves"]==26:
+        if len(slim["rows"])!=208 or len({(r["arm"],r["seed"]) for r in slim["rows"]})!=208:
+            raise ValueError("incomplete paired grid")
+        template=template.replace("全精只有第一批，缺失的第二批标为 NA。","13 组各 16 个共同起点，含第二批全精。")
+    return template.replace("__PAYLOAD__",json.dumps(slim,separators=(",",":")))
 
 
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--check",action="store_true")
+    p.add_argument("--complete",action="store_true")
     args=p.parse_args()
-    path=ROOT/"docs/go2-screening.html"
-    text=build(ROOT/"data/audit20/go2.json")
+    path=ROOT/("docs/go2-complete.html" if args.complete else "docs/go2-screening.html")
+    text=build(ROOT/("data/balance20/screening.json" if args.complete else "data/audit20/go2.json"))
     if args.check:
         if path.read_text(encoding="utf8")!=text:raise ValueError("snapshot drift")
     else:path.write_text(text,encoding="utf8",newline="\n")

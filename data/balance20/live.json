@@ -1,0 +1,170 @@
+{
+  "fresh": 48,
+  "old_more": 54,
+  "processes": {
+    "rf_balance_campaign.py": [
+      817793
+    ],
+    "rf_balance_probe.py": [
+      816421
+    ],
+    "rf_balance_ship.py": [
+      816868
+    ],
+    "rf_balance_train.py": [
+      817795
+    ],
+    "rf_behavior_train.py": [
+      817528
+    ]
+  },
+  "sessions": [
+    "rf20_admit",
+    "rf20_alert",
+    "rf20_fresh",
+    "rfb_recheck",
+    "rfb_resume",
+    "rfb_ship_d54",
+    "rfbal_full",
+    "rfbal_probe",
+    "rfbal_ship"
+  ],
+  "shipping": {
+    "balance20": {
+      "assets": 3,
+      "at": "2026-12-20T14:24:16+08:00",
+      "bytes_unlinked": 96758289,
+      "disk_free": 438707920896,
+      "last_error": null,
+      "original_bytes_unlinked": 50519766,
+      "state": "active",
+      "upload_wall_s": 10.098589472472668,
+      "waves": 0
+    },
+    "behave18": {
+      "assets": 215,
+      "at": "2026-12-20T14:25:39+08:00",
+      "bytes_unlinked": 8868741059,
+      "disk_free": 438935797760,
+      "last_error": null,
+      "original_bytes_unlinked": 5962236064,
+      "state": "active",
+      "upload_wall_s": 520.9859973527491,
+      "waves": 26
+    }
+  },
+  "source": "0ad5788f2aa3295911d26fd2027e7fd4a9a0286ec3eac6b6b4aebbdf09f75481",
+  "time": "2026-12-20T14:25:50+08:00",
+  "waves": [
+    {
+      "blocks_prefix": "72c16dc940d94b94a525bdf0731271958c04c2bd9e8bc1b11346c53631b3c5c5",
+      "elapsed": 283.49615122005343,
+      "learners": {
+        "941017": {
+          "falls": 0,
+          "progress_prefix": "989010d3547ef9132831899911e42aba9286e7b6d0b562aedefcebad1029516a",
+          "warnings": 0
+        },
+        "941018": {
+          "falls": 0,
+          "progress_prefix": "d396207a4f30a168812d273899f455c3f031346737b6e6e95667892d2ef8ed10",
+          "warnings": 0
+        },
+        "941019": {
+          "falls": 0,
+          "progress_prefix": "323cf1b169f85858315f57234bb4fcde0d485990ee5baccc9305472b85f34d97",
+          "warnings": 0
+        },
+        "941020": {
+          "falls": 0,
+          "progress_prefix": "f46023fbea16877ab5e7b0aeae64fcf0fe0935608cc21f7d8d1f4f91247dec9d",
+          "warnings": 0
+        },
+        "941021": {
+          "falls": 0,
+          "progress_prefix": "4da67c7f92dae540e88970d7e053c30ca94aa16ced37ccde9b9715e6ba4dd429",
+          "warnings": 0
+        },
+        "941022": {
+          "falls": 0,
+          "progress_prefix": "29e5b59de3d0f73dde9f2998b43d1440b2f3e372557127ddc467310b3a3c9df1",
+          "warnings": 0
+        },
+        "941023": {
+          "falls": 0,
+          "progress_prefix": "6b0f0d880938f54357c517b2619577525832916196036d4a8337964b3dd245c7",
+          "warnings": 0
+        },
+        "941024": {
+          "falls": 0,
+          "progress_prefix": "3c27893ce3b2248f16c2ab2d5ec4325ed73ee3d6cb77f60de39e0936e8ef0f48",
+          "warnings": 0
+        }
+      },
+      "mask_prefix": "914a757a736a832bd5acb418027b5c71bccc82e90dcb134a643e2de9120ed950",
+      "pairs_512_checked": 7424,
+      "physical_steps": 380108800,
+      "training_actions": 3801088,
+      "update": 29,
+      "wave": "c03-N_guard"
+    },
+    {
+      "blocks_prefix": "7c9e08eb6162dafdf555a72aaa96f1055dde33a5cfec840bcbf4ffb3bfa372bb",
+      "elapsed": 238.97950517758727,
+      "learners": {
+        "952001": {
+          "falls": 0,
+          "progress_prefix": "596ad0b78b140306cd0b1a487fa615fae8db82e9f039270c45af905cf22e611b",
+          "warnings": 0
+        },
+        "952002": {
+          "falls": 0,
+          "progress_prefix": "6d7938994c2176e5a0038871330ebb14c8c932678268c6ceb5f0bc9f9ebb29ed",
+          "warnings": 0
+        },
+        "952003": {
+          "falls": 0,
+          "progress_prefix": "f955356b437bca72f47ce72b1238bf0e6834a5e9a2585ff8a3df941bc8377ad2",
+          "warnings": 0
+        },
+        "952004": {
+          "falls": 0,
+          "progress_prefix": "ba45c6412b48e4be791d4430f16f1207859b897395572154f7442db60e217cd7",
+          "warnings": 0
+        },
+        "952005": {
+          "falls": 0,
+          "progress_prefix": "7a2568e59031926fbdc33e0d1658b09d112784b1cd19e65cf387d3ef1cf20793",
+          "warnings": 0
+        },
+        "952006": {
+          "falls": 0,
+          "progress_prefix": "46302baab5bbd28bd6fe2f28afddb3eefc24c6be3a5daaa28ce7b5c94b45ad28",
+          "warnings": 0
+        },
+        "952007": {
+          "falls": 0,
+          "progress_prefix": "8d8a23aaddf865a66695dd6c6a50accf7a13b91390b28db169ca9bae8a4e56d0",
+          "warnings": 0
+        },
+        "952008": {
+          "falls": 0,
+          "progress_prefix": "0d0890c771dd8a17f9a44065d450b63c32749971b592eb1ac7658053dd70c4b0",
+          "warnings": 0
+        }
+      },
+      "mask_prefix": "9c19970798a6a7783d62886ebd3ce7e93b2a1d2fd940112e5460a37b5276f989",
+      "mean_ordinary_coverage32": 0.9976399739583334,
+      "mean_seats": [
+        7.253348214285714,
+        60.127418154761905,
+        60.61923363095238
+      ],
+      "pairs_512_checked": 5376,
+      "physical_steps": 275251200,
+      "training_actions": 2752512,
+      "update": 21,
+      "wave": "b01-N_q50"
+    }
+  ]
+}
