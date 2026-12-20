@@ -1,0 +1,88 @@
+{
+  "schema": "rf.acceleration.v1",
+  "authority": "RESEARCH.md",
+  "objective": [
+    "time_to_qualified_policy",
+    "qualified_policies_per_gpu_hour"
+  ],
+  "baseline": "fastest_qualified_batched_fixed",
+  "controls": [
+    "high",
+    "low",
+    "periodic",
+    "equal_random",
+    "physical",
+    "event"
+  ],
+  "contributions": [
+    "error_to_learning",
+    "adaptive_gpu_solver",
+    "reproducible_dynamic_parallelism"
+  ],
+  "tracks": {
+    "A": "deterministic_cuda_contact",
+    "B": "per_world_gain_per_incremental_cost",
+    "C": "private_budget_shared_execution"
+  },
+  "algorithm": {
+    "decision_unit": "policy_world_action",
+    "online_inputs": "pre_solve_only",
+    "private_world_ids": true,
+    "identity_before_batching": true,
+    "feedback_ms": 2,
+    "action_ms": 20,
+    "worlds": 512,
+    "initial_high": 128,
+    "clock_role": "comparator"
+  },
+  "quality": {
+    "success": 816,
+    "out_of": 960,
+    "per_panel": 256,
+    "panel_size": 320,
+    "max_falls": 11,
+    "fall_cases": 1152,
+    "nonfinite": 0,
+    "joint_limits": 0,
+    "consecutive": 2,
+    "max_loss_pp": 2,
+    "max_fall_increase_pp": 0
+  },
+  "speed": {
+    "min_saving_pct": 15,
+    "include": [
+      "calibration",
+      "selection",
+      "simulation",
+      "ppo",
+      "synchronization",
+      "packing",
+      "saving",
+      "independent_evaluation"
+    ],
+    "separate": [
+      "publication",
+      "readback"
+    ],
+    "require_balanced_orders": true,
+    "report_failures": true,
+    "allow_shared_gpu_claim": false
+  },
+  "current": {
+    "platform": "Go2",
+    "study": "per_world_execution",
+    "keep_queues": [
+      "behave18",
+      "balance20",
+      "joint20"
+    ],
+    "deadline": null,
+    "phases": [
+      "offline_opportunity",
+      "equivalence",
+      "timing",
+      "paired_ppo",
+      "independent_quality"
+    ]
+  }
+}
