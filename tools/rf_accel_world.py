@@ -45,7 +45,8 @@ class SharedStep(BASE):
 
     def execute(self,actions,bias,down,selection):
         check(selection.ndim==1 and selection.numel()==self.n and selection.dtype==t.bool,"mask")
-        # The producer checks the exact quota per learner at every action before admission.
+        # Reject the wrong number of selected worlds even when the global count matches.
+        t._assert_async((selection.reshape(-1,512).sum(1)==self.quota).all(),"private quota drift")
         ids = t.argsort(selection.int(),descending=True,stable=True)
         p = self.all
         device.copy_state(self.st,self.dest,ids)
