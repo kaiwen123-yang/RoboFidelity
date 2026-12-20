@@ -1,0 +1,285 @@
+{
+  "active_seeds": [
+    941009,
+    941010,
+    941011,
+    941012,
+    941013,
+    941014,
+    941015,
+    941016
+  ],
+  "active_step": 446,
+  "active_wave": "c02-N_event",
+  "active_worlds": 4096,
+  "archived_waves": [
+    "c01-L_event",
+    "c01-L_guard",
+    "c01-L_outcome",
+    "c01-L_random",
+    "c01-L_td",
+    "c01-N_event",
+    "c01-N_guard",
+    "c01-N_outcome",
+    "c01-N_random",
+    "c01-N_td",
+    "c01-coarse",
+    "c01-high",
+    "c01-loose",
+    "c02-L_event",
+    "c02-L_guard",
+    "c02-L_outcome",
+    "c02-L_random",
+    "c02-L_td",
+    "c02-N_guard",
+    "c02-N_outcome",
+    "c02-N_random",
+    "c02-N_td",
+    "c02-coarse",
+    "c02-loose"
+  ],
+  "checked_at": "2026-12-20T12:51:35+08:00",
+  "columns": [
+    "N_retained",
+    "L_retained",
+    "further_blocks",
+    "train_end_beijing",
+    "final_eval_end_beijing"
+  ],
+  "complete_eval_nodes": 192,
+  "completed": [
+    {
+      "eval_s": 1137.995,
+      "record_sha256": "ea32f68962c612d6992fbc634517746ce498597f472a200898b04ba2d7529968",
+      "review_sha256": "0b3a1bd9404a62d4a4f91d7c0303a15fbb62902192898a1768c6089814b2cb2c",
+      "training_s": 3221.055,
+      "wave": "c01-L_event"
+    },
+    {
+      "eval_s": 1153.678,
+      "record_sha256": "3a0088e61b5233abcdb4de8f511b5206a00e8b4381749abb6f3b83bac2c9f797",
+      "review_sha256": "a1db8d6215e99285edd21c0f4c9cd8009ed928cf2f5234aa572a214b14b85f66",
+      "training_s": 3260.155,
+      "wave": "c01-L_guard"
+    },
+    {
+      "eval_s": 1138.633,
+      "record_sha256": "e518813434cb6ecdced0dac2d14180f89ba1fb5e1e97e3c783a8f70b108f7cbc",
+      "review_sha256": "b9e424db058e957c3c08e998cb9cf7ed135377a6e350386915a28bb739bfed26",
+      "training_s": 3276.042,
+      "wave": "c01-L_outcome"
+    },
+    {
+      "eval_s": 1128.804,
+      "record_sha256": "eb74be5ca1e954e5b4c141e3cf1f321802ea08880c85b9b64439b6fc8521b8b3",
+      "review_sha256": "48144612ca7d30397b07920e4209de1da8fe303d3f06428a3972aca1320b594a",
+      "training_s": 3258.101,
+      "wave": "c01-L_random"
+    },
+    {
+      "eval_s": 1132.603,
+      "record_sha256": "fd976d4e283e5d6e52e2bc7d07fc8dafb733ef46c10b6e5c37f293ebeb8bab88",
+      "review_sha256": "edf32c40cc640c52ab7527f7ef63be34e4e41186b8d1b0baa9970560c25f6c9f",
+      "training_s": 3282.737,
+      "wave": "c01-L_td"
+    },
+    {
+      "eval_s": 1156.415,
+      "record_sha256": "3aae1411f0f11d6d820a2333660181f83ea2d5c218779d98f5f61cc99c9022f0",
+      "review_sha256": "d0df8676d38551f2b818607f32500480826a573205bee5f68afa038400b86aec",
+      "training_s": 2648.881,
+      "wave": "c01-N_event"
+    },
+    {
+      "eval_s": 1136.319,
+      "record_sha256": "29f45ea8f4e9c2bf4d1408f517ed390f59c0b36d187d73eff35d61f0e56665eb",
+      "review_sha256": "054c63360f722324fb79f903fa9cb90f93e9f8c8011ebd977ebaaef8aab4390e",
+      "training_s": 2650.062,
+      "wave": "c01-N_guard"
+    },
+    {
+      "eval_s": 1123.155,
+      "record_sha256": "a31404a4a87d35bcefea9cc3f0c3893d1d60ad0ca0daa8bb2b3edcc3e3a79d53",
+      "review_sha256": "c39f8fab873c55e1911cd909a9721016c5bd39c0b61e6f95e3c255124277c574",
+      "training_s": 2610.277,
+      "wave": "c01-N_outcome"
+    },
+    {
+      "eval_s": 1144.029,
+      "record_sha256": "b682129e9904ddacbba221e61fca719dc5aec5f6be73e63ca7c71c974fe88849",
+      "review_sha256": "4799cd54c983caade0c302fcd507f3b7db0e3ede2fd12687e90c8f4a1f763cbf",
+      "training_s": 2647.533,
+      "wave": "c01-N_random"
+    },
+    {
+      "eval_s": 1144.479,
+      "record_sha256": "0d6f1c05fade813f6c2d599cc357a3b664fcd79f4895aead11049d87ca9fa61e",
+      "review_sha256": "74967369bbd34932fdc57ca5bdb3d07eab8a66e7b100e855cb3b6a227a08248d",
+      "training_s": 2626.914,
+      "wave": "c01-N_td"
+    },
+    {
+      "eval_s": 1121.687,
+      "record_sha256": "2e0b3e185b3a40b8c70240c251c3a3e32588ba37a9d45b57c0ead865d82cd9dc",
+      "review_sha256": "b794b7820283b674ee848cbbab9db86a0a027a31f64760eb69ff827a53c32549",
+      "training_s": 1678.818,
+      "wave": "c01-coarse"
+    },
+    {
+      "eval_s": 1141.164,
+      "record_sha256": "73e7165192d4b40e3059c4e6955ddf71af0505d3a456e99526de7a5fabcac7e4",
+      "review_sha256": "1bf05bd6baa41356d11d790ef18ce0f57f8b5eeb1434dcea2574dbe05f4b0e60",
+      "training_s": 2676.391,
+      "wave": "c01-high"
+    },
+    {
+      "eval_s": 1123.415,
+      "record_sha256": "76b0feebb0256520190b4d2ac1860c6c00ab8924a39158fd29388ec6f2f8518f",
+      "review_sha256": "5a0e6455b32c5720a4e831e92cae91df6fd5d33a012c5d6446ed5c787aa781d3",
+      "training_s": 2588.934,
+      "wave": "c01-loose"
+    },
+    {
+      "eval_s": 1120.284,
+      "record_sha256": "2c9e8cce7f46ec1240593c56ef5d2ef685273a142ff55b1ed2a7b4f769aee023",
+      "review_sha256": "2d69f61148c247925ff86a2ca6563657bc0cfd78af2d1e324d301cea77620e49",
+      "training_s": 3229.771,
+      "wave": "c02-L_event"
+    },
+    {
+      "eval_s": 1140.036,
+      "record_sha256": "5ee752d86e68b9393df99f2bfd841e2249e3d321148a9eaf8e0b84b5112cdec7",
+      "review_sha256": "ea8a0272be2fcaa92bb1c1a726a0fbf5cb7fdaa7cfcb6cfcbcc00a6663299182",
+      "training_s": 3264.826,
+      "wave": "c02-L_guard"
+    },
+    {
+      "eval_s": 1135.802,
+      "record_sha256": "a14b5eb8fdd23e8f153f01dcce9547dc33eb39740003b974c4895eb57a5358e4",
+      "review_sha256": "344ed2e5bfa2c2f2c6f88197e531d7eb6522b99ef7d0ce0b93434ddaf549512a",
+      "training_s": 3291.226,
+      "wave": "c02-L_outcome"
+    },
+    {
+      "eval_s": 1130.007,
+      "record_sha256": "b5d01363cb2ebc0308be02e8090b1b692dc4df4b452ee5e7a3ab48672f852197",
+      "review_sha256": "f5929aaa0aec73f91ffdb3c7d46dfd4a53dc6f7b4d64ff6d40fa4afc27deecf8",
+      "training_s": 3243.026,
+      "wave": "c02-L_random"
+    },
+    {
+      "eval_s": 1140.915,
+      "record_sha256": "e6b4ebf136a03ddc8321192c5c644c62de49712b3897d35c78e6945873e77bd8",
+      "review_sha256": "44baf12086eb00aed453ce596352e2a55d7c57d3f9b5a9a4671487f17ea9e9a3",
+      "training_s": 3293.492,
+      "wave": "c02-L_td"
+    },
+    {
+      "eval_s": 1139.099,
+      "record_sha256": "9237156d081787874325c66f72de7e4d8103826969b50aaaf991a115b4c11711",
+      "review_sha256": "a7d91e172800a4792d5c9f338f6e118eaa07066d53bca165252565523e4db162",
+      "training_s": 2601.335,
+      "wave": "c02-N_guard"
+    },
+    {
+      "eval_s": 1131.821,
+      "record_sha256": "7910eda5192fb40a1abec9144d035a1b4125ff8715f596a3ec871e9a5a53d204",
+      "review_sha256": "3fce66a9395bdc13019d02c85ec3e99939a2e708324862cf2d15ac81855c670f",
+      "training_s": 2622.231,
+      "wave": "c02-N_outcome"
+    },
+    {
+      "eval_s": 1135.966,
+      "record_sha256": "a4572d530c33bd8dad8efeed887a271b857a52b91c6021dc26d5d708e3587953",
+      "review_sha256": "37cdccb1ce0681eedf6e679baee28cb11020b2a88060203adb429bb20a2f6840",
+      "training_s": 2656.911,
+      "wave": "c02-N_random"
+    },
+    {
+      "eval_s": 1135.147,
+      "record_sha256": "7cdeed02e02f170ba40335603b780baa61aa757cba2413e6280e8aeae2a39b5c",
+      "review_sha256": "71e303becb299084b755f389c68380818cd7f1b590f9bf9f90e7215a34ae78de",
+      "training_s": 2628.794,
+      "wave": "c02-N_td"
+    },
+    {
+      "eval_s": 1155.787,
+      "record_sha256": "6c9d7d8ee737bf5027883d64398feb2e01bf5b179e75d70dbbd31e8a95126756",
+      "review_sha256": "cc92bfc7954e1f0ae07c9df29325f179e9fdd1eb264894586c45dd83d268b2b7",
+      "training_s": 1680.252,
+      "wave": "c02-coarse"
+    },
+    {
+      "eval_s": 1140.756,
+      "record_sha256": "94d8f0b2e3d7ffc6c096b106c73ab6f6c8c60db107fcea0dbc9d5adba105aaef",
+      "review_sha256": "e9fe8f00eb92fdf7e98da994aed38bc675acee597f812ad391330fb623b0d6ad",
+      "training_s": 2600.311,
+      "wave": "c02-loose"
+    }
+  ],
+  "design": "3d4975e6049486cb489a33e94afdaffe4964dff157a88d27e4c0a19da79234eb",
+  "forecast384_sha256": "2fde3d0c7529f4719e3919d633c224e7e15c23b41651cfca0195e97eac349eb1",
+  "free_at_check": 432451911680,
+  "github_assets_checked": 198,
+  "projection_if_eligible": [
+    [
+      2,
+      2,
+      3,
+      "12-22 03:23",
+      "12-22 03:42"
+    ],
+    [
+      1,
+      2,
+      3,
+      "12-22 00:14",
+      "12-22 00:33"
+    ],
+    [
+      2,
+      1,
+      3,
+      "12-21 23:42",
+      "12-22 00:01"
+    ],
+    [
+      1,
+      1,
+      4,
+      "12-22 06:43",
+      "12-22 07:03"
+    ],
+    [
+      0,
+      1,
+      6,
+      "12-22 01:48",
+      "12-22 02:07"
+    ],
+    [
+      1,
+      0,
+      6,
+      "12-21 21:41",
+      "12-21 22:00"
+    ],
+    [
+      0,
+      2,
+      5,
+      "12-22 01:59",
+      "12-22 02:18"
+    ],
+    [
+      2,
+      0,
+      6,
+      "12-22 03:59",
+      "12-22 04:18"
+    ]
+  ],
+  "release_id": 487974694,
+  "removed_original_bytes": 5498963216,
+  "screening_eta_beijing": "12-20 14:20"
+}
