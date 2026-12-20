@@ -121,14 +121,26 @@ def physical(worker):
     return Velocity
 
 
+def configure(worker,spec):
+    # The historical Scheduler resolves its arm before the Lean subclass
+    # can set its mode. Only map the new periodic control during construction.
+    from contextlib import ExitStack
+    stack=ExitStack()
+    if spec["arm"]=="period":
+        check(spec["layout"]=="period","period layout")
+        old=worker.behavior.mode
+        stack.enter_context(patch.object(worker.behavior,"mode",
+                            lambda name:"H" if name=="period" else old(name)))
+    if spec["arm"]=="L_physical":
+        stack.enter_context(patch.object(worker,"Lean",physical(worker)))
+    return stack
+
+
 def work(root,name):
     from tools import rf_fuse_train as worker
     worker.t.set_num_threads(1)
     spec=load(root/"specs"/(name+".json"))
-    if spec["arm"]=="L_physical":
-        with patch.object(worker,"Lean",physical(worker)):
-            worker.train(root,name,spec)
-    else:
+    with configure(worker,spec):
         worker.train(root,name,spec)
 
 
