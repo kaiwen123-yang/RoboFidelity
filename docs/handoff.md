@@ -4,6 +4,8 @@
 
 ## 下一步研究
 
+**最新入口**　[新一轮方案与结果](fuse20.md) · [条件队列](../tools/rf_fuse_queue.py) · [预检和运行登记](../data/fuse20/plan.json)。fuse20 是单独的开发目录，禁止复用旧作业目录写入。保留原始四批。先看 fuse20/logs/queue.txt、fuse20/logs/control.rc、fuse20/results/pilot-audit.json 与 fuse20/upload/status.json，核对已有进程和回执后再决定任何重启。控制程序结束后原 tmux 窗口会正常退出。等待进程没有 GPU 使用记录是正常现象。
+
 从[研究目标](../RESEARCH.md)、[验收条件](../config/acceleration.json)、[执行计划](plan.md)和[最近的工作日志](../logs/daily/README.md)恢复进度。2026 年 12 月 20 日的接续基线为 `6714c83`。此后的进度以最新提交、实验登记及同一任务的实测回执为准。
 
 当前检验逐环境求解能否降低同等控制质量下的训练和独立评测成本。先核对[五项短程布局试验](../data/accel20/layout-audit.json)，再看两组反序 24 轮训练的名单、状态和耗时。微测相对同名单串行节时 24.90%，相对全精仅 1.64%。[换席顺序反例](gain-results.md)和[长期结果](go2-balance20.md)仍须保留。短训不能证明相对最快合格固定档缩短了达标时间。
@@ -18,6 +20,7 @@
 | balance20 | [精算分配](../data/balance20/README.md) | `balance20/shipping/status.json` | [分配对照](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-go2-balance-20261220) |
 | joint20 | [联合对照](../data/joint20/plan.json) | `joint20/upload/status.json` | [联合对照](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-joint-20261220) |
 | accel20 | [逐环境执行](../data/accel20/plan.json) | `accel20/upload/status.json` | [逐环境执行](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-accel-20261220) |
+| fuse20 | [线搜索与双流](../data/fuse20/plan.json) | `fuse20/upload/status.json` | [试训及条件评测](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-fuse-20261220) |
 
 用各目录 `run/<任务>/blocks.jsonl` 和 `complete.json` 核实实际训练，再核对外评与发布状态。上传进程活跃只反映上传器状态。[自动衔接程序](../tools/rf_accel_queue.py)要求 `joint20/logs/queue.rc` 成功且 `joint20/results/complete.json` 存在才进入下一阶段。缺少任一项时先核查日志，保留现有队列。
 

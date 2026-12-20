@@ -1,0 +1,260 @@
+{
+  "description": "frozen policies only; same full timestep. No training speed or mixed-control claim.",
+  "hash_matches": 168,
+  "reference": "45a6da59e7754db22c9d866cc599817fac1d92454b1cffc43ad252f1a7e51faa",
+  "rows": [
+    {
+      "fall": 0,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "now",
+      "row_sha256": "5aa7980ce08ec69f87c5832077287015d3e8c5dbb2912508f69a5d22bd8d3617",
+      "seed": 968101,
+      "strict": 302,
+      "warnings": 0
+    },
+    {
+      "fall": 65,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "now",
+      "row_sha256": "74f0313c316d6b9f8c3766e77670b2ce2294ff1a2aa5cef1d924f2faf9dfe34b",
+      "seed": 968102,
+      "strict": 250,
+      "warnings": 0
+    },
+    {
+      "fall": 0,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "now",
+      "row_sha256": "6ab7936e0282e3179fb770ae5297b3ac612f175683083c24ce9189fc5dd3d3ed",
+      "seed": 968103,
+      "strict": 122,
+      "warnings": 0
+    },
+    {
+      "fall": 65,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "now",
+      "row_sha256": "41988438f35474399234a9d285c196c1542f7a01fa5244ced83d18cfdb4dbd6f",
+      "seed": 968104,
+      "strict": 227,
+      "warnings": 0
+    },
+    {
+      "fall": 0,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "now",
+      "row_sha256": "189aed4a3d5c46afc3c1e45aae6956f9f00131dd925f7f93bbc543d4dba15467",
+      "seed": 968105,
+      "strict": 297,
+      "warnings": 0
+    },
+    {
+      "fall": 0,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "now",
+      "row_sha256": "c11f73839c5b906dfd0a09895e8ff1dacfcff70da054971c34833fe1a5e85b83",
+      "seed": 968106,
+      "strict": 295,
+      "warnings": 0
+    },
+    {
+      "fall": 0,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "now",
+      "row_sha256": "8e3b7fb7af93747410d3d750baf175429bca3a990a53139122a643f46ef14c4c",
+      "seed": 968107,
+      "strict": 308,
+      "warnings": 0
+    },
+    {
+      "fall": 21,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "now",
+      "row_sha256": "a5a835a5292b57c229c370f5208c4123f642a463411673ca12a3dc0945f8527b",
+      "seed": 968108,
+      "strict": 273,
+      "warnings": 0
+    },
+    {
+      "fall": 0,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "lag30",
+      "row_sha256": "4f92cd94067939b69f2cb597e53390430d8d7a89f43fbf5cf2e537f05f2e45d8",
+      "seed": 968101,
+      "strict": 304,
+      "warnings": 0
+    },
+    {
+      "fall": 65,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "lag30",
+      "row_sha256": "30935c650ab077d40b05424800be151143a3a394bb69d4051b893ea963342809",
+      "seed": 968102,
+      "strict": 250,
+      "warnings": 0
+    },
+    {
+      "fall": 0,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "lag30",
+      "row_sha256": "1a3cf21358a9378c43ae2c9d0ca982f20475141c95b0ff8b7d4581fae45b0e30",
+      "seed": 968103,
+      "strict": 106,
+      "warnings": 0
+    },
+    {
+      "fall": 63,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "lag30",
+      "row_sha256": "364de5ecef15e1598f1e7d2626a484ee6f360dfd2190297eee2a761c0c27cb53",
+      "seed": 968104,
+      "strict": 229,
+      "warnings": 0
+    },
+    {
+      "fall": 0,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "lag30",
+      "row_sha256": "98dbd8a4240b99709e07ae2336c1264c9a5d32256445566fbd153b37157aceb9",
+      "seed": 968105,
+      "strict": 297,
+      "warnings": 0
+    },
+    {
+      "fall": 0,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "lag30",
+      "row_sha256": "6fd47e7dec2c73a8f85854a3aaf8e5cd7dc3878710ca63bfa9df758995f1f480",
+      "seed": 968106,
+      "strict": 295,
+      "warnings": 0
+    },
+    {
+      "fall": 0,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "lag30",
+      "row_sha256": "be1d1e1aab255a7c7ad065671d442041d80aa57400e3c8b64ce29e16f056969b",
+      "seed": 968107,
+      "strict": 308,
+      "warnings": 0
+    },
+    {
+      "fall": 25,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "lag30",
+      "row_sha256": "dd6a6a4c2abc95e11ce9061e4e776eaf6ca6b926329ebca566a621bf34198050",
+      "seed": 968108,
+      "strict": 271,
+      "warnings": 0
+    },
+    {
+      "fall": 0,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "straight",
+      "row_sha256": "bbd2a5cba909030c15ed814a78b768a95e8d5546df4119629dd30c86b0494803",
+      "seed": 968101,
+      "strict": 297,
+      "warnings": 0
+    },
+    {
+      "fall": 64,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "straight",
+      "row_sha256": "475be2e03a078127e49f224f52c48ff0121a500ca8a8408a847280f12e332af3",
+      "seed": 968102,
+      "strict": 251,
+      "warnings": 0
+    },
+    {
+      "fall": 0,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "straight",
+      "row_sha256": "8b674502e9bce980afc8333306c07109c2ee2a1f47e2a0ec71d00f183f946f4e",
+      "seed": 968103,
+      "strict": 98,
+      "warnings": 0
+    },
+    {
+      "fall": 65,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "straight",
+      "row_sha256": "91c65fe7275d62264f2c9a4b43c73ee87f420320335645319709e001a590132a",
+      "seed": 968104,
+      "strict": 227,
+      "warnings": 0
+    },
+    {
+      "fall": 0,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "straight",
+      "row_sha256": "68e07a2b383a3f337c4b5a9e4d9431f519a34d635fb7ed3a8720d5ddc7214c74",
+      "seed": 968105,
+      "strict": 297,
+      "warnings": 0
+    },
+    {
+      "fall": 0,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "straight",
+      "row_sha256": "fd513f89377613def16c24407c18b96ae1fbedac42aed9a0b3db6837449cd5b6",
+      "seed": 968106,
+      "strict": 295,
+      "warnings": 0
+    },
+    {
+      "fall": 0,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "straight",
+      "row_sha256": "2100241f06e9b38a53cf24a5ec49805f73e6b4b7755a7c11c6fbc7d0bb502fe2",
+      "seed": 968107,
+      "strict": 308,
+      "warnings": 0
+    },
+    {
+      "fall": 0,
+      "limit": 0,
+      "nonfinite": 0,
+      "panel": "straight",
+      "row_sha256": "e204015b12ac251bb6a37ed02c6e29327875c6bfa9a1f742397127e176570126",
+      "seed": 968108,
+      "strict": 296,
+      "warnings": 0
+    }
+  ],
+  "runner": "46f4a52f47b3465a28ac477cdf0c63828c9ae8f9e7f33aea8257583a45eaaa46",
+  "signals": [
+    "ctrl",
+    "fz",
+    "normalized_actor",
+    "qpos",
+    "qvel",
+    "torque",
+    "warning"
+  ],
+  "solver": "7f67bdb1e621e3491f3c38a512dda3683cf551b1dc3addd2718e6920fea145cc",
+  "trial": "0a8ff82c0f6fa5f41c03bab733c408a87c1a7474e8e6325535a5c906b1c5d31e",
+  "worlds": 9216
+}
