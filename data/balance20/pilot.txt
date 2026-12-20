@@ -1,0 +1,23 @@
+N_q50 1 14.549 0
+N_q50 2 26.934 0
+N_q50 3 39.486 0
+linesearch iterations limit reached - please increase ls_iterations beyond 50
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+N_q50 4 52.028 0
+N_adapt 1 14.606 0
+N_adapt 2 26.966 0
+N_adapt 3 39.226 0
+N_adapt 4 51.755 0
+L_q50 1 9.152 0
+L_q50 2 15.7 0
+L_q50 3 22.226 0
+L_q50 4 28.891 0
+N_event 1 7.955 0
+N_event 2 21.046 0
+N_event 3 34.093 0
+N_event 4 46.966 0
+N_q50 1 8.529 0
+N_q50 2 15.518 0
+N_q50 3 22.556 0
+N_q50 4 29.564 0
+pilots-done
