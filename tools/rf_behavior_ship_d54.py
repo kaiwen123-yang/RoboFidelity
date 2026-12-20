@@ -91,10 +91,11 @@ class Release:
         headers=dict(kwargs.pop("headers",{}))
         if self.auth:headers["Authorization"]="Bearer "+self.auth
         r=self.session.request(method,url,headers=headers,timeout=(15,600),allow_redirects=False,**kwargs)
-        if r.status_code==401 and self.auth and self.auth==dedicated_token() and dt.datetime.now(TZ).date()>=dt.date(2026,12,26):
-            TOKEN.unlink()
+        if r.status_code==401 and self.auth:
+            # All three upload queues share the owner-managed credential.
+            # A rejected request must never remove it. Refresh reads it again.
             self.auth=None
-            say("expired credential removed, pending work retained")
+            say("authorization rejected, pending work retained")
         if r.status_code not in (200,201):
             raise RuntimeError("GitHub "+method+" HTTP "+str(r.status_code))
         return r.json()
@@ -447,9 +448,7 @@ class Shipment:
                 self.last_error=None
                 if self.process():
                     self.report("complete")
-                    if self.release.auth and dedicated_token()==self.release.auth:
-                        TOKEN.unlink()
-                        say("removed dedicated token")
+                    say("complete, shared authorization retained")
                     return
                 self.report("active" if self.release.auth else "awaiting scoped authorization")
             except Exception as err:
