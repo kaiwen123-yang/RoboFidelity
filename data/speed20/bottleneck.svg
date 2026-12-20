@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="522" viewBox="0 0 1160 522" role="img" aria-labelledby="title desc">
+<title id="title">Go2 物理求解的两个成本来源</title>
+<desc id="desc">第十轮 Newton 只剩约 21 个活跃世界。共享同档工作减少串行执行，但仍比整批全精慢。</desc>
+<rect width="1160" height="522" fill="#f6f7f5"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#142e40">
+<text x="34" y="36" text-anchor="start" font-size="14" font-weight="700" fill="#0a746b">ROBOFIDELITY   /   D54   /   GO2   /   2026.12.20</text>
+<text x="34" y="80" text-anchor="start" font-size="28" font-weight="700" fill="#142e40">逐个世界提前收敛，整批仍要继续计算</text>
+<rect x="34" y="98" width="1090.000" height="2" fill="#274760"/>
+<text x="34" y="140" text-anchor="start" font-size="19" font-weight="700" fill="#142e40">A   每次 Newton 迭代仍在求解的世界</text>
+<text x="34" y="167" text-anchor="start" font-size="14" font-weight="400" fill="#536b76">4,096 世界 · 200 个物理子步 · 逐次平均</text>
+<text x="66" y="206" text-anchor="end" font-size="15" font-weight="400" fill="#536b76">1</text>
+<rect x="80" y="194" width="360.000" height="14" fill="#e1e9e8"/>
+<rect x="80" y="194" width="360.000" height="14" fill="#0a746b"/>
+<text x="505" y="206" text-anchor="end" font-size="15" font-weight="700" fill="#274760">4,096.0</text>
+<text x="66" y="233" text-anchor="end" font-size="15" font-weight="400" fill="#536b76">2</text>
+<rect x="80" y="221" width="360.000" height="14" fill="#e1e9e8"/>
+<rect x="80" y="221" width="183.523" height="14" fill="#0a746b"/>
+<text x="505" y="233" text-anchor="end" font-size="15" font-weight="700" fill="#274760">2,088.1</text>
+<text x="66" y="260" text-anchor="end" font-size="15" font-weight="400" fill="#536b76">3</text>
+<rect x="80" y="248" width="360.000" height="14" fill="#e1e9e8"/>
+<rect x="80" y="248" width="104.899" height="14" fill="#0a746b"/>
+<text x="505" y="260" text-anchor="end" font-size="15" font-weight="700" fill="#274760">1,193.5</text>
+<text x="66" y="287" text-anchor="end" font-size="15" font-weight="400" fill="#536b76">4</text>
+<rect x="80" y="275" width="360.000" height="14" fill="#e1e9e8"/>
+<rect x="80" y="275" width="63.074" height="14" fill="#0a746b"/>
+<text x="505" y="287" text-anchor="end" font-size="15" font-weight="700" fill="#274760">717.6</text>
+<text x="66" y="314" text-anchor="end" font-size="15" font-weight="400" fill="#536b76">5</text>
+<rect x="80" y="302" width="360.000" height="14" fill="#e1e9e8"/>
+<rect x="80" y="302" width="38.089" height="14" fill="#0a746b"/>
+<text x="505" y="314" text-anchor="end" font-size="15" font-weight="700" fill="#274760">433.4</text>
+<text x="66" y="341" text-anchor="end" font-size="15" font-weight="400" fill="#536b76">6</text>
+<rect x="80" y="329" width="360.000" height="14" fill="#e1e9e8"/>
+<rect x="80" y="329" width="22.274" height="14" fill="#0a746b"/>
+<text x="505" y="341" text-anchor="end" font-size="15" font-weight="700" fill="#274760">253.4</text>
+<text x="66" y="368" text-anchor="end" font-size="15" font-weight="400" fill="#536b76">8</text>
+<rect x="80" y="356" width="360.000" height="14" fill="#e1e9e8"/>
+<rect x="80" y="356" width="6.905" height="14" fill="#0a746b"/>
+<text x="505" y="368" text-anchor="end" font-size="15" font-weight="700" fill="#274760">78.6</text>
+<text x="66" y="395" text-anchor="end" font-size="15" font-weight="400" fill="#536b76">10</text>
+<rect x="80" y="383" width="360.000" height="14" fill="#e1e9e8"/>
+<rect x="80" y="383" width="1.875" height="14" fill="#0a746b"/>
+<text x="505" y="395" text-anchor="end" font-size="15" font-weight="700" fill="#274760">21.3</text>
+<text x="66" y="422" text-anchor="end" font-size="15" font-weight="400" fill="#536b76">12</text>
+<rect x="80" y="410" width="360.000" height="14" fill="#e1e9e8"/>
+<rect x="80" y="410" width="0.402" height="14" fill="#0a746b"/>
+<text x="505" y="422" text-anchor="end" font-size="15" font-weight="700" fill="#274760">4.6</text>
+<rect x="550" y="122" width="1.000" height="323" fill="#c3cece"/>
+<text x="588" y="140" text-anchor="start" font-size="19" font-weight="700" fill="#142e40">B   动态名单的实际 GPU 用时</text>
+<text x="588" y="167" text-anchor="start" font-size="14" font-weight="400" fill="#536b76">20 个独立反馈单元的合计 · 毫秒 · 越低越好</text>
+<text x="588" y="198" text-anchor="start" font-size="15" font-weight="700" fill="#274760">第 128 轮名单</text>
+<text x="588" y="224" text-anchor="start" font-size="14" font-weight="400" fill="#142e40">逐策略</text>
+<rect x="671" y="212" width="337.814" height="14" fill="#274760"/>
+<text x="1113" y="225" text-anchor="end" font-size="15" font-weight="700" fill="#274760">4,283.5</text>
+<text x="588" y="251" text-anchor="start" font-size="14" font-weight="400" fill="#142e40">合批混合</text>
+<rect x="671" y="239" width="75.987" height="14" fill="#b65520"/>
+<text x="1113" y="252" text-anchor="end" font-size="15" font-weight="700" fill="#b65520">963.5</text>
+<text x="588" y="278" text-anchor="start" font-size="14" font-weight="400" fill="#142e40">整批全精</text>
+<rect x="671" y="266" width="51.114" height="14" fill="#0a746b"/>
+<text x="1113" y="279" text-anchor="end" font-size="15" font-weight="700" fill="#0a746b">648.1</text>
+<text x="588" y="320" text-anchor="start" font-size="15" font-weight="700" fill="#274760">第 384 轮名单</text>
+<text x="588" y="346" text-anchor="start" font-size="14" font-weight="400" fill="#142e40">逐策略</text>
+<rect x="671" y="334" width="302.779" height="14" fill="#274760"/>
+<text x="1113" y="347" text-anchor="end" font-size="15" font-weight="700" fill="#274760">3,839.3</text>
+<text x="588" y="373" text-anchor="start" font-size="14" font-weight="400" fill="#142e40">合批混合</text>
+<rect x="671" y="361" width="67.459" height="14" fill="#b65520"/>
+<text x="1113" y="374" text-anchor="end" font-size="15" font-weight="700" fill="#b65520">855.4</text>
+<text x="588" y="400" text-anchor="start" font-size="14" font-weight="400" fill="#142e40">整批全精</text>
+<rect x="671" y="388" width="50.892" height="14" fill="#0a746b"/>
+<text x="1113" y="401" text-anchor="end" font-size="15" font-weight="700" fill="#0a746b">645.3</text>
+<text x="34" y="469" text-anchor="start" font-size="14" font-weight="400" fill="#536b76">已结束的世界按零计；活跃比例不等于硬件利用率。</text>
+<text x="588" y="469" text-anchor="start" font-size="14" font-weight="400" fill="#536b76">逐策略和合批混合的名单相同。整批全精的工作量不同。</text>
+<text x="34" y="501" text-anchor="start" font-size="14" font-weight="400" fill="#536b76">共享 GPU 下的工程测量。物理图分段与调度回放独立进行，均不表示完整训练达到同一质量的时间。</text>
+</g></svg>

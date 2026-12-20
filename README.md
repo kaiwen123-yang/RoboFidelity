@@ -8,6 +8,12 @@ RoboFidelity 研究**以学习质量为约束的可复现并行物理仿真**。
 
 [核心研究问题与创新判据](docs/research.md) · [已审核规划](docs/go2-review-plan.md) · [代码与数据复现](docs/reproduce.md) · [D54 归档清单](docs/rf-archive.md) · [最初输入包](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-basis-20261216)
 
+## 12 月 20 日 · 用同质量交付成本检验加速
+
+**当前最大开销在物理图和批内迭代尾部。** D54 的两组独立短程 PPO 复跑中，物理图占带计时标记的更新流时间约 77%–80%。每拍按世界拆成两种步长，即使合并不同学习器的同档请求，仍比整批全精慢。新的整拍方案让每个学习器独立投票，以共同的时钟减少拆批。首批四轮观察到了节时，尚未通过长期同质量验收。
+
+[四条路线与实测结果](docs/acceleration20.md) · [动态预算前沿和反例](docs/speed-budget.md) · [数据、代码与复算](data/speed20/README.md) · [短训及复验发布件](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-speed-20261220)
+
 ## 12 月 20 日 · 两批 Go2 筛选完成，新起点研究已启动
 
 **13 种方法、16 个配对训练起点和 208 份完整策略已经复核。** 容差事件规则的末轮平均成功率为 84.43%，全精为 72.32%，前者只在 7/16 个起点成功数更高。两组分别有 3 和 6 份策略曾连续达标。控制质量、整卡效率和最差种子需要一起验证，尚未证明同质量加速。
