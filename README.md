@@ -8,6 +8,14 @@ RoboFidelity 研究**以学习质量为约束的可复现并行物理仿真**。
 
 [核心研究问题与创新判据](docs/research.md) · [已审核规划](docs/go2-review-plan.md) · [代码与数据复现](docs/reproduce.md) · [D54 归档清单](docs/rf-archive.md) · [最初输入包](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-basis-20261216)
 
+## 12 月 20 日 · Go2 同预算对照和失败机制
+
+**现阶段的关键问题是，保护换支和停稳候选以后，剩下的精算名额应该怎样分配。** 已复算前 25 波的 200 份完整训练，覆盖 16 个独立起点。容差事件规则严格成功率 84.43%，联合保护 73.44%。两组相差 1,688 个通过位置，其中 1,602 个净差出现在其他判据都通过、最后缺换支的分类。按种子配对仍有较大不确定性。第二批全精成绩尚未纳入，此处不作同质量加速结论。
+
+[七阶段复核与下一步](docs/go2-dec20.md) · [逐种子交互表](docs/go2-screening.html) · [近期论文与竞争方法](docs/go2-dec20-literature.md) · [复算与队列](data/audit20/README.md) · [12 月 20 日记录](logs/daily/2026-12-20.md)
+
+[8015 前膝干预视频](https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-go2-20261220/legacy.mp4) · [941003 同命令策略对照视频](https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-go2-20261220/screen.mp4) · [持续偏差与通道复验](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-go2-20261220)。两段视频均为权重驱动的 CPU 仿真回放，正式评分使用独立 GPU 外评。
+
 ## 12 月 18 日 · 恢复每策略 512 个训练环境
 
 **先预测哪些物理近似会损害停走、重启和换支，再用独立控制成绩验证。** D54 已启动 13 组新种子对照，每波 8 个独立策略，共 4,096 个环境。首批第 128 轮的 2,560 个共同状态样本中，联合规则相对随机选择的期望将短时偏差降低约 2.34% 和 1.17%，尚未稳定胜过 TD。长期结论等待同种子末评与新种子确认。

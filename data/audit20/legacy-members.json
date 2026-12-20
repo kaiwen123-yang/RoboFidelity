@@ -1,0 +1,2167 @@
+{
+ "first8/cone-8231-1/first_update.npz": [
+  "894169536",
+  "079d6230304e642501fd4cc2c7b7277868edcb4249f99eed72ca0259406a96ec",
+  8310572
+ ],
+ "first8/cone-8232-1/first_update.npz": [
+  "894169536",
+  "39c93834043093937282312d75d200f2b39f28ee23f34f587ef0304742f03c1c",
+  8310572
+ ],
+ "first8/cone-8233-1/first_update.npz": [
+  "894169536",
+  "72f47363173503096e1e95b1bfbccdb6564163e59dbd2d3e15a63f9f141edeee",
+  8310572
+ ],
+ "first8/cone-8234-1/first_update.npz": [
+  "894169536",
+  "f43f278c4a99131efcabd8ac15e679a42767f24b9b2baaacdf95050c640d828f",
+  8310572
+ ],
+ "first8/cone-8235-1/first_update.npz": [
+  "894169536",
+  "f840a540797b67ab3453fedd5e594bd444160de91a77be55057eb1b41c13b48c",
+  8310572
+ ],
+ "first8/cone-8236-1/first_update.npz": [
+  "894169536",
+  "c72e7fd09bb3bb000974d0f39e913df40b1f6b55e31dbab8d05df07d221a9907",
+  8310572
+ ],
+ "first8/cone-8237-1/first_update.npz": [
+  "894169536",
+  "c54926020817dbb13736f863724f46f85f34cfa9e2d2c4fdf25949c7f6d3ec03",
+  8310572
+ ],
+ "first8/cone-8238-1/first_update.npz": [
+  "894169536",
+  "164bc3ee5b4631008fb8e05c39fc6d2de1b5b8be62f3f4938147d6937f10b1a3",
+  8310572
+ ],
+ "first8/fixed-8231-1/first_update.npz": [
+  "894169536",
+  "8e7df291cfdc74869daf1fd64729a9016a96611bb266617cac51af544d45d654",
+  8310572
+ ],
+ "first8/fixed-8231-2/first_update.npz": [
+  "894169536",
+  "8e7df291cfdc74869daf1fd64729a9016a96611bb266617cac51af544d45d654",
+  8310572
+ ],
+ "first8/fixed-8232-1/first_update.npz": [
+  "894169536",
+  "fe054df9f6292f91496cbcc5b1dd1ca7265a7615b8b202d04c4f4e669e7b34b1",
+  8310572
+ ],
+ "first8/fixed-8232-2/first_update.npz": [
+  "894169536",
+  "fe054df9f6292f91496cbcc5b1dd1ca7265a7615b8b202d04c4f4e669e7b34b1",
+  8310572
+ ],
+ "first8/fixed-8233-1/first_update.npz": [
+  "894169536",
+  "7d323cdbceea196ad362d487a851fd8cf6e7e15fd452e77d7bbd073a4ae26274",
+  8310572
+ ],
+ "first8/fixed-8233-2/first_update.npz": [
+  "894169536",
+  "7d323cdbceea196ad362d487a851fd8cf6e7e15fd452e77d7bbd073a4ae26274",
+  8310572
+ ],
+ "first8/fixed-8234-1/first_update.npz": [
+  "894169536",
+  "768b71656243d97711ca7f3da1a04147890d56badf41cb22953aa918d8235778",
+  8310572
+ ],
+ "first8/fixed-8234-2/first_update.npz": [
+  "894169536",
+  "768b71656243d97711ca7f3da1a04147890d56badf41cb22953aa918d8235778",
+  8310572
+ ],
+ "first8/fixed-8235-1/first_update.npz": [
+  "894169536",
+  "1d68893857e16a654753a5da4852ba1cfee038e3ef93bd9b9996df7ec318e687",
+  8310572
+ ],
+ "first8/fixed-8235-2/first_update.npz": [
+  "894169536",
+  "1d68893857e16a654753a5da4852ba1cfee038e3ef93bd9b9996df7ec318e687",
+  8310572
+ ],
+ "first8/fixed-8236-1/first_update.npz": [
+  "894169536",
+  "6471f93077fcc653c09a86d9eabf47d2cf068058c81ffdc81a6fcfcbdb08ba96",
+  8310572
+ ],
+ "first8/fixed-8236-2/first_update.npz": [
+  "894169536",
+  "6471f93077fcc653c09a86d9eabf47d2cf068058c81ffdc81a6fcfcbdb08ba96",
+  8310572
+ ],
+ "first8/fixed-8237-1/first_update.npz": [
+  "894169536",
+  "4d17d3e45d7753ebf7928b6eb0776ddc1648617ae68b3c694d1d004c5fd7f94e",
+  8310572
+ ],
+ "first8/fixed-8237-2/first_update.npz": [
+  "894169536",
+  "4d17d3e45d7753ebf7928b6eb0776ddc1648617ae68b3c694d1d004c5fd7f94e",
+  8310572
+ ],
+ "first8/fixed-8238-1/first_update.npz": [
+  "894169536",
+  "b8318008193b7250cefa2405ac67e40b9107ec4ef60d67b8d6e4552a84977a43",
+  8310572
+ ],
+ "first8/fixed-8238-2/first_update.npz": [
+  "894169536",
+  "b8318008193b7250cefa2405ac67e40b9107ec4ef60d67b8d6e4552a84977a43",
+  8310572
+ ],
+ "first8/grad-8231-1/first_update.npz": [
+  "894169536",
+  "8bd4c196079dfbad007380feb863d99620c802ae291347ac8873cd88fa770588",
+  8310572
+ ],
+ "first8/grad-8232-1/first_update.npz": [
+  "894169536",
+  "781b88f5650c8bf48d59f711df966a38fc9243ca5841d0eb3a73fae9a99a58b6",
+  8310572
+ ],
+ "first8/grad-8233-1/first_update.npz": [
+  "894169536",
+  "39099100990c139732b152dd326d3ecf0b4f8cc648971784e21fde2391426105",
+  8310572
+ ],
+ "first8/grad-8234-1/first_update.npz": [
+  "894169536",
+  "d776e70f78e51c46a7524ffc26c55b69fac60b23ddbc2e1681f9ce48552c0fe6",
+  8310572
+ ],
+ "first8/grad-8235-1/first_update.npz": [
+  "894169536",
+  "c0feb4ff750140b1749280ba43ffeb6d796bca6472ffad108bd2909b2d313060",
+  8310572
+ ],
+ "first8/grad-8236-1/first_update.npz": [
+  "894169536",
+  "0aba20eb8dc9ebdc7e38472488da5ff33c1ba9de9ffc60d78455d163544a2e1e",
+  8310572
+ ],
+ "first8/grad-8237-1/first_update.npz": [
+  "894169536",
+  "39a213f76c9fc507d27a7a8d649ec020f9d9bbd217a0a0b35e8d6959689697cd",
+  8310572
+ ],
+ "first8/grad-8238-1/first_update.npz": [
+  "894169536",
+  "7f4bdfd575e8b998808e11cc6d6136ddb1e40060e2f49715e81788fea64c2668",
+  8310572
+ ],
+ "first8/order-8231-1/first_update.npz": [
+  "894169536",
+  "abbf1735241128dacad8298758f00904d4e71e037fafd7d4fc9ec8eb0559983b",
+  8310572
+ ],
+ "first8/order-8232-1/first_update.npz": [
+  "894169536",
+  "6d13c8d1b99ac5b9d7c7e0c532d0310bbd62f421aebbba01f9788f1cedbde027",
+  8310572
+ ],
+ "first8/order-8233-1/first_update.npz": [
+  "894169536",
+  "d4dffabf6d13f40df8bd0f25953ec2d1f92edf079099bf13a5f0be2be95d9f47",
+  8310572
+ ],
+ "first8/order-8234-1/first_update.npz": [
+  "894169536",
+  "fa5be5182af6a6e0b9cc6398ad621fb538fe8e0c6ad9abe03a0b2c053e6f503d",
+  8310572
+ ],
+ "first8/order-8235-1/first_update.npz": [
+  "894169536",
+  "aff49dcd01f6b72b7cfa3d7a86ad4d81ae0baa354479412fe44e0a5924fe2ee9",
+  8310572
+ ],
+ "first8/order-8236-1/first_update.npz": [
+  "894169536",
+  "8f3014083eb349ecbc363043d8a7fd033cd212f50c81e7021b8b230eb840a671",
+  8310572
+ ],
+ "first8/order-8237-1/first_update.npz": [
+  "894169536",
+  "b1ca8c124a4eacd840161e8e69b87eca2ebf4f30808dc740a77e96e93cbdbd6e",
+  8310572
+ ],
+ "first8/order-8238-1/first_update.npz": [
+  "894169536",
+  "2c2b0999180888082c8e422d19fc0b51b6680d14b5be27dd603e9a802e35ac3e",
+  8310572
+ ],
+ "first8/order_cone-8231-1/first_update.npz": [
+  "894169536",
+  "8e7df291cfdc74869daf1fd64729a9016a96611bb266617cac51af544d45d654",
+  8310572
+ ],
+ "first8/order_cone-8232-1/first_update.npz": [
+  "894169536",
+  "fe054df9f6292f91496cbcc5b1dd1ca7265a7615b8b202d04c4f4e669e7b34b1",
+  8310572
+ ],
+ "first8/order_cone-8233-1/first_update.npz": [
+  "894169536",
+  "7d323cdbceea196ad362d487a851fd8cf6e7e15fd452e77d7bbd073a4ae26274",
+  8310572
+ ],
+ "first8/order_cone-8234-1/first_update.npz": [
+  "894169536",
+  "768b71656243d97711ca7f3da1a04147890d56badf41cb22953aa918d8235778",
+  8310572
+ ],
+ "first8/order_cone-8235-1/first_update.npz": [
+  "894169536",
+  "1d68893857e16a654753a5da4852ba1cfee038e3ef93bd9b9996df7ec318e687",
+  8310572
+ ],
+ "first8/order_cone-8236-1/first_update.npz": [
+  "894169536",
+  "6471f93077fcc653c09a86d9eabf47d2cf068058c81ffdc81a6fcfcbdb08ba96",
+  8310572
+ ],
+ "first8/order_cone-8237-1/first_update.npz": [
+  "894169536",
+  "4d17d3e45d7753ebf7928b6eb0776ddc1648617ae68b3c694d1d004c5fd7f94e",
+  8310572
+ ],
+ "first8/order_cone-8238-1/first_update.npz": [
+  "894169536",
+  "b8318008193b7250cefa2405ac67e40b9107ec4ef60d67b8d6e4552a84977a43",
+  8310572
+ ],
+ "first8/stock-8231-1/first_update.npz": [
+  "894169536",
+  "c68ace9bfed97dd6fc5bf575b3141ae9c5835340710c0bf93bdcc456b829954f",
+  8310572
+ ],
+ "first8/stock-8231-2/first_update.npz": [
+  "894169536",
+  "01c76ac09cd4c1ac9cacefb4a8e88f35fac4de117795966700f397e894ac260e",
+  8310572
+ ],
+ "first8/stock-8232-1/first_update.npz": [
+  "894169536",
+  "dd6a2abde042ea988670432fca7311bd8ff2963ebdf5f2711f7170f9783fee09",
+  8310572
+ ],
+ "first8/stock-8232-2/first_update.npz": [
+  "894169536",
+  "d565a2000bb8014a7abf9dfe2330da370fb40277c3a7d2c2e43c0a67be878bd6",
+  8310572
+ ],
+ "first8/stock-8233-1/first_update.npz": [
+  "894169536",
+  "2f4590a4a8d821442c48a3ebdf8739114fa37b3fc54ac25370543a26d1e9fb4d",
+  8310572
+ ],
+ "first8/stock-8233-2/first_update.npz": [
+  "894169536",
+  "9f0b5132ecc59414aef3edec0e83cd6c8eb00769c98afbbc1eaa929560e5e4df",
+  8310572
+ ],
+ "first8/stock-8234-1/first_update.npz": [
+  "894169536",
+  "3d6bf2c2bb2c456ad5c5bd12a80aed625d64ede4f01b8279d87cd0375125950f",
+  8310572
+ ],
+ "first8/stock-8234-2/first_update.npz": [
+  "894169536",
+  "e8815a2706d918ccf4bb9a6941b631a362069c0c24dac5b340939a019d08d9a5",
+  8310572
+ ],
+ "first8/stock-8235-1/first_update.npz": [
+  "894169536",
+  "fa5ade3415bab5a0c76184c8ecea8790c0203f10242ebe25a70ab567412fd4a2",
+  8310572
+ ],
+ "first8/stock-8235-2/first_update.npz": [
+  "894169536",
+  "01d696126dc199a2b1cfe6337e34f923d87122848bfe424ed578b51140205461",
+  8310572
+ ],
+ "first8/stock-8236-1/first_update.npz": [
+  "894169536",
+  "83831e98f19ac369c172bd573f9011d064af5f90fb84ecb8705b8169370d9ab3",
+  8310572
+ ],
+ "first8/stock-8236-2/first_update.npz": [
+  "894169536",
+  "2307fb3d20c9b7a095a69d8e199e7b0f3c9aed4d6e9df9700bf0c290518aaa21",
+  8310572
+ ],
+ "first8/stock-8237-1/first_update.npz": [
+  "894169536",
+  "bf77b07e936283bf107118e2f786e0db8fb247c5d400b4b1cbd94c8ee1985a4e",
+  8310572
+ ],
+ "first8/stock-8237-2/first_update.npz": [
+  "894169536",
+  "28603f10e54a408e0eb420f8aeb56af8fd1538b87ad1bb838f1c88922a7d5d37",
+  8310572
+ ],
+ "first8/stock-8238-1/first_update.npz": [
+  "894169536",
+  "fbd4c56d36f2d108f81cbb060a22a8a550bf0728d514c1e7606bd15f83441872",
+  8310572
+ ],
+ "first8/stock-8238-2/first_update.npz": [
+  "894169536",
+  "74e810231486f0a89e25cfa17d4e3a7abf3eb15af274934968d94975c90fd5e6",
+  8310572
+ ],
+ "quality18/raw/adaptive-8441-128.npz": [
+  "900297694",
+  "9e1ee2db60a9929bd369a41af535a38df89cdeb63b61c30a5dc6bff1b9f8e5db",
+  4441046
+ ],
+ "quality18/raw/adaptive-8441-256.npz": [
+  "900303464",
+  "b85cd7121f869d4b8edcec5962591bbce680700b892a485f29e14e8128778c43",
+  4457298
+ ],
+ "quality18/raw/adaptive-8441-384.npz": [
+  "900316091",
+  "05a1ac2130f5207c250c603600c1fba96619495152f3f7ba3ba28b30c452d064",
+  4443215
+ ],
+ "quality18/raw/adaptive-8441-448.npz": [
+  "900332098",
+  "818a8aca45a838e53f5916594bf172e04a2f90dd37963494d79ee86cd2b83d3a",
+  4471306
+ ],
+ "quality18/raw/adaptive-8442-128.npz": [
+  "900297694",
+  "9ae50e6b4e2e300339c71f169b0c7130ad2d6b6004e6d59d5f7090afbf8f8b6d",
+  4430886
+ ],
+ "quality18/raw/adaptive-8442-256.npz": [
+  "900303464",
+  "4bd9ef21bc49846c17a70ed8e9220cf226657fa183ab0e2f6a6483edfbc1a95c",
+  4425656
+ ],
+ "quality18/raw/adaptive-8442-384.npz": [
+  "900316091",
+  "d4ff84fa120aef2c94dcb1e663bb689fd5af8c7bd6d2a11968efcdda3d690f7c",
+  4465374
+ ],
+ "quality18/raw/adaptive-8442-448.npz": [
+  "900332098",
+  "a40dbcc0a0a32b870a079b29bae67f3b3f867f3a39fbd1313a536d3f08670d8d",
+  4493247
+ ],
+ "quality18/raw/adaptive-8443-128.npz": [
+  "900299271",
+  "3b1ae7a184e998e186cda7a6f1a4e6af2f7fc9d7fbef17f1c960f69d206f156b",
+  4440859
+ ],
+ "quality18/raw/adaptive-8443-256.npz": [
+  "900308457",
+  "0c401f4b2790f16f78e282ecd5bdf6184ad90556d0a3fc9e60b331628ccccb22",
+  4421777
+ ],
+ "quality18/raw/adaptive-8443-384.npz": [
+  "900322363",
+  "0e8eb7d41aa018fb862aec7a7db927ba4a07b1e88bd48cd3a2442c7fd956497f",
+  4438931
+ ],
+ "quality18/raw/adaptive-8443-448.npz": [
+  "900334472",
+  "29ceda72dfb306078db7a17507fb2b017dbb9aba023af4366166db9f381ea0cd",
+  4484918
+ ],
+ "quality18/raw/adaptive-8444-128.npz": [
+  "900299271",
+  "7eb827f6549163e4acd744ff74b5af417c132ad04fd8fa47f0ab42643c81ba86",
+  4447734
+ ],
+ "quality18/raw/adaptive-8444-256.npz": [
+  "900308457",
+  "1555b5bd2a09bc59a317040a0ce5168d7ad3bfe8c5be61a6251d0572ed8f9ccf",
+  4445152
+ ],
+ "quality18/raw/adaptive-8444-384.npz": [
+  "900322363",
+  "b37b693dea4dbc8b7d403852d14fb296856ee0928b534bb9a313bfbeb28f6785",
+  4463529
+ ],
+ "quality18/raw/adaptive-8444-448.npz": [
+  "900334472",
+  "f8e6a9d39ce058fdac7d100d95aabf99fe4bb25b6126fe8337b2cae2b3fb0c05",
+  4495570
+ ],
+ "quality18/raw/adaptive-8445-128.npz": [
+  "900300674",
+  "3934d3a3e68f1d3ecf4ded2b1d85047ad24f52d5e9ef158977b69ddf0ee99652",
+  4414775
+ ],
+ "quality18/raw/adaptive-8445-256.npz": [
+  "900311059",
+  "0583eb5a334b59cbe04701a27c6bbefb6d12b40d6b0a6de95270f528e4106b51",
+  4461509
+ ],
+ "quality18/raw/adaptive-8445-384.npz": [
+  "900326354",
+  "3bb4bc962d025106cab2bfb95aa91df16a663387c13e7218c5390ae571d3a367",
+  4475158
+ ],
+ "quality18/raw/adaptive-8445-448.npz": [
+  "900340404",
+  "00946b22314b7d14b2a0d489f6e591fdc17808e98271a8de2ed8464be574e1ff",
+  4488948
+ ],
+ "quality18/raw/adaptive-8446-128.npz": [
+  "900300674",
+  "99edf8941f643cd53eabae88639c001e54c116222078365913b49649abb7ef95",
+  4430931
+ ],
+ "quality18/raw/adaptive-8446-256.npz": [
+  "900311059",
+  "f9790aabd9e096e50cb8ba770b5a28f832edd7c01cc7ad9d2418077cd3b0e48e",
+  4421178
+ ],
+ "quality18/raw/adaptive-8446-384.npz": [
+  "900326354",
+  "ba95222e7b3905f3f85e8539edc477d6ab0e650f2efeae43f55cb48ed6aff034",
+  4472503
+ ],
+ "quality18/raw/adaptive-8446-448.npz": [
+  "900340404",
+  "031bcfd0ff3b4fe476820445af6a89d96e628124381f494964de31cfcf05776d",
+  4492268
+ ],
+ "quality18/raw/adaptive-8447-128.npz": [
+  "900301969",
+  "7b121b348e0f18c0ce125f42967ad3e00efd29487152e8ecadf14e1212d1559b",
+  4457949
+ ],
+ "quality18/raw/adaptive-8447-256.npz": [
+  "900313177",
+  "6d4d773fbb0095675cb3d86d634141ac0a46353580692f4774044ccfca23bdea",
+  4440554
+ ],
+ "quality18/raw/adaptive-8447-384.npz": [
+  "900328139",
+  "8d0225d46e0572d777c463bec4683bdf9a472739726f3da0ac0e60c85c5a2c0f",
+  4479340
+ ],
+ "quality18/raw/adaptive-8447-448.npz": [
+  "900342391",
+  "48c718fffc3018beee9a3824bc6b0f83776107efe9115e411238a3dc41b6f84e",
+  4515793
+ ],
+ "quality18/raw/adaptive-8448-128.npz": [
+  "900301969",
+  "5da0882f80ee78ca6042a41cf0d3c5603f3d877dc5207afd376a1717796a1ab1",
+  4450340
+ ],
+ "quality18/raw/adaptive-8448-256.npz": [
+  "900313177",
+  "a7b004b2e0009b28202d7e480395c2d70d66d156cc184afc063792df9905231d",
+  4469346
+ ],
+ "quality18/raw/adaptive-8448-384.npz": [
+  "900328139",
+  "7ffe1178c4233b95f88c52883988f362aa3ce33570efe8a2f551065e92f55c93",
+  4532694
+ ],
+ "quality18/raw/adaptive-8448-448.npz": [
+  "900342391",
+  "5f4a80289aef56a9627399d7343ec5bb749d3ea421c7455bea55d45480d450af",
+  4553979
+ ],
+ "quality18/raw/early128-8441-256.npz": [
+  "900303464",
+  "5e54cd2d08906abfbdd16fa91dfa5a839eb13a1cd02df3708b61f9502df18167",
+  4443481
+ ],
+ "quality18/raw/early128-8441-384.npz": [
+  "900316091",
+  "b1f1eb282dab0b98ab4bbba1b8d26825a9eeae823ae6238d566186794af0d694",
+  4454155
+ ],
+ "quality18/raw/early128-8441-448.npz": [
+  "900332098",
+  "44ee734f5608ed36baf28c0d8d3f754624d0f169499378de3979a84d0769f5a2",
+  4476149
+ ],
+ "quality18/raw/early128-8442-256.npz": [
+  "900303464",
+  "b6aef0a47fc7043eebfdc54707e13ee1977a97f82c935dd1df0c934479071149",
+  4427703
+ ],
+ "quality18/raw/early128-8442-384.npz": [
+  "900316091",
+  "6300fd596137275dd898a8646728ac19251abe0b178b177b354a7ab388b9034c",
+  4479673
+ ],
+ "quality18/raw/early128-8442-448.npz": [
+  "900332098",
+  "ab78fc4d659cc8317b1cb89a4f64cbfb995036e6b5534fc47b5c703f0a3f5e38",
+  4504385
+ ],
+ "quality18/raw/early128-8443-256.npz": [
+  "900308457",
+  "8df00e445aecaf37524a21c04983807b8a2c904dc865316bcc9e3f8919f4c39c",
+  4447966
+ ],
+ "quality18/raw/early128-8443-384.npz": [
+  "900322363",
+  "89d644e934917992a1be6a6c89a4db027ad5313d32796fcbf70fe9c0cc9bcc49",
+  4427846
+ ],
+ "quality18/raw/early128-8443-448.npz": [
+  "900334472",
+  "d3598aa34f82240971d522619202be6e5cf355d1424e06da1ae6aed50291be4a",
+  4451210
+ ],
+ "quality18/raw/early128-8444-256.npz": [
+  "900308457",
+  "e4fde495603bc6abed69a039efdadf5b7d2043f2f64d4aaea886181bb6c5230b",
+  4460193
+ ],
+ "quality18/raw/early128-8444-384.npz": [
+  "900322363",
+  "bdd45aa6f839fa6755c8c90ea883372dda4f54d6896928e188ed1e538cbdf920",
+  4443687
+ ],
+ "quality18/raw/early128-8444-448.npz": [
+  "900334472",
+  "e33f731ee8e0174ff170b43914b9cdc96e374f53c99e9c04526fe703b416336b",
+  4467053
+ ],
+ "quality18/raw/early128-8445-256.npz": [
+  "900311059",
+  "ceaa5ed3a50f377b1526285d2d87d7808d7abe961687bd750fdf33b1184ada21",
+  4455523
+ ],
+ "quality18/raw/early128-8445-384.npz": [
+  "900326354",
+  "4d66ddf9ad38308d3bc594972b04d2852eae3017d56ab9a5241aa09547dda28c",
+  4414544
+ ],
+ "quality18/raw/early128-8445-448.npz": [
+  "900340404",
+  "5fc877eb80c9bbee52ff5f64bd21fcd9d9b651fbd0d741d1413d3ec392005ec9",
+  4403649
+ ],
+ "quality18/raw/early128-8446-256.npz": [
+  "900311059",
+  "fa9f3923501565e44b16fa91cc7fdf5775d1b31d2f849fa93cff4a0849975cc4",
+  4437258
+ ],
+ "quality18/raw/early128-8446-384.npz": [
+  "900326354",
+  "abb4f894a9f808cd06e8fb4b0bf38829d044210f32e274b298e423e7e24aacc2",
+  4469292
+ ],
+ "quality18/raw/early128-8446-448.npz": [
+  "900340404",
+  "56bb08cc19fab7ebd2926cdaf9f90de6f63cce5a01c2619e8e475e144c3e54c1",
+  4495961
+ ],
+ "quality18/raw/early128-8447-256.npz": [
+  "900313177",
+  "9311072316a7bc0e6f7903f4c2babe0ee5c7d6235ca5e3894c14bffccf04c747",
+  4468261
+ ],
+ "quality18/raw/early128-8447-384.npz": [
+  "900328139",
+  "50f661ed43964698b98ec20dc3ef63ade076acab0f7f10a7020bce0d11956425",
+  4456905
+ ],
+ "quality18/raw/early128-8447-448.npz": [
+  "900342391",
+  "955e8f8feb95aa40196f129d07dea6897c5128177d17f401bf030820ee70f8da",
+  4477161
+ ],
+ "quality18/raw/early128-8448-256.npz": [
+  "900313177",
+  "5a5b134b9aae2a2ad768cb264ee8e414c8bdce39c4fbfd53430867261b608f06",
+  4460839
+ ],
+ "quality18/raw/early128-8448-384.npz": [
+  "900328139",
+  "b75de989f6e22805c75ce921160a246d6b7fb3da44aa31181934e39ef2c135a3",
+  4513125
+ ],
+ "quality18/raw/early128-8448-448.npz": [
+  "900342391",
+  "87b4bdcce765887983ea6cb33553475600e14efc2ef18ad712aa4c13c85e73db",
+  4535614
+ ],
+ "quality18/raw/early256-8441-384.npz": [
+  "900316091",
+  "413f027fac9d84d2c5fbb51022eb96bfa7f42ea24ae9fd61478f932011524d4f",
+  4458370
+ ],
+ "quality18/raw/early256-8441-448.npz": [
+  "900332098",
+  "0f7133431b0b111e977dd27364c4a4aaab3e05e792f902f9a19828cff7dd04f6",
+  4488848
+ ],
+ "quality18/raw/early256-8442-384.npz": [
+  "900316091",
+  "9c717c7f172681cda53d38cbcc0335e6c74df6b99209458797b136df568bcd95",
+  4467447
+ ],
+ "quality18/raw/early256-8442-448.npz": [
+  "900332098",
+  "5039b913c87c1613b8930f71da8689992414a6f5deeb45f1be59cdc96276b92b",
+  4490765
+ ],
+ "quality18/raw/early256-8443-384.npz": [
+  "900322363",
+  "d18cf50cf66d9aacd03c0518d56093eac094230cbf1e0ab4417f808c5553f914",
+  4439897
+ ],
+ "quality18/raw/early256-8443-448.npz": [
+  "900334472",
+  "00244519324cfeaee4ee6d76ec3095dda8a8ce57e5a2847ec1fac433b542e90e",
+  4479783
+ ],
+ "quality18/raw/early256-8444-384.npz": [
+  "900322363",
+  "095483e729c108396b2406cb77d39437d1652b69a296e8de125d2af1179da2ba",
+  4460685
+ ],
+ "quality18/raw/early256-8444-448.npz": [
+  "900334472",
+  "47a65fbaceb15e00b1595d69316595e441c6e933c3de32ee42096493efab3f23",
+  4466654
+ ],
+ "quality18/raw/early256-8445-384.npz": [
+  "900326354",
+  "7fd1826cf93f1d96f937609f217a45724652957881c57a00b843a36270b4ca6d",
+  4419488
+ ],
+ "quality18/raw/early256-8445-448.npz": [
+  "900340404",
+  "dfb737b6d11d47c999a44630a59a5825de1493ebfb29128161e800176ba3b421",
+  4426918
+ ],
+ "quality18/raw/early256-8446-384.npz": [
+  "900326354",
+  "1bbb87a49e82d6def2dd5b8cc1d036743430725634292e7567510907cd975d6e",
+  4456119
+ ],
+ "quality18/raw/early256-8446-448.npz": [
+  "900340404",
+  "1a179072ccfade3f269a39ab6f249e5221cc15e271e7243d88387c2d84e2bbc4",
+  4496658
+ ],
+ "quality18/raw/early256-8447-384.npz": [
+  "900328139",
+  "f7ada948e2cfafb83114c41ae62d2c8b3d451aa1c22ae4ca643af96410d28a5f",
+  4477385
+ ],
+ "quality18/raw/early256-8447-448.npz": [
+  "900342391",
+  "dc1af4ca05663943ee89d19e835cfc374eec27b9653de43394ac2c183ef95be2",
+  4488840
+ ],
+ "quality18/raw/early256-8448-384.npz": [
+  "900328139",
+  "7c8853d608da9d15e15cfed88eafeb9e4a52d986e41c5fc4abefa6350c2f1f91",
+  4512302
+ ],
+ "quality18/raw/early256-8448-448.npz": [
+  "900342391",
+  "22d7346b320a476114ba63cb36d5d370fcd3fd288578d0eb6eed7bc9ca52fdb3",
+  4527391
+ ],
+ "quality18/raw/event-8441-128.npz": [
+  "900297694",
+  "a4d46d476fcc036a915fbd647f75cd903d45bdd7ae6cc0bd2854d61e04450642",
+  4428535
+ ],
+ "quality18/raw/event-8441-256.npz": [
+  "900303464",
+  "ae544970e74bafe2af83344caccf5e6134f7cd5b22f7da01195af49629801aa4",
+  4439227
+ ],
+ "quality18/raw/event-8441-384.npz": [
+  "900316091",
+  "d2dc791a9f2e1f56e36e474ec5fe3366fc2cb5858f40f9ac679b4be009836994",
+  4403582
+ ],
+ "quality18/raw/event-8441-448.npz": [
+  "900332098",
+  "a49b7327d7ef7eb63cbe470dab418bfcdb708e9356355adeabb40a7faae93805",
+  4445982
+ ],
+ "quality18/raw/event-8442-128.npz": [
+  "900297694",
+  "dd80a0a143dbe139e16bf02bdeb4acfc0b9d23fc6cf814f492cd1980ca471f65",
+  4445965
+ ],
+ "quality18/raw/event-8442-256.npz": [
+  "900303464",
+  "ed082cf3e9de2a34f5196d873bd72bbe9213533aefea87197342b59aabc1ca9e",
+  4454426
+ ],
+ "quality18/raw/event-8442-384.npz": [
+  "900316091",
+  "51ba24ac4826cab3ea1e9a1da61c893068665d339446fdc906a77e5a8780b159",
+  4443457
+ ],
+ "quality18/raw/event-8442-448.npz": [
+  "900332098",
+  "261e21c2fb4d8c0a71b56633e07cd05b9ca05c22b9dc249f93a60dc17b4834b5",
+  4482473
+ ],
+ "quality18/raw/event-8443-128.npz": [
+  "900299271",
+  "f502e97c975138e96d490a8570d7bd9d47e3008299f0150048f45c0c95a8b263",
+  4425795
+ ],
+ "quality18/raw/event-8443-256.npz": [
+  "900308457",
+  "f7472663a1ce6168826e2a7ba1374fc2f865874b5eebf2f2a77e936ca3d9f96a",
+  4424656
+ ],
+ "quality18/raw/event-8443-384.npz": [
+  "900322363",
+  "f95eccd697f98058936bb012799b59b89568de29b2de5c7e59c458508f54c7fb",
+  4443174
+ ],
+ "quality18/raw/event-8443-448.npz": [
+  "900334472",
+  "538e07e99bbdc95c1a8dcbb2b597488a50c6619d60f9f2a412ec0960288c32bc",
+  4461457
+ ],
+ "quality18/raw/event-8444-128.npz": [
+  "900299271",
+  "762d7192876daff454d6080a631d8697ae5aa118049ab0fd1fd4902d16e5829d",
+  4442043
+ ],
+ "quality18/raw/event-8444-256.npz": [
+  "900308457",
+  "6ce7d195450fd4cac236ac92966c5505130dc193372f7e9b4b9566fb2c7f304c",
+  4465234
+ ],
+ "quality18/raw/event-8444-384.npz": [
+  "900322363",
+  "ef959d10c05e7e5a89ce9bbc0653017364115e649798d0b1d58d3fe351064266",
+  4466341
+ ],
+ "quality18/raw/event-8444-448.npz": [
+  "900334472",
+  "3c9df990472bdf3aac4687c60d15baf20320b7720758ac09c192702014b08fbb",
+  4439646
+ ],
+ "quality18/raw/event-8445-128.npz": [
+  "900300674",
+  "bab8ec813f99a7a926702cf5b2718593f7269f3bf78c77d77a075270147238a6",
+  4411818
+ ],
+ "quality18/raw/event-8445-256.npz": [
+  "900311059",
+  "be29800e0f1d70870d0685f22c07ae290a6a35047e64da8ad418e138e3377e33",
+  4444156
+ ],
+ "quality18/raw/event-8445-384.npz": [
+  "900326354",
+  "067c4c09a38eb003c7cdb2ca1eb67d2c9936b5ea3e7396623068166d7f6d32ac",
+  4487299
+ ],
+ "quality18/raw/event-8445-448.npz": [
+  "900340404",
+  "5be40d3c49d64a17e49636f999a666dc12f76d6e70f3842bb7c8702c0963c0e6",
+  4517510
+ ],
+ "quality18/raw/event-8446-128.npz": [
+  "900300674",
+  "8da45ab12fb36889a9f168335f8b58cf28cc51cc6d1343bd6c5a03384d138823",
+  4442153
+ ],
+ "quality18/raw/event-8446-256.npz": [
+  "900311059",
+  "419bee4b520e0f7c307fa27baa23e265a4d5442e601e6afa4559ea388d7ac042",
+  4431715
+ ],
+ "quality18/raw/event-8446-384.npz": [
+  "900326354",
+  "114e63d9a521f8d83c21da9c9decd132449a09cea0dcef7adb7d762568d973ab",
+  4479866
+ ],
+ "quality18/raw/event-8446-448.npz": [
+  "900340404",
+  "8f9b72772c6b94fbd845f43a0c3ed5b6887dc4d3b7b7ff8b152b06132b494a62",
+  4507797
+ ],
+ "quality18/raw/event-8447-128.npz": [
+  "900301969",
+  "4b498010158305cc0dbce55182a766fd4831a3126532ebcfa6d21bed83ed1d27",
+  4441716
+ ],
+ "quality18/raw/event-8447-256.npz": [
+  "900313177",
+  "836bd244a1d30d4fb556cd11174eee6a0b95e6e5a0e4668dc46639e9e89544ce",
+  4438152
+ ],
+ "quality18/raw/event-8447-384.npz": [
+  "900328139",
+  "6fd9642328411491af2e05d0a344e97c5534ee68211ce314ae7e266a6bd3f720",
+  4482153
+ ],
+ "quality18/raw/event-8447-448.npz": [
+  "900342391",
+  "9283bb0151a99642c1675cf133e7a82be1b79cc12cd53a3b60f9ecce5506e360",
+  4506088
+ ],
+ "quality18/raw/event-8448-128.npz": [
+  "900301969",
+  "9c674ab6448d5376f6cedada9d78c1dfb6dc62685ffb0f05449dd681e2fc83f5",
+  4474075
+ ],
+ "quality18/raw/event-8448-256.npz": [
+  "900313177",
+  "9f7515fa7da3dc39390fdd7aafc67e4c706cdf3e3e9b40308c0e9d1bf5086608",
+  4452659
+ ],
+ "quality18/raw/event-8448-384.npz": [
+  "900328139",
+  "0db642f8302a61664981534ef080e1f4222dd7095527caf4756ccf9423b8a060",
+  4481654
+ ],
+ "quality18/raw/event-8448-448.npz": [
+  "900342391",
+  "292754b13a2b1ee168cd6e6cb928108e919311228a2e1d825888b9cc0305d8bb",
+  4516043
+ ],
+ "quality18/raw/high-8441-128.npz": [
+  "900297694",
+  "33608851500bc49d2782ccc236239f534f972ebe428cb9eca62f8ca1cd4eb7df",
+  4434508
+ ],
+ "quality18/raw/high-8441-256.npz": [
+  "900303464",
+  "db1c5f876ed63bdbb3b6a9f60d760329826b9c588779a37b4003e7589561bdfa",
+  4436890
+ ],
+ "quality18/raw/high-8441-384.npz": [
+  "900316091",
+  "e46ff2f70668c349c77753ff0094fcf9770017b37e4993705a6ca011cb5a23b7",
+  4478620
+ ],
+ "quality18/raw/high-8441-448.npz": [
+  "900332098",
+  "edbd9351a3c4fc69dda2c1babdd7c04114bbf33aef0c57e1dbfb45dfea4741e8",
+  4485447
+ ],
+ "quality18/raw/high-8442-128.npz": [
+  "900297694",
+  "9a83212e10a4032a32ea50e3c3b3bd46c2f780e479387b5e54d8b101e41ad5fa",
+  4428156
+ ],
+ "quality18/raw/high-8442-256.npz": [
+  "900303464",
+  "cd6341adaca0613a27f829fac3c18542f7f7f503a7ba9699b178943f41d38c70",
+  4415524
+ ],
+ "quality18/raw/high-8442-384.npz": [
+  "900316091",
+  "84b14500f5a963ccb7b2f5ac3d14ede21502a684b8a7f58904b262616e5ea3c3",
+  4469114
+ ],
+ "quality18/raw/high-8442-448.npz": [
+  "900332098",
+  "b55be0daeb2865d0f78937ab477a61d76cc361e87c38f8134fc1eb903a0c9f25",
+  4478754
+ ],
+ "quality18/raw/high-8443-128.npz": [
+  "900299271",
+  "ad40ecef2af7ab284e618bab51439402228e8161cb41be29b46554c5caf023d7",
+  4433000
+ ],
+ "quality18/raw/high-8443-256.npz": [
+  "900308457",
+  "1c025490f4116543bd27f2b271eafce9ad4a340e779f66ea43f30dc6d03346ef",
+  4413093
+ ],
+ "quality18/raw/high-8443-384.npz": [
+  "900322363",
+  "e0c7be8cb647f27bd3f6177f65f728ae5d04573c13a343d7577deb024f6309b5",
+  4433539
+ ],
+ "quality18/raw/high-8443-448.npz": [
+  "900334472",
+  "fa480ee43271f767b99d05e5a18b0928c7534de39e12d73325c5632c06e018b0",
+  4470535
+ ],
+ "quality18/raw/high-8444-128.npz": [
+  "900299271",
+  "fa1b96993a9a0ebc55119e44f0448c4d210e5722e6e2a8222a74bcfeea48bc82",
+  4433289
+ ],
+ "quality18/raw/high-8444-256.npz": [
+  "900308457",
+  "852eabfe1be146d8d006145b9cbfed7c70c4d486558a4bf384da9e8a2bb272cf",
+  4478372
+ ],
+ "quality18/raw/high-8444-384.npz": [
+  "900322363",
+  "1b4131d108ef18538da69b700316443e6b1ba18f8f1599e7db89cf262c230bd1",
+  4468195
+ ],
+ "quality18/raw/high-8444-448.npz": [
+  "900334472",
+  "adaec43e3c3083b10285b70581f744d5ceb6466cff1280df94fa04fa0fc5b450",
+  4501161
+ ],
+ "quality18/raw/high-8445-128.npz": [
+  "900300674",
+  "2bec1becc2c988311325f2ca370028a80a9990c3a8ca08b7d374429eecb5bc94",
+  4423214
+ ],
+ "quality18/raw/high-8445-256.npz": [
+  "900311059",
+  "07cb3f7da998107fd86773254b8a2c56474ee7e57d75ee0e32081d047663f797",
+  4432325
+ ],
+ "quality18/raw/high-8445-384.npz": [
+  "900326354",
+  "9ee7fcda385ef858524f3b63ee6392054e64a82e0ac5cebe7c214cec867e6532",
+  4426968
+ ],
+ "quality18/raw/high-8445-448.npz": [
+  "900340404",
+  "67c15850e116334b2ae40989902284e01de092d974cf3bac1f8cff049cdbbbb9",
+  4436975
+ ],
+ "quality18/raw/high-8446-128.npz": [
+  "900300674",
+  "33e4656b86e1cef3e4cf1851f0ed354990a7115b20e8bb6cd2a0278d50ea7334",
+  4437684
+ ],
+ "quality18/raw/high-8446-256.npz": [
+  "900311059",
+  "2d6c16de808b3cb3d537d1a8cc160018473ef8f837d56a5c9df646c3ffe1143b",
+  4453849
+ ],
+ "quality18/raw/high-8446-384.npz": [
+  "900326354",
+  "079a6a2a255d31f8d5959cabfcfacee9d8d186de283762ef90fa28b05358e6df",
+  4463262
+ ],
+ "quality18/raw/high-8446-448.npz": [
+  "900340404",
+  "f4536397a58b2781cbdd04d02a8133dff54d033e11535de8b2115d2679b86761",
+  4482349
+ ],
+ "quality18/raw/high-8447-128.npz": [
+  "900301969",
+  "e25cb453d7a83dce29d46346641023fe8e307e3ff09f50264782a1ec3d4c638d",
+  4442857
+ ],
+ "quality18/raw/high-8447-256.npz": [
+  "900313177",
+  "b5661c362a547862924d96faee2bc64017e8302309f82fff4f6a30c961c1f4b1",
+  4430224
+ ],
+ "quality18/raw/high-8447-384.npz": [
+  "900328139",
+  "82cef8658ea7d061937823374ced55575936fa6eb47b61b727fdb2e06ce4fa9c",
+  4486957
+ ],
+ "quality18/raw/high-8447-448.npz": [
+  "900342391",
+  "1dcb5517015df736e0d5f02b5ea0f26ec9233cd3e79415e5e10ebd0a48c47f59",
+  4516881
+ ],
+ "quality18/raw/high-8448-128.npz": [
+  "900301969",
+  "f9e7a9760fc0883ce2fc2092c65e8973bb70ffd5448c8abaccde23049773e99a",
+  4458093
+ ],
+ "quality18/raw/high-8448-256.npz": [
+  "900313177",
+  "7ac911b1cfa5562b9ad9c5caa89ab4f1749b8d4166721826d835df4bbd2902b5",
+  4453081
+ ],
+ "quality18/raw/high-8448-384.npz": [
+  "900328139",
+  "dd34113ca2fc25b108402bd09c3c24750821c6d4965f8fa0f6306ae10380d271",
+  4508727
+ ],
+ "quality18/raw/high-8448-448.npz": [
+  "900342391",
+  "3d670aac62f419711fce1439f88fe535fa946c4cdbb471d0e46463ad970365d1",
+  4514913
+ ],
+ "quality18/raw/late128-8441-448.npz": [
+  "900332098",
+  "a22d9c44b0cbaea18335e161c10695aefbaf61dd97f2d808136de201292b8052",
+  4454059
+ ],
+ "quality18/raw/late128-8442-448.npz": [
+  "900332098",
+  "02077b11795aed431e0f2275b877b7a4479964bc5ea9f9c581519a0ef2c103a2",
+  4507026
+ ],
+ "quality18/raw/late128-8443-448.npz": [
+  "900334472",
+  "69a8adc06bbf4ff2509b8f8265e1ce6ec2796cf355fe57a88183fadfe35ec064",
+  4461979
+ ],
+ "quality18/raw/late128-8444-448.npz": [
+  "900334472",
+  "5eceb37c040d4b64418dcad3a60981bf5ff01546cb09a02dfcd17e527c40300b",
+  4479213
+ ],
+ "quality18/raw/late128-8445-448.npz": [
+  "900340404",
+  "f3f1e6e8fe36f6702c7c1dc160d8bdf7eb4b8732556b13e5e6c0db0e621df0b7",
+  4490415
+ ],
+ "quality18/raw/late128-8446-448.npz": [
+  "900340404",
+  "2ba606c8268f326f615816f0b5098906854f8dfe69f819fe095fa449809cfcff",
+  4495941
+ ],
+ "quality18/raw/late128-8447-448.npz": [
+  "900342391",
+  "17b8a412d031f1c7e959c5bc787abb66a128cec8bb83c8fd014fe9ca5b299a21",
+  4493253
+ ],
+ "quality18/raw/late128-8448-448.npz": [
+  "900342391",
+  "ebbe32cea28ea05ab2bf03f7b0548dfac05bd1f9a430e563379f1a54297d458c",
+  4537634
+ ],
+ "quality18/raw/late256-8441-384.npz": [
+  "900316091",
+  "990cc8a96a61c4c647b5d0f0452f8509a6889543250f621284dde702f1fc46dc",
+  4431142
+ ],
+ "quality18/raw/late256-8441-448.npz": [
+  "900332098",
+  "1bb31e4e5b59097c3608ee836363bd5c67a268877c85865eb3e43b4696ecd5ef",
+  4467486
+ ],
+ "quality18/raw/late256-8442-384.npz": [
+  "900316091",
+  "5da4dcb65c94c3e53479deeb8fa810a2dc0b31533c84e12f3a2e0feb0586f8a8",
+  4450569
+ ],
+ "quality18/raw/late256-8442-448.npz": [
+  "900332098",
+  "8ea6290b1349e22877cfe819e72b7cdd50699b5ea9323102a4af68da758f6f18",
+  4495402
+ ],
+ "quality18/raw/late256-8443-384.npz": [
+  "900322363",
+  "f8032e0af3a7e5bfb3dc2c99f2cbb823b7eb608209a20a42dc07740957e76787",
+  4432240
+ ],
+ "quality18/raw/late256-8443-448.npz": [
+  "900334472",
+  "dfb19454dad98e87834b694f1b105668ee4c7026e4c40772d074410199d9c926",
+  4464336
+ ],
+ "quality18/raw/late256-8444-384.npz": [
+  "900322363",
+  "33a42e7ea8cae4e7de7bbe6d54f123b632d3fbefe5ee59f5f28203a2ff5a9d4a",
+  4444458
+ ],
+ "quality18/raw/late256-8444-448.npz": [
+  "900334472",
+  "02094f354d10f6a0e799de2db42b187c9ba498801fbe024e2871c8b96df3b969",
+  4467391
+ ],
+ "quality18/raw/late256-8445-384.npz": [
+  "900326354",
+  "5fc8b894fbc3605f173832d7b03d601e84ec07cabb8a0223697639887ee57f80",
+  4471313
+ ],
+ "quality18/raw/late256-8445-448.npz": [
+  "900340404",
+  "fe43e08ca72a0379c64e93937d41039e005f043f6213ab1cf48064a28362e411",
+  4494050
+ ],
+ "quality18/raw/late256-8446-384.npz": [
+  "900326354",
+  "e7f9302eeb5e640a9e9415763c5e287aea727627596acfb87e82c5d55562d478",
+  4467395
+ ],
+ "quality18/raw/late256-8446-448.npz": [
+  "900340404",
+  "d5586275b45a747eb36cce76ef1450e3f4b3d06d9924d15e2a460dfb5c55d69d",
+  4484528
+ ],
+ "quality18/raw/late256-8447-384.npz": [
+  "900328139",
+  "23a0964924b47f3835958324f7dd04f3fde60318c3afea371cfe4af8fef833ec",
+  4468043
+ ],
+ "quality18/raw/late256-8447-448.npz": [
+  "900342391",
+  "933d8df1eaa2b32badbc23ac4e7d622d5f8f37427e0a37c1b95f7909586bdefd",
+  4515226
+ ],
+ "quality18/raw/late256-8448-384.npz": [
+  "900328139",
+  "029be730461095e1942b97ce541e4a89b73e66280a3027ce1c0ce3edc1cafd58",
+  4510443
+ ],
+ "quality18/raw/late256-8448-448.npz": [
+  "900342391",
+  "333c523d0acb72fda2c682269df35083f7e373ba85e3e89bc98a28f3f88e8998",
+  4536562
+ ],
+ "quality18/raw/learning-8441-128.npz": [
+  "900297694",
+  "653470ceecd479916642a99a78c3daee62b989c0c3a16b632b6d36807a540de0",
+  4413545
+ ],
+ "quality18/raw/learning-8441-256.npz": [
+  "900303464",
+  "56434adbb904ac26a29fd02042b54b97b8f75355c9712bc5ef4afbe721748acc",
+  4424915
+ ],
+ "quality18/raw/learning-8441-384.npz": [
+  "900316091",
+  "0ddebd576929e076c3dea52728732c5a207c0245c273555dc43f1a08bea0d4f5",
+  4461682
+ ],
+ "quality18/raw/learning-8441-448.npz": [
+  "900332098",
+  "70ae667561a21ff4bccf58932a7eb5c8a6f0f67276b585d6a3e631a86c2ddf42",
+  4484408
+ ],
+ "quality18/raw/learning-8442-128.npz": [
+  "900297694",
+  "ae139e268b3d1afd5d6224948969233f698f8777ddb9c529f603abb8989b016e",
+  4466034
+ ],
+ "quality18/raw/learning-8442-256.npz": [
+  "900303464",
+  "5f54f66f15de3969b5f4384715432e77a35a6e834cac6e3914be5a7afac55a4b",
+  4424228
+ ],
+ "quality18/raw/learning-8442-384.npz": [
+  "900316091",
+  "9f097f20fbb28a1728441f142cb476c8a8fe6d62f1ca93c132d3ec7ba721fa6f",
+  4456407
+ ],
+ "quality18/raw/learning-8442-448.npz": [
+  "900332098",
+  "c448e3b8eb673c727f026b431e78f393275b37a5f30f69ff09262bbf5ec9c608",
+  4490300
+ ],
+ "quality18/raw/learning-8443-128.npz": [
+  "900299271",
+  "1ea42d5c990f59505a8ec8f6ff3ed2522b50153d2ab7eaaade5bbc9d2be3244e",
+  4429467
+ ],
+ "quality18/raw/learning-8443-256.npz": [
+  "900308457",
+  "56d28477849691701ae1e438aef33ab781f9d327305224e47742fbc489aa0873",
+  4411036
+ ],
+ "quality18/raw/learning-8443-384.npz": [
+  "900322363",
+  "5eb4a9707786b4c464d7b589154f3ca5f0ecf82df2ec3834375c561d4db02845",
+  4425996
+ ],
+ "quality18/raw/learning-8443-448.npz": [
+  "900334472",
+  "934191588c1a55d8efd0a630bbc7ff9f9c11e8a21aace2c37da39d2fcc4302ee",
+  4470468
+ ],
+ "quality18/raw/learning-8444-128.npz": [
+  "900299271",
+  "fa395b540b802082dc0fcbb595e6624eb277157e2847b58da9201ce06d20f696",
+  4430212
+ ],
+ "quality18/raw/learning-8444-256.npz": [
+  "900308457",
+  "37c28f707f74c70d0ed084cc4d4a5ec207d13c0a8b130ca95071738d6b7a4970",
+  4442449
+ ],
+ "quality18/raw/learning-8444-384.npz": [
+  "900322363",
+  "7415fb7c3a93c6babe73c52d6e4910af2f7c3c2a39f936e63ba067159d8963e6",
+  4461283
+ ],
+ "quality18/raw/learning-8444-448.npz": [
+  "900334472",
+  "e9393324416a94234c1a1da937a0877a61c1d58ec8a12720f9108928d41750cb",
+  4482335
+ ],
+ "quality18/raw/learning-8445-128.npz": [
+  "900300674",
+  "cb85686afa6a9c6203846aff35c6a4d2bf90544bf08cc7cf48b22963534a8031",
+  4413958
+ ],
+ "quality18/raw/learning-8445-256.npz": [
+  "900311059",
+  "901e2cfe31dd391d1dd88e53b3f091b655124451554a47b00937847f4783676e",
+  4452998
+ ],
+ "quality18/raw/learning-8445-384.npz": [
+  "900326354",
+  "bda0456510ba08393a0bb0bf967bfc6f66718b7cf76214c766ddf6b329713f78",
+  4490103
+ ],
+ "quality18/raw/learning-8445-448.npz": [
+  "900340404",
+  "711b6ed1006c4af9c552a34f2ae7a6bba7cbc81a1268b32b7a229e1c9458e4b2",
+  4507360
+ ],
+ "quality18/raw/learning-8446-128.npz": [
+  "900300674",
+  "7b3c2e18a6ccff42e427717daea068cef67433ec6f2d6fb192c20b5523016cff",
+  4460402
+ ],
+ "quality18/raw/learning-8446-256.npz": [
+  "900311059",
+  "5b5bd962292b7217c4166896e5c264dfaa905448a2a279317f7eb6bc2f60a6ef",
+  4446153
+ ],
+ "quality18/raw/learning-8446-384.npz": [
+  "900326354",
+  "6040b2dd3a41e23fb45315727f8d743d054879ea9251fc6da3f3143ce93a527f",
+  4459463
+ ],
+ "quality18/raw/learning-8446-448.npz": [
+  "900340404",
+  "2d6c0140eb9acc4508d75177430cf0d6acdf2121e76e5d80a08e5baed9fa1d16",
+  4507521
+ ],
+ "quality18/raw/learning-8447-128.npz": [
+  "900301969",
+  "81a9ca396998486ee9e5fadc9f63ee49c4082c07775152a9e3f9edb75a120c23",
+  4447531
+ ],
+ "quality18/raw/learning-8447-256.npz": [
+  "900313177",
+  "6fcc4e98dbf44e9b7e2a7984e33b8bc8da422accb93a033edd3932924f81dfca",
+  4452057
+ ],
+ "quality18/raw/learning-8447-384.npz": [
+  "900328139",
+  "2c329b45aec2944d5aa971d3c773a0df7df88e9369ab3df01424712c26887b0b",
+  4460102
+ ],
+ "quality18/raw/learning-8447-448.npz": [
+  "900342391",
+  "98b2aa37db7d62d7ce08888566f4b47a37c1b2f30792aeaabf62ca48a5f53a6c",
+  4482264
+ ],
+ "quality18/raw/learning-8448-128.npz": [
+  "900301969",
+  "ff8b36e6892c6fdb261121943af79f963c30404253db7c584f95ccb847fa98dc",
+  4456907
+ ],
+ "quality18/raw/learning-8448-256.npz": [
+  "900313177",
+  "6b290976c334e9c81dccf1bf630737514443ef399950b0e5769feba00ebf6aea",
+  4452861
+ ],
+ "quality18/raw/learning-8448-384.npz": [
+  "900328139",
+  "4e6ca028f0f7038d2c2c29701d6fa6d86b2e06f1ea1a63171e978ae2f08e61c3",
+  4499323
+ ],
+ "quality18/raw/learning-8448-448.npz": [
+  "900342391",
+  "3240aded0100d4739c0d3ab9aced038fc337110d81b13c4039cc27194d7210b3",
+  4505018
+ ],
+ "quality18/raw/low-8441-128.npz": [
+  "900297694",
+  "be72a1961b2930c321d97efa2f4c43cb1a3464434e3bc0b4ffb0ec7dd0232cab",
+  4440612
+ ],
+ "quality18/raw/low-8441-256.npz": [
+  "900303464",
+  "1c18855e7884062e92c4d454e7d5c0501d90311363ff28d33571d4abf6f3d26e",
+  4457577
+ ],
+ "quality18/raw/low-8441-384.npz": [
+  "900316091",
+  "973bb1348e9e3329876cdc6d99df46ac54a441629ef52543b25a784485cd99b1",
+  4429577
+ ],
+ "quality18/raw/low-8441-448.npz": [
+  "900332098",
+  "feb2764d7cbbf9da7eb35e99b7c3eab8408bec7afc87ffdc5c8ce0ff4f4477b0",
+  4450108
+ ],
+ "quality18/raw/low-8442-128.npz": [
+  "900297694",
+  "0d0fa09cd7b5af8aaecaeb56ec70b3fe0bb627ae33365b65c774b8d1e1eb7844",
+  4433693
+ ],
+ "quality18/raw/low-8442-256.npz": [
+  "900303464",
+  "0a93a81802b6d66aed34fe9c16b9a8e75745518490ff0ccd5e945a8a2513d5bf",
+  4446819
+ ],
+ "quality18/raw/low-8442-384.npz": [
+  "900316091",
+  "0fc53a00c850227622d169548787adf9a8ffe8bb7e47dca851fa393c1ddf1829",
+  4457177
+ ],
+ "quality18/raw/low-8442-448.npz": [
+  "900332098",
+  "a9345a41b63ddea18b1c99907259227e980d1b44c664c35075d66c8d5cbca888",
+  4510109
+ ],
+ "quality18/raw/low-8443-128.npz": [
+  "900299271",
+  "867ae2dae2e6abc705d7b760595f248a5b4c1a07c8761d52219d31574d221601",
+  4443122
+ ],
+ "quality18/raw/low-8443-256.npz": [
+  "900308457",
+  "f40d87dbbfb2ea5abdab3d954cb86b2c5978ab4fbe892af7f1da249b1ccc7dcb",
+  4422694
+ ],
+ "quality18/raw/low-8443-384.npz": [
+  "900322363",
+  "689e2cb5cc2760117de08f3870fd92fb3769755bda9b0891cd860d1d100c7f60",
+  4431381
+ ],
+ "quality18/raw/low-8443-448.npz": [
+  "900334472",
+  "432ed259b2a13ecff30950c7455c91022e778e9179247f5505530990dcf32d43",
+  4453626
+ ],
+ "quality18/raw/low-8444-128.npz": [
+  "900299271",
+  "ef1d626dcb4bf368b3145f9db9041ad390b9447991b00e716631bf3a2a6bcc2e",
+  4449384
+ ],
+ "quality18/raw/low-8444-256.npz": [
+  "900308457",
+  "485095f01a4acd06453a9e7034f2d75d1a573838bec9f36a51102f7919b91f37",
+  4444035
+ ],
+ "quality18/raw/low-8444-384.npz": [
+  "900322363",
+  "06ef306181df70aae292c8dbcd9c038892213c8c073bc3e4da8aff2273711da0",
+  4450569
+ ],
+ "quality18/raw/low-8444-448.npz": [
+  "900334472",
+  "b094b08f740615890323844f3f54b4322ed54f7d7c256218e8c3135e410a6351",
+  4475145
+ ],
+ "quality18/raw/low-8445-128.npz": [
+  "900300674",
+  "f21deef864dbcd12bcd6de9d371b391cb2580d30ec2fda8f27ff75c2da38c423",
+  4440494
+ ],
+ "quality18/raw/low-8445-256.npz": [
+  "900311059",
+  "9c6f697707dfe8e8a8241ed3d76ce74c7ae3aeff2d15523b42314f8dbd57198b",
+  4449023
+ ],
+ "quality18/raw/low-8445-384.npz": [
+  "900326354",
+  "23b64a5fa12463f13b49c9aac18fef0969ec37cb1c5d10b4250e06459052b336",
+  4464382
+ ],
+ "quality18/raw/low-8445-448.npz": [
+  "900340404",
+  "f43186b82667d694db7df1c3a6e9b63570f3fb143da42f33d32627bea8f994a8",
+  4494084
+ ],
+ "quality18/raw/low-8446-128.npz": [
+  "900300674",
+  "c9efe0dfd93a9efd4304fe6f16cb5e6ca9f488e2d7f04a6f9241ac1b8bfc2839",
+  4462046
+ ],
+ "quality18/raw/low-8446-256.npz": [
+  "900311059",
+  "30010856455d386facbd2cc84be6e4a0a9360c18bcb3b4884ddca8e1eb87d632",
+  4454652
+ ],
+ "quality18/raw/low-8446-384.npz": [
+  "900326354",
+  "6e10b89a4dd34a95cbed14bd612de6134e65686e3aa8b2bf4d934ac6d7e4463a",
+  4460680
+ ],
+ "quality18/raw/low-8446-448.npz": [
+  "900340404",
+  "442ed54f659fc321f4e7e6e41f89b53b56a9e63ce8d95a078c0e92136abf309d",
+  4480319
+ ],
+ "quality18/raw/low-8447-128.npz": [
+  "900301969",
+  "06b513baf0d3ef8e3075ace37107b02401daac7c1425b615788cde77774129d4",
+  4459236
+ ],
+ "quality18/raw/low-8447-256.npz": [
+  "900313177",
+  "e1ae614fccefb1530162f2c9cfa5ef426ce04d2d9c76922264b95019fa6b378d",
+  4452049
+ ],
+ "quality18/raw/low-8447-384.npz": [
+  "900328139",
+  "42c1b94cc4918c7ab4980be59b924945a81acad5e54793b7fdc89cbae574c3e9",
+  4454352
+ ],
+ "quality18/raw/low-8447-448.npz": [
+  "900342391",
+  "2a64ee5040b715111e79a3ad29efd841c40d1cdaa29dcc9bc9809a3eabce1ad5",
+  4502403
+ ],
+ "quality18/raw/low-8448-128.npz": [
+  "900301969",
+  "4e485b6d6171fd01d7db5e7e6eb0bdbdae6ca90ce6a1dca28a66b64695ae8d23",
+  4473418
+ ],
+ "quality18/raw/low-8448-256.npz": [
+  "900313177",
+  "868e86dd006672735e86e90af9e4d9074602bc087463c14f2f9fa7f9cc423c89",
+  4442892
+ ],
+ "quality18/raw/low-8448-384.npz": [
+  "900328139",
+  "f1ea593a9dd7565990c8b29626016e116143cf3e1733f0d08b204e26d94bb164",
+  4515658
+ ],
+ "quality18/raw/low-8448-448.npz": [
+  "900342391",
+  "9312bd5cb05d6cb7987923c7b20f6b58423777518226986575e304072c3af7c6",
+  4530344
+ ],
+ "quality18/raw/periodic-8441-128.npz": [
+  "900297694",
+  "ece2723834b9b7981a29383ffd000884fc57f91e5495e5b81ff8d3295b2220ec",
+  4429495
+ ],
+ "quality18/raw/periodic-8441-256.npz": [
+  "900303464",
+  "5b0a7856f55d0bd83c454494013d675328ffabad1a8958b2742c746e89bb1a85",
+  4484487
+ ],
+ "quality18/raw/periodic-8441-384.npz": [
+  "900316091",
+  "46cd271a757e9252fac697585697b3269a43e5663c32f6109a4d94d9f6d6d083",
+  4430688
+ ],
+ "quality18/raw/periodic-8441-448.npz": [
+  "900332098",
+  "d937f3dc84b4b688bb23bb84586fd50a6b1309c85f47ef71926c382bcac85369",
+  4413827
+ ],
+ "quality18/raw/periodic-8442-128.npz": [
+  "900297694",
+  "a2ec3e4a6424b058dd1fca7241e1e7fdedf82e4da6439bec28fc4cc552467c0a",
+  4428259
+ ],
+ "quality18/raw/periodic-8442-256.npz": [
+  "900303464",
+  "8c5f33a354fa2b179ef1e2a616b079f92080b3ce069bf254bd1b7943b8e3b250",
+  4438148
+ ],
+ "quality18/raw/periodic-8442-384.npz": [
+  "900316091",
+  "ad486b01c8b8e6b2d6aee8fd9e55de5f8f98f838ad5fe9bfbd9cad65046965cb",
+  4481611
+ ],
+ "quality18/raw/periodic-8442-448.npz": [
+  "900332098",
+  "b26ba95ab3d3102bc279e3643270de0e061b36baee25fb65e348c8a95dc486b9",
+  4512107
+ ],
+ "quality18/raw/periodic-8443-128.npz": [
+  "900299271",
+  "521427ad029e89d6f1402c79bd72c7fa0d89de9abb9b67841dfa973e77017234",
+  4452640
+ ],
+ "quality18/raw/periodic-8443-256.npz": [
+  "900308457",
+  "cc411c64da7b62739f74ca3202bfe6e4813c6d3a4d94894fff4d7971a337d665",
+  4424411
+ ],
+ "quality18/raw/periodic-8443-384.npz": [
+  "900322363",
+  "069d780e0aee02ffe54473a1a661cfcf883fa1536ff35f5db84d27ca44bcef82",
+  4441223
+ ],
+ "quality18/raw/periodic-8443-448.npz": [
+  "900334472",
+  "931f6d633a9f560858b18d3bc90d252d78a83d96bc6aaa2906e1b4a3f0a4641b",
+  4473754
+ ],
+ "quality18/raw/periodic-8444-128.npz": [
+  "900299271",
+  "8bde258fe9e8ae9448e30c8b0f4358c7c4c5230cb379993db29459fc9df9a0d1",
+  4432172
+ ],
+ "quality18/raw/periodic-8444-256.npz": [
+  "900308457",
+  "8d1c83226cc366e6472301dc18cf38798a41555a8796ad7c351c0aafb76e2e11",
+  4437238
+ ],
+ "quality18/raw/periodic-8444-384.npz": [
+  "900322363",
+  "efcf25e222baad06f2ae3ab653f1119cb2bdf408ab73ee557ac4e365f766f20e",
+  4492775
+ ],
+ "quality18/raw/periodic-8444-448.npz": [
+  "900334472",
+  "55d29830d16b68f7e5d2d170b6b76d850626473640004a33f5a414e140610600",
+  4485607
+ ],
+ "quality18/raw/periodic-8445-128.npz": [
+  "900300674",
+  "2b08167b49f56bb28bf001b9760c4efab02c9c313dc427988b4bfee5722ef023",
+  4413287
+ ],
+ "quality18/raw/periodic-8445-256.npz": [
+  "900311059",
+  "c57de1f7a37ba0e171f94676038627aaa89417d6d8de4012aaa1a52404074b5c",
+  4442194
+ ],
+ "quality18/raw/periodic-8445-384.npz": [
+  "900326354",
+  "cf52a686d6e3337149dd1d4fa84fb6b861129ba97f3cecd28d5a5d9ec2b9c528",
+  4494748
+ ],
+ "quality18/raw/periodic-8445-448.npz": [
+  "900340404",
+  "a4a16ffedfc4ee67b1c1a87172b40e3a3297ca5acf737fbf4f1d216444c4bef7",
+  4519022
+ ],
+ "quality18/raw/periodic-8446-128.npz": [
+  "900300674",
+  "45b567c6297168b0165b68989930ccb16a4a841ae09b05e449986effcd0744a9",
+  4451192
+ ],
+ "quality18/raw/periodic-8446-256.npz": [
+  "900311059",
+  "ce9255995c39ed2faf985e7c917601317d622ed97c72405cde3109bdb876e21e",
+  4465958
+ ],
+ "quality18/raw/periodic-8446-384.npz": [
+  "900326354",
+  "5a209fc641e320b72aac34e3c5fbfe0fefafdab7e7010e264772eb7dccac0e67",
+  4448331
+ ],
+ "quality18/raw/periodic-8446-448.npz": [
+  "900340404",
+  "8c9907b20dac2e77dfe4163c67a4b9a306986999d81dfe6daa7ad5d14ac94460",
+  4471189
+ ],
+ "quality18/raw/periodic-8447-128.npz": [
+  "900301969",
+  "1d2a32f67c9512fc11a3e4326091949509fcf609de2ad7a5e997fa4f6df2d7dc",
+  4445933
+ ],
+ "quality18/raw/periodic-8447-256.npz": [
+  "900313177",
+  "22e05cf68be7356575524464d833286580a45a002c42180374f7416684972d02",
+  4442043
+ ],
+ "quality18/raw/periodic-8447-384.npz": [
+  "900328139",
+  "f348cc361fbc37dc908ba24a5645ff5186da55635148c13732cb5f5a53d7fd7b",
+  4473435
+ ],
+ "quality18/raw/periodic-8447-448.npz": [
+  "900342391",
+  "7ec35ff063793d426ad685f8de46131b4b1ad47fd7468282a8198c73b4a3ec31",
+  4511159
+ ],
+ "quality18/raw/periodic-8448-128.npz": [
+  "900301969",
+  "e071671553480ed939622103ce9e18f314ae02353f798e418607d56c8042d9ad",
+  4457069
+ ],
+ "quality18/raw/periodic-8448-256.npz": [
+  "900313177",
+  "ee11bfd07bb9eb116e8658bb33e1e7b5e62463b86be4db7d2feaa0a9aa00a130",
+  4449845
+ ],
+ "quality18/raw/periodic-8448-384.npz": [
+  "900328139",
+  "aadbe109ec5059e4eadbf7269238dd056576d4e2116450d546c1281a70ed8d36",
+  4520248
+ ],
+ "quality18/raw/periodic-8448-448.npz": [
+  "900342391",
+  "22fb2b734595b7f980087a50ba78c1a84fc5627054e3a97ea707323ab2ce532c",
+  4535493
+ ],
+ "quality18/raw/ramp-8441-256.npz": [
+  "900303464",
+  "100c8eec3ea6d5b330118c2b85d76025f7a88b4cbf75fd0717248d9a014952e4",
+  4458309
+ ],
+ "quality18/raw/ramp-8441-384.npz": [
+  "900316091",
+  "e1576b03837c38e5d738ee9319783ebe9f7fe60634020041fe22086c9681dd0b",
+  4419637
+ ],
+ "quality18/raw/ramp-8441-448.npz": [
+  "900332098",
+  "a797110fc246ae648b7c7ed5b757fa6a56f09231f80992803f26686570b75daf",
+  4439147
+ ],
+ "quality18/raw/ramp-8442-256.npz": [
+  "900303464",
+  "99b36ff943fe3946d183829a5407396def4ab14a71310e8c4db2caafe995d7b1",
+  4436819
+ ],
+ "quality18/raw/ramp-8442-384.npz": [
+  "900316091",
+  "f4f4bc086a9cc0797a8f511a822eaf76e449f94ec8bdc2da40c66ec84f0a7ecc",
+  4460157
+ ],
+ "quality18/raw/ramp-8442-448.npz": [
+  "900332098",
+  "12bda9466fd4767f302b878bd44ac5868672379ae1761a9f438310e53555be18",
+  4481740
+ ],
+ "quality18/raw/ramp-8443-256.npz": [
+  "900308457",
+  "2c1f206e29ac9b902dc41534ecaed9ab340a01ede8e7642fb524bf4f9bd3a905",
+  4420447
+ ],
+ "quality18/raw/ramp-8443-384.npz": [
+  "900322363",
+  "73e8b892c07e15467e8b719174c8021250269589e97f95c884862b5a412db9a2",
+  4433798
+ ],
+ "quality18/raw/ramp-8443-448.npz": [
+  "900334472",
+  "daaebe9c33d58a15ff0c7de444a84cee547cfc5b35044bbd36805874746b904d",
+  4469649
+ ],
+ "quality18/raw/ramp-8444-256.npz": [
+  "900308457",
+  "c1d05de53ed268e02df23ea6a04eb72d7bf594fc19ce587ca3824b59df84dfa2",
+  4441515
+ ],
+ "quality18/raw/ramp-8444-384.npz": [
+  "900322363",
+  "64694abf302cfc6157e4feb7b117fcc03b76b9eb1afd1b32033e9acbb321ad6e",
+  4473916
+ ],
+ "quality18/raw/ramp-8444-448.npz": [
+  "900334472",
+  "d66adb02fc7b9b0a2d6d9bd00d2b1135420c7c48bc24d102a7b84530022c67f5",
+  4480248
+ ],
+ "quality18/raw/ramp-8445-256.npz": [
+  "900311059",
+  "655c3d20b2925ec7a58f904f949480d6bf198044ee92dd2a3d555127c1c819ad",
+  4445025
+ ],
+ "quality18/raw/ramp-8445-384.npz": [
+  "900326354",
+  "aabc530695bd550c605404b2b7071223ff19a38ec64e2e8b03941cb45677bc7c",
+  4469123
+ ],
+ "quality18/raw/ramp-8445-448.npz": [
+  "900340404",
+  "a142abeca4c78d1738dd4826e02855e0e6a294dcb35b599847c99631f3bfee75",
+  4497470
+ ],
+ "quality18/raw/ramp-8446-256.npz": [
+  "900311059",
+  "26725865497166b23822d7fb9073eef7618b307cf4652cfc6da41001c4e8b6dc",
+  4471742
+ ],
+ "quality18/raw/ramp-8446-384.npz": [
+  "900326354",
+  "8df2ee7a377c3869e7a05e004b0f6274c9c417c2e94fbd84184e4567611d9a41",
+  4447577
+ ],
+ "quality18/raw/ramp-8446-448.npz": [
+  "900340404",
+  "b8738faf384bfe16930aa46cbbdf4e54761d09d19e224b6a715ae04bea6d61f1",
+  4489096
+ ],
+ "quality18/raw/ramp-8447-256.npz": [
+  "900313177",
+  "8efa19184030619fe97b301329f5be11919c60e6a260a02d0184a4d301efd3fe",
+  4439351
+ ],
+ "quality18/raw/ramp-8447-384.npz": [
+  "900328139",
+  "ab2d504a71fddc40523d45efeb653b267ec7401402631a774ba1c4ca6483d623",
+  4477990
+ ],
+ "quality18/raw/ramp-8447-448.npz": [
+  "900342391",
+  "3237176583e23a96822afc94fac2b0df7999075e94d4e4f470028211a4a8a389",
+  4496817
+ ],
+ "quality18/raw/ramp-8448-256.npz": [
+  "900313177",
+  "993e5d5e01f92b2fe7d4ba7640dfd8f4061b569239a28febcdd6bafe5e6d519d",
+  4456330
+ ],
+ "quality18/raw/ramp-8448-384.npz": [
+  "900328139",
+  "62c10738be7f0bf436d3b27ab6b3571569c497a7191f2d377452958017c4791d",
+  4517902
+ ],
+ "quality18/raw/ramp-8448-448.npz": [
+  "900342391",
+  "778aac7d45716dcf01f45aed0cee7fdabcce48a336094bf00aa43e5dafcefd64",
+  4540426
+ ],
+ "quality18/raw/random-8441-128.npz": [
+  "900297694",
+  "1486e426dc47365b3335cc268e81b0aa4a2fad4748c5dc4e2f8c6fb373cb0d6a",
+  4411786
+ ],
+ "quality18/raw/random-8441-256.npz": [
+  "900303464",
+  "d98ba5877662fd46484602b7026287ca9adf53122f15fe11b98f8bb7b24d657b",
+  4427065
+ ],
+ "quality18/raw/random-8441-384.npz": [
+  "900316091",
+  "339ea65d2f66d4a574518e15e1756289a7c584c1401c454887d683a5bd1f751d",
+  4446664
+ ],
+ "quality18/raw/random-8441-448.npz": [
+  "900332098",
+  "3b0711d06f011829593e4a12e9374f87aa4c3a9c039d56240b31e9dd6b2015e9",
+  4477552
+ ],
+ "quality18/raw/random-8442-128.npz": [
+  "900297694",
+  "b99f08cc5c2e42c7f741d450cf4446340115a58ad83db52266d793c16c04f9e2",
+  4421571
+ ],
+ "quality18/raw/random-8442-256.npz": [
+  "900303464",
+  "a96e79be51676e38a9585bb7896a1f208004d8ec3e04c6085153fb85be032554",
+  4443918
+ ],
+ "quality18/raw/random-8442-384.npz": [
+  "900316091",
+  "8be1b5207cd4460841820c02237454595153dc4c15fe059db88d0f514bac1fa8",
+  4475406
+ ],
+ "quality18/raw/random-8442-448.npz": [
+  "900332098",
+  "d1e350da210ab3107d5a1eeee5092f94021cbe4a09b3b167ace7d7716a04966d",
+  4517350
+ ],
+ "quality18/raw/random-8443-128.npz": [
+  "900299271",
+  "264c9f402168c97ef0a7819c908f17c958098b4fe4caa037e1b70c086c36b015",
+  4440885
+ ],
+ "quality18/raw/random-8443-256.npz": [
+  "900308457",
+  "e509df2901c28fd2bbac9760b05fe939c7f37fa261a03fac86677f83b6bd2b41",
+  4416661
+ ],
+ "quality18/raw/random-8443-384.npz": [
+  "900322363",
+  "7aa3c64f560f6bf9fa7cbbd77bf7c30fa6d3d6863aacdccd1967e71969273a59",
+  4446332
+ ],
+ "quality18/raw/random-8443-448.npz": [
+  "900334472",
+  "bb0e0dbe460636356e79ae55c60bb64d06c9d99ca88cc239115f9101bd1c3dcd",
+  4479402
+ ],
+ "quality18/raw/random-8444-128.npz": [
+  "900299271",
+  "f6e82b02d5f5b72033214315d7658b7170bac617de029175108260d00aed5a80",
+  4444212
+ ],
+ "quality18/raw/random-8444-256.npz": [
+  "900308457",
+  "e89bdb2174e2c67b270e1f5100d135db8d10956c4520f97882b595d6862a8624",
+  4457760
+ ],
+ "quality18/raw/random-8444-384.npz": [
+  "900322363",
+  "3b64a9a1bc6c28c84d0ac5fb3e3d3abcb1cc9feac556bdb1def0eb9b623fdcb3",
+  4456342
+ ],
+ "quality18/raw/random-8444-448.npz": [
+  "900334472",
+  "f7ba53c1911b2c14a3bf471102c83b1d861bc5c7787f73e93e5da4c31291e0c4",
+  4489176
+ ],
+ "quality18/raw/random-8445-128.npz": [
+  "900300674",
+  "d4b88e666ab8f629ce7ec96e3e4dee395a6ac69deecc77e8b3e33433a8e78b98",
+  4447565
+ ],
+ "quality18/raw/random-8445-256.npz": [
+  "900311059",
+  "1f60aeb15a7754bb70fab91b39b9d9bdb290b3c980922652f471e7f25d2dd19b",
+  4456325
+ ],
+ "quality18/raw/random-8445-384.npz": [
+  "900326354",
+  "c2d30ad2f9fdc0e83de02ffca979faafc4cff346e3ff99e84777632ec97772b9",
+  4468332
+ ],
+ "quality18/raw/random-8445-448.npz": [
+  "900340404",
+  "b5513338803323197a1c0447f6415fabb0c70d002bc488981580ae1bca2ab3d5",
+  4485223
+ ],
+ "quality18/raw/random-8446-128.npz": [
+  "900300674",
+  "50ef1526460a873daf56ce8e3c689f31a5f79bfb281f13c977ea29a1195fe81c",
+  4428890
+ ],
+ "quality18/raw/random-8446-256.npz": [
+  "900311059",
+  "adafa74b395e4b2fbb429dec8a3cb4950962c88f5fee5718bcfca1b08b871c4d",
+  4455203
+ ],
+ "quality18/raw/random-8446-384.npz": [
+  "900326354",
+  "8a7ac85b34bf4a28f7bd63e8200923811d505523a817d3c2ccdf05456d6ce1b1",
+  4440474
+ ],
+ "quality18/raw/random-8446-448.npz": [
+  "900340404",
+  "3b7975e726c3ed535871879865ff5fd6997421076a89555eb7e397fc6de9f9ae",
+  4483619
+ ],
+ "quality18/raw/random-8447-128.npz": [
+  "900301969",
+  "d4451ecbd79027f1a438c3b3ee6d6c30fe0dba3a5056a9f66e6f3ba8e67f0228",
+  4446619
+ ],
+ "quality18/raw/random-8447-256.npz": [
+  "900313177",
+  "d5dd3a3df3a579ac6d6231c6f285057d420ca65fae0156a007aa0932ddb3095a",
+  4429380
+ ],
+ "quality18/raw/random-8447-384.npz": [
+  "900328139",
+  "130aa96af7a6b513896e53db57f492560ce88fdf7b02c87b18eb3382004f2357",
+  4486176
+ ],
+ "quality18/raw/random-8447-448.npz": [
+  "900342391",
+  "4674d2f12f589b2f214852ac21b2dd7fa8a5477b6f1a22645259613590af2869",
+  4507386
+ ],
+ "quality18/raw/random-8448-128.npz": [
+  "900301969",
+  "2a14e2df9b2275da52be3b02f018412db2b0237a91f77b63b6663d6ead4ebcd2",
+  4485522
+ ],
+ "quality18/raw/random-8448-256.npz": [
+  "900313177",
+  "f26316988adf1fd1eea278b9027d8f451b77b5087591ba3cf871f1897cd431b0",
+  4449032
+ ],
+ "quality18/raw/random-8448-384.npz": [
+  "900328139",
+  "1d7ccb672038c5d05310da6a08cb85d2bbcab0f256a886a045836a6c26fe7d5e",
+  4529659
+ ],
+ "quality18/raw/random-8448-448.npz": [
+  "900342391",
+  "a75e1ef5e89c452fd024cfe449b59608b6095141e45443676f606ee3e807e5b0",
+  4528697
+ ],
+ "quality18/raw/reverse-8441-256.npz": [
+  "900303464",
+  "e9518feea425f88b35605be4035af76f241c44ac60c83238685ef2ce5a323918",
+  4430740
+ ],
+ "quality18/raw/reverse-8441-384.npz": [
+  "900316091",
+  "32e0cd28d57c43395ad44dd9ad86b2928448f589d5ba6ea91e2812a3fc03747d",
+  4463872
+ ],
+ "quality18/raw/reverse-8441-448.npz": [
+  "900332098",
+  "3f2a575179f1337b610698d5e15df6f19fd306c7d900405e7d2d6e46795f6a3a",
+  4485482
+ ],
+ "quality18/raw/reverse-8442-256.npz": [
+  "900303464",
+  "4b2ccc61c45c44e414699065c1f1cc87983c3a2a629e89bee59f42bfa3daaeb6",
+  4432034
+ ],
+ "quality18/raw/reverse-8442-384.npz": [
+  "900316091",
+  "4b25b1adee6eeb00ab3d4162650ba34f4dddc7b3131fcfd5a6846dba0b646c00",
+  4465732
+ ],
+ "quality18/raw/reverse-8442-448.npz": [
+  "900332098",
+  "0c22659102d906ccee27f84166c0e4c341bff605bf54be4e97b23e8af1be3ec7",
+  4487552
+ ],
+ "quality18/raw/reverse-8443-256.npz": [
+  "900308457",
+  "e435bcd685dba85b7bc4e19b8faf2e14b5ec641ca525ebc2160a711d5c16a422",
+  4420907
+ ],
+ "quality18/raw/reverse-8443-384.npz": [
+  "900322363",
+  "ad302f2987cbfe4e131033da1eaee34d570ea86595a30b561cf509ec2b01beb7",
+  4449213
+ ],
+ "quality18/raw/reverse-8443-448.npz": [
+  "900334472",
+  "08d4a50c954ac9e563040bf4e76a0fccf16fb8754f92734193d39ed114ae8903",
+  4476858
+ ],
+ "quality18/raw/reverse-8444-256.npz": [
+  "900308457",
+  "ab3bdda046ab195218f7323927bc8798c4c7a63a3cce34a7ac5325a74c388065",
+  4443687
+ ],
+ "quality18/raw/reverse-8444-384.npz": [
+  "900322363",
+  "18ce464b88698252058b15d17218e0543d1c393e2e0a366315f6f29c3f819f02",
+  4464069
+ ],
+ "quality18/raw/reverse-8444-448.npz": [
+  "900334472",
+  "5c63ce5db992dc53059a49f3908a1eae67b73a42807d0b0044057072f180cf8e",
+  4484572
+ ],
+ "quality18/raw/reverse-8445-256.npz": [
+  "900311059",
+  "d8c525fde71e044aa75d631c2d13dc9ef93a1517e5899d642b66f987598d057b",
+  4431306
+ ],
+ "quality18/raw/reverse-8445-384.npz": [
+  "900326354",
+  "b10cce7dd664aac55ed5296b1082c18d631201e65441786ad7d4cb0f2601a824",
+  4471888
+ ],
+ "quality18/raw/reverse-8445-448.npz": [
+  "900340404",
+  "0a65219bc7f1fad3b4b77a95251deb9ca665741975aeaaa36bfdabe34f26d71e",
+  4502256
+ ],
+ "quality18/raw/reverse-8446-256.npz": [
+  "900311059",
+  "fbb993894d698e34c92190fd7fa8eccd729eceb6ab0c47a73475c27c11364e7c",
+  4437315
+ ],
+ "quality18/raw/reverse-8446-384.npz": [
+  "900326354",
+  "42b7ec38102365467019ade5252d1ea287942f41821bd98ea97efc47d23d7a1a",
+  4467513
+ ],
+ "quality18/raw/reverse-8446-448.npz": [
+  "900340404",
+  "dc0280a338bb66ca4dd0dd50525288a695921037d458aaead72284b0650e4d59",
+  4494930
+ ],
+ "quality18/raw/reverse-8447-256.npz": [
+  "900313177",
+  "89f3dc30de01d55d78bfd3ab4ce58795e7ce52def45f8f3c5a4c81fa4a051ec1",
+  4430248
+ ],
+ "quality18/raw/reverse-8447-384.npz": [
+  "900328139",
+  "0e82d66070005d7f2bf9afbeba8e28d3c03037482dc4fc0df6bcc4db917e953a",
+  4479869
+ ],
+ "quality18/raw/reverse-8447-448.npz": [
+  "900342391",
+  "4dfafa7694a079514547f0c14952ba527991fcd6b1966548c94667f304b9e9ef",
+  4509707
+ ],
+ "quality18/raw/reverse-8448-256.npz": [
+  "900313177",
+  "f14e218faa9106a93e599d5688418297396d0fb5abc61eca5a1fa6396083626a",
+  4448080
+ ],
+ "quality18/raw/reverse-8448-384.npz": [
+  "900328139",
+  "058d7d601473e86a4eea6a0ea7a77249127cf323c586c37b49fb8077d16b6f74",
+  4506718
+ ],
+ "quality18/raw/reverse-8448-448.npz": [
+  "900342391",
+  "2a3cefdf28feb9458355d63274985c824594dd4119d09c96a6117a6445a43453",
+  4518297
+ ],
+ "quality18/raw/uniform20-8441-128.npz": [
+  "900297694",
+  "fdce7840d0cd9a146a09716a9cf1e43a3c1f45fafc41596ce945862c4fab9f85",
+  4429128
+ ],
+ "quality18/raw/uniform20-8441-256.npz": [
+  "900303464",
+  "3fa056eef3d847bd620cc74c16b310624f5f46b35edaaff54741de326d3959f9",
+  4425933
+ ],
+ "quality18/raw/uniform20-8441-384.npz": [
+  "900316091",
+  "d4e643bbdc71a3bf8c554817f622cd0c324cfc974a38b86b8d176134cf2c725e",
+  4455471
+ ],
+ "quality18/raw/uniform20-8441-448.npz": [
+  "900332098",
+  "df693730047ff973e82dd214783f053e28551366f1e75ce738b221dbbec4018c",
+  4479187
+ ],
+ "quality18/raw/uniform20-8442-128.npz": [
+  "900297694",
+  "d166f3fd1a9df1883dfd772003b08a8263ee85b4a6c78d7cb2ebdf50da47ee01",
+  4430997
+ ],
+ "quality18/raw/uniform20-8442-256.npz": [
+  "900303464",
+  "f665592b80050524f38c53acb5b774cd02237fb3cc008ea77234dbd5d5e542b5",
+  4444002
+ ],
+ "quality18/raw/uniform20-8442-384.npz": [
+  "900316091",
+  "093acd74dddfe68687f4dca9acc8c4642179c0c69290c693234b18c330dd4500",
+  4473484
+ ],
+ "quality18/raw/uniform20-8442-448.npz": [
+  "900332098",
+  "700fbdb57c309a6d6091af027db9a0f2a413b4bcf7bbf24832f266ce6a503063",
+  4513459
+ ],
+ "quality18/raw/uniform20-8443-128.npz": [
+  "900299271",
+  "835515cb5d57cf189dc5e5a823595874dba078db2a722bc8e34de1502696f82f",
+  4442478
+ ],
+ "quality18/raw/uniform20-8443-256.npz": [
+  "900308457",
+  "e1c8fc5701d690e93e77a2296ba8d4bfdb9c36d2b9b24cabd534558550b4910e",
+  4430289
+ ],
+ "quality18/raw/uniform20-8443-384.npz": [
+  "900322363",
+  "4e8b7077e8a5ace3f42f72a21cb00d505eb6d80c892e5af3e6d1399b8060dbad",
+  4437783
+ ],
+ "quality18/raw/uniform20-8443-448.npz": [
+  "900334472",
+  "444d79726a1ab361aec13f17ef468889c21c3c36851d068df38a2fd4cf568d7d",
+  4447730
+ ],
+ "quality18/raw/uniform20-8444-128.npz": [
+  "900299271",
+  "c1c99fb20a441cf6d41abd2e8d39aa5ac87b4190bc75606ec468e952e301db99",
+  4435034
+ ],
+ "quality18/raw/uniform20-8444-256.npz": [
+  "900308457",
+  "7dffa5a3273746f6a0a4632e3ddaa64887a79ffd6d5a3beee412bd8ee9307b2d",
+  4434871
+ ],
+ "quality18/raw/uniform20-8444-384.npz": [
+  "900322363",
+  "6f6116c2df0a45503cc78fec6490e40d04f6d31cd68a47892c8fe0960830464f",
+  4437980
+ ],
+ "quality18/raw/uniform20-8444-448.npz": [
+  "900334472",
+  "56ee767a24d3884f6ba91ec585c6ac4a4eb1850d4096c49af5024fb013b7e77b",
+  4471561
+ ],
+ "quality18/raw/uniform20-8445-128.npz": [
+  "900300674",
+  "067a57e70e74ded04a9d97149efb76e209b4de96914653be2357985ee94c28d8",
+  4409044
+ ],
+ "quality18/raw/uniform20-8445-256.npz": [
+  "900311059",
+  "666dce81f3caade924a842edf468e4f1d79004b1102a8b327fad169034358ea2",
+  4441373
+ ],
+ "quality18/raw/uniform20-8445-384.npz": [
+  "900326354",
+  "27df9318037340eceba281cd65451587486664eb6f86913ffb2331efde97a799",
+  4478213
+ ],
+ "quality18/raw/uniform20-8445-448.npz": [
+  "900340404",
+  "68f1e6db8a7c0875de8f94798ef27c2487842ab7586670123354cf6d5781c695",
+  4507587
+ ],
+ "quality18/raw/uniform20-8446-128.npz": [
+  "900300674",
+  "29db6d725200c62d4779ec67e5cf688d93e4b695c56f75e8634a2d29f739695a",
+  4461175
+ ],
+ "quality18/raw/uniform20-8446-256.npz": [
+  "900311059",
+  "b307820f4c20bfb0fa6400d0e14d3c13400c2b84473bd6015a603eedfd79284f",
+  4453020
+ ],
+ "quality18/raw/uniform20-8446-384.npz": [
+  "900326354",
+  "b6dc00406c3311780be1c2d974acb89b9faf8cd6e3f4d9e395bebd1952d46c1f",
+  4463833
+ ],
+ "quality18/raw/uniform20-8446-448.npz": [
+  "900340404",
+  "704a32bb798fad8bf9804a80e6396d4c71636f820bce83bf375a5433bbea60a6",
+  4497681
+ ],
+ "quality18/raw/uniform20-8447-128.npz": [
+  "900301969",
+  "de88f2eb27ff381e5cf81d2da6a66789d09df39e9c76b561c00ba6ce390e5780",
+  4430933
+ ],
+ "quality18/raw/uniform20-8447-256.npz": [
+  "900313177",
+  "8283b783ad481c6f92d8993c143970428f8d363d38b284381e4111aa5430f497",
+  4438006
+ ],
+ "quality18/raw/uniform20-8447-384.npz": [
+  "900328139",
+  "22c7331f82fdc8c9cddd540b019cb25a9163318d1f14d49dcecb5b598ba95f57",
+  4472250
+ ],
+ "quality18/raw/uniform20-8447-448.npz": [
+  "900342391",
+  "54424ae8aa6c6e1d8ded7a019792d3f166af6281e44cee160db092d31edb244a",
+  4497587
+ ],
+ "quality18/raw/uniform20-8448-128.npz": [
+  "900301969",
+  "6db634ad04917b9ee8e0e03bf64b162a205f7547a03dd4cba2220ca671d88179",
+  4448093
+ ],
+ "quality18/raw/uniform20-8448-256.npz": [
+  "900313177",
+  "0c1bc36ecf1be38688c9f4f47d9b6af45fe80375f8fd6071d818ea4212a26ae7",
+  4465640
+ ],
+ "quality18/raw/uniform20-8448-384.npz": [
+  "900328139",
+  "3d78145c673368bd13afb036dc022e06f06a7dace3f569b7d83a690442b90928",
+  4524894
+ ],
+ "quality18/raw/uniform20-8448-448.npz": [
+  "900342391",
+  "54acf4129885b694a476dee6bc52cdaa0fd4da0aff6b72c860af41184b60ebda",
+  4532349
+ ],
+ "runs/fall15a.npz": [
+  "894414724",
+  "e82f43ee909daafca16cffb6dfbb431214af65bbd613d89340eea27fbbc1d44c",
+  149234323
+ ]
+}
