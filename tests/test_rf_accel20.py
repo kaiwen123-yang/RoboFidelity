@@ -4,6 +4,7 @@ import hashlib
 import json
 from statistics import median
 import unittest
+from tools import rf_accel_time
 
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/"data/accel20"
@@ -18,6 +19,62 @@ def load(key):
 
 
 class Acceleration(unittest.TestCase):
+    def test_plan_and_trials(self):
+        p=load("plan")
+        self.assertIsNone(p["deadline"])
+        self.assertEqual(len(set(p["order"])),23)
+        self.assertEqual(set(p["matrix"]),set(p["order"]))
+        self.assertEqual([x[6:] for x in p["order"] if x.startswith("test1-")],
+                         [x[6:] for x in reversed(p["order"]) if x.startswith("test2-")])
+        for path,value in p["files"].items():
+            self.assertEqual(sha(path),value,path)
+        for name,value in p["evidence"].items():
+            self.assertEqual(sha(DATA/(name+".json")),value)
+        a,b,c=map(load,p["smoke"])
+        for candidate in (b,c):
+            self.assertEqual(candidate["actors"],a["actors"])
+            self.assertEqual(candidate["masks"],a["masks"])
+            self.assertEqual(candidate["per_learner_steps"],2048000)
+            self.assertEqual(candidate["warnings"],a["warnings"])
+        self.assertTrue(all(r["exact"] for r in load("smoke-audit").values()))
+
+    def test_layout_receipts(self):
+        r=load("layout-audit")
+        self.assertEqual(set(r["identities"]),{"shared","fused","move","solo"})
+        for k,v in r["identities"].items():
+            self.assertTrue(v["exact"] and v["logs"]["weights"])
+            self.assertEqual(v["logs"]["updates"],4)
+            self.assertEqual(v["logs"]["lanes"],1 if k=="solo" else 8)
+            self.assertEqual(len(v["logs"]["log_fields"]),17)
+            self.assertEqual(len(v["keys"]),9)
+        seconds={k:v["seconds"] for k,v in r["seconds"].items()}
+        for key,ref in (("shared","serial"),("fused","shared")):
+            self.assertAlmostEqual(r["saving_pct"][key],
+                100*(1-seconds["layout-"+key]/seconds["layout-"+ref]))
+
+    def test_time_to_quality(self):
+        clock={u:1000-u for u in rf_accel_time.POINTS}
+        yes={u:u in (64,128,384,448) for u in clock}
+        a=rf_accel_time.summarize(yes,clock)
+        self.assertEqual(a,dict(start=64,confirm=128,observed_s=616,first_pair_receipt_s=936))
+        self.assertIsNone(rf_accel_time.summarize({u:u in (128,512) for u in clock},clock)["confirm"])
+        r=load("observed")
+        self.assertEqual(r["source"],sha("tools/rf_accel_time.py"))
+        self.assertEqual(rf_accel_time.report(r["waves"])["by_method"],r["by_method"])
+        self.assertEqual(sum(t["confirmed"] for t in r["by_method"].values()),42)
+        self.assertEqual(sum(t["failed"] for t in r["by_method"].values()),166)
+
+    def test_price_ablation(self):
+        d=load("price-ablation")
+        self.assertEqual(d["source"],sha("tools/rf_accel_decisions.py"))
+        self.assertEqual(d["price"],sha(DATA/"price.json"))
+        self.assertEqual(d["model"],sha(DATA/"model.json"))
+        for k,v in d["mean"].items():
+            self.assertAlmostEqual(v,sum(x[k] if k=="uniform" else x["metrics"][k]["proxy"]
+                                         for x in d["rows"].values())/4)
+        self.assertLess(d["mean"]["ratio"],d["mean"]["gain"])
+        self.assertLess(d["mean"]["reversed_price"],d["mean"]["gain"])
+
     def test_fusion(self):
         r=load("kernels-4096")
         self.assertEqual(r["variants"],sha("robofidelity/accel_solver.py"))
