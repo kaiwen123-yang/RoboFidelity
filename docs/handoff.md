@@ -1,0 +1,41 @@
+# 接着开发 RoboFidelity
+
+先用 `git status -sb`、`git log -1 --oneline` 确认本地进度。联网后用 `git fetch origin` 和 `git rev-list --left-right --count HEAD...origin/main` 判断双方各有几条独立提交。工作区干净、仅远端领先时，在本地 `main` 上运行 `git pull --ff-only`。双方都有提交时先核对差异，保留本地工作。断网时照常测试、记日志和提交，恢复连接后再核对、推送并读回远端提交号。
+
+## 下一步研究
+
+从[研究目标](../RESEARCH.md)、[验收条件](../config/acceleration.json)、[执行计划](plan.md)和[最近的工作日志](../logs/daily/README.md)恢复进度。2026 年 12 月 20 日的接续基线为 `6714c83`。此后的进度以最新提交、实验登记及同一任务的实测回执为准。
+
+当前检验逐环境求解能否降低同等控制质量下的训练和独立评测成本。先核对[五项短程布局试验](../data/accel20/layout-audit.json)，再看两组反序 24 轮训练的名单、状态和耗时。微测相对同名单串行节时 24.90%，相对全精仅 1.64%。[换席顺序反例](gain-results.md)和[长期结果](go2-balance20.md)仍须保留。短训不能证明相对最快合格固定档缩短了达标时间。
+
+## 联网时核对 D54
+
+项目根目录为 `/root/autodl-tmp/robofidelity-20261217`，运行代码在 `repo/`。训练身份由各自登记和原始回执确定。先只读查看 tmux、子进程、最新训练记录和上传回执。已有进程运行时保留现场，不能仅凭本地目录为空就重开作业。
+
+| 队列 | 计划和判断依据 | 根目录下的发布状态 | 已发布文件 |
+|---|---|---|---|
+| behave18 | [新种子与追加对照](../data/behavior/README.md) | `behave18/shipping/status.json` | [行为验证](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-behavior-20261218) |
+| balance20 | [精算分配](../data/balance20/README.md) | `balance20/shipping/status.json` | [分配对照](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-go2-balance-20261220) |
+| joint20 | [联合对照](../data/joint20/plan.json) | `joint20/upload/status.json` | [联合对照](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-joint-20261220) |
+| accel20 | [逐环境执行](../data/accel20/plan.json) | `accel20/upload/status.json` | [逐环境执行](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-accel-20261220) |
+
+用各目录 `run/<任务>/blocks.jsonl` 和 `complete.json` 核实实际训练，再核对外评与发布状态。上传进程活跃只反映上传器状态。[自动衔接程序](../tools/rf_accel_queue.py)要求 `joint20/logs/queue.rc` 成功且 `joint20/results/complete.json` 存在才进入下一阶段。缺少任一项时先核查日志，保留现有队列。
+
+## 离线开发与数据索引
+
+| 要做的事 | 所需材料 | 校验方式 |
+|---|---|---|
+| 改代码、查历史、跑单元测试 | 独立 Git 仓库及 Python 3.12 或 3.13 | `python -B tools/check.py` |
+| 核对既有达标时间 | Git 中的 26 组历史回执 | `python -B tools/rf_accel_time.py data/accel20/observed.json` |
+| 复算策略和学习信号 | [基础包清单](../data/bundles.json)对应的 `assets/go2`、`assets/panels` 和 [CPU 环境](reproduce.md) | `python -B tools/assets.py`、`python -B tools/replay.py` |
+| 核对旧的 CPU 容差试验 | `data/rf_tolerance/` 下与同名 JSON 配对的 `coupled.npz`、`peak.npz` | `python -B tools/rf_tolerance_summary.py --raw-dir data/rf_tolerance` |
+| 复算换席和续训结果 | [gain](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-gain-20261218) 的 `gain-evaluation.zip`、`gain-closed.zip`，以及 [quality](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-quality-20261218) 的 `training.zip`、`late.zip`、`measures.zip` | 放入 `local/` 下对应发布标签目录，运行 `python -B tools/rf_gain_gate20.py replay` |
+| 核对 8013 两套权重 | [交叉评测](../data/restart_cross/README.md)的本地输入副本及 `local/restart/{fixed,stock}.pt` | 两份权重都在时 `python -B tools/restart_weights.py` 仅校验缓存 |
+
+Git 保存代码、计划、结果摘要和来源索引。模型、原始数组、压缩包及本机配置单独管理。重新克隆时按需从已核验的本地副本或对应发布件恢复，不能假定所有原始数据都已上传。
+
+## 模拟只带项目盘
+
+在 WSL 普通用户下，从独立仓库根目录运行 `bash tools/check_offline_wsl.sh`。脚本需要支持用户命名空间的 WSL 和可用的 Python 3.12 或 3.13。它在子进程内用空目录遮住其他盘符挂载点，隔离网络并核对 Git 对象、历史接续逻辑及存档。进程退出即恢复原视图，宿主机挂载和网络不变。
+
+设置 `RF_CPU_PYTHON` 为已安装依赖的解释器绝对路径后，脚本同时检查上表的本地输入和 CPU 复算。分开安装的库目录通过 `RF_CPU_PATH` 指定。本机路径和运行命令保存在未跟踪的 `local/workspace.md`。隔离检查不启动远程训练，也不验证另一台电脑的驱动和登录环境。

@@ -27,3 +27,7 @@
 ## 研究入口
 
 先读 [README](README.md)、[研究决策](docs/research.md)、[执行计划](docs/plan.md)和最近的[工作日志](logs/daily/)。历史 P08 固定布局、先导数值预算和新卡 RF-01–06 是不同实验。冻结代码保持原始身份，扩展在新模块中实现。历史服务器脚本不作为新机启动入口。
+
+## 开发接续
+
+进入工作区先用 `git rev-parse --show-toplevel` 和 `git status -sb` 确认位置及已有修改。阅读[开发接续与数据索引](docs/handoff.md)和本机存在的 `local/workspace.md`。维护者的 Windows 主开发盘为 G 盘，H 盘旧仓及归档保持原样。开发、提交和推送都从主工作区进行，项目代码使用相对路径。更换研发阶段、队列或恢复入口时同步更新接续说明，实时进度按日期记入日志。

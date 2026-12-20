@@ -2,7 +2,7 @@
 
 **研究定位是机器人强化学习的计算加速。** 在控制质量和训练复现约束下，缩短达到相同水平的时间，提高每 GPU 小时交付的合格策略数。
 
-**先读 [RESEARCH.md · 三项创新、算法设计与验收标准](RESEARCH.md)** · [当前开发测试](docs/plan.md) · [机器可读约定](config/acceleration.json) · [每日日志](logs/daily/)
+**先读 [RESEARCH.md · 三项创新、算法设计与验收标准](RESEARCH.md)** · [当前开发测试](docs/plan.md) · [开发接续与离线验证](docs/handoff.md) · [机器可读约定](config/acceleration.json) · [每日日志](logs/daily/)
 
 1. 判断哪些物理计算可以安全省略，量化数值误差如何进入学习更新并影响控制。
 2. 用逐环境收益与成本决策、自主 CUDA 接触求解器加快必要的计算。
