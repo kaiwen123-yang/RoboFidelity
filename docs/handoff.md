@@ -4,7 +4,9 @@
 
 ## 下一步研究
 
-**最新入口**　[新一轮方案与结果](fuse20.md) · [条件队列](../tools/rf_fuse_queue.py) · [预检和运行登记](../data/fuse20/plan.json)。fuse20 是单独的开发目录，禁止复用旧作业目录写入。保留原始四批。先看 fuse20/logs/queue.txt、fuse20/logs/control.rc、fuse20/results/pilot-audit.json 与 fuse20/upload/status.json，核对已有进程和回执后再决定任何重启。控制程序结束后原 tmux 窗口会正常退出。等待进程没有 GPU 使用记录是正常现象。
+**第六批入口**　[精算宽度、真实成本与接触求解](cost21.md) · [登记](../data/cost21/plan.json) · [执行程序](../tools/rf_cost_queue.py)。先读 D54 cost21/logs/queue.txt、相应退出码、results/gates.json、results/selection.json 和 upload/status.json。未发生的阶段没有回执。主会话 rfc21_queue，上传 rfc21_publish。不得把等待中的会话当作卡死，先查前置条件。所有原五批目录和程序保持原样。
+
+**第五批入口**　[第五批方案与结果](fuse20.md) · [条件队列](../tools/rf_fuse_queue.py) · [预检和运行登记](../data/fuse20/plan.json)。fuse20 是单独的开发目录，禁止复用旧作业目录写入。保留原始四批。先看 fuse20/logs/queue.txt、fuse20/logs/control.rc、fuse20/results/pilot-audit.json 与 fuse20/upload/status.json，核对已有进程和回执后再决定任何重启。控制程序结束后原 tmux 窗口会正常退出。等待进程没有 GPU 使用记录是正常现象。
 
 从[研究目标](../RESEARCH.md)、[验收条件](../config/acceleration.json)、[执行计划](plan.md)和[最近的工作日志](../logs/daily/README.md)恢复进度。2026 年 12 月 20 日的接续基线为 `6714c83`。此后的进度以最新提交、实验登记及同一任务的实测回执为准。
 
