@@ -4,6 +4,8 @@
 
 ## 下一步研究
 
+**第八批入口**　[首轮证据和协议](blend21.md) · [CPU 干预](../tools/rf_blend_cpu.py) · [GPU 主队列](../tools/rf_blend_queue.py) · [发布页](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-blend-20261221)。D54 单独使用 blend21，核对 rfmix21_cpu、rfmix21_queue、rfmix21_publish 和 logs 下各自的 txt、rc。V3 延长验证会话 rfmix21_stress 完成后正常退出。先检查 results/sustained-audit.json、results/order-model.json、results/effects.json、results/gates.json、upload/status.json 的实际生成情况。CPU 每个策略完成后才发布，开发集每份 20 条、留出每份 36 条。等待 impact21/results/shortlist.json 和 80 份筛选回执时不要重启。正式验收保留相同名单、最快合格基线和重复计时要求。
+
 **第七批入口**　[研究协议与反例](impact21.md) · [主队列](../tools/rf_impact_queue.py) · [分支](../tools/rf_impact_cpu.py) · [最终统计修正版](../tools/rf_impact_effects_v2.py) · [发布页](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-impact-20261221)。D54 独立目录 impact21。先读 logs/queue.txt、logs/cpu.txt、logs/effects.txt、upload/status.json 与 results/gates.json。四个会话 rfi21_queue、rfi21_cpu、rfi21_effects、rfi21_publish 按各自回执退出。CPU 完成后由 effects.bash 调用 v2，原 effects-v1 仅保留等待器运行记录，勿从旧入口重新启动。dry 的零事件测试失败由 dry2 补测，正式登记与原六批不变。GPU 等待时先核对 cost21/results/selection.json 与 64 份短训回执，不重复启动。
 
 **第六批入口**　[精算宽度、真实成本与接触求解](cost21.md) · [登记](../data/cost21/plan.json) · [执行程序](../tools/rf_cost_queue.py)。先读 D54 cost21/logs/queue.txt、相应退出码、results/gates.json、results/selection.json 和 upload/status.json。未发生的阶段没有回执。主会话 rfc21_queue，上传 rfc21_publish。不得把等待中的会话当作卡死，先查前置条件。所有原五批目录和程序保持原样。
