@@ -4,6 +4,8 @@
 
 ## 下一步研究
 
+**第七批入口**　[研究协议与反例](impact21.md) · [主队列](../tools/rf_impact_queue.py) · [分支](../tools/rf_impact_cpu.py) · [最终统计修正版](../tools/rf_impact_effects_v2.py) · [发布页](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-impact-20261221)。D54 独立目录 impact21。先读 logs/queue.txt、logs/cpu.txt、logs/effects.txt、upload/status.json 与 results/gates.json。四个会话 rfi21_queue、rfi21_cpu、rfi21_effects、rfi21_publish 按各自回执退出。CPU 完成后由 effects.bash 调用 v2，原 effects-v1 仅保留等待器运行记录，勿从旧入口重新启动。dry 的零事件测试失败由 dry2 补测，正式登记与原六批不变。GPU 等待时先核对 cost21/results/selection.json 与 64 份短训回执，不重复启动。
+
 **第六批入口**　[精算宽度、真实成本与接触求解](cost21.md) · [登记](../data/cost21/plan.json) · [执行程序](../tools/rf_cost_queue.py)。先读 D54 cost21/logs/queue.txt、相应退出码、results/gates.json、results/selection.json 和 upload/status.json。未发生的阶段没有回执。主会话 rfc21_queue，上传 rfc21_publish。不得把等待中的会话当作卡死，先查前置条件。所有原五批目录和程序保持原样。
 
 **第五批入口**　[第五批方案与结果](fuse20.md) · [条件队列](../tools/rf_fuse_queue.py) · [预检和运行登记](../data/fuse20/plan.json)。fuse20 是单独的开发目录，禁止复用旧作业目录写入。保留原始四批。先看 fuse20/logs/queue.txt、fuse20/logs/control.rc、fuse20/results/pilot-audit.json 与 fuse20/upload/status.json，核对已有进程和回执后再决定任何重启。控制程序结束后原 tmux 窗口会正常退出。等待进程没有 GPU 使用记录是正常现象。
