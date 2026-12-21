@@ -3,6 +3,10 @@ from robofidelity import cost21 as grid,cost_plan as plan,private21 as policy
 
 
 class CostGate(unittest.TestCase):
+    def test_recorded_costs(self):
+        from tools import rf_cost_check as audit
+        audit.check(audit.ROOT/"data/cost21")
+
     def test_balance(self):
         for window in (1,2,4):
             for left in range(1,window+1):
