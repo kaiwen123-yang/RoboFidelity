@@ -117,6 +117,35 @@ class TestBlend(unittest.TestCase):
         data[0]["arms"]["stable32"][0][1]=30
         self.assertFalse(orders.stats(data)["stable32_random"]["consistent"])
 
+    def test_extended_handoff(self):
+        report=read("sustained-audit")
+        self.assertEqual(report["source"],digest(ROOT/"tools/rf_blend_pool_check.py"))
+        self.assertEqual(report["solver"],digest(ROOT/"tools/rf_blend_pool.py"))
+        self.assertEqual(report["roster"],digest(ROOT/"robofidelity/roster21.py"))
+        self.assertNotEqual(report["resume"]["pid"],report["processes"][-1])
+        self.assertEqual((report["updates"],report["identities"],report["decisions"]),(96,12,1572864))
+        self.assertGreater(report["resets"],0)
+        ref=read("sustained-ref")
+        diff=[]
+        for name in ("sustained-ref","sustained-flow","sustained-resume"):
+            data=read(name)
+            self.assertEqual(report["files"][name],digest(DATA/(name+".json")))
+            pool=roster21.Pool(roster21.requests(data["first"],4,data["policy"]!="fifo"),policy=data["policy"])
+            pool.restore(data["history"])
+            self.assertTrue(pool.complete())
+            self.assertEqual(len(data["history"]),12)
+            for s,rows in data["records"].items():
+                for u,(a,b) in enumerate(zip(ref["records"][s],rows,strict=True),1):
+                    self.assertEqual(b["fields"]["optimizer_steps"],u*32)
+                    self.assertEqual(b["fields"]["feedback_steps"],u*163840)
+                    if a!=b:
+                        diff.append((int(s),u,data["policy"]))
+                        break
+        self.assertEqual(sorted(diff),sorted((r["seed"],r["update"],r["policy"]) for r in report["differences"]))
+        self.assertEqual(report["exact"],not diff)
+        self.assertTrue(report["exact"])
+        self.assertEqual(read("sustained-flow")["history"],read("sustained-resume")["history"])
+
     def test_early_counterexamples(self):
         for seed in orders.DEV[:4]:
             row=read("seed-"+str(seed))
