@@ -1,5 +1,7 @@
 # 逐世界物理计算加速 · Newton 线搜索融合、双流与低开销分组
 
+> **历史记录。** 第五批筛选已收齐。both 的 16 组条件长训暂停。 当前可执行范围见[计划](plan.md)。
+
 **12 月 22 日更新**　[完整 38 项筛选、同轨复核和第六批交接](fuse20-screen.md)。以下保留筛选前的内核、动作与试训证据。
 
 [研究定位和验收口径](../RESEARCH.md) · [不可变登记](../data/fuse20/plan.json) · [训练包和控制回放](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-fuse-20261220) · [四批原任务的进度审计](go2-prefix320.md)

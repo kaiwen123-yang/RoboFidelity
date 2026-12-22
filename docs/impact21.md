@@ -1,5 +1,7 @@
 # Go2 第七批 · 精算究竟能避免多少损失，混合执行要付多少时间
 
+> **历史记录。** 第七批 CPU 分支已完成，GPU 筛选止于第三项。后续依赖不再自动放行。 当前可执行范围见[计划](plan.md)。
+
 [研究纲领](../RESEARCH.md) · [GPU 登记](../data/impact21/plan.json) · [CPU 登记](../data/impact21/cpu-plan.json) · [运行程序](../tools/rf_impact_queue.py) · [GitHub Release](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-impact-20261221)
 
 目标是用更少的实际时间交付达到同一控制质量的策略。对手为经过合批优化的最快合格固定方案和强简单选择器。正式判断包含校准、训练、存盘和独立评测，上传另计。开发筛选、重复性、独立控制、实际时间分别记账。

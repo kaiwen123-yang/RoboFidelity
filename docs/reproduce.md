@@ -1,5 +1,7 @@
 # 如何复核这份研究
 
+> **离线复算入口。** 核对当前 D54 工作请读[计划](plan.md)和[交接](handoff.md)。历史脚本只按对应研究版本复算，不能恢复正在运行的任务。
+
 12 月 17 日直行交叉评测的 12 份实测记录独立保存在[交叉评测目录](../data/restart_cross/README.md)。使用 `python -B tools/restart_results.py` 离线重算逐项成绩、同模型复测变化及对照。
 
 完整停走对照可单独执行 `python -B tools/control_results.py`。逐项核对 12 项末评签收、36 份评测绑定和 3,840 个旧新配对位置。[数据与复算说明](../data/v3_long/control/README.md)
@@ -86,4 +88,4 @@ PROBE_POLICY=peak python -B "$ROOT/studies/adaptive/collect.py" "$DEST/sensitivi
 - 可在空 W61 环境下用 `PYTHONPATH=scripts python -B -m p08.v3_after_test` 运行 12 个模拟调度回归，包含临时目录与模拟凭证。它不能代替真实基准。冻结快照只带本研究和离线分析所需的依赖，未移植旧实验平台的全部发布、W61 和 W63 运行模块。历史实验若确需恢复，应使用[原始冻结代码树](https://github.com/kaiwen123-yang/MCP-RL/tree/3ae68421af29ebf2884a30bfa7b9813e993b8c2c)及相应历史运行资产。
 - [studies/v3](../studies/v3/) 的 GPU 探针是 5080 开发机历史方法。采用 MuJoCo Core 4.0.0、Warp 1.20.0 及**分别安装的** MJWarp 4.0.0/4.1.0，4.1 对照只替换 Warp 仿真层。脚本保留设备、版本与旧实验身份保护。标准 CPU 复算不依赖这些 GPU 环境。CPU 恢复探针另需带匹配 Humanoid XML 的 mujoco-warp，模型校验见 [resume_probe.py](../studies/v3/resume_probe.py)。
 - 如需重建历史 WSL 目录，原运行时代码要求脚本所在仓库与模型目录相邻。设 RF_FIXTURE_ROOT 指向解包得到的 assets/go2。可以把冻结 scripts 和 experiments 通过 git archive 导出到该目录的 repo 子目录。仅给历史探针设置 PYTHONPATH 指向该 repo/scripts，保留本地 WSL 和设备保护。使用独立可写输出路径；不要修改冻结脚本或伪造 W61 票据。**此过程不是新机执行方式。**
-- [robofidelity](../robofidelity/) 是项目新增的 CPU 参考模块。它们不依赖历史派发器。其静态门槛检查不会在机器上启用任何新求解路径。新卡方案见 [RF-01–06](plan.md)。
+- [robofidelity](../robofidelity/) 包含 CPU 参考、GPU 求解和训练模块。静态核验不会自动派发新训练。[RF-01–06](history/README.md)是早期设计，实际队列查[当前计划](plan.md)。

@@ -1,5 +1,7 @@
 # 新种子训练与行为预报
 
+> **历史登记。** 第一批止于 c04，保留 44 组。以[现行计划](../../docs/plan.md)和[接续记录](../../docs/handoff.md)为准，不按旧登记的上限续跑。
+
 [设计和退出条件](../../docs/behavior-design.md) · [GitHub 分批发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-behavior-20261218) · [工作日志](../../logs/daily/2026-12-18.md)
 
 ## 这份数据能回答什么

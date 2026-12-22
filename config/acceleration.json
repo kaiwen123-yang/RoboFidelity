@@ -69,33 +69,89 @@
     "allow_shared_gpu_claim": false
   },
   "current": {
-    "platform": "Go2",
     "study": "cross_robot_large_scale_training",
+    "platforms": [
+      "Go2",
+      "G1",
+      "Franka"
+    ],
+    "platform_scope": "platform and Go2 numerical settings identify the frozen Go2 protocol. The research scope is defined by platforms.",
+    "platform": "Go2",
+    "execution_plan": "docs/plan.md",
+    "handoff": "docs/handoff.md",
+    "dated_status": "logs/daily/README.md",
     "keep_queues": [
-      "behave18:c04",
-      "balance20:b01",
       "next22",
       "cross22"
     ],
+    "closed_boundaries": [
+      "behave18:c04",
+      "balance20:b01"
+    ],
+    "parked": [
+      "fuse20",
+      "cost21",
+      "impact21",
+      "blend21"
+    ],
+    "no_auto_promotion": true,
     "deadline": null,
+    "registered": {
+      "next22": {
+        "host": {
+          "A": 1,
+          "R0": 1,
+          "R2": 80,
+          "R3": 16,
+          "total": 98
+        },
+        "device": {
+          "R0": 31,
+          "A": 1,
+          "V3": 2,
+          "R1": 26,
+          "E12": 52,
+          "total": 112
+        },
+        "training_updates": 128,
+        "evaluation_updates": [
+          64,
+          128
+        ],
+        "evaluation_requires": [
+          "corresponding_training_ready",
+          "R2_frozen_and_complete"
+        ]
+      },
+      "cross22": {
+        "bench": {
+          "Go2": 16,
+          "Newton": 2,
+          "Mixed": 6,
+          "total": 24
+        },
+        "requires": {
+          "upstream": "next22/device/lanes-complete.json",
+          "field": "plan",
+          "equals_sha256_of": "next22/device/plan.json",
+          "gpu_idle": true
+        },
+        "includes_long_E12": false
+      }
+    },
+    "proposal_only": {
+      "source": "docs/acceleration-design22.md",
+      "registered": false,
+      "width_first_difference": 24,
+      "mixed_execution": 48
+    },
+    "historical_design_only": "config/rf_study.json",
     "phases": [
       "offline_opportunity",
       "equivalence",
       "timing",
       "paired_ppo",
       "independent_quality"
-    ],
-    "platforms": [
-      "Go2",
-      "G1",
-      "Franka"
-    ],
-    "platform_scope": "platform identifies the frozen Go2 E12 protocol only",
-    "parked": [
-      "fuse20",
-      "cost21",
-      "impact21",
-      "blend21"
     ]
   },
   "comparisons": {

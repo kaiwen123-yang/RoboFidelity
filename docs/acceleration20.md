@@ -1,5 +1,7 @@
 # RoboFidelity 加速研究 · 从 D54 实测瓶颈重新安排四条路线
 
+> **历史记录。** 四条路线是旧分工，验收是共同要求。论文按 [RESEARCH.md](../RESEARCH.md) 的三项贡献组织。 当前可执行范围见[计划](plan.md)。
+
 2026 年 12 月 20 日 · [实测数据和复算](../data/speed20/README.md) · [动态预算前沿](speed-budget.md) · [原有两队列](go2-balance20.md) · [独立实验发布件](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-speed-20261220)
 
 **主要目标是以更少的整卡时间交付达到相同外部控制标准、可重复的策略。** 本轮优先投向 Newton 迭代中的线搜索与尾部批次，以及能够让 GPU 只发一次物理图的精度安排。每个学习器先独立决策，合并执行不能改变该学习器的动作、预算与优化结果。原两套 512 轮训练保持冻结，所有优化在独立进程中验收。

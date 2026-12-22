@@ -1,5 +1,7 @@
 # Go2 第六批 · 怎样让逐世界精算真正节时
 
+> **历史记录。** 第六批筛选已收齐。pair_rn 的 22 组条件长训暂停。 当前可执行范围见[计划](plan.md)。
+
 [研究目标](../RESEARCH.md) · [验收条件](../config/acceleration.json) · [机器登记](../data/cost21/plan.json) · [队列](../tools/rf_cost_queue.py) · [候选与决策](../robofidelity/cost_plan.py)
 
 研究对象是从相同输入出发，训练并独立确认达到同一控制质量的 Go2 策略。最终比较最快合格的已合批固定路径，目标节时至少 15%。单步、固定轮次、单组或短期预测成绩均无权代替这个分母。

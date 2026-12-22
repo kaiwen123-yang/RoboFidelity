@@ -1,5 +1,7 @@
 # 在 V3 基础上评估跨机器人训练加速
 
+> **已登记的 24 项独占对照。** 使用 next22 设备终态指纹和空卡条件自动接续。只比较执行、时间与复现，不包括新一轮独立长期外评。另有 24 项跨宽度首差排查仅属[建议](acceleration-design22.md)，未登记。以[当前计划](plan.md)和[实际回执](handoff.md)为准。
+
 **2026 年 12 月 22 日。** [研究定位和四层基准](../RESEARCH.md) · [历史 V3 实测](v3-long.md) · [本轮发布页](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-cross-20261222)。全部运行限仿真。新增工件放在 D54 的 cross22 与 cross22b，原有 next22 不变。
 
 ## 直接比较还可提高多少

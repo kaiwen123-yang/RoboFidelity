@@ -1,5 +1,7 @@
 # Go2 第八批 · 原生双速物理、跨优化顺序收益和动态 V3
 
+> **历史记录。** 第八批 CPU 干预保留反例，正式 GPU 筛选暂停。下文“原七批继续”只代表当时安排。 当前可执行范围见[计划](plan.md)。
+
 [研究目标](../RESEARCH.md) · [GPU 登记](../data/blend21/plan.json) · [CPU 登记](../data/blend21/cpu-plan.json) · [发布页](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-blend-20261221)
 
 原七批继续执行。本批的判断标准仍是交付同等控制质量的可复现策略所需的实际时间。物理重放、短 PPO、进程恢复和完整 E12 各自单列。当前计时有共卡干扰。
