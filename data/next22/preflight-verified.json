@@ -1,0 +1,22 @@
+{
+  "asset": 920602023,
+  "bytes": 136232,
+  "members": {
+    "a/step-cpu.json": "7a923b7b28f95c22382f94c961d78881e995415004f883abd4153ca36efe29e0",
+    "a/step-cpu.npz": "6965b90f77910701372f10c7a2fee8e0d3dc0114e9b31b5655b204efbbce59b3",
+    "gates/bridge.json": "82bc49d63985d6e6c6390698a43e78260148b5878e9f95b8456d08fe20da07b9",
+    "gates/registration.json": "a6a0cd7a9d2dbd593e56569da948a04c516ff2450e660a426d23f35b78d8c3e2",
+    "probe/contact.json": "9304950b1d052977f8d1ab83116a41e4847b35bb5dac545a8095a3b3766ab2e0",
+    "probe/judge-rows.json": "84c8d456654fca60639337c3f83760c30b8c9441ad7ce470f86df13913daad24",
+    "probe/judge.json": "de6774ec979e88ef726c2d38af7a5fde0da0bde874eb6cde42c5380b88e4bad7",
+    "probe/paired40/complete.json": "4d6b787b6ada109e8bcfe4bd6da21993b6701fe97aca55a53104071635c56d96",
+    "probe/paired42/complete.json": "6f0b1f29525113d939580c1d06c779d01f6d6887727ba5dd5b6f593d92badc31",
+    "probe/private.json": "10edbe68cbe307d8e9aa0ac024a36c7e86a98b33042eabeb7c198aee3ba51396",
+    "probe/softer/complete.json": "8aab2837aeb5753176dad0f80b895321098624855a0fca749cf421f962aacad7",
+    "probe/state02/audit.json": "c67e632b10c4d3151d94db0723ba5996d24f33595f6fe734fe9548c5f25e7f53",
+    "probe/state10/audit.json": "0d13eb0fca637c99fc9e42c75e979def06c0e6a9fb2fefffc08ac8fa9335f25e",
+    "r0/check-host.json": "34cb167fde650f8b2306d487f5e8dc5595a1db6312fa6d9121b401c748d5544a"
+  },
+  "sha256": "74740a11d2bd026a439e4f585780d7977f4b84c07473d92212d2e671b5fcf007",
+  "tag": "rf-next22-20261222"
+}
