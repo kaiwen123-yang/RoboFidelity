@@ -22,6 +22,10 @@ DOWNLOAD=f"https://github.com/{ship.REPO}/releases/download/{TAG}/"
 
 class Release(ship.Release):
     def download_check(self,f,name,proof):
+        if name.endswith(".zip"):
+            # D54 checks the asset digest and ranges. The workstation independently
+            # reads every byte and checks every member via rf_exchange_readback.
+            return super().download_check(f,name,proof)
         url=f"https://api.github.com/repos/{ship.REPO}/releases/assets/{int(proof['id'])}"
         self.assets[name]=self.call("GET",url)
         check(self.confirm(name,f.stat().st_size,digest(f))==proof,"metadata changed")
@@ -95,7 +99,8 @@ class Dispatch(shipping.Dispatch):
             self.asset(path,download=True)
         self.release.refresh()
         for k,v in self.db["assets"].items():
-            check(v["verification"]["method"]=="full-readback" and
+            method="github-sha256-and-byte-ranges" if k.endswith(".zip") else "full-readback"
+            check(v["verification"]["method"]==method and
                   self.release.confirm(k,v["bytes"],v["sha256"])["id"]==v["id"],"release changed")
         index=self.out/"index.json"
         if not index.exists():
