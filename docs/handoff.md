@@ -2,6 +2,15 @@
 
 先用 `git status -sb`、`git log -1 --oneline` 确认本地进度。联网后用 `git fetch origin` 和 `git rev-list --left-right --count HEAD...origin/main` 判断双方各有几条独立提交。工作区干净、仅远端领先时，在本地 `main` 上运行 `git pull --ff-only`。双方都有提交时先核对差异，保留本地工作。断网时照常测试、记日志和提交，恢复连接后再核对、推送并读回远端提交号。
 
+## 当前 D54 交接优先于以下历史入口
+
+[12 月 22 日新任务](next22.md)由以下独立会话运行。先查看 `next22/logs/park3.log`、`next22/status.md`、`next22/device/status.md`、`next22/upload/status.json`。初次安装的 park、probe、bias_gate 的失败日志保留，分别以 park3、confirm 及 cross2、bias_report 的新证据为准。
+
+- `rf22_park` 仅暂停旧队列所有者，发布进程继续。识别实际 resume 入口、启动时钟和工作子进程，第一批等 c04-L_guard 的 analysis，第二批等 b01-high 的 checks。交接以 `next22/handoff/ready.json` 为准。不要用旧队列的 finished.json 模拟收尾。不要直接续跑旧所有者，以免和新队列抢卡。
+- `rf22_bias` 读取 cpu.json，`rf22_bias_report` 生成 gates/r2.json 和 gates/r3.json。主机 16 路，按每份完成的回执接续。原始输入存于 r2/ck，不清理正在使用的检查点。
+- `rf22_device` 读取 device/plan.json。先核对六个旧进程仍然暂停，显卡空闲后再执行。E12 必须等待 CPU 预测冻结。停止新分配可在对应任务根目录建立 PAUSE 文件。已经在运行时不重复启动。若有失败，先看对应日志和原始状态，不重复覆盖已有输出。
+- `rf22_ship` 通过服务器现有的限仓库凭据独立上传并核验，详见 [发布工具](../tools/rf_ship22.py)。项目代码从 G 盘主仓库维护，服务器使用文件部署，不在运行中替换已冻结的源文件。工具允许恢复原件，不对旧档案进行清扫。
+
 ## 下一步研究
 
 [第五批 38 项复核](fuse20-screen.md)和[长训决定](../data/fuse20/selection.json)已入库。第六批筛选已自动接续。第五批 `rffx_queue` 在两条旧长期队列的 `finished.json` 齐备后执行入选配置。后续核对 `fuse20/done/q*.json` 和两组长训审计，勿重复触发。第六批进度以现场为准，前 30 项快照只供追溯。

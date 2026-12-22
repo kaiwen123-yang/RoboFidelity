@@ -1,0 +1,116 @@
+{
+ "device": "cuda",
+ "learner": {
+  "adam_steps": 32,
+  "final_max_difference": 3.876630216836929e-08,
+  "initial_max_difference": 0.0,
+  "largest_relative_update_difference": 3.3890692066051997e-06,
+  "slots": 3,
+  "worlds": 32
+ },
+ "passed": true,
+ "physics": {
+  "0.2": {
+   "actions": 8,
+   "first_disagreement": {
+    "action": 1,
+    "cpu_N": 42.00642583579405,
+    "device_N": 0.0,
+    "foot": 0,
+    "tick": 1,
+    "world": 5
+   },
+   "max_feedback_impulse_gap_Ns": 1.2130102944451877,
+   "max_foot_force_N": 603.9213256835938,
+   "max_position": 0.0011023098672361398,
+   "max_velocity": 0.19523877025597414,
+   "observations": 5120,
+   "positive_force_disagreements": 311,
+   "single_kernel_solve": true,
+   "worlds": 16
+  },
+  "0.4": {
+   "actions": 8,
+   "first_disagreement": {
+    "action": 2,
+    "cpu_N": 0.0,
+    "device_N": 102.29380798339844,
+    "foot": 1,
+    "tick": 2,
+    "world": 0
+   },
+   "max_feedback_impulse_gap_Ns": 0.974454050675822,
+   "max_foot_force_N": 515.8638305664062,
+   "max_position": 0.0011355741682064213,
+   "max_velocity": 0.33889870924314436,
+   "observations": 5120,
+   "positive_force_disagreements": 195,
+   "single_kernel_solve": true,
+   "worlds": 16
+  },
+  "0.5": {
+   "actions": 8,
+   "first_disagreement": {
+    "action": 2,
+    "cpu_N": 119.28011867122855,
+    "device_N": 0.0,
+    "foot": 1,
+    "tick": 1,
+    "world": 0
+   },
+   "max_feedback_impulse_gap_Ns": 0.9118626359289658,
+   "max_foot_force_N": 253.44879150390625,
+   "max_position": 0.001435980344647314,
+   "max_velocity": 0.29806584674725967,
+   "observations": 5120,
+   "positive_force_disagreements": 103,
+   "single_kernel_solve": true,
+   "worlds": 16
+  },
+  "1.0": {
+   "actions": 8,
+   "first_disagreement": {
+    "action": 4,
+    "cpu_N": 0.0,
+    "device_N": 46.23131561279297,
+    "foot": 2,
+    "tick": 2,
+    "world": 8
+   },
+   "max_feedback_impulse_gap_Ns": 0.6038071070292832,
+   "max_foot_force_N": 287.93971787476585,
+   "max_position": 0.0005799516969734464,
+   "max_velocity": 0.3877910115788781,
+   "observations": 5120,
+   "positive_force_disagreements": 35,
+   "single_kernel_solve": true,
+   "worlds": 16
+  },
+  "2.0": {
+   "actions": 8,
+   "first_disagreement": {
+    "action": 6,
+    "cpu_N": 31.08479070988099,
+    "device_N": 0.0,
+    "foot": 2,
+    "tick": 0,
+    "world": 6
+   },
+   "max_feedback_impulse_gap_Ns": 0.007433136966394088,
+   "max_foot_force_N": 70.77581024169922,
+   "max_position": 0.0003399712435725455,
+   "max_velocity": 0.013156983265616429,
+   "observations": 5120,
+   "positive_force_disagreements": 3,
+   "single_kernel_solve": true,
+   "worlds": 16
+  }
+ },
+ "program": "a21f23eb1246405d844ac7bd0dfdab89511274009a9d87d866dc5ce1636a5fb9",
+ "schedule": {
+  "compared": 46080,
+  "different": 0
+ },
+ "schema": "rf.wide.check.v1",
+ "scope": "Learner and position preflight. Force diagnostics do not establish physical equivalence."
+}

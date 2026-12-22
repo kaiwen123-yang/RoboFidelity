@@ -1,0 +1,76 @@
+{
+  "evidence": {
+    "a/step-cpu.npz": "6965b90f77910701372f10c7a2fee8e0d3dc0114e9b31b5655b204efbbce59b3",
+    "cpu.json": "eeae070caded406b7ce6c0a6c110ebd3412e006879e772aae8ab4ee2109a56f8",
+    "device/plan.json": "f37e3479f1f46dd462863c76c9b7ffbc23f7b1c682cc95ea63572b7540e55efd",
+    "gates/bridge.json": "82bc49d63985d6e6c6390698a43e78260148b5878e9f95b8456d08fe20da07b9",
+    "probe/judge-rows.json": "84c8d456654fca60639337c3f83760c30b8c9441ad7ce470f86df13913daad24",
+    "r2/ck/index.json": "59dc5dab3a1e828398ada72f09a1166478edc65db9522d9b15307d46445a628d"
+  },
+  "probes": {
+    "paired40": {
+      "pins": {
+        "scripts/p03/cmd_common.py": "4d9aa4aae22fa7b56c37977d738fbc5f909af815e65c012e983d04cca5af78ff",
+        "scripts/p06/support.py": "5054df14bf3a9a379716e9d01bf5a2c6a99e1633bb195ae6f24f0ccad39486e7",
+        "scripts/p06/train.py": "3699b19d85bbe5f4ce9ee5403eee9fbfa9d188ab82d364080b81d17e00e3fa63",
+        "scripts/p07/gait.py": "e9b4dbaf8f483b608e4cbb757c9b393310374e6cf7e553ef47ce0e8b98aaecd8",
+        "scripts/p07/objectives.py": "28e7bdfea6a010d42fe010585bee663893c361c9c1cc2a955eb2b219dfaeb33d",
+        "scripts/p08/v3_solver_test.py": "3e7b93ccf2da2b66f57a90ebf9bbebe95ac9a373ac54346401a921e1eff5a61d",
+        "tools/rf_wide.py": "a21f23eb1246405d844ac7bd0dfdab89511274009a9d87d866dc5ce1636a5fb9"
+      },
+      "run": "4ddff36c30431ce26d22be7cb43c4d924ef449a71a6c355bf1c8b33b443fa28a",
+      "single_kernel_solve": false,
+      "substeps_per_action": 20,
+      "versions": [
+        "4.0.0",
+        "4.0.0",
+        "1.20.0",
+        "2.8.0+cu128"
+      ],
+      "worlds": 4096
+    },
+    "paired42": {
+      "pins": {
+        "scripts/p03/cmd_common.py": "4d9aa4aae22fa7b56c37977d738fbc5f909af815e65c012e983d04cca5af78ff",
+        "scripts/p06/support.py": "5054df14bf3a9a379716e9d01bf5a2c6a99e1633bb195ae6f24f0ccad39486e7",
+        "scripts/p06/train.py": "3699b19d85bbe5f4ce9ee5403eee9fbfa9d188ab82d364080b81d17e00e3fa63",
+        "scripts/p07/gait.py": "e9b4dbaf8f483b608e4cbb757c9b393310374e6cf7e553ef47ce0e8b98aaecd8",
+        "scripts/p07/objectives.py": "28e7bdfea6a010d42fe010585bee663893c361c9c1cc2a955eb2b219dfaeb33d",
+        "scripts/p08/v3_solver_test.py": "3e7b93ccf2da2b66f57a90ebf9bbebe95ac9a373ac54346401a921e1eff5a61d",
+        "tools/rf_wide.py": "a21f23eb1246405d844ac7bd0dfdab89511274009a9d87d866dc5ce1636a5fb9"
+      },
+      "run": "99144e0ac071a01665268f41c5a5abaa9272649ebd51d82c6cd2cab1f4a75f24",
+      "single_kernel_solve": true,
+      "substeps_per_action": 20,
+      "versions": [
+        "4.2.0",
+        "4.2.0",
+        "1.20.0",
+        "2.8.0+cu128"
+      ],
+      "worlds": 4096
+    },
+    "softer": {
+      "pins": {
+        "scripts/p03/cmd_common.py": "4d9aa4aae22fa7b56c37977d738fbc5f909af815e65c012e983d04cca5af78ff",
+        "scripts/p06/support.py": "5054df14bf3a9a379716e9d01bf5a2c6a99e1633bb195ae6f24f0ccad39486e7",
+        "scripts/p06/train.py": "3699b19d85bbe5f4ce9ee5403eee9fbfa9d188ab82d364080b81d17e00e3fa63",
+        "scripts/p07/gait.py": "e9b4dbaf8f483b608e4cbb757c9b393310374e6cf7e553ef47ce0e8b98aaecd8",
+        "scripts/p07/objectives.py": "28e7bdfea6a010d42fe010585bee663893c361c9c1cc2a955eb2b219dfaeb33d",
+        "scripts/p08/v3_solver_test.py": "3e7b93ccf2da2b66f57a90ebf9bbebe95ac9a373ac54346401a921e1eff5a61d",
+        "tools/rf_wide.py": "a21f23eb1246405d844ac7bd0dfdab89511274009a9d87d866dc5ce1636a5fb9"
+      },
+      "run": "78c29a730e71909108dafe9d22287f0fb72d212dc625ecc72df6e8f3b0231d81",
+      "single_kernel_solve": true,
+      "substeps_per_action": 20,
+      "versions": [
+        "4.2.0",
+        "4.2.0",
+        "1.20.0",
+        "2.8.0+cu128"
+      ],
+      "worlds": 4096
+    }
+  },
+  "scope": "Correctness only, shared GPU. No long runs."
+}

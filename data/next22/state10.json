@@ -1,0 +1,72 @@
+{
+ "actors": {
+  "again": "ce3266ec07d0fd03e0de1c8b5f6b9315f3b11a68237e1f3bb23be90c4e72fc72",
+  "first": "ce3266ec07d0fd03e0de1c8b5f6b9315f3b11a68237e1f3bb23be90c4e72fc72",
+  "moved": "ce3266ec07d0fd03e0de1c8b5f6b9315f3b11a68237e1f3bb23be90c4e72fc72",
+  "partners": "ce3266ec07d0fd03e0de1c8b5f6b9315f3b11a68237e1f3bb23be90c4e72fc72",
+  "restart": "ce3266ec07d0fd03e0de1c8b5f6b9315f3b11a68237e1f3bb23be90c4e72fc72"
+ },
+ "determinism": "constraint",
+ "device": "cuda",
+ "dt_ms": 1.0,
+ "equal": {
+  "again": true,
+  "first": true,
+  "moved": true,
+  "partners": true,
+  "restart": true
+ },
+ "passed": true,
+ "schema": "rf.wide.audit.v1",
+ "slots": 4,
+ "states": {
+  "again": {
+   "adam": "f6e35a3ca52a056261c3afd3bf4c3fdbccd2682ccbab0768ea68919e25f404aa",
+   "feedback": "5e74e4146282a5c8b6b52e846b92ccb4429d62e5ec19bc9a22f47852fad73616",
+   "history": "15c6f7c8d49898ceffae6d9617ed133ee5eca0912b73b4304eb72a3167888546",
+   "learner": "6e84fb6377a033f2484ef2410f491bc25a50f33f9e00a04948e56fef8893abba",
+   "physics": "63698005371bf306d3205e1ed21905d4a7fe2a67a61fa107506fa7b4dc0353dd",
+   "rng": "c821782ac569e7886e0b8d2b888b29c992591c2ad05caf222525cce94086ac73",
+   "task": "c0bc7afb1c140c64daf65fe0f32b1bfec11c51070589c56edea6c4f4743b55df"
+  },
+  "first": {
+   "adam": "f6e35a3ca52a056261c3afd3bf4c3fdbccd2682ccbab0768ea68919e25f404aa",
+   "feedback": "5e74e4146282a5c8b6b52e846b92ccb4429d62e5ec19bc9a22f47852fad73616",
+   "history": "15c6f7c8d49898ceffae6d9617ed133ee5eca0912b73b4304eb72a3167888546",
+   "learner": "6e84fb6377a033f2484ef2410f491bc25a50f33f9e00a04948e56fef8893abba",
+   "physics": "63698005371bf306d3205e1ed21905d4a7fe2a67a61fa107506fa7b4dc0353dd",
+   "rng": "c821782ac569e7886e0b8d2b888b29c992591c2ad05caf222525cce94086ac73",
+   "task": "c0bc7afb1c140c64daf65fe0f32b1bfec11c51070589c56edea6c4f4743b55df"
+  },
+  "moved": {
+   "adam": "f6e35a3ca52a056261c3afd3bf4c3fdbccd2682ccbab0768ea68919e25f404aa",
+   "feedback": "5e74e4146282a5c8b6b52e846b92ccb4429d62e5ec19bc9a22f47852fad73616",
+   "history": "15c6f7c8d49898ceffae6d9617ed133ee5eca0912b73b4304eb72a3167888546",
+   "learner": "6e84fb6377a033f2484ef2410f491bc25a50f33f9e00a04948e56fef8893abba",
+   "physics": "63698005371bf306d3205e1ed21905d4a7fe2a67a61fa107506fa7b4dc0353dd",
+   "rng": "c821782ac569e7886e0b8d2b888b29c992591c2ad05caf222525cce94086ac73",
+   "task": "c0bc7afb1c140c64daf65fe0f32b1bfec11c51070589c56edea6c4f4743b55df"
+  },
+  "partners": {
+   "adam": "f6e35a3ca52a056261c3afd3bf4c3fdbccd2682ccbab0768ea68919e25f404aa",
+   "feedback": "5e74e4146282a5c8b6b52e846b92ccb4429d62e5ec19bc9a22f47852fad73616",
+   "history": "15c6f7c8d49898ceffae6d9617ed133ee5eca0912b73b4304eb72a3167888546",
+   "learner": "6e84fb6377a033f2484ef2410f491bc25a50f33f9e00a04948e56fef8893abba",
+   "physics": "63698005371bf306d3205e1ed21905d4a7fe2a67a61fa107506fa7b4dc0353dd",
+   "rng": "c821782ac569e7886e0b8d2b888b29c992591c2ad05caf222525cce94086ac73",
+   "task": "c0bc7afb1c140c64daf65fe0f32b1bfec11c51070589c56edea6c4f4743b55df"
+  },
+  "restart": {
+   "adam": "f6e35a3ca52a056261c3afd3bf4c3fdbccd2682ccbab0768ea68919e25f404aa",
+   "feedback": "5e74e4146282a5c8b6b52e846b92ccb4429d62e5ec19bc9a22f47852fad73616",
+   "history": "15c6f7c8d49898ceffae6d9617ed133ee5eca0912b73b4304eb72a3167888546",
+   "learner": "6e84fb6377a033f2484ef2410f491bc25a50f33f9e00a04948e56fef8893abba",
+   "physics": "63698005371bf306d3205e1ed21905d4a7fe2a67a61fa107506fa7b4dc0353dd",
+   "rng": "c821782ac569e7886e0b8d2b888b29c992591c2ad05caf222525cce94086ac73",
+   "task": "c0bc7afb1c140c64daf65fe0f32b1bfec11c51070589c56edea6c4f4743b55df"
+  }
+ },
+ "target": 979001,
+ "updates": 4,
+ "worlds": 512
+}

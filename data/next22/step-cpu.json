@@ -1,0 +1,160 @@
+{
+ "schema": "rf.fast.cpu.v1",
+ "one_step": {
+  "0.2": {
+   "double": {
+    "median": 9.171829962184574e-14,
+    "p99": 2.903591524070491e-06,
+    "max": 0.0002161116399653773,
+    "share_over_1e_4": 5.208333333333334e-05,
+    "steps": 19200
+   },
+   "single": {
+    "median": 5.0374159850374856e-06,
+    "p99": 4.705276550150907e-05,
+    "max": 0.19135515219604726,
+    "share_over_1e_4": 0.0036979166666666666,
+    "steps": 19200
+   },
+   "steps_with_other_contacts": 0
+  },
+  "0.4": {
+   "double": {
+    "median": 1.6370238498097933e-13,
+    "p99": 5.520925935760268e-06,
+    "max": 2.0598935373650207e-05,
+    "share_over_1e_4": 0.0,
+    "steps": 9600
+   },
+   "single": {
+    "median": 9.822178099676976e-06,
+    "p99": 8.516529121222312e-05,
+    "max": 0.43523022692134117,
+    "share_over_1e_4": 0.0075,
+    "steps": 9600
+   },
+   "steps_with_other_contacts": 0
+  },
+  "0.5": {
+   "double": {
+    "median": 2.0802630451566273e-13,
+    "p99": 6.971523329758478e-06,
+    "max": 5.188725372451408e-05,
+    "share_over_1e_4": 0.0,
+    "steps": 7680
+   },
+   "single": {
+    "median": 1.2204903819978963e-05,
+    "p99": 0.00010530726766181055,
+    "max": 0.23663723803671005,
+    "share_over_1e_4": 0.010416666666666666,
+    "steps": 7680
+   },
+   "steps_with_other_contacts": 0
+  },
+  "1": {
+   "double": {
+    "median": 3.575750806561473e-13,
+    "p99": 1.2981020941618688e-05,
+    "max": 6.967495364401666e-05,
+    "share_over_1e_4": 0.0,
+    "steps": 3840
+   },
+   "single": {
+    "median": 2.3423254997267072e-05,
+    "p99": 0.00029723780844939353,
+    "max": 0.49246071610199005,
+    "share_over_1e_4": 0.03723958333333333,
+    "steps": 3840
+   },
+   "steps_with_other_contacts": 0
+  },
+  "2": {
+   "double": {
+    "median": 1.0088888058312762e-11,
+    "p99": 2.7161513451834872e-05,
+    "max": 0.00014591626544369074,
+    "share_over_1e_4": 0.0005208333333333333,
+    "steps": 1920
+   },
+   "single": {
+    "median": 2.168840382318904e-05,
+    "p99": 0.0015542877328389478,
+    "max": 0.00879309001322004,
+    "share_over_1e_4": 0.0953125,
+    "steps": 1920
+   },
+   "steps_with_other_contacts": 0
+  }
+ },
+ "rollout": {
+  "0.2": {
+   "actions": 20,
+   "median_pose_gap": {
+    "double": 4.184418088504227e-05,
+    "single": 0.00036654489122073253
+   },
+   "microseconds_per_step": {
+    "mujoco_c": 29.8750534420833,
+    "double": 7.106876117177308,
+    "single": 7.47612165287137
+   }
+  },
+  "0.4": {
+   "actions": 20,
+   "median_pose_gap": {
+    "double": 6.100098237996066e-08,
+    "single": 0.0004823732265956948
+   },
+   "microseconds_per_step": {
+    "mujoco_c": 36.673823138698936,
+    "double": 8.953074226155877,
+    "single": 9.31025086902082
+   }
+  },
+  "0.5": {
+   "actions": 20,
+   "median_pose_gap": {
+    "double": 6.98375944743583e-08,
+    "single": 0.0004061873149753259
+   },
+   "microseconds_per_step": {
+    "mujoco_c": 36.28278645919636,
+    "double": 8.983450243249536,
+    "single": 9.104995988309383
+   }
+  },
+  "1": {
+   "actions": 20,
+   "median_pose_gap": {
+    "double": 7.448962990874719e-08,
+    "single": 1.179433940068364e-06
+   },
+   "microseconds_per_step": {
+    "mujoco_c": 40.045896894298494,
+    "double": 10.035427403636277,
+    "single": 10.056773317046463
+   }
+  },
+  "2": {
+   "actions": 20,
+   "median_pose_gap": {
+    "double": 1.199828783780008e-07,
+    "single": 1.6598393852004442e-06
+   },
+   "microseconds_per_step": {
+    "mujoco_c": 47.73108987137675,
+    "double": 12.259958311915398,
+    "single": 12.128414819017053
+   }
+  }
+ },
+ "passed": true,
+ "sources": {
+  "robofidelity/go2_fast.h": "d8654e735600042c3c6cf2660ec248b7807f882af03d734a32508fd0155ad6c5",
+  "robofidelity/go2_fast_fill.h": "cdf22d0e6e22a44b1ce294dc46dec31970fa9f12b478b74a2b70480e202ec59c",
+  "robofidelity/go2_fast.cpp": "6e93901472734acf55ae412a45fadfcac0f91b1f071b7827a47148b88f484309",
+  "robofidelity/go2_fast.cu": "303a70ae395528fcdf134d95fad2704eb71385210f70a86395c8397ee13cf705",
+  "robofidelity/go2_fast.py": "ec059232b3e5e75b9580db1cf8660cdbb79fcece75c71313327bc303de45bb16"
+ }
+}

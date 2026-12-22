@@ -1,0 +1,101 @@
+{
+ "schema": "rf.fast.gpu.v1",
+ "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "arch": "sm_120",
+ "against_cpu": {
+  "10": {
+   "median": 1.1920928955078125e-07,
+   "p99": 0.00012569665908813483,
+   "max": 0.00016486644744873047,
+   "share_over_1e_4": 0.015625,
+   "steps": 192,
+   "what": "pose after one action, GPU against CPU, both single precision"
+  },
+  "5": {
+   "median": 1.1920928955078125e-07,
+   "p99": 0.00014022456482052823,
+   "max": 0.0002092123031616211,
+   "share_over_1e_4": 0.026041666666666668,
+   "steps": 192,
+   "what": "pose after one action, GPU against CPU, both single precision"
+  },
+  "2": {
+   "median": 2.384185791015625e-07,
+   "p99": 0.00015826821327209487,
+   "max": 0.00023090839385986328,
+   "share_over_1e_4": 0.015625,
+   "steps": 192,
+   "what": "pose after one action, GPU against CPU, both single precision"
+  },
+  "1": {
+   "median": 2.384185791015625e-07,
+   "p99": 2.359449863433874e-05,
+   "max": 0.0013089776039123535,
+   "share_over_1e_4": 0.010416666666666666,
+   "steps": 192,
+   "what": "pose after one action, GPU against CPU, both single precision"
+  }
+ },
+ "ms_per_action": {},
+ "repeat": {
+  "10": true,
+  "5": true,
+  "2": true,
+  "1": true
+ },
+ "private": {
+  "worlds": 4096,
+  "controls": [
+   [
+    10,
+    30,
+    1e-08
+   ],
+   [
+    5,
+    12,
+    1e-08
+   ],
+   [
+    4,
+    30,
+    1e-08
+   ],
+   [
+    2,
+    10,
+    1e-06
+   ],
+   [
+    1,
+    8,
+    1e-08
+   ]
+  ],
+  "mismatches": [],
+  "repeat": true,
+  "finite_and_guarded": true,
+  "near_plane": 0,
+  "fields": [
+   "q",
+   "v",
+   "warm",
+   "velocity",
+   "position",
+   "force",
+   "clearance",
+   "newton"
+  ],
+  "scope": "Execution identity only. Collision fallback and control qualification remain separate."
+ },
+ "passed": true,
+ "timed": false,
+ "scope": "Numerical pilot only. General contacts and full E12 are separate.",
+ "sources": {
+  "robofidelity/go2_fast.h": "d8654e735600042c3c6cf2660ec248b7807f882af03d734a32508fd0155ad6c5",
+  "robofidelity/go2_fast_fill.h": "cdf22d0e6e22a44b1ce294dc46dec31970fa9f12b478b74a2b70480e202ec59c",
+  "robofidelity/go2_fast.cpp": "6e93901472734acf55ae412a45fadfcac0f91b1f071b7827a47148b88f484309",
+  "robofidelity/go2_fast.cu": "a33538185b0fdd35ace289335feab3b560754b1532c6fba29c441ad227d115be",
+  "robofidelity/go2_fast.py": "ec059232b3e5e75b9580db1cf8660cdbb79fcece75c71313327bc303de45bb16"
+ }
+}

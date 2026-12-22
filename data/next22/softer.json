@@ -1,0 +1,159 @@
+{
+ "blocks": "9b253916533de4a3b3255755550dc22f8db8b26c47f26283bd48a9874c5863c3",
+ "learners": {
+  "978701": {
+   "checkpoint": {
+    "actor": "79c42a42cb820714820ab0f405a42ca2cb59c077f23dd6a790964cf1a08fd3cc",
+    "name": "update-000002.pt",
+    "sha256": "781d3ae83378405d29940cd8128d0175d6a63325f0d2a21a50f50482b902321f"
+   },
+   "init": "ded0a52ee3c264a309541a284852ab9df64f342755cf8a7a53b601282a43fef9",
+   "slot": 0,
+   "tick": 2,
+   "totals": {
+    "exchanges": 4.0,
+    "falls": 0.0,
+    "joint_limits": 0.0,
+    "warned": 0.0
+   },
+   "update": 2
+  },
+  "978702": {
+   "checkpoint": {
+    "actor": "f19da53a13fe113ec548fc257b9eb34814709cf27d04887e919c55fc270c87c4",
+    "name": "update-000002.pt",
+    "sha256": "b699e17603f29509f34a25f051d09be678f21deada71a692c155dc46eb2a56a7"
+   },
+   "init": "d3c53b134a099a593b43774442b089663f48a27ec24db020bc1cf48caec302eb",
+   "slot": 1,
+   "tick": 2,
+   "totals": {
+    "exchanges": 6.0,
+    "falls": 0.0,
+    "joint_limits": 0.0,
+    "warned": 0.0
+   },
+   "update": 2
+  },
+  "978703": {
+   "checkpoint": {
+    "actor": "6d7562e65d176770438040059319a1184402d723ee185c5d86ed8113bb683ed1",
+    "name": "update-000002.pt",
+    "sha256": "7e5b612382e140a3c89d0d6911a8066046d3dbc43b2591cc6179ec42e7529222"
+   },
+   "init": "e6407c64d2cf5410ded9a8ce40dd989de9a00861d72bfa0f4fe79ec245bea044",
+   "slot": 2,
+   "tick": 2,
+   "totals": {
+    "exchanges": 10.0,
+    "falls": 0.0,
+    "joint_limits": 0.0,
+    "warned": 0.0
+   },
+   "update": 2
+  },
+  "978704": {
+   "checkpoint": {
+    "actor": "f354dfca7a8ece1864dcbd42a3ee750686d57babd319b3e221022885ab4f799d",
+    "name": "update-000002.pt",
+    "sha256": "2aefd2faec4df3d464f5a12ac24d240509d6133fd367b8a31c7f9ee6cadcbf30"
+   },
+   "init": "93075064a200962d530a834b096845c580c460aaee8f1c0e923dc5ded0adc728",
+   "slot": 3,
+   "tick": 2,
+   "totals": {
+    "exchanges": 11.0,
+    "falls": 0.0,
+    "joint_limits": 0.0,
+    "warned": 0.0
+   },
+   "update": 2
+  },
+  "978705": {
+   "checkpoint": {
+    "actor": "6b67406537a045ceac57b772f2490e36d598486020ddb472e8e0e61fa5b7d448",
+    "name": "update-000002.pt",
+    "sha256": "4bc80a0e398434e4a6707260e885508d20a19a9cbedebd07c55c5882fadd75c5"
+   },
+   "init": "844c6ac432c209e8a11493d80a83bc7323b75719881302684a070c762cd591c0",
+   "slot": 4,
+   "tick": 2,
+   "totals": {
+    "exchanges": 9.0,
+    "falls": 0.0,
+    "joint_limits": 0.0,
+    "warned": 0.0
+   },
+   "update": 2
+  },
+  "978706": {
+   "checkpoint": {
+    "actor": "64da921762fffcfc8ac03810ac4f845fa4403a199ecd552b286f7492d148ee34",
+    "name": "update-000002.pt",
+    "sha256": "dfac570c216c73b87a34ac6edcb8907bdcc313ed30a812110fa489a12ea0c563"
+   },
+   "init": "b078977fa965a346b9154fa1b9a374cf7d468f239d461c43d5d4d70b78f6a575",
+   "slot": 5,
+   "tick": 2,
+   "totals": {
+    "exchanges": 8.0,
+    "falls": 0.0,
+    "joint_limits": 0.0,
+    "warned": 0.0
+   },
+   "update": 2
+  },
+  "978707": {
+   "checkpoint": {
+    "actor": "2a6ad23762e2f55c4a86037712aaa38e92ef832033947b094e3714f6d221e18b",
+    "name": "update-000002.pt",
+    "sha256": "c0dce2f604644abf1e06f90a5c15488172b0d4d2882ce9ef58d032377a86abb4"
+   },
+   "init": "7ee46f3407ad0afd4160f6c39c44668e796d40aedd08a08d9b8bde7ec42dc795",
+   "slot": 6,
+   "tick": 2,
+   "totals": {
+    "exchanges": 3.0,
+    "falls": 0.0,
+    "joint_limits": 0.0,
+    "warned": 0.0
+   },
+   "update": 2
+  },
+  "978708": {
+   "checkpoint": {
+    "actor": "445b22a69c5bdc6a53ff610b6cf7f87bc9248539e0705b91184f3e2c4d440113",
+    "name": "update-000002.pt",
+    "sha256": "5157058db4be197c40fad4223a02431b82649eccec003a6a4be5f511b66ef10b"
+   },
+   "init": "35982f86bfb3bb5d7c4199962294b9f17395f95145cbdef3c2ca15361942736c",
+   "slot": 7,
+   "tick": 2,
+   "totals": {
+    "exchanges": 5.0,
+    "falls": 0.0,
+    "joint_limits": 0.0,
+    "warned": 0.0
+   },
+   "update": 2
+  }
+ },
+ "loop_s": 5.071562845259905,
+ "median_update_s": {
+  "learn": 0.423490634188056,
+  "rollout": 2.08645011857152,
+  "save": 0.025121599435806274
+ },
+ "peak_mib": 320.072265625,
+ "process_s": 10.563332479447126,
+ "resumed": false,
+ "run": "78c29a730e71909108dafe9d22287f0fb72d212dc625ecc72df6e8f3b0231d81",
+ "schema": "rf.wide.v1",
+ "spent": {
+  "other": 0.0,
+  "rollout": 4.17290023714304,
+  "save": 0.05024319887161255,
+  "update": 0.846981268376112
+ },
+ "updates": 2
+}
