@@ -1,5 +1,6 @@
 """Small host-only regression checks. Device timing is a separate experiment."""
 import json
+import hashlib
 from pathlib import Path
 import random
 import unittest
@@ -9,6 +10,57 @@ BASE=Path(__file__).resolve().parents[1]/"data"
 
 
 class Resident(unittest.TestCase):
+    def test_cpu_receipts(self):
+        from tools import rf_exchange_audit as audit
+        root=BASE/"study22"
+        load=lambda n:json.loads((root/n).read_bytes())
+        sha=lambda n:hashlib.sha256((root/n).read_bytes()).hexdigest()
+        data=load("audit.json")
+        end=load("complete.json")
+        self.assertEqual(data["complete"],sha("complete.json"))
+        self.assertEqual(sha("design.json"),end["plan"])
+        self.assertEqual(sha("model.json"),load("design.json")["model"])
+        manifest=load("index.json")
+        local=load("readback.json")
+        self.assertEqual(len(local),4)
+        self.assertEqual(manifest["receipts"],end["receipts"])
+        self.assertEqual({s:h for asset in local.values() for s,h in asset["receipts"].items()},end["receipts"])
+        for name,r in local.items():
+            for attr in ("sha256","id","bytes"):
+                self.assertEqual(manifest["assets"][name][attr],r[attr])
+        groups=[]
+        for row in data["measurements"]:
+            arms={k:dict(changed=v["changes"],passed=v["success"],falls=v["falls"],limits=v["limit"],
+                         offered=0) for k,v in row["branches"].items()}
+            groups.append(dict(seed=row["seed"],order=row["order"],arms=arms))
+        reduced=plan.summary(groups)
+        self.assertEqual(reduced["contrast"],end["summary"]["contrast"])
+        for k,v in audit.evaluate(data["measurements"],reduced).items():self.assertEqual(data[k],v)
+        self.assertFalse(data["gate"])
+
+    def test_single_receipts(self):
+        root=BASE/"study22"
+        load=lambda n:json.loads((root/n).read_bytes())
+        sha=lambda n:hashlib.sha256((root/n).read_bytes()).hexdigest()
+        extra=load("single-receipt.json")
+        for k in ("id","sha256"):self.assertEqual(extra[k],load("single-readback.json")[k])
+        old=load("support.json")
+        new=load("single.json")
+        self.assertEqual(new["registration"],sha("single-plan.json"))
+        self.assertEqual(len(new["hashes"]),8)
+        self.assertEqual(len(extra["members"]),19)
+        for k,v in new["hashes"].items():self.assertEqual(extra["members"]["cpu/"+k+".json"],v)
+        for k in ["support.json","single.json"]:self.assertEqual(extra["members"]["results/"+k],sha(k))
+        values=new["outcomes"]
+        seen={str(r["seed"]):r["outcome"] for r in old["rows"] if r["baseline"]!=r["proposal"]}
+        self.assertEqual(values.keys(),seen.keys())
+        for s,v in seen.items():
+            if v is not None:self.assertEqual(values[s],v)
+        from statistics import mean
+        tails=[plan.prior.label(v) for v in values.values()]
+        self.assertEqual(list(map(mean,zip(*tails))),new["changed"]["means"])
+        self.assertEqual(sum(all(a>0 and b<=0 for a,b in v) for v in values.values()),new["changed"]["unanimous"])
+
     def test_handoffs(self):
         data=json.loads((BASE/"study22/replay.json").read_bytes())
         for name,row in data["schedules"].items():
