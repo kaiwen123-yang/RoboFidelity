@@ -82,7 +82,8 @@
     "dated_status": "logs/daily/README.md",
     "keep_queues": [
       "next22",
-      "cross22"
+      "cross22",
+      "route22"
     ],
     "closed_boundaries": [
       "behave18:c04",
@@ -137,13 +138,24 @@
           "gpu_idle": true
         },
         "includes_long_E12": false
+      },
+      "route22": {
+        "source": "docs/route22.md",
+        "registration": "data/route22/registration.json",
+        "device": {
+          "learn": 12,
+          "physics": 12,
+          "mix": 48,
+          "total": 72
+        },
+        "requires": {
+          "upstream": "cross22/bench/lanes-complete.json",
+          "field": "plan",
+          "equals_sha256_of": "cross22/bench/plan.json",
+          "gpu_idle": true
+        },
+        "long_training": false
       }
-    },
-    "proposal_only": {
-      "source": "docs/acceleration-design22.md",
-      "registered": false,
-      "width_first_difference": 24,
-      "mixed_execution": 48
     },
     "historical_design_only": "config/rf_study.json",
     "phases": [

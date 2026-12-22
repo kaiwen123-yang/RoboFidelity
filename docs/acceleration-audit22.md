@@ -1,6 +1,6 @@
 # 从 4.74 倍整卡吞吐到跨机器人合格交付
 
-2026 年 12 月 22 日，D57 历史试验与 D54 实测复核。研究依据为 [53979ed](https://github.com/kaiwen123-yang/RoboFidelity/tree/53979edae02e3ba883dbb6e483e2e037647ff219) 的[研究定位](../RESEARCH.md)、[验收配置](../config/acceleration.json)、[计划](plan.md)和[接续说明](handoff.md)。本报告只分析已有运行。文末链接的[后续实验建议](acceleration-design22.md)未登记、未部署，不改变正在执行的协议。
+2026 年 12 月 22 日，D57 历史试验与 D54 实测复核。研究依据为 [53979ed](https://github.com/kaiwen123-yang/RoboFidelity/tree/53979edae02e3ba883dbb6e483e2e037647ff219) 的[研究定位](../RESEARCH.md)、[验收配置](../config/acceleration.json)、[计划](plan.md)和[接续说明](handoff.md)。本报告只分析已有运行。文末链接的[后续实验建议](acceleration-design22.md)在复盘时尚未登记。后续获批的 72 项已另立 [route22](route22.md)，旧协议未改。
 
 **研发可以继续。当前优先查清同一份学习任务换批宽后为什么产生不同权重，并找出各机型最快的合格固定档。** 前者决定调度器能否随时换宽，后者决定逐世界选择还有多少真实价值。此时扩大旧选择器的训练规模，仍回答不了这两个问题。
 
