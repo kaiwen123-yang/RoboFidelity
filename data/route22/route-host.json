@@ -1,0 +1,138 @@
+{
+  "history": "86117505da9b0470b2e29e822aa93ffebbe882548841f64660cb06f993395d85",
+  "scope": "Host reference of stable private partition. Warp composition only, no CUDA timing or device verification.",
+  "rows": [
+    {
+      "n": 4096,
+      "condition": "stride",
+      "slots": 8,
+      "high": 1024,
+      "mixed": 128,
+      "total": 128,
+      "after_mixed": 0,
+      "roundtrip": true,
+      "mask_sha256": "b33dd739a3b1d1e659a638b318bdcfbaed8eb8cca224dbf0a76e9e1a81db57bc"
+    },
+    {
+      "n": 4096,
+      "condition": "cluster",
+      "slots": 8,
+      "high": 1024,
+      "mixed": 0,
+      "total": 128,
+      "after_mixed": 0,
+      "roundtrip": true,
+      "mask_sha256": "4d9eaed98e022faa580ba75af059e00802c624a323a28c60d5bcda9a482031a6"
+    },
+    {
+      "n": 4096,
+      "condition": "early",
+      "slots": 8,
+      "high": 1024,
+      "mixed": 128,
+      "total": 128,
+      "after_mixed": 0,
+      "roundtrip": true,
+      "mask_sha256": "b6affe32b54d4574aa35a61040a15a9420356921ec09adcc95ae9ad022083155"
+    },
+    {
+      "n": 4096,
+      "condition": "late",
+      "slots": 8,
+      "high": 1024,
+      "mixed": 128,
+      "total": 128,
+      "after_mixed": 0,
+      "roundtrip": true,
+      "mask_sha256": "4e485fca87ca5be310a182778e8691f2769d74440b076ad84ee56ab7e2b31659"
+    },
+    {
+      "n": 16384,
+      "condition": "stride",
+      "slots": 32,
+      "high": 4096,
+      "mixed": 512,
+      "total": 512,
+      "after_mixed": 0,
+      "roundtrip": true,
+      "mask_sha256": "ea6bed229e52e1b8a6b4529a458abc8ad644c1502bd2389b2b99278bf1b22134"
+    },
+    {
+      "n": 16384,
+      "condition": "cluster",
+      "slots": 32,
+      "high": 4096,
+      "mixed": 0,
+      "total": 512,
+      "after_mixed": 0,
+      "roundtrip": true,
+      "mask_sha256": "3b6ac0f112a66f351aace11dca6e16aebb5203ea4e0d08c6d6532269d44c2581"
+    },
+    {
+      "n": 16384,
+      "condition": "early",
+      "slots": 32,
+      "high": 4096,
+      "mixed": 512,
+      "total": 512,
+      "after_mixed": 0,
+      "roundtrip": true,
+      "mask_sha256": "3a6ca6e5965ca6cfe52c3e0e67e30894ded6308cb1384273945ed99e8e9eb669"
+    },
+    {
+      "n": 16384,
+      "condition": "late",
+      "slots": 32,
+      "high": 4096,
+      "mixed": 511,
+      "total": 512,
+      "after_mixed": 0,
+      "roundtrip": true,
+      "mask_sha256": "3bf030793f7c284d0034cec9084c2d02ad8063906f5b25e9946869d57c2435b0"
+    },
+    {
+      "n": 32768,
+      "condition": "stride",
+      "slots": 64,
+      "high": 8192,
+      "mixed": 1024,
+      "total": 1024,
+      "after_mixed": 0,
+      "roundtrip": true,
+      "mask_sha256": "20991320440caacea16b70e9f59131dae5c3de673bb8330d6680fc5332af196f"
+    },
+    {
+      "n": 32768,
+      "condition": "cluster",
+      "slots": 64,
+      "high": 8192,
+      "mixed": 0,
+      "total": 1024,
+      "after_mixed": 0,
+      "roundtrip": true,
+      "mask_sha256": "edae1651121434ba9d75a5375a9f8e6cfa86a074eaa1f2cd9d35b8bcdc3709cb"
+    },
+    {
+      "n": 32768,
+      "condition": "early",
+      "slots": 64,
+      "high": 8192,
+      "mixed": 1024,
+      "total": 1024,
+      "after_mixed": 0,
+      "roundtrip": true,
+      "mask_sha256": "ae2e067baab690a4c46f41e415c1f409406d6994c5accfd896230d6381b2ed52"
+    },
+    {
+      "n": 32768,
+      "condition": "late",
+      "slots": 64,
+      "high": 8192,
+      "mixed": 1023,
+      "total": 1024,
+      "after_mixed": 0,
+      "roundtrip": true,
+      "mask_sha256": "a5449ed2888fbe4f40820754e214db596000aee7bb79b1c45f992f36cf6b0b90"
+    }
+  ]
+}

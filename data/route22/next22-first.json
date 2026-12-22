@@ -1,0 +1,188 @@
+{
+  "plan": "f37e3479f1f46dd462863c76c9b7ffbc23f7b1c682cc95ea63572b7540e55efd",
+  "paired_seeds": [
+    "970001",
+    "970002",
+    "970003",
+    "970004",
+    "970005",
+    "970006",
+    "970007",
+    "970008"
+  ],
+  "updates": 128,
+  "worlds": 512,
+  "decisions_per_group": 16777216,
+  "scope": "First training block only. No E12 opened. Timing includes console output. Warned denotes a nonzero overflow field at a world-action, not solver iterations or unique falls.",
+  "groups": {
+    "b1-c10": {
+      "receipt": "7c4ca66a00b7dbbe493d85fc6e2b52735b036e2074020a15645abd9bb53a00aa",
+      "evidence": "635d05b67eb93a0b8a678aebdc305872f44faa025e1c8d80fa0275c07121cdac",
+      "process_s": 137.3777861557901,
+      "loop_s": 130.54767022654414,
+      "flags": {
+        "falls": 0,
+        "joint_limits": 0,
+        "warned": 5229415
+      },
+      "warned_fraction": 0.31169742345809937,
+      "console_bytes": 1347383720
+    },
+    "b1-c4": {
+      "receipt": "0647cf57fd5c70ddc6bb4c29d681dedb422645fdf4070257e1dca222469254e9",
+      "evidence": "1c97d07f6f7b024ea6093a799e54a1c900cff7250557c5c42b1c9590d3cd8a3a",
+      "process_s": 482.98837842419744,
+      "loop_s": 476.2342894487083,
+      "flags": {
+        "falls": 0,
+        "joint_limits": 0,
+        "warned": 16752596
+      },
+      "warned_fraction": 0.9985325336456299,
+      "console_bytes": 21922527146
+    },
+    "b1-c6": {
+      "receipt": "f759eda88d76f2c57a2d83ad1eaed3f3d5ed467dc7d9ae5eb2aa38002b549b47",
+      "evidence": "4fa082637e6cc02a2f0c4eec44344f0403d152100e290fe51a594fbc34aceca9",
+      "process_s": 315.9135199263692,
+      "loop_s": 309.039639454335,
+      "flags": {
+        "falls": 0,
+        "joint_limits": 0,
+        "warned": 15923976
+      },
+      "warned_fraction": 0.9491429328918457,
+      "console_bytes": 12435887397
+    },
+    "b1-c8": {
+      "receipt": "e918daa4cb63d40e0c2282a26ca7f3c08c7a33d65a1621bf4d3c83066617e638",
+      "evidence": "06b58f6379cc0e2628b8f17abaac223a0079b7ddeeeb3469dbd52197d1bc6e3b",
+      "process_s": 195.0582672096789,
+      "loop_s": 188.12709833309054,
+      "flags": {
+        "falls": 0,
+        "joint_limits": 0,
+        "warned": 11558924
+      },
+      "warned_fraction": 0.6889655590057373,
+      "console_bytes": 4869241605
+    },
+    "b1-d20": {
+      "receipt": "e20bcd94115163e325ed44c1b1166a5af03e33ea6c5dd8e3f76d150978ad700f",
+      "evidence": "742f4647ec6eb326eb57c705e9efbc1e847f2fd317258b842696a6767c811a49",
+      "process_s": 177.90609866008162,
+      "loop_s": 161.02988822758198,
+      "flags": {
+        "falls": 0,
+        "joint_limits": 0,
+        "warned": 0
+      },
+      "warned_fraction": 0,
+      "console_bytes": 1121
+    },
+    "b1-e02": {
+      "receipt": "7e3e6f82d98dbaeffcad6f3632687440bc5c3d6937a205ec7ecee9d2b4b4da2c",
+      "evidence": "66eb0cfe24388e53238605abe8d59bc4d6c494da3a90d4d416e7db1180e346aa",
+      "process_s": 385.05289959162474,
+      "loop_s": 377.63167579844594,
+      "flags": {
+        "falls": 0,
+        "joint_limits": 0,
+        "warned": 0
+      },
+      "warned_fraction": 0,
+      "console_bytes": 1117
+    },
+    "b1-e04": {
+      "receipt": "a73c9bbf5f4fcdea94e1e7f18716019233b13286274756492b64163034cfc5ba",
+      "evidence": "45d1d86efaca83097e9d9fc52109ea611a8dfe414554c3b40788d79082c6564f",
+      "process_s": 248.595211006701,
+      "loop_s": 241.73409931361675,
+      "flags": {
+        "falls": 0,
+        "joint_limits": 0,
+        "warned": 0
+      },
+      "warned_fraction": 0,
+      "console_bytes": 1116
+    },
+    "b1-e05": {
+      "receipt": "45000ebd0ab60d79bf92eef65393f446baf72d94641a7e20cc6510b2ea6521ff",
+      "evidence": "1f6f226eee4bede5ffda7c62a165bfbf2a019e99cd79f1f44b26f1e5edc364ea",
+      "process_s": 220.80992787703872,
+      "loop_s": 213.97176522761583,
+      "flags": {
+        "falls": 0,
+        "joint_limits": 0,
+        "warned": 0
+      },
+      "warned_fraction": 0,
+      "console_bytes": 1119
+    },
+    "b1-e10": {
+      "receipt": "e13c813767e8234d93fcc3a37bb1aec33c6ecff1ddee5026e1d4cfb0494708c1",
+      "evidence": "bd7f7b67906517223a994fc6c39e64a80569fd6b4e72f20519bc59fca352c465",
+      "process_s": 156.33835423365235,
+      "loop_s": 149.38731180503964,
+      "flags": {
+        "falls": 0,
+        "joint_limits": 0,
+        "warned": 0
+      },
+      "warned_fraction": 0,
+      "console_bytes": 1118
+    },
+    "b1-e20": {
+      "receipt": "eeb2383345f421cd7683d1abba45feaad5ec9fb6fcd189ad0a1e5f1b4b96cd7d",
+      "evidence": "ce5e6a54124e61cf50e16af26c0afba70722b25f4ea35ebbecbdb113907444f1",
+      "process_s": 124.16510920599103,
+      "loop_s": 117.44679330289364,
+      "flags": {
+        "falls": 0,
+        "joint_limits": 0,
+        "warned": 0
+      },
+      "warned_fraction": 0,
+      "console_bytes": 1119
+    },
+    "b1-n02": {
+      "receipt": "74a8c27dc22d24d2e6c12f9f892af62ba12829b788533669a0772a279de8db5b",
+      "evidence": "5726ae02a188062a11065975700fab0e7edebd48634a3dd33a42bb78258e0648",
+      "process_s": 381.4336872808635,
+      "loop_s": 373.97022742033005,
+      "flags": {
+        "falls": 0,
+        "joint_limits": 0,
+        "warned": 0
+      },
+      "warned_fraction": 0,
+      "console_bytes": 1118
+    },
+    "b1-shuffle": {
+      "receipt": "564269f01418668d87a65d98a22e444cf054ac9bc7785a22872724c9012c6ba8",
+      "evidence": "e70143a28374128eddc39e39fbd2f077d2a1ba1b3e83d3b053baa18cc0466639",
+      "process_s": 391.0546857826412,
+      "loop_s": 383.3046254888177,
+      "flags": {
+        "falls": 0,
+        "joint_limits": 0,
+        "warned": 0
+      },
+      "warned_fraction": 0,
+      "console_bytes": 1188
+    },
+    "b1-soft10": {
+      "receipt": "d5dcd6a8f8f93522bd7a44a03d0cccc55c3b5f201cd5071a1e0442af74fb00d0",
+      "evidence": "9ca302f3119d572498ac80d9af278a21e2327391e010cc7b43e5935b1e5f9dc8",
+      "process_s": 157.75749915093184,
+      "loop_s": 150.57198234274983,
+      "flags": {
+        "falls": 0,
+        "joint_limits": 0,
+        "warned": 0
+      },
+      "warned_fraction": 0,
+      "console_bytes": 1172
+    }
+  }
+}
