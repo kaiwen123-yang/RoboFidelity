@@ -52,3 +52,5 @@ Git 保存代码、计划、结果摘要和来源索引。模型、原始数组�
 ## 12 月 22 日的小规模验证
 
 原八批入口不变。D54 单独的 `study22` 只在 CPU 上执行登记的 12 个身份、4 个优化顺序、5 个同预算分支。`rf22_study` 的入口为 `tools/rf_exchange_study.py`，查看 `logs/study.txt`、`logs/study.rc`、`results/complete.json`。读取 [登记](../data/study22/design.json) 后再核对完成状态。若已有运行，勿重复启动。仅在原始材料完整且来源指纹一致时允许按缺项接续。新版 V3 驻留与 CUDA 双流入口只供小范围验证，不挂接原八批，不生成长期等待任务。详细证据见[当日日志](../logs/daily/2026-12-22.md)。
+
+`rf22_publish` 运行 `tools/rf_exchange_ship.py`，仅处理上述 CPU 研究，读回凭据见 `study22/upload/verified.json`。四个顺序及汇总件验完后自行退出。CPU 复核入口为 `tools/rf_resident_replay.py`，输入为第八批的六份 pool 和 sustained 记录。主机侧结果不作为 GPU 计时。原第五批筛选决定以 `fuse20/results/selection.json` 为准。
