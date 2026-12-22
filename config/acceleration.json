@@ -70,11 +70,12 @@
   },
   "current": {
     "platform": "Go2",
-    "study": "per_world_execution",
+    "study": "cross_robot_large_scale_training",
     "keep_queues": [
-      "behave18",
-      "balance20",
-      "joint20"
+      "behave18:c04",
+      "balance20:b01",
+      "next22",
+      "cross22"
     ],
     "deadline": null,
     "phases": [
@@ -83,6 +84,39 @@
       "timing",
       "paired_ppo",
       "independent_quality"
+    ],
+    "platforms": [
+      "Go2",
+      "G1",
+      "Franka"
+    ],
+    "platform_scope": "platform identifies the frozen Go2 E12 protocol only",
+    "parked": [
+      "fuse20",
+      "cost21",
+      "impact21",
+      "blend21"
     ]
+  },
+  "comparisons": {
+    "B0": "independent",
+    "B1": "v3_fixed_batch",
+    "B2": "fastest_qualified_batched_fixed",
+    "B3": "full_adaptive_dynamic"
+  },
+  "required_ratios": [
+    "B1/B0",
+    "B3/B0",
+    "B3/B1",
+    "B3/B2"
+  ],
+  "ratios_unit": "throughput_candidate_over_reference_or_inverse_time_to_same_quality",
+  "v3_history": {
+    "stage": "long-F",
+    "reference": "reference",
+    "path": "data/v3_long/summary.json",
+    "steady_gain": 4.737524076697537,
+    "paired_arms": 4,
+    "inherited_credit": false
   }
 }

@@ -1,0 +1,34 @@
+{
+  "commit": "a1fdbbd299fac0ac63c22b273f7eda270aed728b",
+  "files": {
+    "franka_emika_panda/LICENSE": {
+      "local": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+      "source": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
+    },
+    "franka_emika_panda/mjx_panda.xml": {
+      "local": "8b178f9116a38ead506728353e5f5ad0120519ff8bb37f691c4b759e76f45b8a",
+      "source": "0584e8f5e30a6b33125a9aeb6f03756490ad9fa0883563d1a24e6b8647662843"
+    },
+    "franka_emika_panda/mjx_scene.xml": {
+      "local": "f44dbff11270469ba74bef5ee4349d8e483f85d1c0c1e7883fc84aabb73be3f5",
+      "source": "f44dbff11270469ba74bef5ee4349d8e483f85d1c0c1e7883fc84aabb73be3f5"
+    },
+    "franka_emika_panda/mjx_single_cube.xml": {
+      "local": "333997ddcb065ff94871247fb2b96e1847119549bfba7a6db645fdb6cdc5199b",
+      "source": "333997ddcb065ff94871247fb2b96e1847119549bfba7a6db645fdb6cdc5199b"
+    },
+    "unitree_g1/LICENSE": {
+      "local": "98335465f43a20b5850e4651db6e74c4aa1e9fc8e8813d38f345178045c0da50",
+      "source": "98335465f43a20b5850e4651db6e74c4aa1e9fc8e8813d38f345178045c0da50"
+    },
+    "unitree_g1/g1_mjx.xml": {
+      "local": "37d4cefd54b9d98319736b7c4ea6eb10faca36ff92ad387e1e715c9637b78488",
+      "source": "34de7721f57df7e93e5f43251451018ba661fbfe34a62fb7bd79c69162fffebe"
+    },
+    "unitree_g1/scene_mjx.xml": {
+      "local": "3dc43a7ef6f232b60e4fb65a456c3b6aeb54afb141f2a45170cb522f81d0636c",
+      "source": "3dc43a7ef6f232b60e4fb65a456c3b6aeb54afb141f2a45170cb522f81d0636c"
+    }
+  },
+  "repository": "google-deepmind/mujoco_menagerie"
+}
