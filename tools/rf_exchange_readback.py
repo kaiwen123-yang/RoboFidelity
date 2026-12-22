@@ -63,6 +63,23 @@ def run(folder):
     if final.exists():
         assert len(verified)==4
         assert {k:h for r in verified.values() for k,h in r["receipts"].items()}==json.loads(final.read_bytes())["receipts"]
+    extra=folder/"single-receipt.json"
+    if extra.exists():
+        row=json.loads(extra.read_bytes())
+        remote=online[row["name"]]
+        assert (row["id"],row["bytes"],"sha256:"+row["sha256"])==(remote["id"],remote["size"],remote["digest"])
+        record=folder/"single-readback.json"
+        if not record.exists():
+            raw=gh("/assets/"+str(row["id"]),"-H","Accept: application/octet-stream")
+            assert len(raw)==row["bytes"] and hashlib.sha256(raw).hexdigest()==row["sha256"]
+            with zipfile.ZipFile(BytesIO(raw)) as z:
+                assert len(z.namelist())==len(row["members"])==19 and all(0<f.file_size<2**21 for f in z.infolist())
+                for name,h in row["members"].items():
+                    assert hashlib.sha256(z.read(name)).hexdigest()==h
+            with record.open("x",encoding="utf8",newline="\n") as f:
+                print(json.dumps(dict(method="full-readback",id=row["id"],sha256=row["sha256"],members=19)),file=f)
+        assert json.loads(record.read_bytes())["sha256"]==row["sha256"]
+        print(row["name"],row["id"],row["bytes"],row["sha256"])
 
 
 if __name__=="__main__":

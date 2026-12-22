@@ -83,7 +83,16 @@ def extract(root):
             assert arms["matched"]["moves"]==arms["exchange"]["moves"]
             assert arms["pulse"]["moves"][:128]==arms["exchange"]["moves"][:128]
             assert not any(arms["pulse"]["moves"][128:])
-            table.append(dict(seed=seed,order=order,branches=info))
+            def masks(arm):
+                payload=bytes.fromhex("".join(r["mask"] for r in arms[arm]["rows"]))
+                assert len(payload)==2048
+                return [int.from_bytes(payload[i:i+2],"big") for i in range(0,2048,2)]
+            a,b,c=map(masks,("random","exchange","matched"))
+            assert all((x^y).bit_count()==(x^z).bit_count()==2*v and
+                       (y^z).bit_count() in (0,2) and (x&y)==(x&z)
+                       for x,y,z,v in zip(a,b,c,arms["exchange"]["moves"],strict=True))
+            table.append(dict(seed=seed,order=order,branches=info,
+                              different_from_sham=sum(v!=w for v,w in zip(b,c,strict=True))))
     if src.live:src.live.close()
     assert spec.summary(groups)==proof["summary"]
     return table,sha(summary),proof["summary"]
@@ -126,7 +135,9 @@ def evaluate(table,summary):
         assert [metrics[k]["mean"] for k in ("success","unfavorable_success","fall","unfavorable_fall")]==base["means"]
         contrasts[pair]=dict(consistent=base["consistent"],by_order=base["orders"],
                              stable_seeds=sum(d["stable"] for d in diff),estimates=metrics)
-    return dict(arms=body,pairs=contrasts,gate=all(contrasts[k]["consistent"]
+    diff=sum(r["different_from_sham"] for r in table)
+    return dict(arms=body,pairs=contrasts,different_from_sham=diff,effective_seat_share=diff/196608,
+                gate=all(contrasts[k]["consistent"]
                   for k in ("exchange_random","exchange_matched")))
 
 
