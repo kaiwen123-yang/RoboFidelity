@@ -23,6 +23,13 @@
 
 **状态提示。** 任务表若显示等待 `gates/r2.json#frozen`，实际是等预测程序成功生成冻结凭据，自动处理，无需人工放行。阶段的完成以对应回执和内容为准，不按文件数量或进程退出推定。第六批筛选结束后第五、六、八批保持可恢复暂停，第七批止于 s1-fine_r。发布页是 [rf-next22-20261222](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-next22-20261222)。
 
+## 如何核对自动接续与剩余时间
+
+1. 对照 `next22/cpu.json` 和 `next22/state`，只统计 `bias-*` 的 80 项。按 16 路各自剩余的匹配块估计末项时间。每项有 6 个块，每块含预热和 18 个分支。检查 `next22/gates/r2.json` 的 frozen 与 complete。R2 按 16 个父身份分别发布五年龄数据，另有 forecast.zip，核对 `next22/upload/verified.json`。预测发布可早于整批 index.json。
+2. 对照 `next22/device/plan.json`、`state`、`clocks` 和 `receipts`。34 项前置任务之后是 26 个八策略开发组。52 次 E12 各评 8 份策略，固定 4.0.0、0.2 ms、9216 世界。训练与 E12 互斥，外评起点取训练就绪和预测冻结的较晚者。用每个阶段的实际耗时和任务间隙估算。发布与计算并行，只追加未完成的上传、复核和索引时间。
+3. `cross22/bench/plan.json` 的 gpu_after 要匹配 `next22/device/lanes-complete.json` 内的原计划摘要，另查空卡。该条件不依赖上批上传结束。按两组正反序计 16 项 Go2、2 项 Newton、6 项跨机型调度。B0 每组需要六波。这里独立对照指执行布局和逐轮状态比较，未登记新一轮 E12。查 `cross22/bench/report.json`、两批各自的 `upload/status.json`、`verified.json` 和 GitHub 发布索引。若为 partial 或有缺件，列明具体任务。已出终态回执只说明队列结束。
+4. 修改队列或恢复说明时一并核对 [AGENTS.md](../AGENTS.md)、[计划](plan.md)、本机入口和[当天日志](../logs/daily/)。不按估计时间停进程，不重复启动已在运行的会话。
+
 ## 下一步研究
 
 [第五批 38 项复核](fuse20-screen.md)和[长训决定](../data/fuse20/selection.json)已入库。第六批筛选已自动接续。第五批 `rffx_queue` 在两条旧长期队列的 `finished.json` 齐备后执行入选配置。后续核对 `fuse20/done/q*.json` 和两组长训审计，勿重复触发。第六批进度以现场为准，前 30 项快照只供追溯。
