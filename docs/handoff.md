@@ -2,6 +2,14 @@
 
 先用 `git status -sb`、`git log -1 --oneline` 确认本地进度。联网后用 `git fetch origin` 和 `git rev-list --left-right --count HEAD...origin/main` 判断双方各有几条独立提交。工作区干净、仅远端领先时，在本地 `main` 上运行 `git pull --ff-only`。双方都有提交时先核对差异，保留本地工作。断网时照常测试、记日志和提交，恢复连接后再核对、推送并读回远端提交号。
 
+## 跨机器人扩展 · 2026 年 12 月 22 日
+
+[本轮方案、对照组与验收边界](cross22.md)。两套训练基线已经完成 32 项原始训练和 16 项难度校准，D54 的两版目录分别是 cross22、cross22b。保留原始失败，不自动追加长训。首版调度回放因物理宽度错误退出，后续以 replay2 为准。
+
+- `rf_cross_bench` 使用 cross22/bench/plan.json，完整 SHA-256 为 6bc96a2b8427ea937bfe074a1c5fdcfe9c0e5be81339cded7f9350ce9fe9f76f。核对 cross22/bench/status.md、state、receipts 和 logs。等待 next22/device/lanes-complete.json 中原计划指纹，且 GPU 必须空闲。不要启动第二份。
+- `rf_cross_report` 在本轮完成后汇总时间及首次分歧，`rf_cross_ship` 发布并读回。九个已发布基线包已从 GitHub 逐件核对。后续看 cross22/upload/status.json、verified.json 和 bench/report.json。失败按实际状态保留，不以速度填补不可比项。
+- 原 next22 收尾、R2 预测冻结、R3 与 112 项设备任务继续。跨机器人试验原始成绩分机器人、任务版本和种子数报告，历史 4.74 倍不累计。
+
 ## 当前 D54 交接优先于以下历史入口
 
 [12 月 22 日新任务](next22.md)由以下独立会话运行。先查看 `next22/logs/park3.log`、`next22/status.md`、`next22/device/status.md`、`next22/upload/status.json`。初次安装的 park、probe、bias_gate 的失败日志保留，分别以 park3、confirm 及 cross2、bias_report 的新证据为准。

@@ -1,0 +1,60 @@
+{
+  "assets": {
+    "cross22-g1-1.zip": {
+      "bytes": 6601874,
+      "id": 921263800,
+      "members": 48,
+      "sha256": "51ab33d98708e7154895be3d5ada3010aef3b82e614fe37edd109a4609084bb5"
+    },
+    "cross22-g1-2.zip": {
+      "bytes": 6601801,
+      "id": 921264388,
+      "members": 48,
+      "sha256": "9fc5f1658635c90cd5813fddbe9b23746280079188a2289730b1aa78bbd36861"
+    },
+    "cross22-panda-1.zip": {
+      "bytes": 4127146,
+      "id": 921265041,
+      "members": 48,
+      "sha256": "c9a6a62e8f2dac5a1b797aaed4313db916c4df8fc24af6c56cf318f0c2aac97f"
+    },
+    "cross22-panda-2.zip": {
+      "bytes": 4127860,
+      "id": 921265671,
+      "members": 48,
+      "sha256": "0bb33f442a1b59563d0cfb61443236f5e3458c04cb159fb296a165424de86696"
+    },
+    "cross22b-g1-1.zip": {
+      "bytes": 3307675,
+      "id": 921266171,
+      "members": 24,
+      "sha256": "3bdd745ab4d9c8f203f9f965fc010091176032e0e342bb3de1a95582d7f5aec8"
+    },
+    "cross22b-g1-2.zip": {
+      "bytes": 3307417,
+      "id": 921266652,
+      "members": 24,
+      "sha256": "448bf4c589092535adf3716a477fb2e6520fd530a990473f5b722596f51f21e0"
+    },
+    "cross22b-panda-1.zip": {
+      "bytes": 2061826,
+      "id": 921267139,
+      "members": 24,
+      "sha256": "b24b6d52b6fd46a4d9fe425cfffffc4400136cf42b5b94f1048ea9e89a1d1d3c"
+    },
+    "cross22b-panda-2.zip": {
+      "bytes": 2062243,
+      "id": 921267557,
+      "members": 24,
+      "sha256": "862e9fe0ad6eabae6580d390a04965d8c550f4f13621ec3d7482309b45404e8f"
+    },
+    "mixed-verification.zip": {
+      "bytes": 59394,
+      "id": 921263324,
+      "members": 9,
+      "sha256": "43e9d427fa2ba2a59101da57e6eea29e7f2a3f83eca6148bf638ce78c69a0fa9"
+    }
+  },
+  "method": "all bytes and each member",
+  "tag": "rf-cross-20261222"
+}
