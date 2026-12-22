@@ -12,6 +12,8 @@
 
 ## 当前 D54 交接优先于以下历史入口
 
+**已发生的交接。** 北京时间 12 月 22 日 19:47:13，D54 的 `next22/handoff/ready.json` 已生成。c04 与 b01 已停在指定边界，第一、第二批发布账本分别确认 44/44 和 18/18。交接进程已正常结束，六个旧队列保持暂停，不要重启。19:47:15 起 `rf22_device` 自动运行，19:51 已从 4.0.0 的首个计时任务切到 4.2.0。下一次先查下列原队列回执，再看上方跨机器人 24 项的实际状态。以[当天实测](../logs/daily/2026-12-22.md)与最新回执区分已运行的验证和仍在等卡的计时。
+
 [12 月 22 日新任务](next22.md)由以下独立会话运行。先查看 `next22/logs/park3.log`、`next22/status.md`、`next22/device/status.md`、`next22/upload/status.json`。初次安装的 park、probe、bias_gate 的失败日志保留，分别以 park3、confirm 及 cross2、bias_report 的新证据为准。
 
 - `rf22_park` 仅暂停旧队列所有者，发布进程继续。识别实际 resume 入口、启动时钟和工作子进程，第一批等 c04-L_guard 的 analysis，第二批等 b01-high 的 checks。交接以 `next22/handoff/ready.json` 为准。不要用旧队列的 finished.json 模拟收尾。不要直接续跑旧所有者，以免和新队列抢卡。
