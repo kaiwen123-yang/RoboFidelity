@@ -1,5 +1,6 @@
 """Reconstruct paired Go2 contrasts from the compact 22 December snapshot. No training."""
 from collections import Counter, defaultdict
+from math import fsum
 from pathlib import Path
 from statistics import mean
 import json
@@ -36,7 +37,7 @@ def interval(values):
     # Descriptive percentile intervals. The unit is the parent seed, not an evaluation episode.
     gen=random.Random(221226)
     n=len(values)
-    draws=sorted(sum(gen.choices(values,k=n))/n for _ in range(10000))
+    draws=sorted(fsum(gen.choices(values,k=n))/n for _ in range(10000))
     return dict(mean=mean(values),p025=draws[250],p975=draws[9749])
 
 
@@ -83,8 +84,8 @@ def cost(waves):
         assert all(not t["reused_eval"] for t in group)
         scores=by_seed(group,lambda r:int(bool(confirmed(r))))
         assert len(scores)==len(group)*8 and sum(scores.values())>0
-        train=sum(t["train_s"] for t in group)
-        outside=sum(t["eval_s"] for t in group)
+        train=fsum(t["train_s"] for t in group)
+        outside=fsum(t["eval_s"] for t in group)
         m=sum(scores.values())
         summary[k]=dict(names=[t["name"] for t in group],policies=len(scores),qualified=m,train_s=train,
             eval_s=outside,train_per_qualified=train/m,all_per_qualified=(train+outside)/m,
