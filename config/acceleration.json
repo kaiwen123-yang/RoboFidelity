@@ -81,9 +81,9 @@
     "handoff": "docs/handoff.md",
     "dated_status": "logs/daily/README.md",
     "keep_queues": [
-      "next22",
-      "cross22",
-      "route22"
+      "long23",
+      "long23cpu",
+      "scale23"
     ],
     "closed_boundaries": [
       "behave18:c04",
@@ -155,6 +155,49 @@
           "gpu_idle": true
         },
         "long_training": false
+      },
+      "long23": {
+        "source": "docs/long23.md",
+        "registration": "data/long23/registration.json",
+        "training_updates": 512,
+        "worlds_per_policy": 512,
+        "cohorts": 2,
+        "policies_per_arm": 24,
+        "arms": 11,
+        "steps_ms": [
+          0.2,
+          1,
+          2
+        ],
+        "device": {
+          "train": 22,
+          "judge": 528,
+          "total": 550
+        },
+        "evaluation_every": 64,
+        "delivery": "post_training_actual_judge_return",
+        "full_B3": false
+      },
+      "long23cpu": {
+        "robots": [
+          "G1",
+          "Franka"
+        ],
+        "seeds": 12,
+        "training_updates": 512,
+        "steps_ms": [
+          1,
+          2
+        ],
+        "worlds": 16,
+        "held_out_scenarios": 48,
+        "total": 48
+      },
+      "scale23": {
+        "registration": "data/long23/scale.json",
+        "gpu_after": "long23/lanes-complete.json#plan",
+        "requires_idle": true,
+        "total": 36
       }
     },
     "historical_design_only": "config/rf_study.json",
@@ -164,6 +207,11 @@
       "timing",
       "paired_ppo",
       "independent_quality"
+    ],
+    "previous_queues": [
+      "next22",
+      "cross22",
+      "route22"
     ]
   },
   "comparisons": {

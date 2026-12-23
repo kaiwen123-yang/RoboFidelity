@@ -16,40 +16,25 @@
 tmux list-panes -a -F '#{session_name} #{pane_pid} #{pane_current_command} #{pane_dead}'
 ps -eo pid,ppid,stat,etime,comm
 nvidia-smi --query-gpu=name,memory.used,memory.total,utilization.gpu --format=csv
-sha256sum next22/cpu.json next22/device/plan.json cross22/bench/plan.json
-cat next22/status.md next22/device/status.md cross22/bench/status.md
-cat next22/upload/status.json cross22/upload/status.json
+sha256sum long23/plan.json long23cpu/cpu.json scale23/plan.json
+cat long23/status.md long23cpu/status.md scale23/status.md
+cat long23/upload/status.json
+
 ~~~
 
 | 计划文件 | 本轮登记 SHA-256 |
 |---|---|
-| `next22/cpu.json` | `eeae070caded406b7ce6c0a6c110ebd3412e006879e772aae8ab4ee2109a56f8` |
-| `next22/device/plan.json` | `f37e3479f1f46dd462863c76c9b7ffbc23f7b1c682cc95ea63572b7540e55efd` |
-| `cross22/bench/plan.json` | `6bc96a2b8427ea937bfe074a1c5fdcfe9c0e5be81339cded7f9350ce9fe9f76f` |
+| `long23/plan.json` | `6799d9f5b342d03b86b3fd1d20bd6ef77258ea6a68c02ce7716de3a16b98c808` |
+| `long23cpu/cpu.json` | `21fae203b088598f6bc8e88b22d8a7b7a2b2ab26396035eb76b7f32fe7803ed6` |
+| `scale23/plan.json` | `25af74c5fac0583472a1db3adcc95f7b327fc4efa520c305fac4cc78242158f2` |
 
-## 3　按实际依赖读回执
+## 3　当前长训怎样接续
 
-**新增第三段 [route22](route22.md)。** 在同一项目目录另查 `route22/status.md`、`state/`、`receipts/`、`logs/` 与 `upload/verified.json`，均相对 route22。计划摘要 `5f040c61cb220564cd012a1f002ac3972d729af30ac7c5e4c3d3e5efaa6a778a`。rf_route72 等待 cross22/bench/lanes-complete.json 中 plan 与上表第三行相同且设备空闲，原始 next22 与 cross22 的计划均复查。rf_route_report 等待本批终态生成 report.json，rf_route_ship 将回执和报告送至[独立发布页](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-route-20261222)。CPU 对照另计，未计作 GPU 完成。负结果也保留。不要重发仍在运行的任务。
-
-| 任务与会话 | 查哪里 | 判断规则 |
-|---|---|---|
-| 旧任务交接 | `next22/handoff/ready.json`、`next22/logs/park3.log`、behave18 的 analysis 和 balance20 的 checks | 交接已经发生。核对 c04、b01 边界与六个旧所有者的身份、启动时钟、暂停状态。原交接器 rf22_park 正常结束，不再运行。不要补写旧 finished.json |
-| 主机分析 rf22_bias、rf22_bias_report | `next22/state/`、`next22/r2/match/`、`next22/gates/r2.json` 和 `next22/gates/r3.json` | 只数 80 个 bias 任务，不能拿 98 个主机任务总数作 R2 分母。R2 必须同时是 frozen 和 complete。R3 独立核对。冻结前不打开新阶梯的评测成绩 |
-| 设备 rf22_device | `next22/device/` 的 state、logs、clocks、receipts 和对应训练输出 | 34 项前置 + 26 组训练 + 52 批外评。每份裁判回执核对 8 个身份、检查点、64 或 128 轮、4.0.0 和 0.2 ms。按策略读三工况和连续通过。passed 可能仅表示作业成功返回 |
-| 独占对照 rf_cross_bench、rf_cross_report | `next22/device/lanes-complete.json`、`cross22/bench/` 的 state、logs、receipts、lanes-complete.json 与 report.json | 上游终态中 plan 的值要等于上表原设备计划指纹，还要 GPU 空闲。24 项不等上批上传结束。检查每份状态、首差、B1 重复和相对时间。B3 仍需另外实证 |
-| 发布 rf22_ship、rf_cross_ship | 分别核对 `next22/upload/`、`cross22/upload/` 中的 status.json、verified.json 与 index.json | 对照两个不同的 [next22 发布页](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-next22-20261222)、[cross22 发布页](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-cross-20261222)。第一批索引要等主机和设备均出终态，另一批看自身报告。核对各资产编号、字节、摘要及实际读回方式 |
-
-- 主机与设备可并行，GPU 训练与同卡裁判互斥。E12 要同时满足该组训练就绪和 R2 冻结。cross22 的 24 项在前，route22 内的 24 项宽度对照在后。任务名 `b1-e10` 的小写 b1 表示第一组起点，不能当作大写 B1 的 V3 基准成绩。
-- G1、Franka 的初版目录是 `cross22`，校准版是 `cross22b`。首版回放因批宽错误失败，修正后读 `replay2`。先前 park、probe、bias_gate 的失败保留，对照 park3、confirm、cross2、bias_report。不要因看到早期报错直接重发。
-- 进程退出或有终态文件时，逐个检查 done、negative、failed、skipped、blocked。发布状态 active、retry 或 partial 不能当成完整交付。出现漏件先核对所属发布器、原始文件和后续依赖。没有上传并核验的原件、训练输入、待评权重、断点及首差不得当成可清理副本。按既定约定回收已验证且无后续用途的临时重复件，不重复归档。
-- 排障先保留原任务 ID、源文件指纹、错误日志、退出码和最后可恢复点。计划指纹异常、同一任务仍有活跃所有者或任务状态不明时，先定位原因。只有明确授权的恢复才按原登记处理未完成项。不要改在跑的程序和计划、伪造冻结或使用历史启动脚本。
-- 报告进度用北京时间和核查时刻。估算余时按剩余匹配块、训练、评测和真实等待分别计算，重叠时间只计一次，上传尾段单列。后台按依赖推进，不设置日期截止，也不等待聊天逐项放行。
-
-## 4　读完结果，下一步在哪里
-
-对照[现行计划](plan.md)逐项回答三件事。跨宽是否同轨，固定档是否合格，含独立评测的同质量用时是否变短。若只完成短测，记录诊断和限制。已下发的[首差与混合执行](route22.md)只用于定位和微测，未授权新增完整长训。旧批次、旧启动路径和历史发布件查[沿革索引](history/README.md)及[完整复盘](acceleration-audit22.md)。
-
-从 G 盘同步文档时，逐项核对[项目约定](../AGENTS.md)、计划、本文、日志和本机说明。D54 只更新确认不会影响任务指纹的交接资料。服务器不持有主仓的完整材料，缺少历史文件时按对应提交和 Release 查证。服务器访问 GitHub 时使用 AutoDL 官方学术加速。
+- [long23](long23.md) 的 rf23_long 会话负责 22 个训练组和 528 批 E12。查看 long23/state、receipts、logs/owner.txt。训练进度在 train/组名/p0/live.json，三进程布局还要核对 p1、p2。逐进程控制台在 train/组名/p编号.log。外评的原始行、评分及签收分别在 eval 和 receipts。只有训练完成才放行该组的 8 个时点 × 3 批裁判。每份按身份判断相邻两次通过。
+- rf23_other 负责 long23cpu 的 G1 与 Franka。终态后正常退出。核对 cpu.json、lanes-complete.json、results 和 report.json。rf23_report 负责两批的 CPU 汇总，读取 long23/audit、scores、block1.json、block2.json 和 report.json。combined 严格指实际训练后再评估的墙钟，不能当作提前离席。区分首差、合格、完成、发布。
+- rf23_scale 单独持有 scale23。等待 long23/lanes-complete.json 中的 plan 匹配并且卡空闲，36 个 GPU 微测。negative 是不满足数值条件，不能计速度成绩。rf23_ship 独立读 [GitHub 发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-long23-20261223)，核对 long23/upload 下的 verified.json、status.json 和 index.json。发布与训练重叠。永久错误、缺件和身份变化需分开处理。
+- 所有任务都按回执推进，不设日历截止。先核对任务计划与源文件摘要、进程启动时钟和现有输出，避免双发。每项一次自动尝试，失败保留目录和退出码，依赖失败时阻塞相关验收，其他任务可继续。旧 V3 保存点不能恢复完整仿真状态。完整长训失效时不要在原目录盲目重跑或拼接两段计时。必要时在新目录按原身份重新登记失败组，原件保留。
+- next22、cross22、route22 的历史交接及发布见[隔夜复盘](overnight23.md)。保留 next22/bin/py40、py42、原 Go2 资源、route22/inputs 和 next22/a 的求解输入。不要清理任何运行、恢复或裁判依赖。旧六个队列保持暂停。历史操作步骤见[交接快照](https://github.com/kaiwen123-yang/RoboFidelity/blob/6a0ee437cbadca647add484f79b4d50fbe618a2f/docs/handoff.md)。
 
 ## 离线开发与数据索引
 
