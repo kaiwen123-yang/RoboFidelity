@@ -1,0 +1,26 @@
+{
+  "base": "21765188b2d33f89a5364d92865670c5d3202381",
+  "checked_bjt": "2026-12-23",
+  "released": {
+    "next22": {"tag":"rf-next22-20261222","remote":132,"local":132,"missing":[],"bytes":1587894776,"verification":{"github-sha256-and-byte-ranges":132},"index_ok":true,"index_entries":131,"finish":"2026-12-23T00:04:38+08:00"},
+    "cross22": {"tag":"rf-cross-20261222","remote":35,"local":35,"missing":[],"bytes":34356050,"verification":{"github-sha256-and-byte-ranges":35},"index_ok":true,"index_entries":34,"finish":"2026-12-23T01:15:14+08:00"},
+    "route22": {"tag":"rf-route-20261222","remote":77,"local":77,"missing":[],"bytes":734868,"verification":{"github-sha256-and-byte-ranges":77},"index_ok":true,"index_entries":76,"finish":"2026-12-23T01:35:41+08:00"}
+  },
+  "full_GitHub_reads": [
+    ["rf-next22-20261222","forecast.zip",109548,true,0],
+    ["rf-next22-20261222","index.json",97766,true,0],
+    ["rf-cross-20261222","report.json",16078,true,0],
+    ["rf-cross-20261222","index.json",10002,true,0],
+    ["rf-route-20261222","report.json",32418,true,0],
+    ["rf-route-20261222","index.json",21565,true,0]
+  ],
+  "clock": "Asia/Shanghai",
+  "terminal": [
+    ["R2","2026-12-22 22:02:53","2026-12-22 22:03:15","2026-12-22 22:04:36"],
+    ["next22/device","2026-12-22 19:47:15","2026-12-23 00:04:03","2026-12-23T00:04:38+08:00"],
+    ["cross22/bench","2026-12-23 00:04:07","2026-12-23 01:13:43","2026-12-23T01:15:14+08:00"],
+    ["route22","2026-12-23 01:13:47","2026-12-23 01:33:40","2026-12-23T01:35:41+08:00"]
+  ],
+  "terminal_fields": "R2 host completion / freeze / forecast verification. Others first start / terminal receipt / release verification.",
+  "notes": "All 244 asset IDs, names, sizes, SHA-256 digests and upload states compared with D54. No new training or device runs."
+}
