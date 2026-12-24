@@ -4,6 +4,8 @@
 
 **12 月 24 日边界。** 已将灵巧手和跨机型、跨显卡验证纳入整体规划。当前先不开发，不启动新实验或租卡，不改 D54 运行副本。原 tmux 只按已登记依赖自动推进，无日期截止。后续若项目负责人恢复开发，按其明确的范围更新[执行计划](docs/plan.md)，单独登记新批。租用付费设备需有对应授权。
 
+**先完成现有全部规划，再逐步开发 NCS 版。** [Nature Computational Science 后续路线](docs/ncs/README.md)是以纯仿真为主的最终冲刺规划。不得将其验证条件前移到现行开发或占用原留出集。原队列或原规划结束均不自动启动 NCS，须有负责人明确的开发范围并另行登记。
+
 ## 每次先做什么
 
 1. 用 `git rev-parse --show-toplevel`、`git status -sb`、`git log -1 --oneline` 确认工作区和他人改动。先读 [RESEARCH.md](RESEARCH.md)、[验收配置](config/acceleration.json)、[当前计划](docs/plan.md)和[最近日志](logs/daily/README.md)。
