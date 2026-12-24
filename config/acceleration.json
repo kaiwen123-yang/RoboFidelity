@@ -68,6 +68,31 @@
     "report_failures": true,
     "allow_shared_gpu_claim": false
   },
+  "roadmap": {
+    "decision_date": "2026-12-24",
+    "scope": "research_only",
+    "document": "docs/validation.md",
+    "execution_authority": "docs/plan.md",
+    "scientific_question": "物理精度对学习的影响有多不均匀，求解前能预见多少，在独立训练和真实硬件上能节省多少时间？",
+    "mathematical_problem": "在质量、物理可信度、训练独立性和资源约束下，联合选择逐环境预算、数值执行路径和共享调度，缩短按任务交齐合格策略的时间。",
+    "decision_order": ["B", "A", "C"],
+    "development": {
+      "robots": ["Go2", "G1", "Franka", "LEAP Hand"],
+      "hand_tasks": ["hold", "LeapCubeRotateZAxis", "LeapCubeReorient"],
+      "primary_gpu": "RTX PRO 6000 Blackwell Server Edition",
+      "early_cross_architecture": "RTX 4090",
+      "stable_candidate_same_architecture": "RTX 5090",
+      "optional_local_check": "RTX 5080 Laptop"
+    },
+    "after_freeze": {
+      "held_out_robots": ["ANYmal C", "Unitree H1", "UR5e", "Allegro Hand"],
+      "reserve_at_least_one_gpu": ["H100", "A100"],
+      "tests": ["new_seeds", "robot_only", "gpu_only", "robot_and_gpu", "mixed_queue"],
+      "transfer": ["direct", "bounded_calibration"],
+      "loads": ["matched_workload", "per_card_capacity"]
+    },
+    "later_extensions": ["Go1", "Spot", "Berkeley Humanoid", "Shadow Hand", "ALOHA", "uncrewed_surface_vessel", "rigid_soft_interaction", "soft_robot"]
+  },
   "current": {
     "study": "cross_robot_large_scale_training",
     "platforms": [
@@ -75,7 +100,7 @@
       "G1",
       "Franka"
     ],
-    "platform_scope": "platform and Go2 numerical settings identify the frozen Go2 protocol. The research scope is defined by platforms.",
+    "platform_scope": "platform and numeric thresholds identify the frozen Go2 protocol. current.platforms covers existing registrations. roadmap lists future research only.",
     "platform": "Go2",
     "execution_plan": "docs/plan.md",
     "handoff": "docs/handoff.md",

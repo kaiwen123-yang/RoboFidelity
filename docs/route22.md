@@ -1,5 +1,7 @@
 # route22 · 换批宽为什么会分叉，少算的物理工作怎样真正省时
 
+> **历史交接已完成。** 本页保留原 72 项研究约定，含失败的数值反例。见[发布与复盘](overnight23.md)。[后续验证](validation.md)不能复用本批身份或自动派发。
+
 [研究目标](../RESEARCH.md) · [现行顺序](plan.md) · [交接](handoff.md) · [冻结登记](../data/route22/registration.json) · [结果发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-route-20261222)
 
 目标是减少独立策略的合格交付时间。第一项实验问多放入八份训练是否让已有策略学出不同结果。第二项实验把精算名单完全固定，只改变 GPU 怎样执行。学习敏感性仍由 next22 的配对更新和独立验收判断。原 112 项和跨机型 24 项不变，新增 72 项无日历截止，不触发任何长训。

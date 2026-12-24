@@ -1,5 +1,7 @@
 # 512 轮同名单加速验证与单 Warp 求解
 
+> **原登记范围不变。** 本页只解释 12 月 23 日冻结的 long23、long23cpu 和 scale23。Go2 用 GPU，G1 和 Franka 的长期配对用 CPU。12 月 24 日新增的[灵巧手和跨卡验证规划](validation.md)另行管理，不能在这些任务中插入新机型、变更编译架构、重选名单或事后修改指标。后续执行范围查[当前计划](plan.md)。
+
 2026 年 12 月 23 日登记。依据[研究定位](../RESEARCH.md)和[上一轮实测](overnight23.md)。本轮要回答三个问题。训练步长从 0.2 ms 增大到 1 或 2 ms 能否保住长期质量。将一台机器人的求解工作分给整个线程束能否真正节时。相同策略换成更宽的物理批时能否复现并更快交付。进度只查[最新日志](../logs/daily/README.md)、[现场接续](handoff.md)和[独立发布页](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-long23-20261223)。
 
 ## Go2 · 22 个长期训练组和 528 批独立评测

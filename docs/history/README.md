@@ -4,6 +4,11 @@
 
 **此页只供追溯。** 早期资料中的“下一步”“当前队列”和预计小时数均对应当时的实验，不能用于恢复 D54。现行任务范围只查[当前计划](../plan.md)，现场回执只按[接续步骤](../handoff.md)核实。
 
+## 三机型原登记与后续验证
+
+- 12 月 22 日的 [next22](../next22.md)、[cross22](../cross22.md)、[route22](../route22.md) 已有[独立交付复盘](../overnight23.md)，其中的自动衔接已执行过。12 月 23 日的[长期登记](../long23.md)保留 Go2、G1、Franka 各自的任务与计时口径。
+- 12 月 24 日的[范围决定](../../RESEARCH.md)纳入灵巧手、跨机型和跨显卡。调参、封存和租卡时点查[验证设计](../validation.md)。[当天日志](../../logs/daily/2026-12-24.md)先记讨论，后记纳入规划，均不构成开跑指令。此前三机型版本可在[变更前的研究定位](https://github.com/kaiwen123-yang/RoboFidelity/blob/3dd876671e81d810988a575b577ebcf21a63f009/RESEARCH.md)查阅。
+
 ## 从旧入口找回资料
 
 - 入口改版前的[首页全文](https://github.com/kaiwen123-yang/RoboFidelity/blob/9659fe63f7f5906b035e61267f91e08174a113b1/README.md)、[执行计划与 RF-01–06 细则](https://github.com/kaiwen123-yang/RoboFidelity/blob/9659fe63f7f5906b035e61267f91e08174a113b1/docs/plan.md)、[旧交接与服务器目录](https://github.com/kaiwen123-yang/RoboFidelity/blob/9659fe63f7f5906b035e61267f91e08174a113b1/docs/handoff.md)、[研究讨论](https://github.com/kaiwen123-yang/RoboFidelity/blob/9659fe63f7f5906b035e61267f91e08174a113b1/docs/research.md)固定到 9659fe6。在本地用 `git show 9659fe6:docs/plan.md` 等命令也能查原文。

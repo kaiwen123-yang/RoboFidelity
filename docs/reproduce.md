@@ -1,6 +1,12 @@
 # 如何复核这份研究
 
-> **离线复算入口。** 核对当前 D54 工作请读[计划](plan.md)和[交接](handoff.md)。历史脚本只按对应研究版本复算，不能恢复正在运行的任务。
+> **离线复算入口。** 核对当前 D54 工作请读[计划](plan.md)和[交接](handoff.md)。历史脚本只按对应研究版本复算，不能恢复正在运行的任务。12 月 24 日的[跨机器人与显卡验证](validation.md)属于后续规划，尚无新增运行入口。
+
+## 先区分证据范围
+
+- 原三机型 [long23](long23.md) 按原版本、原裁判和[登记摘要](../data/long23/registration.json)复核。[Go2 Warp 数据](../data/long23/warp-false.json)的 `rows` 按规模、名单、顺序区分。仅对 `eligible` 为真的行按 `median(scalar) / median(warp)` 算核加速，保留[开启融合乘加的失败](../data/long23/warp-true.json)。这两份文件没有灵巧手或跨架构成绩。
+- [首区组汇总](https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-long23-20261223/block1.json)按 [cost](../tools/rf_report23.py) 读取。`training_s` 是冷启动训练，`eval_s` 是 24 批裁判进程时间之和，`actual_s` 已包含训练至最后一批裁判返回的墙钟。`delivery_s` 是各身份首次连续确认的返回时刻。复算同等人数用时取约定人数对应的顺序统计量。租机预算用完整占用时长，不再重复加外评。
+- 新架构须重新构建、记录版本与首差。相同任务按卡内基线比较，单列直接迁移与限额校准。开发集、未调参机型、留出 GPU 和组合的结果分别保存。离线检查只核对已存输入和逻辑，不证明新 GPU 可运行或新任务达标。
 
 12 月 17 日直行交叉评测的 12 份实测记录独立保存在[交叉评测目录](../data/restart_cross/README.md)。使用 `python -B tools/restart_results.py` 离线重算逐项成绩、同模型复测变化及对照。
 
