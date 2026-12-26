@@ -8,6 +8,10 @@
 
 **接续入口**　[各批任务、前置关系、源码版本和完整指纹](docs/registry26.md) · [一次性现场核验](tools/rf_status26.py)。灵巧手含 [CPU 训练](docs/dex26.md)和[设备训练](docs/handgpu26.md)。每次交接查实测回执，原失败与补测分列。不要把混合求解核、PPO 学习段与评测环节的倍率相乘。
 
+[tenure26](docs/tenure26.md)　在同样精算总量下，直接检验连续保护是否减少 PPO 更新偏差并改善独立停走。CPU 与 GPU 并行。
+
+**优先级按研究结论安排。** 每批明确会改变三项贡献中的哪一项判断。优先打通分配、求解和共享训练，比较实际同质量交付。已解释的局部现象、额外控制调参和只增加作业数的检查让位给直接对照。灵巧手是跨机型验证，不能脱离加速目标。
+
 ## 每次先做什么
 
 1. 用 `git rev-parse --show-toplevel`、`git status -sb`、`git log -1 --oneline` 确认工作区和他人改动。先读 [RESEARCH.md](RESEARCH.md)、[验收配置](config/acceleration.json)、[当前计划](docs/plan.md)和[最近日志](logs/daily/README.md)。

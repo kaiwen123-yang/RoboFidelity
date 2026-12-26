@@ -119,6 +119,36 @@
     "no_auto_promotion": true,
     "deadline": null,
     "registered": {
+      "tenure26": {
+        "source": "docs/tenure26.md",
+        "after": "mechanism26",
+        "device": "CPU",
+        "scope": "private_go2_request_duration",
+        "labels": 48,
+        "fits": 6,
+        "forks": 72,
+        "controls": 72,
+        "training_parents": 8,
+        "test_parents": 24,
+        "worlds": 512,
+        "rollout": 32,
+        "high_world_actions": 4096,
+        "intervals": [
+          1,
+          8,
+          32
+        ],
+        "ages": [
+          64,
+          256,
+          448
+        ],
+        "low_ms": [
+          0.4,
+          1
+        ],
+        "formal": false
+      },
       "long26": {
         "source": "docs/long26.md",
         "after": "e26",
