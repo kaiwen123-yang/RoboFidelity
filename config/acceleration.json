@@ -97,12 +97,12 @@
     "study": "cross_robot_large_scale_training",
     "platforms": ["Go2", "G1", "Franka", "LEAP Hand"],
     "long23_platforms": ["Go2", "G1", "Franka"],
-    "platform_scope": "Numeric thresholds belong to Go2. long23_platforms is immutable. LEAP Hand has native development contact diagnostics and its own PPO training registration.",
+    "platform_scope": "Numeric thresholds belong to Go2. long23_platforms is immutable. LEAP Hand has native and GPU development protocols. Each registration has its own training clocks and judge.",
     "platform": "Go2",
     "execution_plan": "docs/plan.md",
     "handoff": "docs/handoff.md",
     "dated_status": "logs/daily/README.md",
-    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26"],
+    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26", "handgpu26"],
     "development_resumed": "2026-12-26",
     "exploratory_delivery_ratio_T0_over_T3": 10,
     "completed_20261223_registrations": ["long23", "long23cpu", "scale23"],
@@ -119,6 +119,16 @@
     "no_auto_promotion": true,
     "deadline": null,
     "registered": {
+      "handgpu26": {
+        "source": "docs/handgpu26.md",
+        "after": "fleet26",
+        "physics": 2,
+        "ppo": 20,
+        "judge": 20,
+        "worlds": 1024,
+        "updates": 512,
+        "full_B3": false
+      },
       "pulse26": {
         "source": "docs/pulse26.md",
         "after": "dex26",

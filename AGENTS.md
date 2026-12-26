@@ -20,6 +20,8 @@
 
 [pulse26](docs/pulse26.md)　等 dex26 的 CPU 终态后再启动，逐拍恢复全精父状态，检验预测学习损害和简单事件规则，另测三种置乱。
 
+[handgpu26](docs/handgpu26.md)　在 fleet26 交卡后测 LEAP Hand 的 1,024 世界 GPU 物理、三任务 PPO 和独立原生外评。保留原奖励，运动变体另列，不能将改训练目标的差异计为合批加速。
+
 ## 每次先做什么
 
 1. 用 `git rev-parse --show-toplevel`、`git status -sb`、`git log -1 --oneline` 确认工作区和他人改动。先读 [RESEARCH.md](RESEARCH.md)、[验收配置](config/acceleration.json)、[当前计划](docs/plan.md)和[最近日志](logs/daily/README.md)。
