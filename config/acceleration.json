@@ -119,6 +119,14 @@
     "no_auto_promotion": true,
     "deadline": null,
     "registered": {
+      "residual26": {
+        "source": "docs/residual26.md",
+        "after": "handgpu26",
+        "compile": 1,
+        "guards": 2,
+        "diagnostics": 32,
+        "full_B3": false
+      },
       "handgpu26": {
         "source": "docs/handgpu26.md",
         "after": "fleet26",
