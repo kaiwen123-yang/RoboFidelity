@@ -12,6 +12,8 @@
 
 [opportunity26](opportunity26.md) 在同名目录，独立 tmux 会话 rf_opportunity26。核对本批 registration.json、plan.json、status.md、receipts 和 upload。在 value26 的拟合之外比较每拍重选与固定窗口，以及可用信息和事后排序。第 448 轮分支接独立 CPU 行为检查，不给 GPU 或正式 E12 信用。
 
+[bridge26](bridge26.md) 在同名目录，独立 tmux 会话 rf_bridge26。核对本批 registration.json、plan.json、status.md、receipts 和 upload。engine26 结束并交卡后补 16 席探针，再验逐世界精粗选择、专用 CUDA、自碰撞检查、通用回退和八席学习图的短程接入。两档各有独立门。
+
 ## 1　认准版本与机器
 
 - 在 G 盘主仓先运行 `git rev-parse --show-toplevel`、`git status -sb`、`git log -1 --oneline`。再查本机 `local/workspace.md`。H 盘旧仓与归档保持原样。联网时 `git fetch origin`，用 `git rev-list --left-right --count HEAD...origin/main` 核对。只有主工作区干净且仅远端领先时才做 `git pull --ff-only`。保留并行改动。离线时记录版本与未核对项，恢复连接再同步。

@@ -102,7 +102,7 @@
     "execution_plan": "docs/plan.md",
     "handoff": "docs/handoff.md",
     "dated_status": "logs/daily/README.md",
-    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26"],
+    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26"],
     "development_resumed": "2026-12-26",
     "exploratory_delivery_ratio_T0_over_T3": 10,
     "completed_20261223_registrations": ["long23", "long23cpu", "scale23"],
@@ -119,6 +119,16 @@
     "no_auto_promotion": true,
     "deadline": null,
     "registered": {
+      "bridge26": {
+        "source": "docs/bridge26.md",
+        "after": "engine26",
+        "compile": 1,
+        "repair": 4,
+        "guard": 2,
+        "closed": 32,
+        "identity": 6,
+        "full_B3": false
+      },
       "opportunity26": {
         "source": "docs/opportunity26.md",
         "after": "value26",

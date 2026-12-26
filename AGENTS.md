@@ -12,6 +12,8 @@
 
 [opportunity26](docs/opportunity26.md)　在 value26 的拟合之外比较每拍重选与固定窗口，以及可用信息和事后排序。第 448 轮分支接独立 CPU 行为检查，不给 GPU 或正式 E12 信用。
 
+[bridge26](docs/bridge26.md)　engine26 结束并交卡后补 16 席探针，再验逐世界精粗选择、专用 CUDA、自碰撞检查、通用回退和八席学习图的短程接入。两档各有独立门。
+
 ## 每次先做什么
 
 1. 用 `git rev-parse --show-toplevel`、`git status -sb`、`git log -1 --oneline` 确认工作区和他人改动。先读 [RESEARCH.md](RESEARCH.md)、[验收配置](config/acceleration.json)、[当前计划](docs/plan.md)和[最近日志](logs/daily/README.md)。

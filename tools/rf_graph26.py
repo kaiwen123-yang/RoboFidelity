@@ -21,7 +21,10 @@ def make(dest,seeds,dt,mode):
                          stack="4.2.0",allow_slow=False,nconmax=32,reverse_order=False)
     dest.mkdir()
     p=wide.Pool(args,dest)
-    if mode=="eager":
+    if mode=="eager" and p.s==16:
+        from tools.rf_tile22 import install as two_tiles
+        p.learn=two_tiles(p)
+    elif mode=="eager":
         old.install(p)
     elif mode=="graph":
         graph26.install(p)
