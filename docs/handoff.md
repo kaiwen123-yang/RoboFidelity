@@ -6,7 +6,7 @@
 
 [verify26 的登记](../data/review26/verify26.json)锁定原权重与 64 个独立作业。[value26](value26.md) 为 CPU 专批，核对 value26/registration.json 的 plan、plan.json 的 SHA-256 和分层 needs。保留 long23 的 tile02 权重、long23cpu 的 u512.pt、next22/lib、next22/bin、模型和原始 E12。每批在自己的 repo 冻结，运行入口为本批 tools/rf_lanes.py 读取本批 plan.json。检查 session 前缀 rf_，不要通过改计划或重复运行覆盖失败。
 
-**本次[科学自审](review26.md)后结束会话。** 仅保留登记的自动推进、上传和读回。先查 handgpu26 → residual26 → e26 → long26 及 CPU 的 tenure26。手部首个种子的审查截面只供复核，仍要按两组全部签收检查。不要重开或补发旧批。
+**[科学自审](review26.md)是前一轮的收尾。** 负责人已重新授权[联合开发](integration26.md)。保留 handgpu26 → residual26 → e26 → long26 及 CPU 的 tenure26。新增任务按[登记](registry26.md)核对，不靠旧结论自动晋级。
 
 ## 当前接手流程
 
@@ -14,8 +14,8 @@
 
 ~~~sh
 cd /root/autodl-tmp/robofidelity-20261217
-python3 -B handoff26/tools/rf_status26.py .
-python3 -B handoff26/tools/rf_status26.py . dex26 handgpu26 --json
+/root/miniconda3/bin/python -B handoff26/tools/rf_status26.py .
+/root/miniconda3/bin/python -B handoff26/tools/rf_status26.py . dex26 handgpu26 --json
 ~~~
 
 出现失败时读取批目录内的 logs/任务名.log、state 和 runs。保留退出码、现场和原版本。候选有数值首差应记录为否定，未执行判断则是运行故障。已有签收不重发。engine26 的四次 16 席原始失败须结合 bridge26 的四份 repeat 回执。发布检查还须用 GitHub 独立核对名称、编号、字节和 SHA-256。新发布进程只删除核验完成的中转压缩件。
