@@ -14,6 +14,8 @@
 
 [bridge26](bridge26.md) 在同名目录，独立 tmux 会话 rf_bridge26。核对本批 registration.json、plan.json、status.md、receipts 和 upload。engine26 结束并交卡后补 16 席探针，再验逐世界精粗选择、专用 CUDA、自碰撞检查、通用回退和八席学习图的短程接入。两档各有独立门。
 
+[fleet26](fleet26.md) 在同名目录，独立 tmux 会话 rf_fleet26。核对本批 registration.json、plan.json、status.md、receipts 和 upload。bridge26 设备释放后，G1 与 Franka 按原生 448 轮网络与优化器新建 GPU 阶段。逐身份分解补位与排序，CPU 并行验保存策略。
+
 ## 1　认准版本与机器
 
 - 在 G 盘主仓先运行 `git rev-parse --show-toplevel`、`git status -sb`、`git log -1 --oneline`。再查本机 `local/workspace.md`。H 盘旧仓与归档保持原样。联网时 `git fetch origin`，用 `git rev-list --left-right --count HEAD...origin/main` 核对。只有主工作区干净且仅远端领先时才做 `git pull --ff-only`。保留并行改动。离线时记录版本与未核对项，恢复连接再同步。
