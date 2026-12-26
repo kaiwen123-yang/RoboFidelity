@@ -18,7 +18,7 @@ python3 -B handoff26/tools/rf_status26.py . dex26 handgpu26 --json
 
 出现失败时读取批目录内的 logs/任务名.log、state 和 runs。保留退出码、现场和原版本。候选有数值首差应记录为否定，未执行判断则是运行故障。已有签收不重发。engine26 的四次 16 席原始失败须结合 bridge26 的四份 repeat 回执。发布检查还须用 GitHub 独立核对名称、编号、字节和 SHA-256。新发布进程只删除核验完成的中转压缩件。
 
-[mechanism26](mechanism26.md)　pulse26 结束后的 CPU 分支，分开当前换支奖励、状态行动、优势与辅助目标。可变名额与同额随机配对，不改独立质量标准。
+[e26](e26.md)　residual26 交卡后核对完整独立评测的并行计分和前向图，原阈值与 72 条面板保留。
 
 ## 1　认准版本与机器
 

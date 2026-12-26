@@ -17,6 +17,7 @@
 | 09 [pulse26](pulse26.md) | 同父单动作干预 | 44 | dex26 交 CPU，原 Go2 权重 | 979d5af | [c0b8e98d4c36](../data/review26/pulse26.json) |
 | 10 [handgpu26](handgpu26.md) | LEAP Hand 的 1,024 世界并行训练 | 42 | fleet26 交卡 · 两个物理检查、20 份训练与各自独立裁判 | d9e2b3d | [c17e130118c1](../data/review26/handgpu26.json) |
 | 11 [residual26](residual26.md) | 辨别迭代触顶与残差 | 35 | handgpu26 交卡 · 两档回退与条件重算 | 7f26769 | [866457180df4](../data/review26/residual26.json) |
+| 12 [mechanism26](mechanism26.md) | 固定与可变名额的学习输入分解 | 48 | pulse26 交 CPU · 三类输入全组合 | 6ee16ae | [89de1c87eb8f](../data/review26/mechanism26.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 
