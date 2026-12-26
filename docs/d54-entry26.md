@@ -4,6 +4,8 @@
 
 目标是大规模、多种机器人强化学习的同质量加速。先研究逐世界的学习损害和计算分配，再检验自主 CUDA 物理与回退，最后验证私有状态下的 CPU–GPU 动态共享。分开报告相对于独立运行、原 V3 和最快合格固定档的结果。10 倍是探索目标，完整验收仍要比最快合格固定档节时至少 15% 并通过质量和复现要求。保护各类机器人自己的独立裁判。LEAP Hand 包含持物、绕轴旋转与三维重定向训练。
 
+主仓的[第四层自主引擎规划](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/engine/README.md)待单独评审，不是本机的运行计划。没有对应部署、作业或自动接续关系。
+
 [科学自审](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/review26.md)后负责人已另行授权[原版联合开发](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/integration26.md)。设备保留 handgpu26 → residual26 → e26 → long26，CPU 的 tenure26 单独执行，新增任务查登记清单。
 
 exchange26 是独立的 CPU 计算分配试验。仅三条标注链可与 tenure26 重叠，其他任务等候原计划签收。需保留 long23 的原权重、next22 的库、配置及输入。

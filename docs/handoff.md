@@ -4,6 +4,8 @@
 
 **12 月 26 日已恢复原版研发。** 先看[12 月 23 日终态与本轮设计](restart26.md)。在 D54 任务根目录，从各批同名目录的 plan.json 与 registration.json 核对新登记。先查 tmux、子进程、显存、计划 SHA-256、status.md、state、receipts 和上传账，再核对 lanes-complete.json。新代码独立部署，根目录 repo 保留原作业版本。旧六个暂停进程不是可用启动器。执行范围查[当前计划](plan.md)，无自动跨入 NCS 或付费机器。
 
+**第四层自主引擎待单独评审。** [研究规划](engine/README.md)和[评审清单](engine/review.md)仅供阅读，配置中的 roadmap.independent_engine 不生成任务。未新增批次、恢复入口或落盘依赖。不要先行重编译、改 tmux、重跑原版或同步到在运副本。
+
 [verify26 的登记](../data/review26/verify26.json)锁定原权重与 64 个独立作业。[value26](value26.md) 为 CPU 专批，核对 value26/registration.json 的 plan、plan.json 的 SHA-256 和分层 needs。保留 long23 的 tile02 权重、long23cpu 的 u512.pt、next22/lib、next22/bin、模型和原始 E12。每批在自己的 repo 冻结，运行入口为本批 tools/rf_lanes.py 读取本批 plan.json。检查 session 前缀 rf_，不要通过改计划或重复运行覆盖失败。
 
 **[科学自审](review26.md)是前一轮的收尾。** 负责人已重新授权[联合开发](integration26.md)。保留 handgpu26 → residual26 → e26 → long26 及 CPU 的 tenure26。新增任务按[登记](registry26.md)核对，不靠旧结论自动晋级。
