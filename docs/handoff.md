@@ -16,11 +16,13 @@
 
 [fleet26](fleet26.md) 在同名目录，独立 tmux 会话 rf_fleet26。核对本批 registration.json、plan.json、status.md、receipts 和 upload。bridge26 设备释放后，G1 与 Franka 按原生 448 轮网络与优化器新建 GPU 阶段。逐身份分解补位与排序，CPU 并行验保存策略。
 
+[dex26](dex26.md) 在同名目录，独立 tmux 会话 rf_dex26。核对本批 registration.json、plan.json、status.md、receipts 和 upload。LEAP Hand 三个任务都开展实际 PPO，原生 CPU 各八个种子、两档步长、512 轮。固定手型和初始网络分列，1 ms 外评，不借用 Go2 判据。
+
 ## 1　认准版本与机器
 
 - 在 G 盘主仓先运行 `git rev-parse --show-toplevel`、`git status -sb`、`git log -1 --oneline`。再查本机 `local/workspace.md`。H 盘旧仓与归档保持原样。联网时 `git fetch origin`，用 `git rev-list --left-right --count HEAD...origin/main` 核对。只有主工作区干净且仅远端领先时才做 `git pull --ff-only`。保留并行改动。离线时记录版本与未核对项，恢复连接再同步。
 - GitHub main 保存研究决策、代码和日志。D54 的 `/root/autodl-tmp/robofidelity-20261217` 是本轮任务根目录，下文路径均相对它。其 `repo/` 是按文件部署的运行副本，没有 Git 历史。文档同步与程序部署分开，运行依据为各计划锁定的文件和摘要。D57 只用于历史 P08/V3 复核。
-- 现场回答“发生了什么”，[计划](plan.md)回答“获准做什么”，[研究约定](../RESEARCH.md)回答“怎样才算成功”。[配置](../config/acceleration.json)中 `current.long23_platforms` 保留原三机型，`current.platforms` 已加 LEAP Hand 的原生接触测试，`roadmap` 记录四类开发对象和封存对象。不能据规划增删 `current.registered` 或向运行目录补发任务。若部署副本口径较旧，保留现场，按主仓决定理解研究范围，按登记和回执解释旧成绩。
+- 现场回答“发生了什么”，[计划](plan.md)回答“获准做什么”，[研究约定](../RESEARCH.md)回答“怎样才算成功”。[配置](../config/acceleration.json)中 `current.long23_platforms` 保留原三机型，`current.platforms` 已加 LEAP Hand 的原生接触测试和 PPO，`roadmap` 记录四类开发对象和封存对象。不能据规划增删 `current.registered` 或向运行目录补发任务。若部署副本口径较旧，保留现场，按主仓决定理解研究范围，按登记和回执解释旧成绩。
 
 ## 2　先只读核对，不启动第二份
 

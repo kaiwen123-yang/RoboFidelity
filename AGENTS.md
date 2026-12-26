@@ -16,6 +16,8 @@
 
 [fleet26](docs/fleet26.md)　bridge26 设备释放后，G1 与 Franka 按原生 448 轮网络与优化器新建 GPU 阶段。逐身份分解补位与排序，CPU 并行验保存策略。
 
+[dex26](docs/dex26.md)　LEAP Hand 三个任务都开展实际 PPO，原生 CPU 各八个种子、两档步长、512 轮。固定手型和初始网络分列，1 ms 外评，不借用 Go2 判据。
+
 ## 每次先做什么
 
 1. 用 `git rev-parse --show-toplevel`、`git status -sb`、`git log -1 --oneline` 确认工作区和他人改动。先读 [RESEARCH.md](RESEARCH.md)、[验收配置](config/acceleration.json)、[当前计划](docs/plan.md)和[最近日志](logs/daily/README.md)。
