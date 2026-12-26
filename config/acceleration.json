@@ -105,7 +105,7 @@
     "execution_plan": "docs/plan.md",
     "handoff": "docs/handoff.md",
     "dated_status": "logs/daily/README.md",
-    "keep_queues": ["verify26"],
+    "keep_queues": ["verify26", "value26"],
     "development_resumed": "2026-12-26",
     "exploratory_delivery_ratio_T0_over_T3": 10,
     "completed_20261223_registrations": ["long23", "long23cpu", "scale23"],
@@ -122,6 +122,17 @@
     "no_auto_promotion": true,
     "deadline": null,
     "registered": {
+      "value26": {
+        "source": "docs/value26.md",
+        "cpu_calibration": 48,
+        "cpu_fit": 6,
+        "cpu_test": 96,
+        "worlds": 512,
+        "high": 128,
+        "ages": [64, 256, 448],
+        "dt_ms": [0.4, 1.0],
+        "full_B3": false
+      },
       "verify26": {
         "source": "docs/restart26.md",
         "cpu_paired_replay": 48,

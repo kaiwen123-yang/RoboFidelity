@@ -25,7 +25,10 @@ def pin(root):
     """Executable Python, model constants, CUDA sources and the actual interpreter wrappers."""
     files = [p for sub in ("scripts", "tools", "robofidelity") for p in (REPO/sub).rglob("*")
              if p.suffix in (".py", ".cu", ".cpp", ".h", ".c")]
-    files += [REPO/"data/restart_cross/evaluation-repair.json", REPO/"data/cross22/models/manifest.json"]
+    files += [REPO/"data/restart_cross/evaluation-repair.json", REPO/"data/cross22/models/manifest.json",
+              REPO/"studies/adaptive/collect.py", REPO/"data/sources.json", REPO/"data/bundles.json",
+              REPO/"experiments/terrain_memory/p02x/rigid.json"]
+    files.extend(p for p in (REPO/"data/hand26").rglob("*") if p.is_file())
     items = {f.relative_to(REPO).as_posix(): sha(f) for f in files}
     bins = {k: sha(base(root)/"next22/bin"/k) for k in ("py40", "py42")}
     return items, bins
@@ -69,10 +72,11 @@ def create(root, module, source, upstream="scale23", cores=12):
     previous = base(root)/upstream/"plan.json"
     check(upstream.isalnum() and previous.is_file(), "upstream")
     jobs = mod.jobs(root)
-    p = design(root,jobs,module,pins,bins,source,cores,(upstream,sha(previous)))
+    check(1 <= int(cores) <= 20, "D54 CPU capacity")
+    p = design(root,jobs,module,pins,bins,source,int(cores),(upstream,sha(previous)))
     write(root/"plan.json",p)
     stamp = dict(plan=sha(root/"plan.json"), module=module, source=source, deadline=None,
-                 task_count=len(jobs), order=list(jobs), jobs=jobs, cpu_capacity=cores,
+                 task_count=len(jobs), order=list(jobs), jobs=jobs, cpu_capacity=int(cores),
                  pins_sha256=hashlib.sha256(json.dumps(pins,sort_keys=True).encode()).hexdigest(),
                  wrappers=bins, gpu_after=p["gpu_after"])
     write(root/"registration.json",stamp)
