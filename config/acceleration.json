@@ -121,6 +121,19 @@
     "no_auto_promotion": true,
     "deadline": null,
     "registered": {
+      "relay26": {
+        "source": "docs/relay26.md",
+        "after": "long26",
+        "calibration": "exchange26",
+        "cohort": 24,
+        "slots": 16,
+        "updates": 64,
+        "initial_weights": 448,
+        "restored_simulator": false,
+        "training_groups": 24,
+        "judges": 16,
+        "full_B3": false
+      },
       "exchange26": {
         "source": "docs/exchange26.md",
         "device": "CPU",

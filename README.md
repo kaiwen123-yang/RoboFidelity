@@ -18,6 +18,8 @@
 
 [本轮批次与原始回执](docs/registry26.md) · [三类灵巧手训练](docs/dex26.md) · [1,024 世界 GPU 训练](docs/handgpu26.md) · [混合求解接入](docs/bridge26.md) · [G1 与 Franka 同卡调度](docs/fleet26.md)
 
+[24 份策略的末段联合试验](docs/relay26.md)　24 份策略的末段联合试验的起点、对手和计时范围按本批登记。
+
 [最近论文与研发决定](docs/literature26.md) · [灵巧手三个实测案例的仿真回放](https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-dev26-20261226/hand26.mp4)
 
 ## 哪些计算值得做
