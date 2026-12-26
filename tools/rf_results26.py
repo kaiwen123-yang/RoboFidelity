@@ -284,6 +284,48 @@ def fleet26(rows):
     return dict(layouts=result,scope="Cold in-worker measured wall through final saving. Native CPU verification overlaps later groups.")
 
 
+def mechanism26(rows):
+    from tools.rf_mechanism26 import shapley, GROUPS
+    import math
+    strata={}
+    for age in (256,448):
+        for code in (4,10):
+            cohort=[rows[f"m-{age}-{s}-{code}"] for s in range(2319009,2319021)]
+            for q in cohort:
+                check(q["groups"]==list(map(list,GROUPS)) and q["job"]["dt"]==code/10,"intervention")
+                a,b=q["table"]["necessary"]["info"],q["table"]["matched"]["info"]
+                check(a["k"]==b["k"] and a["substeps"]==b["substeps"] and len(a["k"])==32,"quota")
+            arms={}
+            for name in ("event","random","necessary","matched"):
+                z=[r["table"][name] for r in cohort]
+                for x in z:
+                    check(len(x["orders"])==3 and len(x["exchange_flips"])==32,"coverage")
+                    check(next((i for i,v in enumerate(x["exchange_flips"],1) if v),None)==x["first_change"],"first")
+                err=[statistics.mean(v["sse"] for v in r["orders"]) for r in z]
+                credit=[statistics.mean(v["only_event_reward"] for v in r["orders"]) for r in z]
+                arms[name]=dict(sse=err,reward_only_vs_original=bootstrap(credit,err),
+                                first=[r["first_change"] for r in z],
+                                exchange_flips=sum(sum(r["exchange_flips"]) for r in z),
+                                term_changed=sum(r["term_changed"] for r in z),
+                                worlds=sum(sum(r["info"].get("k",[128]*32)) for r in z)/(32*len(z)),
+                                substeps=sum(r["info"]["substeps"] for r in z),
+                                newton=sum(r["info"]["newton"] for r in z))
+                if name in ("necessary","event"):
+                    per_order=[v for r in z for v in r["orders"]]
+                    for v in per_order:
+                        d={int(k):x for k,x in v["factorial"].items()}
+                        check(d[7]==0 and d[0]==v["sse"] and shapley(d)==v["shares"],"Shapley recovery")
+                    frac=[sum(v["shares"][i] for v in per_order)/sum(v["sse"] for v in per_order) for i in range(3)]
+                    check(math.isclose(sum(frac),1.,abs_tol=1e-8),"balance")
+                    arms[name].update(fractions=frac,
+                        only_advantage_value=[statistics.mean(v["factorial"]["2"] for v in r["orders"]) for r in z])
+            for first,other in (("event","random"),("necessary","matched")):
+                arms[first]["vs_random"]=bootstrap(arms[first]["sse"],arms[other]["sse"])
+            strata[f"{age}-{code}"]=arms
+    return dict(table=strata,groups=GROUPS,
+                scope="Post-hoc replacements. Fractions are sums of contributions divided by total SSE. Paired by parent.")
+
+
 def summary(path,kind):
     end=validate(path)
     rows={k:read(path/"receipts"/(k+".json")) for k,v in end["states"].items() if v in ("done","negative")}
@@ -304,7 +346,7 @@ def summary(path,kind):
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("root",type=Path)
-    p.add_argument("kind",choices=["verify26","value26","platform26","opportunity26","dex26","engine26","bridge26","pulse26","fleet26"])
+    p.add_argument("kind",choices=["verify26","value26","platform26","opportunity26","dex26","engine26","bridge26","pulse26","fleet26","mechanism26"])
     p.add_argument("out",type=Path)
     a=p.parse_args()
     obj=summary(a.root,a.kind)

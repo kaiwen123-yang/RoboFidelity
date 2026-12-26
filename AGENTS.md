@@ -8,8 +8,6 @@
 
 **接续入口**　[各批任务、前置关系、源码版本和完整指纹](docs/registry26.md) · [一次性现场核验](tools/rf_status26.py)。灵巧手含 [CPU 训练](docs/dex26.md)和[设备训练](docs/handgpu26.md)。每次交接查实测回执，原失败与补测分列。不要把混合求解核、PPO 学习段与评测环节的倍率相乘。
 
-[long26](docs/long26.md)　e26 交卡后复验固定八席图的 512 轮同轨和同质量时间，加入独立 0.4 ms 强固定对照。以实际返回的完整面板判定。
-
 ## 每次先做什么
 
 1. 用 `git rev-parse --show-toplevel`、`git status -sb`、`git log -1 --oneline` 确认工作区和他人改动。先读 [RESEARCH.md](RESEARCH.md)、[验收配置](config/acceleration.json)、[当前计划](docs/plan.md)和[最近日志](logs/daily/README.md)。
