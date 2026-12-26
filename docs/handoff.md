@@ -2,13 +2,13 @@
 
 **交接目标。** 将可预测的学习收益、自主 CUDA 求解和独立训练的动态共享统一到同质量交付用时上。先看[研究定位](../RESEARCH.md)、[验收配置](../config/acceleration.json)、[当前计划](plan.md)、[最近日志](../logs/daily/README.md)、[首页](../README.md)和[验证设计](validation.md)。每次先说清要省掉什么时间、对照是谁、质量和复现约束是什么。
 
-**12 月 24 日只更新规划。** D54 继续原有 Go2 GPU、G1 与 Franka CPU 和 Go2 Warp 的工作。LEAP Hand、跨机器人与其他显卡已进入长期规划，尚未派发。暂不开发或租机，不同步覆盖 D54 的文件。若本次仅处理文档，无需连接服务器。下面的命令供获准核查时使用。
+**12 月 26 日已恢复原版研发。** 先看[12 月 23 日终态与本轮设计](restart26.md)。在 D54 任务根目录，verify26/repo 是本批代码，verify26/plan.json 和 registration.json 为新登记。先查 tmux、子进程、显存、计划 SHA-256、status.md、state、receipts 和上传账，再核对 lanes-complete.json。新代码独立部署，根目录 repo 保留原作业版本。旧六个暂停进程不是可用启动器。执行范围查[当前计划](plan.md)，无自动跨入 NCS 或付费机器。
 
 ## 1　认准版本与机器
 
 - 在 G 盘主仓先运行 `git rev-parse --show-toplevel`、`git status -sb`、`git log -1 --oneline`。再查本机 `local/workspace.md`。H 盘旧仓与归档保持原样。联网时 `git fetch origin`，用 `git rev-list --left-right --count HEAD...origin/main` 核对。只有主工作区干净且仅远端领先时才做 `git pull --ff-only`。保留并行改动。离线时记录版本与未核对项，恢复连接再同步。
 - GitHub main 保存研究决策、代码和日志。D54 的 `/root/autodl-tmp/robofidelity-20261217` 是本轮任务根目录，下文路径均相对它。其 `repo/` 是按文件部署的运行副本，没有 Git 历史。文档同步与程序部署分开，运行依据为各计划锁定的文件和摘要。D57 只用于历史 P08/V3 复核。
-- 现场回答“发生了什么”，[计划](plan.md)回答“获准做什么”，[研究约定](../RESEARCH.md)回答“怎样才算成功”。[配置](../config/acceleration.json)中 `current.platforms` 仍列原实验三机型，`roadmap` 记录四类开发对象和封存对象。不能据规划增删 `current.registered` 或向运行目录补发任务。若部署副本口径较旧，保留现场，按主仓决定理解研究范围，按登记和回执解释旧成绩。
+- 现场回答“发生了什么”，[计划](plan.md)回答“获准做什么”，[研究约定](../RESEARCH.md)回答“怎样才算成功”。[配置](../config/acceleration.json)中 `current.platforms` 列首批三机型，`roadmap` 记录四类开发对象和封存对象。不能据规划增删 `current.registered` 或向运行目录补发任务。若部署副本口径较旧，保留现场，按主仓决定理解研究范围，按登记和回执解释旧成绩。
 
 ## 2　先只读核对，不启动第二份
 
@@ -30,7 +30,7 @@ cat long23/upload/status.json
 | `long23cpu/cpu.json` | `21fae203b088598f6bc8e88b22d8a7b7a2b2ab26396035eb76b7f32fe7803ed6` |
 | `scale23/plan.json` | `25af74c5fac0583472a1db3adcc95f7b327fc4efa520c305fac4cc78242158f2` |
 
-## 3　当前长训怎样接续
+## 3　原长训怎样接续过，现仅查证据
 
 - [long23](long23.md) 的 rf23_long 会话负责 22 个训练组和 528 批 E12。查看 long23/state、receipts、logs/owner.txt。训练进度在 train/组名/p0/live.json，三进程布局还要核对 p1、p2。逐进程控制台在 train/组名/p编号.log。外评的原始行、评分及签收分别在 eval 和 receipts。只有训练完成才放行该组的 8 个时点 × 3 批裁判。每份按身份判断相邻两次通过。
 - rf23_other 负责 long23cpu 的 G1 与 Franka。终态后正常退出。核对 cpu.json、lanes-complete.json、results 和 report.json。rf23_report 负责两批的 CPU 汇总，读取 long23/audit、scores、block1.json、block2.json 和 report.json。combined 严格指实际训练后再评估的墙钟，不能当作提前离席。区分首差、合格、完成、发布。
@@ -40,9 +40,9 @@ cat long23/upload/status.json
 
 ## 4　原批收尾与后续开发的分界
 
-先按原计划核对每组训练、全部裁判、CPU 结果和隔离 Warp 回执，再核对发布账本与 GitHub 文件的标识、长度和摘要。分别记录复现、质量、节时和上传状态。报告当前能否选择 B2、是否实际运行完整 B3。无直接证据须填 NA。交付后停止在原登记边界，不派发后续研究。
+先按原计划核对每组训练、全部裁判、CPU 结果和隔离 Warp 回执，再核对发布账本与 GitHub 文件的标识、长度和摘要。分别记录复现、质量、节时和上传状态。报告当前能否选择 B2、是否实际运行完整 B3。无直接证据须填 NA。原登记已结项，维持原状态。新批通过终态指纹和空卡条件接手。
 
-恢复开发后，交接材料须带上以下信息。每批单独建立身份和输出目录，保留旧失败与复算输入。
+本轮交接材料须带上以下信息。每批单独建立身份和输出目录，保留旧失败与复算输入。
 
 | 接手问题 | 查验材料和决定 |
 |---|---|
