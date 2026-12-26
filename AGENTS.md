@@ -10,6 +10,8 @@
 
 [platform26](docs/platform26.md)　G1 新反馈和 Franka 残差分别跑原生 PPO 配对，LEAP Hand 先验持物、指间接触及步长。四核 CPU 开发，独立评测，不计 GPU 产出。
 
+[opportunity26](docs/opportunity26.md)　在 value26 的拟合之外比较每拍重选与固定窗口，以及可用信息和事后排序。第 448 轮分支接独立 CPU 行为检查，不给 GPU 或正式 E12 信用。
+
 ## 每次先做什么
 
 1. 用 `git rev-parse --show-toplevel`、`git status -sb`、`git log -1 --oneline` 确认工作区和他人改动。先读 [RESEARCH.md](RESEARCH.md)、[验收配置](config/acceleration.json)、[当前计划](docs/plan.md)和[最近日志](logs/daily/README.md)。
