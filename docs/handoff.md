@@ -2,33 +2,29 @@
 
 **交接目标。** 将可预测的学习收益、自主 CUDA 求解和独立训练的动态共享统一到同质量交付用时上。先看[研究定位](../RESEARCH.md)、[验收配置](../config/acceleration.json)、[当前计划](plan.md)、[最近日志](../logs/daily/README.md)、[首页](../README.md)和[验证设计](validation.md)。每次先说清要省掉什么时间、对照是谁、质量和复现约束是什么。
 
-**12 月 26 日已恢复原版研发。** 先看[12 月 23 日终态与本轮设计](restart26.md)。在 D54 任务根目录，verify26/repo 是本批代码，verify26/plan.json 和 registration.json 为新登记。先查 tmux、子进程、显存、计划 SHA-256、status.md、state、receipts 和上传账，再核对 lanes-complete.json。新代码独立部署，根目录 repo 保留原作业版本。旧六个暂停进程不是可用启动器。执行范围查[当前计划](plan.md)，无自动跨入 NCS 或付费机器。
+**12 月 26 日已恢复原版研发。** 先看[12 月 23 日终态与本轮设计](restart26.md)。在 D54 任务根目录，从各批同名目录的 plan.json 与 registration.json 核对新登记。先查 tmux、子进程、显存、计划 SHA-256、status.md、state、receipts 和上传账，再核对 lanes-complete.json。新代码独立部署，根目录 repo 保留原作业版本。旧六个暂停进程不是可用启动器。执行范围查[当前计划](plan.md)，无自动跨入 NCS 或付费机器。
 
 [verify26 的登记](../data/review26/verify26.json)锁定原权重与 64 个独立作业。[value26](value26.md) 为 CPU 专批，核对 value26/registration.json 的 plan、plan.json 的 SHA-256 和分层 needs。保留 long23 的 tile02 权重、long23cpu 的 u512.pt、next22/lib、next22/bin、模型和原始 E12。每批在自己的 repo 冻结，运行入口为本批 tools/rf_lanes.py 读取本批 plan.json。检查 session 前缀 rf_，不要通过改计划或重复运行覆盖失败。
 
-[engine26](engine26.md) 在同名目录，独立 tmux 会话 rf_engine26。核对本批 registration.json、plan.json、status.md、receipts 和 upload。verify26 设备终态和空卡后测精粗分工、自主 CUDA、反向首差、固定八席图与跨宽度迁移。计时与逐身份复现分列，短测不代替独立质量。
+## 当前接手流程
 
-[platform26](platform26.md) 在同名目录，独立 tmux 会话 rf_platform26。核对本批 registration.json、plan.json、status.md、receipts 和 upload。G1 新反馈和 Franka 残差分别跑原生 PPO 配对，LEAP Hand 先验持物、指间接触及步长。四核 CPU 开发，独立评测，不计 GPU 产出。
+以[登记表](registry26.md)为清单。各批都有同名目录，程序位于其 repo 下。tmux 的 rf_批名 持有计算，rf_ship_批名 持有发布。先核对下节机器和现场，再从 G 盘主仓部署的交接目录运行以下只读检查。它按签收核查身份、原始成败、否定结果及上传账，不写日志、不重试、不改计划。
 
-[opportunity26](opportunity26.md) 在同名目录，独立 tmux 会话 rf_opportunity26。核对本批 registration.json、plan.json、status.md、receipts 和 upload。在 value26 的拟合之外比较每拍重选与固定窗口，以及可用信息和事后排序。第 448 轮分支接独立 CPU 行为检查，不给 GPU 或正式 E12 信用。
+~~~sh
+cd /root/autodl-tmp/robofidelity-20261217
+python3 -B handoff26/tools/rf_status26.py .
+python3 -B handoff26/tools/rf_status26.py . dex26 handgpu26 --json
+~~~
 
-[bridge26](bridge26.md) 在同名目录，独立 tmux 会话 rf_bridge26。核对本批 registration.json、plan.json、status.md、receipts 和 upload。engine26 结束并交卡后补 16 席探针，再验逐世界精粗选择、专用 CUDA、自碰撞检查、通用回退和八席学习图的短程接入。两档各有独立门。
-
-[fleet26](fleet26.md) 在同名目录，独立 tmux 会话 rf_fleet26。核对本批 registration.json、plan.json、status.md、receipts 和 upload。bridge26 设备释放后，G1 与 Franka 按原生 448 轮网络与优化器新建 GPU 阶段。逐身份分解补位与排序，CPU 并行验保存策略。
-
-[dex26](dex26.md) 在同名目录，独立 tmux 会话 rf_dex26。核对本批 registration.json、plan.json、status.md、receipts 和 upload。LEAP Hand 三个任务都开展实际 PPO，原生 CPU 各八个种子、两档步长、512 轮。固定手型和初始网络分列，1 ms 外评，不借用 Go2 判据。
-
-[pulse26](pulse26.md) 在同名目录，独立 tmux 会话 rf_pulse26。核对本批 registration.json、plan.json、status.md、receipts 和 upload。等 dex26 的 CPU 终态后再启动，逐拍恢复全精父状态，检验预测学习损害和简单事件规则，另测三种置乱。
-
-[handgpu26](handgpu26.md) 在同名目录，独立 tmux 会话 rf_handgpu26。核对本批 registration.json、plan.json、status.md、receipts 和 upload。在 fleet26 交卡后测 LEAP Hand 的 1,024 世界 GPU 物理、三任务 PPO 和独立原生外评。保留原奖励，运动变体另列，不能将改训练目标的差异计为合批加速。
+出现失败时读取批目录内的 logs/任务名.log、state 和 runs。保留退出码、现场和原版本。候选有数值首差应记录为否定，未执行判断则是运行故障。已有签收不重发。engine26 的四次 16 席原始失败须结合 bridge26 的四份 repeat 回执。发布检查还须用 GitHub 独立核对名称、编号、字节和 SHA-256。新发布进程只删除核验完成的中转压缩件。
 
 ## 1　认准版本与机器
 
 - 在 G 盘主仓先运行 `git rev-parse --show-toplevel`、`git status -sb`、`git log -1 --oneline`。再查本机 `local/workspace.md`。H 盘旧仓与归档保持原样。联网时 `git fetch origin`，用 `git rev-list --left-right --count HEAD...origin/main` 核对。只有主工作区干净且仅远端领先时才做 `git pull --ff-only`。保留并行改动。离线时记录版本与未核对项，恢复连接再同步。
-- GitHub main 保存研究决策、代码和日志。D54 的 `/root/autodl-tmp/robofidelity-20261217` 是本轮任务根目录，下文路径均相对它。其 `repo/` 是按文件部署的运行副本，没有 Git 历史。文档同步与程序部署分开，运行依据为各计划锁定的文件和摘要。D57 只用于历史 P08/V3 复核。
+- GitHub main 保存研究决策、代码和日志。D54 的 `/root/autodl-tmp/robofidelity-20261217` 是本轮任务根目录，下文路径均相对它。根目录 `repo/` 只解释旧作业，不含 Git 历史，`handoff26/` 提供更新后的只读说明。文档同步与程序部署分开，运行依据为各计划锁定的文件和摘要。D57 只用于历史 P08/V3 复核。
 - 现场回答“发生了什么”，[计划](plan.md)回答“获准做什么”，[研究约定](../RESEARCH.md)回答“怎样才算成功”。[配置](../config/acceleration.json)中 `current.long23_platforms` 保留原三机型，`current.platforms` 已加 LEAP Hand 的原生接触测试和 PPO，`roadmap` 记录四类开发对象和封存对象。不能据规划增删 `current.registered` 或向运行目录补发任务。若部署副本口径较旧，保留现场，按主仓决定理解研究范围，按登记和回执解释旧成绩。
 
-## 2　先只读核对，不启动第二份
+## 2　旧计划的只读核对，不启动第二份
 
 在 D54 的项目根目录执行以下只读命令。先看实际 tmux 窗口和子进程，再读各份状态表与任务详情。窗口存在不表示正在计算，等候依赖的进程也不等于卡死。
 

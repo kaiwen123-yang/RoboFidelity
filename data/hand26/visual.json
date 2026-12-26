@@ -1,0 +1,82 @@
+{
+  "files": {
+    "base.obj": {
+      "commit": "a1fdbbd299fac0ac63c22b273f7eda270aed728b",
+      "git": "09b7fb891846897c8ce9acf42c0218cee1212baa",
+      "path": "leap_hand/assets/base.obj",
+      "repo": "google-deepmind/mujoco_menagerie",
+      "size": 1065471
+    },
+    "distal.obj": {
+      "commit": "a1fdbbd299fac0ac63c22b273f7eda270aed728b",
+      "git": "574658fcfb36722fa155396cb362c9b3b08dc482",
+      "path": "leap_hand/assets/distal.obj",
+      "repo": "google-deepmind/mujoco_menagerie",
+      "size": 359831
+    },
+    "leap_mount.obj": {
+      "commit": "f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4",
+      "git": "daf5c77c75426cf68c6aba976a43e69695f57400",
+      "path": "rss2025/mujoco_playground/_src/manipulation/leap_hand/xmls/meshes/leap_mount.obj",
+      "repo": "google-deepmind/mujoco_playground",
+      "size": 59723
+    },
+    "medial.obj": {
+      "commit": "a1fdbbd299fac0ac63c22b273f7eda270aed728b",
+      "git": "6427894ea17c9705750aaa7a0634dd95fe4507fd",
+      "path": "leap_hand/assets/medial.obj",
+      "repo": "google-deepmind/mujoco_menagerie",
+      "size": 1013886
+    },
+    "palm_right.obj": {
+      "commit": "a1fdbbd299fac0ac63c22b273f7eda270aed728b",
+      "git": "76c12d4b6f4f7579440cba59b96dbd54607d6618",
+      "path": "leap_hand/assets/palm_right.obj",
+      "repo": "google-deepmind/mujoco_menagerie",
+      "size": 2978191
+    },
+    "proximal.obj": {
+      "commit": "a1fdbbd299fac0ac63c22b273f7eda270aed728b",
+      "git": "80d38cefcc278f6725b353ddfc32d0e52545fd6f",
+      "path": "leap_hand/assets/proximal.obj",
+      "repo": "google-deepmind/mujoco_menagerie",
+      "size": 673869
+    },
+    "thumb_base.obj": {
+      "commit": "a1fdbbd299fac0ac63c22b273f7eda270aed728b",
+      "git": "848d28d67d0df396f0649f2bdc3d025043c0ad84",
+      "path": "leap_hand/assets/thumb_base.obj",
+      "repo": "google-deepmind/mujoco_menagerie",
+      "size": 294575
+    },
+    "thumb_distal.obj": {
+      "commit": "a1fdbbd299fac0ac63c22b273f7eda270aed728b",
+      "git": "f6ffd1fa46f48b3cfe536bf3e4988f709f993a0c",
+      "path": "leap_hand/assets/thumb_distal.obj",
+      "repo": "google-deepmind/mujoco_menagerie",
+      "size": 734609
+    },
+    "thumb_proximal.obj": {
+      "commit": "a1fdbbd299fac0ac63c22b273f7eda270aed728b",
+      "git": "274710cffa39f108def635429c0cb77cc11b803b",
+      "path": "leap_hand/assets/thumb_proximal.obj",
+      "repo": "google-deepmind/mujoco_menagerie",
+      "size": 968312
+    },
+    "thumb_tip.obj": {
+      "commit": "a1fdbbd299fac0ac63c22b273f7eda270aed728b",
+      "git": "671bc91b52d04c722baed82d66ad3847d49848e4",
+      "path": "leap_hand/assets/thumb_tip.obj",
+      "repo": "google-deepmind/mujoco_menagerie",
+      "size": 2919
+    },
+    "tip.obj": {
+      "commit": "a1fdbbd299fac0ac63c22b273f7eda270aed728b",
+      "git": "7765ae2547cc7f64eb366c24abe9c7b600e78d88",
+      "path": "leap_hand/assets/tip.obj",
+      "repo": "google-deepmind/mujoco_menagerie",
+      "size": 4060
+    }
+  },
+  "scope": "Geometry for presentation only. Not loaded by a trainer or judge."
+}

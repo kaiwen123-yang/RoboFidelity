@@ -142,13 +142,119 @@ def opportunity26(rows):
     return dict(actor_sse=scores,screen=screen,scope="Eight paired parents, CPU diagnostics only. No formal pass.")
 
 
+def dex26(rows):
+    data={}
+    paired={}
+    for task in ("hold","spin","reorient"):
+        data[task]={"controls":{arm:{k:z[k] for k in ("n","success","held","drop","limit","goals","support_yaw_mean")}
+                    for arm,z in rows["zero-"+task]["controls"].items()}}
+        for dt in (2,5):
+            cohort=[rows[f"{task}-{s}-{dt}"] for s in range(2681001,2681009)]
+            check(all(r["adam"]==8192 and r["steps"]==32*32*512 for r in cohort),"hand training budget")
+            group={}
+            for step in (0,128,256,384,448,512):
+                series=[r["saved"][str(step)]["score"] if step else r["initial_score"] for r in cohort]
+                for row in series:
+                    v=row["per_case"]
+                    check(row["n"]==32 and row["scenario"]==2687801 and row["judge_ms"]==1.,"panel")
+                    check(sum(v["qualified"])==row["success"] and sum(v["drop"])==row["drop"],"qualification")
+                    for i in range(32):
+                        ok=not v["drop"][i] and v["hold"][i]>=10 and not v["limited"][i]
+                        if task=="spin":
+                            ok=ok and v["support_yaw"][i]>=3.141592653589793 and v["tip_changes"][i]>=2
+                        elif task=="reorient":
+                            ok=ok and v["goals"][i]>=1
+                        check(ok==v["qualified"][i],"per-case verdict")
+                group[str(step)]=dict(**{k:[r[k] for r in series] for k in
+                    ("success","held","drop","limit","goals","double_goal","support_yaw_mean","axis_error_sum_mean")},
+                    turn_max=max(v for r in series for v in r["per_case"]["support_yaw"]),
+                    best_angle_mean=[statistics.mean(z for z in r["per_case"]["best_angle"]) for r in series])
+            group["clocks"]=[r["clocks"] for r in cohort]
+            group["cold_s"]=[r["seconds"] for r in cohort]
+            data[task][str(dt)]=group
+        a,b=data[task]["2"],data[task]["5"]
+        check(a["0"]==b["0"],"paired initial judges")
+        paired[task]={k:bootstrap(b["512"][k],a["512"][k]) for k in
+                      ("success","drop","support_yaw_mean","best_angle_mean")}
+    return dict(arms=data,paired_5_minus_2=paired,scope="Eight native PPO seeds per task with matched initial networks and 32 shared cases.")
+
+
+def engine26(rows):
+    from tools.rf_graph26 import mismatch
+    cost={}
+    migration={}
+    timing={}
+    probes={}
+    for k,r in rows.items():
+        kind=r["job"]["kind"]
+        if kind=="hybrid":
+            methods=r["rows"]["late"]["methods"]
+            for name,x in r["rows"].items():
+                for m,v in x["methods"].items():
+                    check(len(v["ms"])==12 and statistics.median(v["ms"])==v["median_ms"],"timing")
+                    check(v["eligible"] and v["hashes"]==x["reference"] and v["first"] is None,"action")
+            cost[k]={n:v["median_ms"] for n,v in methods.items()}
+        if kind=="migration":
+            d=mismatch(r["reference"][2:],r["moved"])
+            check(d==r["comparison"] and not d["first"],"migration")
+            migration[k]=dict(comparison=d,transfers=r["transfers"])
+        if kind=="compare":
+            a,b=sorted((rows[z] for z in r["job"]["needs"]),key=lambda x:x["job"]["method"])
+            d=mismatch(a["trace"],b["trace"])
+            check(d==r["comparison"] and not d["first"],"training identity")
+            timing[k]=dict(comparison=d,wall_s=r["wall_s"],learn_ratio=r["learn_ratio"],
+                           wall_ratio=r["wall_ratio"],work=r["work"],warning_actions=r["warning_actions"])
+        if kind=="adjoint":
+            probes[k]=r["rows"]
+    check((len(cost),len(migration),len(timing),len(probes))==(36,8,8,4),"original scope")
+    return dict(hybrid_late_ms=cost,migration=migration,training=timing,adjoint=probes,
+                scope="Four original 16-wide setup failures remain. See bridge26 for separate replacements.")
+
+
+def bridge26(rows):
+    from tools.rf_graph26 import mismatch
+    restored={}
+    guards={}
+    measurements={}
+    identity={}
+    for k,r in rows.items():
+        kind=r["job"]["kind"]
+        if kind=="repair":
+            restored[k]=r["rows"]
+        if kind=="guard":
+            guards[k]=dict(eligible=r["eligible"],fallback=r["fallback"],contacts=r["contacts"],shin=r["shin"])
+        if kind not in ("closed","identity"):
+            continue
+        cost=[row.get("cost") for row in r["trace"] if "cost" in row]
+        info=dict(inside_s=r["inside_s"],measurement_s=r["measured_s"],work=r["decisions"],
+                  setup_s=r["init_s"],warnings=r["warnings"])
+        if cost:
+            info["routing"]={m:sum(z[m] for z in cost) for m in
+                ("high","general","general_actions","attempts","replayed","warnings")}
+            info["reasons"]={key:sum(z["reasons"][key] for z in cost) for key in cost[0]["reasons"]}
+        measurements[k]=info
+        if kind=="identity":
+            ref=rows[r["job"]["needs"][0]]
+            small=[dict(identities={str(s):v["identities"][str(s)] for s in r["job"]["seeds"]})
+                   for v in ref["trace"]]
+            check(mismatch(small,r["trace"])==r["comparison"],"identity")
+            identity[k]=r["comparison"]
+    return dict(repaired=restored,guards=guards,measurements=measurements,identity=identity,
+                scope="Per-action closed-loop training measurements with fallback, no E12 or B3 credit.")
+
+
 def summary(path,kind):
     end=validate(path)
     rows={k:read(path/"receipts"/(k+".json")) for k,v in end["states"].items() if v in ("done","negative")}
-    check(len(rows)==len(end["states"]),"incomplete run")
-    check(all(r["eligible"] for r in rows.values()),"inspect negative evidence")
+    failures={k:s for k,s in end["states"].items() if s not in ("done","negative")}
+    if kind=="engine26":
+        check(failures=={f"a{b}-{k}-16":"failed" for b in (1,2) for k in (2,10)},"unexpected failures")
+    else:
+        check(not failures,"incomplete run")
+    if kind!="bridge26":
+        check(all(r["eligible"] for r in rows.values()),"inspect negative evidence")
     result=globals()[kind](rows)
-    return dict(batch=kind,plan=end["plan"],completed=end["at"],n=len(rows),
+    return dict(batch=kind,plan=end["plan"],completed=end["at"],n=len(rows),**({"failures":failures} if failures else {}),
                 source=read(path/"registration.json")["source"],release=read(path/"upload/verified.json"),
                 resampling="20,000 paired draws of parents with replacement, default_rng(261226), percentile 95%, exploratory.",
                 **result)
@@ -157,7 +263,7 @@ def summary(path,kind):
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("root",type=Path)
-    p.add_argument("kind",choices=["verify26","value26","platform26","opportunity26"])
+    p.add_argument("kind",choices=["verify26","value26","platform26","opportunity26","dex26","engine26","bridge26"])
     p.add_argument("out",type=Path)
     a=p.parse_args()
     obj=summary(a.root,a.kind)

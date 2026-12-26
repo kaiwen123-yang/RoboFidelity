@@ -1,0 +1,17 @@
+# D54 RoboFidelity 作业入口
+
+从[主仓研究定位](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/RESEARCH.md)、[执行计划](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/plan.md)、[冻结登记清单](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/registry26.md)和[交接](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/handoff.md)开始。本机 handoff26 目录只提供 G 盘主仓的只读交接快照，版本记录在其 REVISION 文件。根目录 repo 与各批次 repo 分别属于各自的历史或在运作业，不用其中旧计划解释其他批次，也不在运行副本开发。
+
+目标是大规模、多种机器人强化学习的同质量加速。先研究逐世界的学习损害和计算分配，再检验自主 CUDA 物理与回退，最后验证私有状态下的 CPU–GPU 动态共享。分开报告相对于独立运行、原 V3 和最快合格固定档的结果。10 倍是探索目标，完整验收仍要比最快合格固定档节时至少 15% 并通过质量和复现要求。保护各类机器人自己的独立裁判。LEAP Hand 包含持物、绕轴旋转与三维重定向训练。
+
+在此目录执行以下只读命令。
+
+~~~sh
+tmux list-panes -a -F '#{session_name} #{pane_pid} #{pane_current_command} #{pane_dead}'
+ps -eo pid,ppid,stat,etime,comm
+nvidia-smi --query-gpu=name,memory.used,memory.total,utilization.gpu --format=csv
+/root/miniconda3/bin/python -B handoff26/tools/rf_status26.py .
+/root/miniconda3/bin/python -B handoff26/tools/rf_status26.py . --json
+~~~
+
+用各自的 plan.json、registration.json、state、receipts 和 upload 对照。rf_批名负责计算，rf_ship_批名负责增量发布。原 16 席错误保留在 engine26，补测查 bridge26 的 repeat 记录。依赖签收推进，无日历截止。程序结束、科学结果通过、质量达标、GitHub 读回四项分开。没有进程也要先查终态，不重发已有签收。六个历史暂停所有者继续暂停。保留冻结程序、训练与复算依赖、失败和恢复材料。仅移除有确切发布凭据且不再需要的重复件。AutoDL 访问 GitHub 使用官方学术加速。

@@ -1,0 +1,56 @@
+{
+  "bytes": 2532290,
+  "cases": [
+    {
+      "actor": "ef0390b85cd106a2f73b6b9a3a01c63f19be6c8745a1de4787066cba2819d841",
+      "best_angle": null,
+      "case": 2,
+      "contact_changes": 14,
+      "drop_tick": 77,
+      "goals": 0,
+      "judge_ms": 1.0,
+      "key": "hold-2681001-2",
+      "pass_rule": false,
+      "scenario": 2687801,
+      "step": 512,
+      "supported_yaw_rad": 1.2893890816958447,
+      "trace": "dc05617e06daf7d5262cd1557de034033233920bda1f64b84aba39a5e84d35e6"
+    },
+    {
+      "actor": "7a3629ad07cb6392dc88061d6864a00efa114ddf66c61e113b010f3f7ebc3cfa",
+      "best_angle": null,
+      "case": 0,
+      "contact_changes": 30,
+      "drop_tick": null,
+      "goals": 0,
+      "judge_ms": 1.0,
+      "key": "spin-2681007-2",
+      "pass_rule": false,
+      "scenario": 2687801,
+      "step": 512,
+      "supported_yaw_rad": 1.9579554291631212,
+      "trace": "7828f144ec48649b4ca5b90e37579601296c18da017030fec491029411935850"
+    },
+    {
+      "actor": "a27f0d89b06c121120703a5eedd23e55be03f671b2e884a6e76f41b5e2300f7c",
+      "best_angle": 0.4860343933105469,
+      "case": 26,
+      "contact_changes": 20,
+      "drop_tick": null,
+      "goals": 0,
+      "judge_ms": 1.0,
+      "key": "reorient-2681006-5",
+      "pass_rule": false,
+      "scenario": 2687801,
+      "step": 512,
+      "supported_yaw_rad": 0.18663582456065342,
+      "trace": "578e3115bead69250632526bb6d124dd83ba9ba2a3147711e1c821302631ca41"
+    }
+  ],
+  "fps": 20,
+  "frames": 300,
+  "full_read": true,
+  "id": 945184315,
+  "name": "hand26.mp4",
+  "sha256": "742ca3780ecf15e3d310a43da06888aba940e0672a7d8ef3d29aaa334a1f93a4"
+}

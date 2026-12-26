@@ -1,0 +1,22 @@
+# D54 原版研发登记与证据入口
+
+[执行边界](plan.md) · [现场及故障恢复](handoff.md) · [每日进展](../logs/daily/README.md) · [最新论文与实验关系](literature26.md) · [本轮发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev26-20261226) · [前身和建仓后历史](history/origins26.md)
+
+每行是一份独立冻结计划，任务数包含校验、拟合、运行和比较，不能当作独立训练数。第一列链接到协议，最后一列为完整登记，内含来源提交、计划 SHA-256 和每项输入。动态计数只在带日期日志和机器现场更新。GPU 在上游签收的计划指纹匹配且空闲后接手。CPU 另看本批作业的依赖和每批并行上限。
+
+| 顺序与计划 | 问题 | 作业数 | 直接前置与用途 | 冻结代码 | 计划 SHA-256 前缀 |
+|---|---|---:|---|---|---|
+| 01 [verify26](restart26.md) | 合并外评、告警开销、原控制反例 | 64 | scale23 · 原权重与面板 | 39a64b4 | [a2db92d6cccc](../data/review26/verify26.json) |
+| 02 [value26](value26.md) | 早中晚精算价值能否提前预测 | 150 | long23 权重 · CPU 拟合后检验 | d56b62d | [bcc7b2f74a44](../data/review26/value26.json) |
+| 03 [engine26](engine26.md) | 双流、首差、图执行与换宽恢复 | 77 | verify26 · 原失败保留 | 90cfd0b | [4049f1d94ef6](../data/review26/engine26.json) |
+| 04 [platform26](platform26.md) | 反馈和残差、手部接触边界 | 82 | 原生 CPU · G1、Franka 及 LEAP Hand | 5738e0b | [cdcc480314ba](../data/review26/platform26.json) |
+| 05 [opportunity26](opportunity26.md) | 事后机会、事前选择与后续行为 | 40 | value26 · 真实闭环分支 | a20cfac | [4070d8fbba0d](../data/review26/opportunity26.json) |
+| 06 [bridge26](bridge26.md) | 16 席补测、CUDA 保护、PPO 接入 | 45 | engine26 与 value26 · 每档单独准入 | 9809428 | [d79ff7fef2a8](../data/review26/bridge26.json) |
+| 07 [fleet26](fleet26.md) | G1 和 Franka 同卡，分解排序与补位 | 52 | bridge26 交卡，platform26 原生权重 | 8a164c0 | [260d06a45d33](../data/review26/fleet26.json) |
+| 08 [dex26](dex26.md) | 持物、绕轴旋转、三维重定向 | 51 | platform26 · 48 份 CPU PPO 与三组固定控制 | cd787c2 | [fc1134616900](../data/review26/dex26.json) |
+| 09 [pulse26](pulse26.md) | 同父单动作干预 | 44 | dex26 交 CPU，原 Go2 权重 | 979d5af | [c0b8e98d4c36](../data/review26/pulse26.json) |
+| 10 [handgpu26](handgpu26.md) | LEAP Hand 的 1,024 世界并行训练 | 42 | fleet26 交卡 · 两个物理检查、20 份训练与各自独立裁判 | d9e2b3d | [c17e130118c1](../data/review26/handgpu26.json) |
+
+**四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
+
+**复算。** [一次性核对工具](../tools/rf_status26.py)对照各批的登记、状态、运行进程、回执和发布账。它不写文件。汇总和复核从[原长训复算](../tools/rf_reconcile26.py)、[分批复算](../tools/rf_results26.py)进入。处理已有主机目录时按原始证据路径读取。检查发布压缩包先核对整体字节和摘要，再核对 members.json，按完整成员名读取各项。没有控制资格不能把通过任务数视为交付量。

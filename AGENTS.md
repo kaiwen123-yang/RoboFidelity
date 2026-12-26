@@ -6,21 +6,7 @@
 
 **先完成现有全部规划，再逐步开发 NCS 版。** [Nature Computational Science 后续路线](docs/ncs/README.md)是以纯仿真为主的最终冲刺规划。不得将其验证条件前移到现行开发或占用原留出集。原队列或原规划结束均不自动启动 NCS，须有负责人明确的开发范围并另行登记。
 
-[engine26](docs/engine26.md)　verify26 设备终态和空卡后测精粗分工、自主 CUDA、反向首差、固定八席图与跨宽度迁移。计时与逐身份复现分列，短测不代替独立质量。
-
-[platform26](docs/platform26.md)　G1 新反馈和 Franka 残差分别跑原生 PPO 配对，LEAP Hand 先验持物、指间接触及步长。四核 CPU 开发，独立评测，不计 GPU 产出。
-
-[opportunity26](docs/opportunity26.md)　在 value26 的拟合之外比较每拍重选与固定窗口，以及可用信息和事后排序。第 448 轮分支接独立 CPU 行为检查，不给 GPU 或正式 E12 信用。
-
-[bridge26](docs/bridge26.md)　engine26 结束并交卡后补 16 席探针，再验逐世界精粗选择、专用 CUDA、自碰撞检查、通用回退和八席学习图的短程接入。两档各有独立门。
-
-[fleet26](docs/fleet26.md)　bridge26 设备释放后，G1 与 Franka 按原生 448 轮网络与优化器新建 GPU 阶段。逐身份分解补位与排序，CPU 并行验保存策略。
-
-[dex26](docs/dex26.md)　LEAP Hand 三个任务都开展实际 PPO，原生 CPU 各八个种子、两档步长、512 轮。固定手型和初始网络分列，1 ms 外评，不借用 Go2 判据。
-
-[pulse26](docs/pulse26.md)　等 dex26 的 CPU 终态后再启动，逐拍恢复全精父状态，检验预测学习损害和简单事件规则，另测三种置乱。
-
-[handgpu26](docs/handgpu26.md)　在 fleet26 交卡后测 LEAP Hand 的 1,024 世界 GPU 物理、三任务 PPO 和独立原生外评。保留原奖励，运动变体另列，不能将改训练目标的差异计为合批加速。
+**接续入口**　[各批任务、前置关系、源码版本和完整指纹](docs/registry26.md) · [一次性现场核验](tools/rf_status26.py)。灵巧手含 [CPU 训练](docs/dex26.md)和[设备训练](docs/handgpu26.md)。每次交接查实测回执，原失败与补测分列。不要把混合求解核、PPO 学习段与评测环节的倍率相乘。
 
 ## 每次先做什么
 

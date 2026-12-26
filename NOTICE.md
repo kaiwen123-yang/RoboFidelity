@@ -7,3 +7,5 @@
 - 论文与外部系统数据在相关章节链接到原始论文、仓库和官方记录。未随仓库分发第三方论文全文。原系统的部署地址标识、目录和工单格式仅在历史原件中具有含义，项目不携带登录凭据。
 
 - LEAP Hand 三份 XML 来自 [Google DeepMind MuJoCo Playground](https://github.com/google-deepmind/mujoco_playground/tree/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/mujoco_playground/_src/manipulation/leap_hand/xmls)，保留[上游 Apache 2.0 许可](data/hand26/LICENSE)。RoboFidelity 删除了未参与物理的视觉网格和纹理，调整 XML 排版。原始与派生摘要及移除项见[清单](data/hand26/manifest.json)。未引入上游训练策略、纹理或视觉网格。
+
+- 诊断视频的视觉几何来自 [MuJoCo Menagerie 的 LEAP Hand](https://github.com/google-deepmind/mujoco_menagerie/tree/a1fdbbd299fac0ac63c22b273f7eda270aed728b/leap_hand)，Copyright 2023 Ananye Agarwal，[许可原文](data/hand26/menagerie-LICENSE.txt)。支架与装配采用上述 Playground 固定版本。渲染仅恢复视觉几何，增加方块面标记、调整外观与照明。模型名称、版本和对象标识见[视觉输入清单](data/hand26/visual.json)。训练与独立评分没有加载展示用网格。

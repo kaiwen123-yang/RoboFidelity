@@ -10,21 +10,9 @@
 
 [从建仓前的 P08 到本轮发布](docs/history/origins26.md) · [逐世界精算收益的配对检验](docs/value26.md)
 
-[engine26](docs/engine26.md)　verify26 设备终态和空卡后测精粗分工、自主 CUDA、反向首差、固定八席图与跨宽度迁移。计时与逐身份复现分列，短测不代替独立质量。
+[本轮批次与原始回执](docs/registry26.md) · [三类灵巧手训练](docs/dex26.md) · [1,024 世界 GPU 训练](docs/handgpu26.md) · [混合求解接入](docs/bridge26.md) · [G1 与 Franka 同卡调度](docs/fleet26.md)
 
-[platform26](docs/platform26.md)　G1 新反馈和 Franka 残差分别跑原生 PPO 配对，LEAP Hand 先验持物、指间接触及步长。四核 CPU 开发，独立评测，不计 GPU 产出。
-
-[opportunity26](docs/opportunity26.md)　在 value26 的拟合之外比较每拍重选与固定窗口，以及可用信息和事后排序。第 448 轮分支接独立 CPU 行为检查，不给 GPU 或正式 E12 信用。
-
-[bridge26](docs/bridge26.md)　engine26 结束并交卡后补 16 席探针，再验逐世界精粗选择、专用 CUDA、自碰撞检查、通用回退和八席学习图的短程接入。两档各有独立门。
-
-[fleet26](docs/fleet26.md)　bridge26 设备释放后，G1 与 Franka 按原生 448 轮网络与优化器新建 GPU 阶段。逐身份分解补位与排序，CPU 并行验保存策略。
-
-[dex26](docs/dex26.md)　LEAP Hand 三个任务都开展实际 PPO，原生 CPU 各八个种子、两档步长、512 轮。固定手型和初始网络分列，1 ms 外评，不借用 Go2 判据。
-
-[pulse26](docs/pulse26.md)　等 dex26 的 CPU 终态后再启动，逐拍恢复全精父状态，检验预测学习损害和简单事件规则，另测三种置乱。
-
-[handgpu26](docs/handgpu26.md)　在 fleet26 交卡后测 LEAP Hand 的 1,024 世界 GPU 物理、三任务 PPO 和独立原生外评。保留原奖励，运动变体另列，不能将改训练目标的差异计为合批加速。
+[最近论文与研发决定](docs/literature26.md) · [灵巧手三个实测案例的仿真回放](https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-dev26-20261226/hand26.mp4)
 
 ## 哪些计算值得做
 
@@ -46,7 +34,7 @@
 
 旧版 V3 把多份工作合起来算，在 Go2 满队列下每秒处理的决策数提高了 **4.74 倍**。现在要查新方法在这个基础上，能否更早交付相同数量的合格策略。
 
-[隔夜复盘](docs/overnight23.md)显示，旧 V3 把三个进程各训练 8 份改成一个进程训练 24 份，12 轮内同样的工作少花了约 41% 时间。新训练器直接把 8 份改成 16 份时，网络更新会分叉。把学习固定为每块 8 份可以在短测中保住结果。
+[同卡正反序](docs/restart26.md)在 512 轮后核对所有身份和外评。固定八席保住了这些对照，直接扩大学习宽度会分叉。混合物理还要计入按实际状态筛选和通用回退，且必须通过独立控制验证。
 
 **已结项的 [512 轮长期验证](docs/long23.md)** 分开记录 Go2 GPU 训练和外评、G1 与 Franka CPU 配对，以及 Go2 专用 CUDA 求解核的隔离时间。完整系统的合格加速尚未测得。
 
