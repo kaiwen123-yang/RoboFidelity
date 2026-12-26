@@ -1,0 +1,55 @@
+{
+  "files": {
+    "LICENSE": {
+      "local": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "removed_visual": [],
+      "source": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "leap_rh_mjx.xml": {
+      "local": "1dec9bd0c51d147facbe3fc5f332d4f09b9ab5b2bdf723474cb1faecb5169481",
+      "removed_visual": [
+        "leap_mount_visual",
+        "palm_visual",
+        "if_bs_visual",
+        "if_px_visual",
+        "if_md_visual",
+        "if_ds_visual",
+        "tip",
+        "mf_bs_visual",
+        "mf_px_visual",
+        "mf_md_visual",
+        "mf_ds_visual",
+        "tip",
+        "rf_bs_visual",
+        "rf_px_visual",
+        "rf_md_visual",
+        "rf_ds_visual",
+        "tip",
+        "th_mp_visual",
+        "th_bs_collision_1",
+        "th_px_visual",
+        "th_ds_visual",
+        "thumb_tip"
+      ],
+      "source": "335cb3e2906067f02b49d62753e38a55dc4059f090c5adb9c8a62826749782a1"
+    },
+    "reorientation_cube.xml": {
+      "local": "9cf587d95d4a9f24229bf563c3cba2e44e017626ca87bcea57b8dd9d5fc59ee9",
+      "removed_visual": [
+        "cube_mesh"
+      ],
+      "source": "9b24a174cf93a67f44663a06a8c71d5fbb72c1d299c4b05e93ca64871c07ccca"
+    },
+    "scene_mjx_cube.xml": {
+      "local": "93e1caac4c6a88230e983af27b4d9362a121b414684845b967d7a89cd63b068c",
+      "removed_visual": [
+        "cube_mesh"
+      ],
+      "source": "0b311f046e4edd4d93f1e65da1c7a414afdc4d12689d5f9dae49c645dcef53ed"
+    }
+  },
+  "prefix": "rss2025/mujoco_playground/_src/manipulation/leap_hand/xmls/",
+  "revision": "f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4",
+  "scope": "Headless native development only",
+  "source": "google-deepmind/mujoco_playground"
+}

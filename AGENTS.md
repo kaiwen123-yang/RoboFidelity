@@ -8,6 +8,8 @@
 
 [engine26](docs/engine26.md)　verify26 设备终态和空卡后测精粗分工、自主 CUDA、反向首差、固定八席图与跨宽度迁移。计时与逐身份复现分列，短测不代替独立质量。
 
+[platform26](docs/platform26.md)　G1 新反馈和 Franka 残差分别跑原生 PPO 配对，LEAP Hand 先验持物、指间接触及步长。四核 CPU 开发，独立评测，不计 GPU 产出。
+
 ## 每次先做什么
 
 1. 用 `git rev-parse --show-toplevel`、`git status -sb`、`git log -1 --oneline` 确认工作区和他人改动。先读 [RESEARCH.md](RESEARCH.md)、[验收配置](config/acceleration.json)、[当前计划](docs/plan.md)和[最近日志](logs/daily/README.md)。

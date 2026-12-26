@@ -21,7 +21,8 @@ class Cross(unittest.TestCase):
                        "T1/T3","Q3/Q1","不能继承","同机复测"):
             self.assertIn(phrase,scope)
         cfg=json.loads((ROOT/"config/acceleration.json").read_bytes())
-        self.assertEqual(cfg["current"]["platforms"],["Go2","G1","Franka"])
+        self.assertEqual(cfg["current"]["long23_platforms"],["Go2","G1","Franka"])
+        self.assertEqual(cfg["current"]["platforms"],["Go2","G1","Franka","LEAP Hand"])
         self.assertEqual(cfg["comparisons"],dict(B0="independent",B1="v3_fixed_batch",
                          B2="fastest_qualified_batched_fixed",B3="full_adaptive_dynamic"))
         self.assertEqual(cfg["required_ratios"],["B1/B0","B3/B0","B3/B1","B3/B2"])

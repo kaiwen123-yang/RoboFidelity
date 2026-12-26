@@ -95,17 +95,14 @@
   },
   "current": {
     "study": "cross_robot_large_scale_training",
-    "platforms": [
-      "Go2",
-      "G1",
-      "Franka"
-    ],
-    "platform_scope": "platform and numeric thresholds identify the frozen Go2 protocol. current.platforms covers existing registrations. roadmap lists future research only.",
+    "platforms": ["Go2", "G1", "Franka", "LEAP Hand"],
+    "long23_platforms": ["Go2", "G1", "Franka"],
+    "platform_scope": "Numeric thresholds belong to Go2. long23_platforms is immutable. LEAP Hand currently has native development contact diagnostics only.",
     "platform": "Go2",
     "execution_plan": "docs/plan.md",
     "handoff": "docs/handoff.md",
     "dated_status": "logs/daily/README.md",
-    "keep_queues": ["verify26", "value26", "engine26"],
+    "keep_queues": ["verify26", "value26", "engine26", "platform26"],
     "development_resumed": "2026-12-26",
     "exploratory_delivery_ratio_T0_over_T3": 10,
     "completed_20261223_registrations": ["long23", "long23cpu", "scale23"],
@@ -122,6 +119,14 @@
     "no_auto_promotion": true,
     "deadline": null,
     "registered": {
+      "platform26": {
+        "source": "docs/platform26.md",
+        "support": 16,
+        "ppo": 48,
+        "hold": 18,
+        "cpu_only": true,
+        "full_B3": false
+      },
       "engine26": {
         "source": "docs/engine26.md",
         "after": "verify26",

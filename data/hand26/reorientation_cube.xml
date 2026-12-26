@@ -1,0 +1,20 @@
+<mujoco>
+  <!-- Modified by RoboFidelity. Visual meshes and textures omitted for headless physics. See manifest.json and LICENSE. -->
+  <default>
+    <default class="cube">
+      <geom friction=".3 0.05" conaffinity="2" condim="3" />
+    </default>
+  </default>
+  <asset>
+    <material name="cube" />
+    <material name="graycube" />
+    <material name="dexcube" />
+  </asset>
+  <worldbody>
+    <body name="cube" pos="0.11 0.0 0.1" quat="1 0 0 0" childclass="cube">
+      <freejoint name="cube_freejoint" />
+      <geom name="cube" type="box" size=".035 .035 .035" mass=".108" group="3" />
+      <site name="cube_center" pos="0 0 0" group="4" />
+    </body>
+  </worldbody>
+</mujoco>
