@@ -18,7 +18,9 @@
 
 [本轮批次与原始回执](docs/registry26.md) · [三类灵巧手训练](docs/dex26.md) · [1,024 世界 GPU 训练](docs/handgpu26.md) · [混合求解接入](docs/bridge26.md) · [G1 与 Franka 同卡调度](docs/fleet26.md)
 
-[24 份策略的末段联合试验](docs/relay26.md)　24 份策略的末段联合试验的起点、对手和计时范围按本批登记。
+[灵巧手六份独立训练与同质量计时](docs/handshare26.md)　每份 1,024 世界。比较多进程、固定合批与四槽动态补位，按原生裁判实际返回时刻计算交付。
+
+[24 份策略的末段联合试验](docs/relay26.md)　从共同第 448 轮权重重新起步，检验持续精算、两档通用重算与离席恢复。
 
 [最近论文与研发决定](docs/literature26.md) · [灵巧手三个实测案例的仿真回放](https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-dev26-20261226/hand26.mp4)
 

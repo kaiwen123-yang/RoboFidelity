@@ -121,6 +121,28 @@
     "no_auto_promotion": true,
     "deadline": null,
     "registered": {
+      "handshare26": {
+        "source": "docs/handshare26.md",
+        "after": "relay26",
+        "requires": "handgpu26",
+        "training": "LEAP spin motion",
+        "pilots": 16,
+        "full_groups": 6,
+        "seeds_per_block": 6,
+        "worlds": 1024,
+        "updates": 512,
+        "exam_ms": 1,
+        "policies_requested": 4,
+        "possible_layouts": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "component": "C",
+        "formal": false
+      },
       "relay26": {
         "source": "docs/relay26.md",
         "after": "long26",

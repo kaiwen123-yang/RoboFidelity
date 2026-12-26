@@ -6,7 +6,7 @@
 
 | 工作日 | 主要工作 |
 |---|---|
-| [2026-12-26](2026-12-26.md) | [24 份末段联合试验](../../docs/relay26.md) · [换位收益](../../docs/exchange26.md) · [自审后开发与视频](../../docs/integration26.md) · [科学自审和 P1–P7](../../docs/review26.md) · [早期至今](../../docs/history/origins26.md) · [登记](../../docs/registry26.md) · [论文](../../docs/literature26.md) · [连续精算](../../docs/tenure26.md) · [灵巧手](../../docs/handgpu26.md) · [长测](../../docs/long26.md) |
+| [2026-12-26](2026-12-26.md) | [灵巧手从头共享](../../docs/handshare26.md) · [Go2 联合试验](../../docs/relay26.md) · [换位收益](../../docs/exchange26.md) · [视频](../../docs/integration26.md) · [科学自审与 P1–P7](../../docs/review26.md) · [早期至今](../../docs/history/origins26.md) · [登记](../../docs/registry26.md) · [论文](../../docs/literature26.md) · [长测](../../docs/long26.md) |
 | [2026-12-24](2026-12-24.md) | D54 首区组与反序九组，复算固定八席、直接加宽和独立交付，核对发布。原 V3 反序与 12,288 世界 Warp 待回执。纳入科学和数学问题、灵巧手与跨卡规划，估算租时。[分档选刊与周期](../../docs/publication24.md)、[NCS 证据分析](../../docs/ncs-assessment24.md)与[原规划完成后的 NCS 路线](../../docs/ncs/README.md)。未新增作业 |
 | [2026-12-23](2026-12-23.md) | [512 轮长期验证、G1 与 Franka 和 Warp 协作](../../docs/long23.md) · [隔夜四批验收](../../docs/overnight23.md)，核对 GitHub 发布、换批宽首差、固定八席闭环、混合 CUDA、同机 V3 和独立 E12 |
 | [2026-12-22](2026-12-22.md) | 恢复跨机器人研究范围，旧六队列暂停，next22 接管，cross22 登记。复算 88 组 Go2、发现跨宽度首差，统一交接入口，新增[72 项首差和混合求解对照](../../docs/route22.md)。[证据复盘](../../docs/acceleration-audit22.md) |
