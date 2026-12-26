@@ -18,6 +18,8 @@
 
 [dex26](docs/dex26.md)　LEAP Hand 三个任务都开展实际 PPO，原生 CPU 各八个种子、两档步长、512 轮。固定手型和初始网络分列，1 ms 外评，不借用 Go2 判据。
 
+[pulse26](docs/pulse26.md)　等 dex26 的 CPU 终态后再启动，逐拍恢复全精父状态，检验预测学习损害和简单事件规则，另测三种置乱。
+
 ## 每次先做什么
 
 1. 用 `git rev-parse --show-toplevel`、`git status -sb`、`git log -1 --oneline` 确认工作区和他人改动。先读 [RESEARCH.md](RESEARCH.md)、[验收配置](config/acceleration.json)、[当前计划](docs/plan.md)和[最近日志](logs/daily/README.md)。

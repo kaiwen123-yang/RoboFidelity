@@ -18,6 +18,8 @@
 
 [dex26](dex26.md) 在同名目录，独立 tmux 会话 rf_dex26。核对本批 registration.json、plan.json、status.md、receipts 和 upload。LEAP Hand 三个任务都开展实际 PPO，原生 CPU 各八个种子、两档步长、512 轮。固定手型和初始网络分列，1 ms 外评，不借用 Go2 判据。
 
+[pulse26](pulse26.md) 在同名目录，独立 tmux 会话 rf_pulse26。核对本批 registration.json、plan.json、status.md、receipts 和 upload。等 dex26 的 CPU 终态后再启动，逐拍恢复全精父状态，检验预测学习损害和简单事件规则，另测三种置乱。
+
 ## 1　认准版本与机器
 
 - 在 G 盘主仓先运行 `git rev-parse --show-toplevel`、`git status -sb`、`git log -1 --oneline`。再查本机 `local/workspace.md`。H 盘旧仓与归档保持原样。联网时 `git fetch origin`，用 `git rev-list --left-right --count HEAD...origin/main` 核对。只有主工作区干净且仅远端领先时才做 `git pull --ff-only`。保留并行改动。离线时记录版本与未核对项，恢复连接再同步。

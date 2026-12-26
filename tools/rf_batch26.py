@@ -46,11 +46,14 @@ def prior(root):
 def task(k, job):
     cpu = job.get("cpu",False)
     lane = "cpu" if cpu else "gpu"
-    return dict(id=k, lane=lane, asks=k, stage=job["kind"], alone=not cpu, cores=job.get("cores",1),
+    row = dict(id=k, lane=lane, asks=k, stage=job["kind"], alone=not cpu, cores=job.get("cores",1),
                 needs=job.get("needs",[]), after=job.get("after",[]), tries=1,
                 run=["{root}/../next22/bin/"+job.get("python","py42"),"-B","-u",
                      "{repo}/tools/rf_batch26.py","run","{root}",k],
                 done="receipts/"+k+".json", ok=[["eligible","==",True]])
+    if "hold" in job:
+        row["hold"]=job["hold"]
+    return row
 
 
 def design(root, jobs, module, pins, bins, source, cores, upstream):
@@ -100,6 +103,10 @@ def execute(root, key):
         release(base(root)/"next22/device")
         ref,_,val = plan["gpu_after"]
         check(read(root/ref.split("#")[0])["plan"] == val, "handoff")
+    if "hold" in job:
+        filename,op,val=job["hold"]
+        file,field=filename.split("#")
+        check(op=="==" and read(root/file)[field]==val, "dependency fingerprint")
     for name in job.get("needs", []):
         r = read(root/"receipts"/(name+".json"))
         check(r["id"] == name and r["plan"] == h and r["eligible"], "upstream receipt")
