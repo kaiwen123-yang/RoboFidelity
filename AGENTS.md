@@ -8,7 +8,7 @@
 
 **接续入口**　[各批任务、前置关系、源码版本和完整指纹](docs/registry26.md) · [一次性现场核验](tools/rf_status26.py)。灵巧手含 [CPU 训练](docs/dex26.md)和[设备训练](docs/handgpu26.md)。每次交接查实测回执，原失败与补测分列。不要把混合求解核、PPO 学习段与评测环节的倍率相乘。
 
-[residual26](docs/residual26.md)　在 handgpu26 后独占设备，研究触顶、正常判停与残差能否分开。修改判停或容差须重验质量，保留旧回退和所有不利结果。
+[mechanism26](docs/mechanism26.md)　pulse26 结束后的 CPU 分支，分开当前换支奖励、状态行动、优势与辅助目标。可变名额与同额随机配对，不改独立质量标准。
 
 ## 每次先做什么
 

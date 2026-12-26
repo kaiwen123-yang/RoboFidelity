@@ -243,6 +243,47 @@ def bridge26(rows):
                 scope="Per-action closed-loop training measurements with fallback, no E12 or B3 credit.")
 
 
+def pulse26(rows):
+    table={}
+    for age in (256,448):
+        cohort=[rows[f"holdout-{age}-{s}"] for s in range(2319009,2319021)]
+        for code in (4,10):
+            q=[r["table"][str(code)] for r in cohort]
+            events=sum(int(r["summary"][str(code)]["events"][0]) for r in cohort)
+            result=dict(events=events,methods={})
+            def values(k):
+                return [[y["actor_sse"] for y in v["methods"][k]["orders"]] for v in q]
+            for k in ("random","event","gap","td","actor"):
+                unrolled=values(k)
+                e=[statistics.mean(x) for x in unrolled]
+                result["methods"][k]=dict(sse=unrolled,
+                     relative_to_random=bootstrap(e,[statistics.mean(x) for x in values("random")]),
+                     relative_to_event=bootstrap(e,[statistics.mean(x) for x in values("event")]),
+                     local_energy=[statistics.mean(v["capture"][k]["energy"][j] for v in q) for j in (0,1)],
+                     covered=sum(v["capture"][k]["flips"] for v in q),
+                     rollout_flips=sum(v["methods"][k]["swap_flips"] for v in q),
+                     mean_selector_s=statistics.mean(v["methods"][k]["selection_s"] for v in q))
+            table[f"{age}-{code}"]=result
+    return dict(table=table,scope="Paired local single-step labels and real on-policy requests are separate.")
+
+
+def fleet26(rows):
+    result={}
+    for b in (1,2):
+        comp=rows[f"compare-{b}"]
+        table=comp["result"]
+        for name,x in table.items():
+            src=rows[f"f{b}-{name}"]
+            check(len(src["trace"])==24 and x["work"]==3604480,"service workload")
+            z=list(src["trace"].values())
+            x.update(wait_s=statistics.mean(v["wait_s"] for v in z),
+                     wait_max_s=max(v["wait_s"] for v in z),
+                     per_robot={robot:max(v["end_s"] for v in z if v["robot"]==robot) for robot in ("g1","panda")},
+                     device_warnings=src["warnings"],setup=src["init_s"])
+        result[str(b)]=table
+    return dict(layouts=result,scope="Cold in-worker measured wall through final saving. Native CPU verification overlaps later groups.")
+
+
 def summary(path,kind):
     end=validate(path)
     rows={k:read(path/"receipts"/(k+".json")) for k,v in end["states"].items() if v in ("done","negative")}
@@ -251,7 +292,7 @@ def summary(path,kind):
         check(failures=={f"a{b}-{k}-16":"failed" for b in (1,2) for k in (2,10)},"unexpected failures")
     else:
         check(not failures,"incomplete run")
-    if kind!="bridge26":
+    if kind not in ("bridge26","fleet26"):
         check(all(r["eligible"] for r in rows.values()),"inspect negative evidence")
     result=globals()[kind](rows)
     return dict(batch=kind,plan=end["plan"],completed=end["at"],n=len(rows),**({"failures":failures} if failures else {}),
@@ -263,7 +304,7 @@ def summary(path,kind):
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("root",type=Path)
-    p.add_argument("kind",choices=["verify26","value26","platform26","opportunity26","dex26","engine26","bridge26"])
+    p.add_argument("kind",choices=["verify26","value26","platform26","opportunity26","dex26","engine26","bridge26","pulse26","fleet26"])
     p.add_argument("out",type=Path)
     a=p.parse_args()
     obj=summary(a.root,a.kind)
