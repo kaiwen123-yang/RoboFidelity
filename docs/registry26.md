@@ -20,6 +20,7 @@
 | 12 [mechanism26](mechanism26.md) | 固定与可变名额的学习输入分解 | 48 | pulse26 交 CPU · 三类输入全组合 | 6ee16ae | [89de1c87eb8f](../data/review26/mechanism26.json) |
 | 13 [e26](e26.md) | 同输入评测的并行计分与图回放 | 7 | residual26 交卡 · 原判据与全量面板 | 65ba65f | [a110133161da](../data/review26/e26.json) |
 | 14 [long26](long26.md) | 固定八席图跑满两组 512 轮与八次独立 E12 | 40 | e26 交卡 · 0.2 与 0.4 ms | 65f7dae | [c0a9dc4e498a](../data/review26/long26.json) |
+| 15 [tenure26](tenure26.md) | 精算名单持续多久才对学习有用 | 198 | mechanism26 后 CPU · 等额随机、运动、周期、目标误差 | d001f79 | [592dc452ca89](../data/review26/tenure26.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 
