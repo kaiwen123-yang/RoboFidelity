@@ -12,6 +12,8 @@
 
 **自审后负责人重新授权推进原版。** 先读[自审结论](docs/review26.md)和[联合验证顺序](docs/integration26.md)。原有任务不重发。新增任务必须与旧批分开登记，以[清单](docs/registry26.md)和各自回执为准。分配、必要求解与共享在同一训练中对照，保留最强简单对手。
 
+[换位收益](docs/exchange26.md)校准时与 tenure26 共用 CPU，先限三条链，其他作业等原批终态。不得将看到未来的名单用于线上选择。
+
 ## 每次先做什么
 
 1. 用 `git rev-parse --show-toplevel`、`git status -sb`、`git log -1 --oneline` 确认工作区和他人改动。先读 [RESEARCH.md](RESEARCH.md)、[验收配置](config/acceleration.json)、[当前计划](docs/plan.md)和[最近日志](logs/daily/README.md)。

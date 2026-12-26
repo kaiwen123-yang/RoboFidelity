@@ -121,6 +121,15 @@
     "no_auto_promotion": true,
     "deadline": null,
     "registered": {
+      "exchange26": {
+        "source": "docs/exchange26.md",
+        "device": "CPU",
+        "overlap": "three label chains until tenure26 handoff",
+        "labels": 192, "fits": 6, "forks": 72, "controls": 72,
+        "train_parents": 16, "test_parents": 24, "suffixes": 4,
+        "worlds": 512, "high": 128, "rollout": 32,
+        "ages": [64, 256, 448], "formal": false
+      },
       "tenure26": {
         "source": "docs/tenure26.md",
         "after": "mechanism26",
