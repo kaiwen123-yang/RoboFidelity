@@ -6,7 +6,7 @@
 
 | 工作日 | 主要工作 |
 |---|---|
-| [2026-12-26](2026-12-26.md) | [早期来源](../../docs/history/origins26.md)、[本轮登记](../../docs/registry26.md)、[文献](../../docs/literature26.md)及原 512 轮结项。恢复三线研发，涉及[灵巧手](../../docs/dex26.md)、[回退成本](../../docs/bridge26.md)、[跨机型合批](../../docs/fleet26.md)和[独立计分](../../docs/e26.md) |
+| [2026-12-26](2026-12-26.md) | [早期发布](../../docs/history/origins26.md)、[研发登记](../../docs/registry26.md)、[近期论文](../../docs/literature26.md)。[原生与 GPU 灵巧手](../../docs/dex26.md)、[跨机型合批](../../docs/fleet26.md)、[实际回退](../../docs/bridge26.md)、[机制诊断](../../docs/mechanism26.md)及[新长训](../../docs/long26.md) |
 | [2026-12-24](2026-12-24.md) | D54 首区组与反序九组，复算固定八席、直接加宽和独立交付，核对发布。原 V3 反序与 12,288 世界 Warp 待回执。纳入科学和数学问题、灵巧手与跨卡规划，估算租时。[分档选刊与周期](../../docs/publication24.md)、[NCS 证据分析](../../docs/ncs-assessment24.md)与[原规划完成后的 NCS 路线](../../docs/ncs/README.md)。未新增作业 |
 | [2026-12-23](2026-12-23.md) | [512 轮长期验证、G1 与 Franka 和 Warp 协作](../../docs/long23.md) · [隔夜四批验收](../../docs/overnight23.md)，核对 GitHub 发布、换批宽首差、固定八席闭环、混合 CUDA、同机 V3 和独立 E12 |
 | [2026-12-22](2026-12-22.md) | 恢复跨机器人研究范围，旧六队列暂停，next22 接管，cross22 登记。复算 88 组 Go2、发现跨宽度首差，统一交接入口，新增[72 项首差和混合求解对照](../../docs/route22.md)。[证据复盘](../../docs/acceleration-audit22.md) |
