@@ -6,6 +6,8 @@
 
 **先完成现有全部规划，再逐步开发 NCS 版。** [Nature Computational Science 后续路线](docs/ncs/README.md)是以纯仿真为主的最终冲刺规划。不得将其验证条件前移到现行开发或占用原留出集。原队列或原规划结束均不自动启动 NCS，须有负责人明确的开发范围并另行登记。
 
+[engine26](docs/engine26.md)　verify26 设备终态和空卡后测精粗分工、自主 CUDA、反向首差、固定八席图与跨宽度迁移。计时与逐身份复现分列，短测不代替独立质量。
+
 ## 每次先做什么
 
 1. 用 `git rev-parse --show-toplevel`、`git status -sb`、`git log -1 --oneline` 确认工作区和他人改动。先读 [RESEARCH.md](RESEARCH.md)、[验收配置](config/acceleration.json)、[当前计划](docs/plan.md)和[最近日志](logs/daily/README.md)。
