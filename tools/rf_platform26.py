@@ -4,7 +4,6 @@ from unittest.mock import patch
 import json
 import time
 from tools.rf_pool import check,read,write,sha
-from robofidelity.platform26 import residual,holding_case
 
 AGENTS=("g1","panda")
 POINTS=(64,256,448,512)
@@ -40,6 +39,7 @@ def assess(lib,robot,actor,panel):
 
 
 def support(job):
+    from robofidelity.platform26 import residual
     from robofidelity import cross22 as lib
     lib.t.set_num_threads(1)
     law=residual(*CANDIDATES[job["law"]],load=job["load"])
@@ -54,6 +54,7 @@ def support(job):
 
 
 def hold(job,folder):
+    from robofidelity.platform26 import holding_case
     import numpy as np
     table=[]
     histories=[]
@@ -70,6 +71,7 @@ def hold(job,folder):
 
 
 def learn(job,folder):
+    from robofidelity.platform26 import residual
     from robofidelity import cross22 as lib
     t=lib.t
     t.set_num_threads(1)

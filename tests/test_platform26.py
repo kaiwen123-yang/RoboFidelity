@@ -2,6 +2,8 @@ import hashlib
 import importlib.util
 import json
 from pathlib import Path
+import subprocess
+import sys
 import unittest
 import xml.etree.ElementTree as ET
 from tools import rf_platform26 as p
@@ -11,6 +13,11 @@ ROOT=Path(__file__).resolve().parents[1]
 
 
 class Platform(unittest.TestCase):
+    def test_design_without_simulation_dependencies(self):
+        subprocess.run([sys.executable, "-B", "-S", "-c",
+                        "from tools import rf_platform26 as p; assert len(p.jobs(None)) == 82"],
+                       cwd=ROOT, check=True)
+
     def test_fixture(self):
         info=json.loads((hand.OUTPUT/"manifest.json").read_bytes())
         self.assertEqual(info["revision"],hand.REV)
