@@ -1,0 +1,207 @@
+{
+  "bytes": 4591482,
+  "commands": 100,
+  "duration_s": 15,
+  "fps": 20,
+  "full_readback": true,
+  "judge_ms": 1,
+  "name": "hand-pairs27.mp4",
+  "pairs": [
+    {
+      "case_index": 15,
+      "group": "train-2-shared",
+      "pair": [
+        {
+          "actor": "8088d1b58bd167e8c8f986b1cf9dd1a5aaaa2effcc3ab555f463b19e76d5a622",
+          "all_drop": 3,
+          "all_success": 57,
+          "case": {
+            "all_yaw": 0.38805288076400757,
+            "avg_angle": 2.177501678466797,
+            "best_angle": 2.0656003952026367,
+            "drop": true,
+            "first": 23,
+            "goals": 0,
+            "hold": 0,
+            "limited": false,
+            "live": 16.0,
+            "off_axis": 0.27853038907051086,
+            "qualified": false,
+            "support_yaw": 0.33079707622528076,
+            "tip_changes": 7,
+            "two_tip": 7
+          },
+          "checkpoint": "eae35c262acd1812aa8d67086f3104c99ebbfe2201127df5f819f364365d03bd",
+          "score": "117258f3c5a9a56e133aa9062b06e1258bf09b3d6868798ac9c71fe4898f665f",
+          "snapshot_pass": false,
+          "update": 448
+        },
+        {
+          "actor": "cca6af66d724902653fd396cd8c6a08f3bdbdd4d9f4f0c4478f236612665ba18",
+          "all_drop": 0,
+          "all_success": 57,
+          "case": {
+            "all_yaw": 3.2621822357177734,
+            "avg_angle": 2.429503917694092,
+            "best_angle": 1.9296962022781372,
+            "drop": false,
+            "first": 100,
+            "goals": 0,
+            "hold": 99,
+            "limited": false,
+            "live": 94.0,
+            "off_axis": 3.5371031761169434,
+            "qualified": true,
+            "support_yaw": 3.2621822357177734,
+            "tip_changes": 33,
+            "two_tip": 31
+          },
+          "checkpoint": "0b8efef032f7e836156bfc386b9a9dff9dcdc3c40de1f09ea361aa885edf1662",
+          "score": "b8261be5a6778740ce5c20c68f4f07263c748347f88ae4944b3f5208d2bc8687",
+          "snapshot_pass": true,
+          "update": 512
+        }
+      ],
+      "panel": 2,
+      "scenario": 2698102,
+      "seed": 2693225,
+      "title": "Both score 57 / 64. Only one clears the drop limit."
+    },
+    {
+      "case_index": 8,
+      "group": "train-1-shared",
+      "pair": [
+        {
+          "actor": "b789c08440b2aceadbb105e6ec5d3fd9d68af07f5b088b4aafdd5ec97de2f11e",
+          "all_drop": 0,
+          "all_success": 35,
+          "case": {
+            "all_yaw": 3.3950469493865967,
+            "avg_angle": 1.3118356466293335,
+            "best_angle": 0.7122594714164734,
+            "drop": false,
+            "first": 100,
+            "goals": 0,
+            "hold": 63,
+            "limited": false,
+            "live": 94.0,
+            "off_axis": 2.1956264972686768,
+            "qualified": true,
+            "support_yaw": 3.312204599380493,
+            "tip_changes": 27,
+            "two_tip": 16
+          },
+          "checkpoint": "0dbf1745916a74ee70b403abc6ddb766a5cf78a77be7b4e76980ff54bf383b7a",
+          "score": "ac8c342797ace06d36d3ecc171d396c0387376caab21d884844ed81f4181ba16",
+          "snapshot_pass": false,
+          "update": 384
+        },
+        {
+          "actor": "1f306c6ae6dfb78a349b0ff59f4f3b2757e99872ec665c39029b41398fdc12ee",
+          "all_drop": 0,
+          "all_success": 21,
+          "case": {
+            "all_yaw": 1.4317593574523926,
+            "avg_angle": 1.091166377067566,
+            "best_angle": 0.40771281719207764,
+            "drop": false,
+            "first": 100,
+            "goals": 0,
+            "hold": 39,
+            "limited": false,
+            "live": 94.0,
+            "off_axis": 3.1891369819641113,
+            "qualified": false,
+            "support_yaw": 1.1724094152450562,
+            "tip_changes": 9,
+            "two_tip": 2
+          },
+          "checkpoint": "577a9d76b1c7d5213e76717d70c033af9e1a42e0e5c8fe183a85628f2d42daf4",
+          "score": "19ad491e5c9d8efbbba5cfc2ff6500b445b7713a215b4280eafdf4ae04c80bcd",
+          "snapshot_pass": false,
+          "update": 512
+        }
+      ],
+      "panel": 1,
+      "scenario": 2687801,
+      "seed": 2693205,
+      "title": "More training, less rotation."
+    },
+    {
+      "case_index": 7,
+      "group": "train-2-shared",
+      "pair": [
+        {
+          "actor": "15b0c8ce7697326fc88572f8f24b62124b4c9431d117dea4e210a4d47c42c035",
+          "all_drop": 0,
+          "all_success": 60,
+          "case": {
+            "all_yaw": 5.376058578491211,
+            "avg_angle": 1.8585392236709595,
+            "best_angle": 0.9761139154434204,
+            "drop": false,
+            "first": 100,
+            "goals": 0,
+            "hold": 100,
+            "limited": false,
+            "live": 94.0,
+            "off_axis": 2.3460288047790527,
+            "qualified": true,
+            "support_yaw": 5.376058578491211,
+            "tip_changes": 50,
+            "two_tip": 15
+          },
+          "checkpoint": "8075e95756e4460e8a9d23c493ace6de95eb6270d4bf014305af402312d14849",
+          "score": "b7ce4a090c10bce3b2f2d965f2382f4b299596cd80464870368b197e97f550f1",
+          "snapshot_pass": true,
+          "update": 384
+        },
+        {
+          "actor": "6435ff3aeae11be778abfb189fc2d3b7090b9579d0cb3353a44927221ad7df60",
+          "all_drop": 0,
+          "all_success": 63,
+          "case": {
+            "all_yaw": 6.3819403648376465,
+            "avg_angle": 1.8832952976226807,
+            "best_angle": 0.9689121246337891,
+            "drop": false,
+            "first": 100,
+            "goals": 0,
+            "hold": 6,
+            "limited": false,
+            "live": 94.0,
+            "off_axis": 2.412147045135498,
+            "qualified": false,
+            "support_yaw": 6.345463275909424,
+            "tip_changes": 54,
+            "two_tip": 14
+          },
+          "checkpoint": "56e8d72116eed810e3002bf9830eeedd6c3bc55795e07b3978362c8c46b91fa8",
+          "score": "c84bdd045bd0ef19db069d49ba3ce2735b89bdca616efd690070941976640bdb",
+          "snapshot_pass": true,
+          "update": 512
+        }
+      ],
+      "panel": 2,
+      "scenario": 2698102,
+      "seed": 2693222,
+      "title": "A full turn still needs a secure finish."
+    }
+  ],
+  "plan": "e5158921af9ac99d19de7ecb422dd802c3545321c72513616293834af4cb84be",
+  "poses": "7b81d729d175125dbf21e6aa9510d4e4d56dd1c18780c63f78c3ba2bda9891db",
+  "poses_asset": 951531563,
+  "release": "rf-dev27-20261227",
+  "scope": "Selected paired re-evaluations. All fields except elapsed time equal archived native scores.",
+  "sha256": "256cbef155b52fa32211dd34988b795bc3c1711cf691402caffdb9f8228cbc22",
+  "sha256_asset": 951530726,
+  "stream": {
+    "duration": "15.000000",
+    "height": 936,
+    "nb_read_frames": "300",
+    "width": 1536
+  },
+  "train_ms": 5,
+  "verified_cases": 384,
+  "verified_panels": 12
+}
