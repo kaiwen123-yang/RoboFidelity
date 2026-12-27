@@ -125,8 +125,13 @@ footer{font-size:13px;color:var(--sub);margin:20px auto 35px}footer a{margin-rig
 <section id="hand" hidden aria-label="灵巧手"><div class="card"><div class="between"><h2>LEAP Hand 旋转方块</h2><a id="video" href="https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-dev27-20261227/hand-pairs27.mp4">查看 15 秒成对视频 ↗</a></div>
 <p>每组六份，按相邻两次通过交四份。每个检查点要求总成功至少 56/64、每面板至少 26/32、掉落至多 1 例，并满足安全条件。</p>
 <div class="controls"><select id="hstep" aria-label="手部训练步长"></select><select id="hgroup" aria-label="手部开发区组"><option value="1">第一组</option><option value="2" selected>第二组</option></select></div>
+<div id="comparison" class="box" aria-live="polite"></div>
 <div class="scroll"><table><thead><tr><th>布局</th><th>模式</th><th>确认</th><th>末轮保持</th><th>训练 / s</th><th>交四份 / s</th><th>完整工作 / s</th></tr></thead><tbody id="handcost"></tbody></table></div>
-<div id="handDetail"></div><div class="box"><h3>视频应该怎么看</h3>前五秒的 2693225 在 5 ms 训练的两次考试中都成功 57 例，掉落却从 3 次变成 0 次。最后五秒有一个场景转过 363.6°，仍然因末段只握住 6 拍而失败。视频按已知反例选取，不能用于估计总体成功率。</div>
+<div id="handDetail"></div>
+<h3>两组合计 · 5 ms 换为 2 ms，成功的场景相同吗？</h3>
+<div class="scroll"><table><thead><tr><th>时点</th><th>均通过</th><th>丢失</th><th>改善</th><th>均未通过</th><th>净变化</th></tr></thead><tbody id="spinShift"></tbody></table></div>
+<p class="note">此表固定为两组各六份的完整资料，和上方选择的单组区分。每个时点共 768 对，对一个身份只取一次。训练物理不同，不能当作执行不变性试验。</p>
+<div class="box"><h3>视频应该怎么看</h3>前五秒的 2693225 在 5 ms 训练的两次考试中都成功 57 例，掉落却从 3 次变成 0 次。最后五秒有一个场景转过 363.6°，仍然因末段只握住 6 拍而失败。视频按已知反例选取，不能用于估计总体成功率。</div>
 </div></section>
 <footer><p><a href="https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/paired27.md">配对与推导</a><a href="https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/registry26.md">试验登记</a><a href="https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/outcome27.md">复算口径</a><a href="https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227">原始发布件</a></p>
 本页是随提交生成的离线快照。使用当前目录内的签收数据，不发起网络请求。外链仅在点击后访问。
@@ -269,10 +274,19 @@ function robotView(){
 ["robot","at","policy"].forEach(k=>$(k).onchange=robotView);
 robotView();
 const hnames={independent:"独立",shared:"固定共享",bounded:"同容量固定",fixed:"固定",dynamic:"动态补位",capacity:"同容量固定",cap:"同容量固定",capped:"同容量固定"};
-put("hstep",Object.keys(d.hands).sort((a,b)=>b-a).map(k=>'<option value="'+k+'">训练 '+k+' ms</option>').join(""));
+put("hstep",Object.keys(d.hands).sort((a,b)=>a-b).map(k=>'<option value="'+k+'">训练 '+k+' ms</option>').join(""));
+put("spinShift",Object.entries(d.spin_shift).map(([u,x])=>row([u+" 轮",...x,delta(x[2]-x[1])],u==="512")).join(""));
 function hands(){
   const series=d.hands[$("hstep").value],base="train-"+$("hgroup").value+"-";
   const rows=Object.entries(series).filter(([k])=>k.startsWith(base)).map(([k,x])=>[k.slice(base.length),x]);
+  const b=$("hgroup").value,ms=$("hstep").value, comps=d.hand_pairs[ms];
+  const pairs=ms==="2"?[["independent-shared","固定共享对独立"],["capped-dynamic","动态对固定四槽"],["shared-dynamic","动态对固定六份"]]:
+    [["shared","固定共享对独立"],["dynamic","动态对独立"]];
+  put("comparison","<h3>"+ms+" ms · 第"+(b==="1"?"一":"二")+"组交四份</h3>"+pairs.map(([part,name])=>{
+    const a=comps["compare-"+b+"-"+part];
+    if(!a||!a.eligible)return line(name,"未通过等价检查");
+    return line(name,a.ratio==null?"NA　未交齐":fmt(a.ratio,3)+" 倍 · "+(a.saving>=0?"节时 ":"多耗时 ")+pct(Math.abs(a.saving)));
+  }).join(""));
   put("handcost",rows.length?rows.map(([k,x])=>row([hnames[k]||k,x.mode,x.n,x.retained,fmt(x.train_s,2),fmt(x.t4,2),fmt(x.complete_s,2)])).join(""):row(["未收录完整签收",...Array(6).fill("NA")]));
   const x=series[base+"independent"];
   if(!x){$("handDetail").textContent="缺独立训练回执。";return}

@@ -72,6 +72,39 @@ class Results(unittest.TestCase):
                     self.assertEqual(q["requested"],529988)
                     self.assertEqual(q["requested_steps"],20184080)
 
+    def test_hand_confirmations_and_spend(self):
+        study=load("hand-results")
+        snapshots=load("hand-cases")["times"]
+        self.assertTrue(study["complete"])
+        self.assertEqual(study["inputs"][0]["states"],{"done":59})
+        self.assertEqual(len(study["tests"]),18)
+        self.assertTrue(all(not one["differences"] for key,pair in study["tests"].items() for one in pair))
+        for block,target in ((1,1),(2,4)):
+            ids=[]
+            for method in ("independent","shared","dynamic","capped"):
+                arm=study["arms"][f"train-{block}-{method}"]
+                times=sorted(t for t in arm["confirmations"].values() if t is not None)
+                self.assertEqual(len(times),target)
+                self.assertEqual(arm["t4"],None if target<4 else times[3])
+                ids.append({s for s,v in arm["confirmations"].items() if v is not None})
+            self.assertTrue(all(z==ids[0] for z in ids))
+            for k in ("capped-dynamic","independent-shared","independent-dynamic","shared-dynamic"):
+                z=study["arms"][f"compare-{block}-{k}"]
+                self.assertTrue(z["eligible"] and not z["evaluation_changes"] and z["training"]["first"] is None)
+                self.assertEqual(z["ratio"],None if target<4 else z["t4"][0]/z["t4"][1])
+        self.assertEqual(snapshots["512"]["totals"],[478,110,112,68])
+        for u,d in snapshots.items():
+            self.assertEqual(sum(d["totals"]),768)
+            self.assertEqual(sum(map(sum,d["matrix"])),768)
+            self.assertEqual(list(map(sum,zip(*d["transitions"].values()))),d["totals"])
+            self.assertEqual(sum(d["matrix"][-1][:-1]),d["totals"][1])
+            self.assertEqual(sum(z[-1] for z in d["matrix"][:-1]),d["totals"][2])
+            for seed,(old,new) in d["pairs"].items():
+                near,lost,gained,neither=d["transitions"][seed]
+                self.assertEqual((old[0],new[0]),(near+lost,near+gained))
+                self.assertEqual(near+lost+gained+neither,64)
+        self.assertEqual(set(snapshots["512"]["examples"]),{"2693225","2693205","2693222"})
+
     def test_offline(self):
         data=view.payload()
         for name in data["sources"]:

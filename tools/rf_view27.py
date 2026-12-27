@@ -69,10 +69,15 @@ def payload():
                       for k,x in later["arms"].items()}
         data["layout"]=later["layout"]
     data["hands"]={}
+    data["hand_pairs"]={}
     for step,study in (("5",source["spin"]),("2",optional("hand"))):
         if study:
+            data["hand_pairs"][step]={k:subset(x,"eligible ratio saving delivered t4") for k,x in
+                                      study["arms"].items() if k.startswith("compare-")}
             data["hands"][step]={k:subset(x,"mode n retained scores t4 train_s complete_s confirmations")
                       for k,x in study["arms"].items() if k.startswith("train-")}
+    scenes=read("hand-cases")
+    data["spin_shift"]={k:v["totals"] for k,v in scenes["times"].items()}
     data["trials"]={}
     for key in ("delivery","joined","v3"):
         d=optional(key)

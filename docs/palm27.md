@@ -1,6 +1,6 @@
 # 共享训练在能转动方块时是否还节时
 
-[研究目标](../RESEARCH.md) · [原六策略协议](handshare26.md) · [任务图与选择](../tools/rf_palm27.py) · [梯度图](../robofidelity/handgraph27.py) · [回归](../tests/test_palm27.py) · [登记](registry26.md)
+[结果、费用与失败](hand-results27.md) · [研究目标](../RESEARCH.md) · [原六策略协议](handshare26.md) · [任务图与选择](../tools/rf_palm27.py) · [梯度图](../robofidelity/handgraph27.py) · [回归](../tests/test_palm27.py) · [登记](registry26.md)
 
 **第三项贡献在另一个机器人上的考验。** 5 ms 的两组六份从头训练分别有零份、三份连续合格，未交齐四份。固定六份的完整工作量快于动态四槽。两者容量不同。前一批两个运动奖励模型在 2 ms 都能连续达标，提供了重新检验质量的理由。新批优先检验 2 ms 能否交齐，以及共享是否快于同样可用梯度图的独立方案。原始手部训练的保持控制和三维反例继续保留。
 

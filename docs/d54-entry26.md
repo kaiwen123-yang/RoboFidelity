@@ -4,9 +4,9 @@
 
 [原版新任务](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/decision27.md) · [独立复算](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/outcome27.md) · [历史数据和反序恢复](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/storage27.md)
 
-[逐场景核验与时间上限](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/paired27.md) · [末段联合结果](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/joint64.md) · [交互复算页](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/acceleration27.html) · [人形与机械臂的分层反例](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/basecases27.md)
+[逐场景核验与时间上限](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/paired27.md) · [末段联合结果](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/joint64.md) · [交互复算页](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/acceleration27.html) · [人形与机械臂的分层反例](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/basecases27.md) · [手部交四份对照](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/hand-results27.md)
 
-resume27 已签收。16 槽动态补位相对固定波次，两序训练省 19.16%，首序含一次外评省 10.31%。换位未胜周期。自研与全通用使用同一分配规则，仅第一次更新的完整名单相同。保留旧批失败，末段没有交付信用。公共裁判优化须同样开放给各方。
+palm27 两组均同轨，第一组交一份，第二组交四份。动态补位胜过同容量固定方案，整卡最快为固定六份。resume27 已签收。16 槽动态补位相对固定波次，两序训练省 19.16%，首序含一次外评省 10.31%。换位未胜周期。自研与全通用使用同一分配规则，仅第一次更新的完整名单相同。保留旧批失败，末段没有交付信用。公共裁判优化须同样开放给各方。
 
 **D54 原版设备顺序**　resume27 → palm27 → route27 → anchor27 → budget27 → full27 → single27 → prefix27 → twin27 → dense27。最后三批依次核对公共裁判、同输入分档和原 V3 直接 24 份。各自生成 `runs/report/comparison.json`，另读 `dense27/runs/report/delivery.txt`。旧 relay26 的写入失败与新比较分别记录。Go2 从头按 24 份交 6 份，手部按每组 6 份交 4 份。另起回合的末段结果、固定工作量和从头交齐的时间分开。
 
