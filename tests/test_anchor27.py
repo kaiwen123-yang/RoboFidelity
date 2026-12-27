@@ -1,8 +1,15 @@
 import unittest
-from tools import rf_anchor27 as anchor, rf_batch26 as batch
+from tools import rf_anchor27 as anchor, rf_batch26 as batch, rf_single27 as solo
+from tools.rf_pool import read
 
 
 class Anchor(unittest.TestCase):
+    def test_later_independent_handoff(self):
+        prior = read(anchor.ROOT/"data/review27/full27.json")
+        self.assertEqual(solo.AFTER, prior["plan"])
+        self.assertNotEqual(solo.AFTER, anchor.ORDER)
+        self.assertEqual(len(anchor.design("B0")), 10)
+
     def test_algorithms_and_roster(self):
         self.assertEqual(anchor.K, 6)
         for mode, nw, procs, width in (("B0", 6, 4, 1), ("B1", 1, 3, 8)):
