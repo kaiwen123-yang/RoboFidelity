@@ -24,6 +24,7 @@
 | 16 [exchange26](exchange26.md) | 固定整段私有名额，按随机小批次和后续噪声比较分数差 | 342 | CPU · 早期三条链，余项在 tenure26 后 | 877dc4b | [71fc94e9d8f7](../data/review26/exchange26.json) |
 | 17 [relay26](relay26.md) | 逐世界分配、受保护 CUDA 与补位后恢复的 64 轮共同检验 | 74 | long26 交卡，预测器来自 exchange26 | ef117fd | [d01fa2e85417](../data/review26/relay26.json) |
 | 18 [handshare26](handshare26.md) | 灵巧手六份策略并行和四槽补位，512 轮两组反序 | 30 | relay26 交卡，handgpu26 给出原生资格 | 52822e2 | [e5158921af9a](../data/review26/handshare26.json) |
+| 19 [resume27](decision27.md) | 原轨迹重判，补齐 Go2 末段联合试验 | 40 | handshare26 交卡 · relay26 原始记录 | 109983c | [bb5a03a9b312](../data/review27/resume27.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 
