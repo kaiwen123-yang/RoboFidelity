@@ -120,7 +120,7 @@
     "execution_plan": "docs/plan.md",
     "handoff": "docs/handoff.md",
     "dated_status": "logs/daily/README.md",
-    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26", "handgpu26", "residual26", "mechanism26", "e26", "long26", "tenure26", "exchange26", "relay26", "handshare26", "resume27", "history27", "palm27", "route27", "anchor27", "budget27", "full27", "single27", "readout27"],
+    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26", "handgpu26", "residual26", "mechanism26", "e26", "long26", "tenure26", "exchange26", "relay26", "handshare26", "resume27", "history27", "palm27", "route27", "anchor27", "budget27", "full27", "single27", "readout27", "grip27"],
     "development_resumed": "2026-12-26",
     "self_review": "docs/review26.md",
     "integration": "docs/integration26.md",
@@ -139,6 +139,25 @@
     "no_auto_promotion": true,
     "deadline": null,
     "registered": {
+      "grip27": {
+        "source": "docs/grip27.md",
+        "after": "readout27",
+        "device": "CPU",
+        "max_workers": 12,
+        "labels": 36,
+        "fit": 6,
+        "validation": 36,
+        "train": 216,
+        "judge": 216,
+        "compare": 24,
+        "control_ms": 50,
+        "reference_ms": 1,
+        "training_ms": [
+          2,
+          5
+        ],
+        "formal": false
+      },
       "readout27": {
         "source": "docs/readout27.md",
         "after": "history27",

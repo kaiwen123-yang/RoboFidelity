@@ -4,6 +4,8 @@
 
 12 月 27 日恢复原版联合试验的缺项，旧批只读。以[复算和取舍](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/decision27.md)和登记中的新指纹为准。
 
+grip27　同一手部 12 个身份交叉拟合预报，保留 5 ms 原固定训练的共享权重，CPU 主试验等 readout27 交接后开始。原生 1 ms 独立末评不构成 GPU 交付。
+
 readout27　先用两项 CPU 校验原 C 路径，主试验等 history27 终态。三年龄真实足力干预、20 次学习与 72 场景另判，不改变正式裁判。保留 history27 的拟合与回执。
 
 single27　在 full27 终态交卡后实测 B0，每波 4 个独立单策略进程，共六波。与 anchor27 的 24 个原始身份、512 轮、8 个裁判点和交六份指标保持一致。

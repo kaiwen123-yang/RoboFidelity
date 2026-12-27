@@ -33,6 +33,7 @@
 | 25 [full27](decision27.md) | [三模块联合与周期长训](full27.md) | 24 | budget27 交卡 · 依据各自短训条件 | a39c783 | [02e1c7d986cd](../data/review27/full27.json) |
 | 26 [single27](decision27.md) | [24 份完整独立 B0](anchor27.md) | 10 | full27 交卡 · 独立训练四进程、共六波 | a1ed125 | [ceb20997541c](../data/review27/single27.json) |
 | 27 [readout27](decision27.md) | [同轨足力与后续学习](readout27.md) | 604 | 原生 CPU · 主试验等 history27 | 2a37206 | [a374b0f0ad26](../data/review27/readout27.json) |
+| 28 [grip27](decision27.md) | [手部风险与实际增算收益](grip27.md) | 536 | 原生 CPU · 主试验等 readout27 交接 | 46a0a4f | [c27ba25ebe03](../data/review27/grip27.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 
