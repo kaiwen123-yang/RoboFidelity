@@ -21,6 +21,51 @@ class Inventory(unittest.TestCase):
         self.assertEqual(sum(row[1] for row in all_items),26004092170)
         self.assertEqual(sum(name.endswith(".mp4") for group in index.values() for name in group),3)
 
+    def test_all_historical_content_receipts(self):
+        proof=readback.read(readback.ROOT/"data/review27/release-readback.json")
+        inventory=readback.pin()
+        self.assertEqual(inventory.keys(),proof["releases"].keys())
+        totals=readback.Counter()
+        for tag,group in inventory.items():
+            z=proof["releases"][tag]
+            self.assertEqual(z["files"],len(group))
+            self.assertEqual(z["bytes"],sum(row[1] for row in group.values()))
+            self.assertEqual(set(z["seals"]),{str(row[0]) for row in group.values()})
+            kinds=readback.Counter(x[1] for x in z["seals"].values())
+            for entry in z["seals"].values():
+                self.assertRegex(entry[0],"^[a-f0-9]{64}$")
+            self.assertEqual(kinds,z["sources"])
+            totals.update(kinds)
+        self.assertEqual(proof["by_source"],totals)
+        self.assertEqual(sum(totals.values()),proof["assets"])
+        self.assertEqual(proof["bytes"],sum(x["bytes"] for x in proof["releases"].values()))
+        self.assertEqual(proof["expanded"],sum(sum(x["expanded"].values()) for x in proof["releases"].values()))
+        self.assertEqual(proof["regular_entries"],sum(sum(x["types"].values()) for x in proof["releases"].values()))
+        self.assertEqual((proof["assets"],proof["bytes"]),(1539,26004092170))
+        self.assertEqual((proof["regular_entries"],proof["expanded"]),(56544,110018976472))
+
+    def test_snapshot_report_is_total(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder=Path(tmp)
+            data=b"sample"
+            digest=hashlib.sha256(data).hexdigest()
+            (folder/"simple.csv").write_bytes(data)
+            asset=("tag","simple.csv",[2,6,digest])
+            with patch.object(readback,"pin",return_value={"tag":{"simple.csv":asset[2]}}):
+                with self.assertRaises(FileNotFoundError):
+                    public.summary(folder)
+                self.assertTrue(public.process(asset,folder,{}, {digest:folder/"simple.csv"}))
+                z=public.summary(folder)
+                self.assertEqual(z["assets"],1)
+                self.assertEqual(z["bytes"],6)
+                self.assertEqual(z["expanded"],6)
+                self.assertEqual(z["by_source"],{"workstation":1})
+                x=readback.read(folder/"2.json")
+                x["source"]="partial"
+                (folder/"2.json").write_text(json.dumps(x))
+                with self.assertRaisesRegex(ValueError,"unknown verification method"):
+                    public.summary(folder)
+
     def test_public_stream_reuses_only_exact_files(self):
         with tempfile.TemporaryDirectory() as tmp:
             base=Path(tmp)

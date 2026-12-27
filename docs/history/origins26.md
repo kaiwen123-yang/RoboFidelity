@@ -1,6 +1,6 @@
 # 从独立建仓前读起 · RoboFidelity 的早期开发和发布件
 
-[原始技术设计](initial-design.txt) · [导入关系](../../data/sources.json) · [P08 逐任务、代码与发布证据](../../data/review26/p08.json) · [D57 现存原件核验](../storage27.md) · [原始记录读取程序](../../tools/rf_legacy26.py) · [本仓提交索引](../../data/review26/git.json) · [本仓逐件发布索引](../../data/review26/releases.json)
+[原始技术设计](initial-design.txt) · [导入关系](../../data/sources.json) · [P08 逐任务、代码与发布证据](../../data/review26/p08.json) · [D57 现存原件核验](../storage27.md) · [原始记录读取程序](../../tools/rf_legacy26.py) · [本仓提交索引](../../data/review26/git.json) · [本仓逐件发布索引](../../data/review26/releases.json) · [27 日工作起点的完整读回](../storage27.md)
 
 最早的设计已经写明三条线。自写 GPU 接触求解器，按误差对学习的影响决定多算多少，用 CPU 和 GPU 把彼此独立的训练组织到一起。先要解决多份训练是否真的相互独立，再讨论能省多少算力。单纯让控制动作更好，或者多开进程，都不足以完成研究。
 

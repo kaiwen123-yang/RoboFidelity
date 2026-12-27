@@ -62,7 +62,9 @@ def download(tag,name,size,h):
             rb.check(raw.tell()+len(chunk)<=size,"remote length")
             raw.write(chunk)
             digest.update(chunk)
-    rb.check(raw.tell()==size and digest.hexdigest()==h,"remote digest")
+    if raw.tell()!=size:
+        raise EOFError("short public object")
+    rb.check(digest.hexdigest()==h,"remote digest")
     raw.seek(0)
     return raw
 
@@ -110,7 +112,7 @@ def process(asset,folder,prior,local):
                                                     "duplicate member","asset","remote length","remote digest"):
                 reason+="/"+str(e)
             print("issue",i,retry,reason,flush=True)
-            if not isinstance(e,(error.URLError,TimeoutError,ConnectionError,OSError)):
+            if not isinstance(e,(error.URLError,TimeoutError,ConnectionError,OSError,EOFError)):
                 break
             time.sleep(2*(retry+1))
     return False
@@ -123,7 +125,9 @@ def work():
     p.add_argument("--prior",type=Path)
     p.add_argument("--only",type=int,nargs="+")
     p.add_argument("--workers",type=int,choices=(1,2),default=2)
+    p.add_argument("--report",type=Path,help="Write the complete catalogue to a fresh file after all assets verify.")
     opts=p.parse_args()
+    rb.check(not (opts.only and opts.report),"report requires the complete scope")
     assets=[(t,n,v) for t,q in rb.pin().items() for n,v in q.items() if not opts.only or v[0] in opts.only]
     rb.check(len(assets)==len({r[0] for _,_,r in assets})>0,"unique IDs")
     folder=opts.output.resolve()
@@ -139,6 +143,11 @@ def work():
     print("finished",sum(results),"failed",failed,flush=True)
     if failed:
         raise SystemExit(1)
+    if opts.report:
+        verified=summary(folder)
+        with opts.report.open("x",encoding="utf8",newline="\n") as f:
+            json.dump(verified,f,sort_keys=True,indent=2,allow_nan=False)
+            f.write("\n")
 
 
 def summary(folder):
@@ -158,7 +167,12 @@ def summary(folder):
             all_sources[x["source"]]+=1
             types.update(x["counts"])
             expanded.update(x["expanded"])
-            rb.check(len(x["member_digest"])==64,"absent seal")
+            rb.check(len(x["member_digest"])==64 and set(x["member_digest"])<=set("0123456789abcdef"),
+                     "absent seal")
+            rb.check(x["source"] in ("workstation","verified_site","public_stream","previous_full"),
+                     "unknown verification method")
+            rb.check(x["counts"].keys()==x["expanded"].keys() and all(n>0 for n in x["counts"].values()),
+                     "type counts")
             rows[str(i)]=[x["member_digest"],x["source"]]
             validated+=x["manifest_verified"] or 0
         out[tag]=dict(files=len(records),bytes=sum(v[1] for v in records.values()),

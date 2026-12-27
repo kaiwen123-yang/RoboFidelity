@@ -10,7 +10,7 @@
 
 跨批等待以终态和计划指纹为准。`--current` 区分自动接续与指纹不符。旧状态页中的“等项目负责人决定”若指向 lanes-complete.json#plan，无需人工签发。
 
-[两序等人数节时与 P1–P7](docs/overnight27.md) · [论文依据](docs/literature27.md) · [资源使用](docs/utilization27.md) · [同场景回放](docs/video27.md) · [恢复历史及反序权重](docs/storage27.md)
+[两序等人数节时与 P1–P7](docs/overnight27.md) · [论文依据](docs/literature27.md) · [资源使用](docs/utilization27.md) · [同场景回放](docs/video27.md) · [历史发布核验及权重恢复](docs/storage27.md)
 
 **12 月 26 日恢复原版开发。** 经负责人明确授权，在现有 D54 执行[按批登记的研究](docs/plan.md)，先读[终态复算与本轮设计](docs/restart26.md)。不改旧部署和回执，不复活旧队列。新任务用独立目录与计划指纹、tmux 依赖和私有状态。卡内正式计时独占，CPU 任务分开。无日期截止。D57 只读历史，G 盘开发、提交、推送。仅清理本项目中已逐件核验发布且不影响训练、测试及恢复的冗余文件。未增加付费设备。
 
