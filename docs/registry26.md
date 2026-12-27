@@ -28,6 +28,7 @@
 | 20 [history27](decision27.md) | [连续历史、分配和跨轮行为](history27.md) | 1083 | 独立 CPU · long23 父策略和 exchange26 旧拟合 | 024c1f6 | [8a27e37ea8bf](../data/review27/history27.json) |
 | 21 [palm27](decision27.md) | [灵巧手 2 ms 和同容量对照](palm27.md) | 59 | resume27 交卡 · 接收 handgpu26 与 handshare26 | a50cc39 | [df63a0edb4aa](../data/review27/palm27.json) |
 | 22 [route27](decision27.md) | [精粗请求双容量重算](router27.md) | 21 | palm27 交卡 · 旧能量和 192 步行状态 | acc22eb | [3b7f9a5b7571](../data/review27/route27.json) |
+| 23 [anchor27](decision27.md) | [V3 同名单 B1](anchor27.md) | 10 | route27 交卡 · 三进程各八份 | a38edba | [2c5dad90ad98](../data/review27/anchor27.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 
