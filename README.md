@@ -4,6 +4,8 @@
 
 [研究目标与验收标准](RESEARCH.md) · [现在做什么](docs/plan.md) · [开发与最终验证](docs/validation.md) · [接手时怎么查](docs/handoff.md) · [每日日志](logs/daily/README.md)
 
+**12 月 27 日接续。** 按[复算与取舍](docs/decision27.md)在现有 D54 继续原版。先查[登记](docs/registry26.md)和[当日回执](logs/daily/2026-12-27.md)。保留 relay26 写回失败及阻塞，补测另记。固定工作量、单次达标和连续交付分列。
+
 [第四层自主物理仿真引擎规划](docs/engine/README.md) · [评审提纲](docs/engine/review.md) · [工作量](docs/engine/effort.md)　覆盖复杂多刚体、任意凹三角网格、完整软体、流体及刚柔流耦合。范围已确定，技术方案待单独评审。原有三项创新和同质量加速目标不变。
 
 [12 月 26 日科学自审与 P1–P7 判断](docs/review26.md)　已复现的长期收益来自共享执行。逐世界收益、通用求解覆盖和完整系统的同质量加速仍待验证。

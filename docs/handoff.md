@@ -1,5 +1,7 @@
 # RoboFidelity 交接 · 接手时先查什么
 
+**12 月 27 日接续。** 按[新一轮复算和取舍](decision27.md)补齐 Go2 原联合试验。只接收[另行登记](registry26.md)的批次，保留原失败和阻塞。上次原版的终态与本轮补测查[当日日志](../logs/daily/2026-12-27.md)。
+
 **交接目标。** 将可预测的学习收益、自主 CUDA 求解和独立训练的动态共享统一到同质量交付用时上。先看[研究定位](../RESEARCH.md)、[验收配置](../config/acceleration.json)、[当前计划](plan.md)、[最近日志](../logs/daily/README.md)、[首页](../README.md)和[验证设计](validation.md)。每次先说清要省掉什么时间、对照是谁、质量和复现约束是什么。
 
 **12 月 26 日已恢复原版研发。** 先看[12 月 23 日终态与本轮设计](restart26.md)。在 D54 任务根目录，从各批同名目录的 plan.json 与 registration.json 核对新登记。先查 tmux、子进程、显存、计划 SHA-256、status.md、state、receipts 和上传账，再核对 lanes-complete.json。新代码独立部署，根目录 repo 保留原作业版本。旧六个暂停进程不是可用启动器。执行范围查[当前计划](plan.md)，无自动跨入 NCS 或付费机器。
