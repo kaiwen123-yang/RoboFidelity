@@ -120,7 +120,7 @@
     "execution_plan": "docs/plan.md",
     "handoff": "docs/handoff.md",
     "dated_status": "logs/daily/README.md",
-    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26", "handgpu26", "residual26", "mechanism26", "e26", "long26", "tenure26", "exchange26", "relay26", "handshare26", "resume27", "history27", "palm27", "route27", "anchor27", "budget27", "full27", "single27", "readout27", "grip27", "outcome27"],
+    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26", "handgpu26", "residual26", "mechanism26", "e26", "long26", "tenure26", "exchange26", "relay26", "handshare26", "resume27", "history27", "palm27", "route27", "anchor27", "budget27", "full27", "single27", "readout27", "grip27", "outcome27", "prefix27"],
     "development_resumed": "2026-12-26",
     "execution_20261227": {
       "decision": "docs/decision27.md",
@@ -133,8 +133,10 @@
         "anchor27",
         "budget27",
         "full27",
-        "single27"
+        "single27",
+        "prefix27"
       ],
+      "own_report": {"prefix27": "report"},
       "cpu_main_order": [
         "history27",
         "readout27",
@@ -171,6 +173,16 @@
     "no_auto_promotion": true,
     "deadline": null,
     "registered": {
+      "prefix27": {
+        "source": "docs/prefix27.md",
+        "after": "single27",
+        "comparison": "E12",
+        "policies": 24,
+        "worlds_per_panel": 384,
+        "panels": 3,
+        "formal": false,
+        "report": "report"
+      },
       "outcome27": {
         "source": "docs/outcome27.md",
         "device": "CPU",

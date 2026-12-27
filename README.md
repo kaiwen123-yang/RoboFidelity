@@ -30,7 +30,7 @@
 
 [最近论文与研发决定](docs/literature26.md) · [灵巧手三个实测案例的仿真回放](https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-dev26-20261226/hand26.mp4)
 
-[逐场景核验与时间上限](docs/paired27.md)　先区分成功翻转和两边都失败的换类，再按同一人数核对实际时间。公共裁判优化须同样开放给各方。
+[逐场景核验与时间上限](docs/paired27.md)　先区分成功翻转和两边都失败的换类，再按同一人数核对实际时间。[公共裁判优化](docs/prefix27.md)须同样开放给各方。
 
 ## 哪些计算值得做
 

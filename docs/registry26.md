@@ -37,6 +37,7 @@
 | 27 [readout27](readout27.md) | [同轨足力与后续学习](readout27.md) | 604 | 原生 CPU · 主试验等 history27 | 2a37206 | [a374b0f0ad26](../data/review27/readout27.json) |
 | 28 [grip27](grip27.md) | [手部风险与实际增算收益](grip27.md) | 536 | 原生 CPU · 主试验等 readout27 交接 | 46a0a4f | [c27ba25ebe03](../data/review27/grip27.json) |
 | 29 [outcome27](outcome27.md) | [逐批复核与最终表](outcome27.md) | 10 | 只读上游回执 · 逐批终态 · CPU | 18e7089 | [24406d83fd27](../data/review27/outcome27.json) |
+| 30 [prefix27](prefix27.md) | [独立裁判的公共前缀](prefix27.md) | 8 | single27 交卡 · 24 个原策略，两序三种布局 | c1b858e | [c8d7c53cede3](../data/review27/prefix27.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 

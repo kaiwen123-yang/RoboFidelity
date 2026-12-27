@@ -46,7 +46,15 @@ class Registry(unittest.TestCase):
             self.assertIn([f"../{left}/lanes-complete.json#plan","==",reg(left)["plan"]],
                           [j.get("hold") for j in reg(right)["jobs"].values()])
         reports=reg(waves["reporter"])["jobs"]
-        self.assertEqual({v["source"] for v in reports.values()},set(waves["gpu_order"]+cpu))
+        own=waves["own_report"]
+        all_names=set(waves["gpu_order"]+cpu)
+        self.assertEqual({v["source"] for v in reports.values()},all_names-set(own))
+        self.assertTrue(set(own)<=all_names)
+        for name,key in own.items():
+            regdata=reg(name)
+            self.assertTrue(regdata["jobs"][key]["cpu"])
+            self.assertEqual(regdata["jobs"][key]["after"],regdata["order"][:-1])
+            self.assertEqual(regdata["order"][-1],key)
         for x in reports.values():
             self.assertEqual(x["hold"][2],reg(x["source"])["plan"])
 
