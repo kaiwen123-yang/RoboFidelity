@@ -4,7 +4,7 @@
 
 **12 月 27 日接续**　[本轮取舍](docs/decision27.md) · [校准与交付](docs/full27.md) · [计划指纹](docs/registry26.md) · [回执与复算](docs/outcome27.md) · [逐日记录](logs/daily/README.md)
 
-**D54 原版设备顺序**　resume27 → palm27 → route27 → anchor27 → budget27 → full27 → single27 → prefix27。prefix27 只测既有裁判，自行生成 `runs/report/comparison.json`。旧 relay26 的写入失败与新比较分别记录。Go2 从头按 24 份交 6 份，手部按每组 6 份交 4 份。另起回合的末段结果、固定工作量和从头交齐的时间分开。
+**D54 原版设备顺序**　resume27 → palm27 → route27 → anchor27 → budget27 → full27 → single27 → prefix27 → twin27。prefix27 测既有裁判，twin27 测同输入的分档求解。各自生成 `runs/report/comparison.json`。旧 relay26 的写入失败与新比较分别记录。Go2 从头按 24 份交 6 份，手部按每组 6 份交 4 份。另起回合的末段结果、固定工作量和从头交齐的时间分开。
 
 **CPU 主顺序**　history27 → readout27 → grip27。少量前置校验可并行。budget27 还要等 history27 的拟合和 route27 的实测。outcome27 只读各自终态，产出交付表。暂停六个旧所有者，无日期截止。
 
