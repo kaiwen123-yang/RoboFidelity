@@ -28,4 +28,4 @@ python -B tools/rf_outcome27.py joint64 INPUT NEW-OUTPUT.json
 python -B tools/rf_outcome27.py delivery INPUT NEW-DELIVERY.json
 ~~~
 
-若以 26 日的旧回执诊断为起点，另见[上游复算](overnight27.md)和[单文件恢复](storage27.md)。后续[评测复用试验](prefix27.md)使用自身的 report 汇总，不改变本表中的任何计时。
+若以 26 日的旧回执诊断为起点，另见[上游复算](overnight27.md)和[单文件恢复](storage27.md)。[直接 24 份的原 V3 复测](dense27.md)另有 dense27/runs/report/delivery.txt，核对全部直接分母。后续[评测复用试验](prefix27.md)使用自身的 report 汇总，不改变本表中的任何计时。

@@ -17,7 +17,7 @@
 | **C　怎样共用一张卡** | [固定八席学习图和合并外评](docs/overnight27.md)两组各交七份，合计省 26.83%。[16 槽动态补位](docs/joint64.md)对固定波次只看末段训练省 19.16%，首序含外评省 10.31%。整卡最佳和同容量要分别比 |
 | **跨机型** | [5 ms 灵巧手](docs/handshare26.md)固定共享完成相同工作量省 27.74%，两组都未交齐四份。另验[2 ms 与四种布局](docs/palm27.md)。[G1 和 Franka](docs/basecases27.md)有明显的分层反例，保留原控制对手，用[七种等额分配](docs/transfer27.md)各自从头验证 |
 
-**完整系统**　[原 V3 与独立基准](docs/anchor27.md)、[受保护的联合训练及周期对照](docs/full27.md)按同机 24 份交六份计时。[公共裁判优化](docs/prefix27.md)须提供给全部方法，不能将各段比例相乘。作业结束和发布验证分别查 [D54 接续说明](docs/handoff.md)和[本轮 Release](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227)。
+**完整系统**　[原 V3 与独立基准](docs/anchor27.md)、[直接 24 份的强固定布局](docs/dense27.md)、[受保护的联合训练及周期对照](docs/full27.md)按同机 24 份交六份计时。[公共裁判优化](docs/prefix27.md)须提供给全部方法，不能将各段比例相乘。作业结束和发布验证分别查 [D54 接续说明](docs/handoff.md)和[本轮 Release](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227)。
 
 ## 哪些计算值得做
 
