@@ -54,6 +54,8 @@ class Registry(unittest.TestCase):
             self.assertIn([f"../{predecessor}/lanes-complete.json#plan","==",reg(predecessor)["plan"]],
                           [j.get("hold") for j in stage["jobs"].values()])
         self.assertEqual(reg("transfer27")["cpu_capacity"],4)
+        self.assertEqual(reg("horizon27")["cpu_capacity"],4)
+        self.assertEqual(extra["horizon27"],"transfer27")
         follow=cpu[cpu.index(extra["transfer27"])+1:]
         self.assertLessEqual(max(reg(k)["cpu_capacity"] for k in follow)+reg("transfer27")["cpu_capacity"],16)
         all_names=set(waves["gpu_order"]+cpu+list(extra))

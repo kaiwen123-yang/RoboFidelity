@@ -40,6 +40,7 @@
 | 30 [prefix27](prefix27.md) | [独立裁判的公共前缀](prefix27.md) | 8 | single27 交卡 · 24 个原策略，两序三种布局 | c1b858e | [c8d7c53cede3](../data/review27/prefix27.json) |
 | 31 [twin27](twin27.md) | [两个来源的同拍分档](twin27.md) | 19 | prefix27 交卡 · 原请求，三种批宽，双序 | f7331e0 | [b68ea08ac403](../data/review27/twin27.json) |
 | 32 [transfer27](transfer27.md) | [G1 和 Franka 各 12 份起点的 512 轮分配](transfer27.md) | 309 | history27 签收后 · CPU 独立四路 | c95a963 | [1b32babeb343](../data/review27/transfer27.json) |
+| 33 [horizon27](horizon27.md) | [同一状态八条后续与真实更新](horizon27.md) | 27 | transfer27 交接 · 原生 CPU 四路 | 1b12130 | [f5030d5bf477](../data/review27/horizon27.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 
