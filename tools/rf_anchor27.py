@@ -19,7 +19,9 @@ ANCHOR = "b2-v8"
 
 
 def waves(mode):
-    check(mode in ("B0", "B1"), "baseline")
+    check(mode in ("B0", "B1", "V24"), "baseline")
+    if mode == "V24":
+        return [[list(IDS)]]
     if mode == "B1":
         return [[list(IDS[i:i+8]) for i in range(0, 24, 8)]]
     return [[[s] for s in IDS[i:i+4]] for i in range(0, 24, 4)]

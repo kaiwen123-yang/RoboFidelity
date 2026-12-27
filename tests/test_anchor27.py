@@ -12,7 +12,7 @@ class Anchor(unittest.TestCase):
 
     def test_algorithms_and_roster(self):
         self.assertEqual(anchor.K, 6)
-        for mode, nw, procs, width in (("B0", 6, 4, 1), ("B1", 1, 3, 8)):
+        for mode, nw, procs, width in (("B0", 6, 4, 1), ("B1", 1, 3, 8), ("V24", 1, 1, 24)):
             roster = anchor.waves(mode)
             self.assertEqual(len(roster), nw)
             self.assertTrue(all(len(wave) == procs for wave in roster))
