@@ -8,7 +8,7 @@ anchor27　在 route27 签收并空卡后实测 Go2 原 V3 三进程各八份的
 
 route27　在 palm27 交卡后验证双容量派发、容差与独立重放。保留 192 个原生输入、旧能量、448 轮父权重。改变容差必须重新验证物理和质量，不能借用同轨结论。
 
-[两序等人数节时、七个问题和反例](docs/overnight27.md) · [论文与本轮对照](docs/literature27.md)
+[两序等人数节时、七个问题和反例](docs/overnight27.md) · [论文与本轮对照](docs/literature27.md) · [历史数据与恢复](docs/storage27.md)
 
 palm27　在 resume27 交卡后核对 2 ms 灵巧手训练、私有梯度图和同容量补位。固定 1 ms 裁判和每组六份交四份。保留 handshare26 全部评测与手部输入。
 

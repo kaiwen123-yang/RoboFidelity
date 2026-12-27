@@ -6,7 +6,7 @@
 
 **12 月 27 日接续。** 按[复算与取舍](docs/decision27.md)在现有 D54 继续原版。先查[登记](docs/registry26.md)和[当日回执](logs/daily/2026-12-27.md)。保留 relay26 写回失败及阻塞，补测另记。固定工作量、单次达标和连续交付分列。
 
-[两序等人数节时、七个问题和反例](docs/overnight27.md) · [论文与本轮对照](docs/literature27.md)
+[两序等人数节时、七个问题和反例](docs/overnight27.md) · [论文与本轮对照](docs/literature27.md) · [历史数据与恢复](docs/storage27.md)
 
 [第四层自主物理仿真引擎规划](docs/engine/README.md) · [评审提纲](docs/engine/review.md) · [工作量](docs/engine/effort.md)　覆盖复杂多刚体、任意凹三角网格、完整软体、流体及刚柔流耦合。范围已确定，技术方案待单独评审。原有三项创新和同质量加速目标不变。
 

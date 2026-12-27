@@ -1,0 +1,111 @@
+{
+  "assets": {
+    "behave18": {
+      "bytes": 200452582,
+      "id": 951411911,
+      "locations": 294,
+      "manifest_sha256": "ad0386634058770fa0ca9bb2936f4539e49d00468342f5eec994a2d12f63e430",
+      "name": "pilot-behave18-ad0386634058.zip",
+      "objects": 288,
+      "plan": "c3371fbb8d93000ffbfe98fe8ea1689793376186c1e3015bf7805d19afbb3942",
+      "sha256": "1589e26f3022ace8db178ce41a96202719b09a2693af8a2cfaa054426370c646",
+      "tag": "rf-dev27-20261227",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          100222195,
+          200444390
+        ]
+      },
+      "verified": "2026-12-27T17:35:22+08:00"
+    },
+    "cross22": {
+      "bytes": 198794125,
+      "id": 951405994,
+      "locations": 768,
+      "manifest_sha256": "1d4f675f94c53792174943ae7b430b08670289a49d5b724911040abbd2ae77b6",
+      "name": "pilot-cross22-1d4f675f94c5.zip",
+      "objects": 288,
+      "plan": "c3371fbb8d93000ffbfe98fe8ea1689793376186c1e3015bf7805d19afbb3942",
+      "sha256": "bc46b44de0b9bb0da8590334a788ea79850d75f5b15714e55493ff16d54a411d",
+      "tag": "rf-dev27-20261227",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          99392966,
+          198785933
+        ]
+      },
+      "verified": "2026-12-27T17:34:00+08:00"
+    },
+    "long23": {
+      "bytes": 83233350,
+      "id": 951404343,
+      "locations": 168,
+      "manifest_sha256": "6e1fc9e238dbc5d251a2bde44e0b9daa879ad23046db3395bad458f6728ef317",
+      "name": "pilot-long23-6e1fc9e238db.zip",
+      "objects": 120,
+      "plan": "c3371fbb8d93000ffbfe98fe8ea1689793376186c1e3015bf7805d19afbb3942",
+      "sha256": "17d749be19c49d246aece15988b5bff6f768c57f777d7420d16e5079627563c1",
+      "tag": "rf-dev27-20261227",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          41612579,
+          83225158
+        ]
+      },
+      "verified": "2026-12-27T17:33:16+08:00"
+    },
+    "next22": {
+      "bytes": 52008549,
+      "id": 951408202,
+      "locations": 168,
+      "manifest_sha256": "b8eda883c9e8c2ba2d892dcee77abce26b888d864290f6710402303bf735ece2",
+      "name": "pilot-next22-b8eda883c9e8.zip",
+      "objects": 76,
+      "plan": "c3371fbb8d93000ffbfe98fe8ea1689793376186c1e3015bf7805d19afbb3942",
+      "sha256": "6075c6fee8119d51270c7f4f72f523aea998c2fec68c5aee9d77706b7926117d",
+      "tag": "rf-dev27-20261227",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          26000178,
+          52000357
+        ]
+      },
+      "verified": "2026-12-27T17:34:31+08:00"
+    },
+    "six": {
+      "bytes": 68181770,
+      "id": 951410221,
+      "locations": 98,
+      "manifest_sha256": "88be06d50ecde419463e752b01832624c2ef3936d2b7123a63b5737c08f70841",
+      "name": "pilot-six-88be06d50ecd.zip",
+      "objects": 98,
+      "plan": "c3371fbb8d93000ffbfe98fe8ea1689793376186c1e3015bf7805d19afbb3942",
+      "sha256": "b67dad3071854b3dc87ac9a3c868cd4ba13808d89990a64fee37d8097d688fb7",
+      "tag": "rf-dev27-20261227",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          34086789,
+          68173578
+        ]
+      },
+      "verified": "2026-12-27T17:34:48+08:00"
+    }
+  },
+  "plan": "c3371fbb8d93000ffbfe98fe8ea1689793376186c1e3015bf7805d19afbb3942",
+  "readback": "GitHub asset identity and SHA-256, three ranges per asset, manifest reconstructed from per-content record"
+}
