@@ -51,6 +51,14 @@ def payload():
               (ROOT/"config/acceleration.json").read_bytes())["quality"])
     data["forecast"]={k:v["mean"] for k,v in read("forecast")["rows"].items()}
     matched=read("native-results")
+    d=read("margins")
+    if d["mode"]!="native" or d["inputs"][0]["plan"]!=matched["inputs"][0]["plan"]:
+        raise ValueError("selector sample drift")
+    data["margins"]={}
+    for age,entry in d["ages"].items():
+        study=entry["native"]
+        data["margins"][age]=dict(**subset(study,"quota observed windows"),
+                methods={k:subset(row,"mae predicted") for k,row in study["methods"].items()})
     details=read("native-traces")
     physical=read("kernels-results")
     trials=read("route-traces")

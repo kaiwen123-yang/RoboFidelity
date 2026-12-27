@@ -25,6 +25,7 @@ footer{font-size:13px;color:var(--sub);margin:20px auto 35px}footer a{margin-rig
 @media(max-width:850px){.split{grid-template-columns:minmax(0,1fr)}.mobile-sample{display:block;position:sticky;top:4px;background:#e9f3ee;padding:8px;font-size:14px;border-radius:4px;z-index:2}.card{padding:17px}.people{grid-template-columns:repeat(8,minmax(0,1fr))}.stats{gap:8px}.stats>div{padding:12px}.stats strong{font-size:26px}.stats small{font-size:12px}nav button{padding:8px 10px}.ages button{font-size:13px}}
 @media(max-width:550px){html{font-size:15px}.stats{grid-template-columns:1fr}.stats>div{display:grid;grid-template-columns:108px 1fr;gap:3px 10px;align-items:center}.stats strong{font-size:23px;grid-column:1;grid-row:1/3}.stats span,.stats small{grid-column:2}.people{grid-template-columns:repeat(4,minmax(0,1fr))}.ages{grid-template-columns:repeat(4,minmax(0,1fr))}.axis{height:50px}.top strong{font-size:16px}h1{margin-top:13px}.card{padding:14px}h2{font-size:20px}.box{padding:13px}.barline{grid-template-columns:84px 1fr 45px;gap:7px}.top{font-size:11px}.value{font-size:24px}nav{gap:2px;margin:10px 0}nav button{font-size:14px}.controls{gap:6px}.stats span{font-weight:600}.stats small{line-height:1.3}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.windowplot{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;margin:8px 0 12px}.windowplot button{font-size:14px;padding:5px 0 3px;border:1px solid transparent;background:#f3f6f4}.windowplot button[aria-pressed=true]{border:1px solid var(--green);background:#e1f0eb;font-weight:600}.windowplot .axis{height:120px;margin-bottom:4px;background:linear-gradient(transparent 49%,#d4e0dd 50%,transparent 51%)}@media(max-width:550px){.windowplot{gap:2px}.windowplot .axis{height:106px;gap:1px}.windowplot button{font-size:12px}}
 </style>
 <body>
 <header><div class="container">
@@ -100,6 +101,20 @@ footer{font-size:13px;color:var(--sub);margin:20px auto 35px}footer a{margin-rig
 <p class="note">第一列成绩允许事后挑选。第二列把检验轨迹完全排除，四条全用于选取时已没有独立检验。模拟多条未来也有费用，不能直接计入线上节时。</p>
 </div></div><p id="forecastNote"></p>
 <p class="note">16 个开发父身份，各自 512 世界，每个年龄对应同一组身份。留一拟合用其余 15 个父身份训练。此处没有使用最终留出任务，也没有重新训练策略。<a href="https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/forecast27.md">计算公式与适用范围 ↗</a></p>
+</div>
+<div class="card">
+<h2>决定精算名额时，分数高估了多少？</h2>
+<p>换成连续的全精历史，模型仅凭当前状态给 512 个世界排序。这里保持次序相同，只改变对各档可覆盖误差能量的估计。验证组是另八个父身份，低档 1 ms。</p>
+<div class="controls">
+<label>权重轮次　<select id="massAge"><option>64</option><option selected>256</option><option>448</option></select></label>
+<label>精算世界　<select id="massQuota"><option>64</option><option selected>128</option><option>256</option></select></label>
+<label>估计方式　<select id="massRule"><option value="original">原定价方案</option><option value="center">窗口居中</option><option value="project">非负投影</option><option value="uniform">按名额均分</option><option value="constant">训练组均值</option><option value="shrink">按训练组收缩</option></select></label>
+</div>
+<div class="stats" id="massStats"></div>
+<div class="between" style="margin-top:16px"><h3>连续十二个窗口，每窗 32 拍</h3><span class="note"><i class="swatch s3"></i>估计　<i class="swatch s0"></i>实际覆盖</span></div>
+<div id="massWindows" class="windowplot" aria-label="选择一个窗口查看量值"></div>
+<p id="massDetails" role="status"></p>
+<p class="note">上方平均绝对误差先对各身份的每个窗口取绝对值。图中每窗显示八份的均值。收缩系数只在 16 份拟合身份内估计，校准好坏和实际控制表现分别验证。<a href="https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/margins27.md">为什么同一个名单会得到不同的预算 ↗</a></p>
 </div>
 <div class="card">
 <div class="between"><h2>真做 20 次 PPO 后，停走表现如何？</h2>
@@ -248,6 +263,27 @@ function forecast(){
 }
 ["agePred","lowPred","quotaPred"].forEach(k=>$(k).onchange=forecast);
 forecast();
+let chosenWindow=0;
+function showMargins(){
+ const n=d.margins[$("massAge").value], w=n.windows, k=n.quota.indexOf(Number($("massQuota").value)),m=$("massRule").value;
+ const v=n.methods[m];
+ put("massStats",stat("估计覆盖",pct(v.predicted[k]),"同一排序与名额")+stat("实际覆盖",pct(n.observed[k]),"按父身份和窗口等权")+stat("平均绝对误差",fmt(100*v.mae[k],2),"单位为百分点，越小越好"));
+ put("massWindows",w.map((z,i)=>{
+  const est=z[m][k], real=z.observed[k], tip="第 "+(i+1)+" 窗，估计 "+pct(est)+"，实测 "+pct(real);
+  return '<button data-window="'+i+'" title="'+tip+'" aria-label="'+tip+'"><span class="axis"><i class="s3" style="height:'+100*est+'%"></i><i class="s0" style="height:'+100*real+'%"></i></span>'+(i+1)+'</button>';
+ }).join(""));
+ const buttons=$("massWindows").querySelectorAll("button");
+ function choose(i){
+  chosenWindow=i;
+  buttons.forEach((b,j)=>b.setAttribute("aria-pressed",String(j===i)));
+  const a=w[i][m][k],b=w[i].observed[k];
+  $("massDetails").textContent="第 "+(i+1)+" 窗 · 估计 "+pct(a)+"，实测 "+pct(b)+"，"+(a>=b?"高估 ":"低估 ")+fmt(Math.abs(a-b)*100,2)+" 个百分点。";
+ }
+ buttons.forEach((b,i)=>b.onclick=()=>choose(i));
+ choose(chosenWindow);
+}
+["massAge","massRule","massQuota"].forEach(k=>$(k).onchange=showMargins);
+showMargins();
 function screenTable(){
   const opponent=$("baseArm").value, q=d.native[opponent];
   const labels={high:"全精",low:"全粗",periodic:"周期",random:"等额随机",event:"接触事件",physical:"运动学",oldenergy:"旧能量",oldexchange:"旧换位",energy:"连续历史能量",metric:"含 Adam 度量"};
