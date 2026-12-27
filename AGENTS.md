@@ -2,7 +2,7 @@
 
 **研究主目标是大规模机器人强化学习的计算加速。** 在同一硬件、任务、训练预算与质量要求下，更早交齐各类合格策略，提高每 GPU 小时合格产出。先读 [RESEARCH.md](RESEARCH.md)。科学问题是精算对学习的作用何时能事先判断并转化为节时。数学问题是在质量、可信度、独立性与资源约束下，联合优化计算分配、数值求解和调度，缩短分任务交齐用时。
 
-**12 月 27 日接续**　[本轮取舍](docs/decision27.md) · [校准与交付](docs/full27.md) · [计划指纹](docs/registry26.md) · [回执与复算](docs/outcome27.md) · [逐日记录](logs/daily/README.md)
+**12 月 27–28 日原版接续**　[本轮取舍](docs/decision27.md) · [校准与交付](docs/full27.md) · [计划指纹](docs/registry26.md) · [回执与复算](docs/outcome27.md) · [逐日记录](logs/daily/README.md)
 
 **D54 原版设备顺序**　resume27 → palm27 → route27 → anchor27 → budget27 → full27 → single27 → prefix27 → twin27 → dense27。最后三批依次核对公共裁判、同输入分档和原 V3 直接 24 份。各自生成 `runs/report/comparison.json`，另读 `dense27/runs/report/delivery.txt`。旧 relay26 的写入失败与新比较分别记录。Go2 从头按 24 份交 6 份，手部按每组 6 份交 4 份。另起回合的末段结果、固定工作量和从头交齐的时间分开。
 
