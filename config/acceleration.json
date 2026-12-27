@@ -120,7 +120,7 @@
     "execution_plan": "docs/plan.md",
     "handoff": "docs/handoff.md",
     "dated_status": "logs/daily/README.md",
-    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26", "handgpu26", "residual26", "mechanism26", "e26", "long26", "tenure26", "exchange26", "relay26", "handshare26", "resume27", "history27", "palm27", "route27", "anchor27"],
+    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26", "handgpu26", "residual26", "mechanism26", "e26", "long26", "tenure26", "exchange26", "relay26", "handshare26", "resume27", "history27", "palm27", "route27", "anchor27", "budget27"],
     "development_resumed": "2026-12-26",
     "self_review": "docs/review26.md",
     "integration": "docs/integration26.md",
@@ -139,6 +139,28 @@
     "no_auto_promotion": true,
     "deadline": null,
     "registered": {
+      "budget27": {
+        "source": "docs/budget27.md",
+        "after": "anchor27",
+        "requires": [
+          "history27",
+          "route27"
+        ],
+        "calibration": [
+          64,
+          256,
+          448
+        ],
+        "precision_options": [
+          64,
+          128,
+          256
+        ],
+        "private_warp_slots": 128,
+        "learners": 24,
+        "pilot": 18,
+        "formal": false
+      },
       "anchor27": {
         "source": "docs/anchor27.md",
         "after": "route27",
