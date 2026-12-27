@@ -72,7 +72,8 @@ def archive(root,entries,dest):
 def follow(root):
     import fcntl
     from tools import rf_behavior_ship_d54 as ship
-    check(root.name.isalnum() and root.name.endswith("26") and root.resolve()==root,"batch path")
+    check(root.name.isalnum() and root.name.endswith(("26", "27")) and root.resolve()==root,"batch path")
+    tag, rid = ("rf-dev27-20261227", 499348370) if root.name.endswith("27") else (TAG, RID)
     out=root/"upload"
     out.mkdir(exist_ok=True)
     check(out.resolve()==out,"upload path")
@@ -83,11 +84,11 @@ def follow(root):
     end=validate(root)
     db=out/"verified.json"
     dest=out/(root.name+"-"+end["plan"][:12]+".zip")
-    ship.RID=RID
-    ship.TAG=TAG
-    ship.API=f"https://api.github.com/repos/{ship.REPO}/releases/{RID}"
+    ship.RID=rid
+    ship.TAG=tag
+    ship.API=f"https://api.github.com/repos/{ship.REPO}/releases/{rid}"
     ship.UPLOAD=ship.API.replace("api.github.com","uploads.github.com")+"/assets"
-    ship.DOWNLOAD=f"https://github.com/{ship.REPO}/releases/download/{TAG}/"
+    ship.DOWNLOAD=f"https://github.com/{ship.REPO}/releases/download/{tag}/"
     api=ship.Release()
     if not db.exists():
         entries=catalog(root)
@@ -99,14 +100,14 @@ def follow(root):
             api.refresh()
             if db.exists():
                 r=read(db)
-                check(r["plan"]==end["plan"] and r["name"]==dest.name and r["tag"]==TAG,"ledger")
+                check(r["plan"]==end["plan"] and r["name"]==dest.name and r["tag"]==tag,"ledger")
                 check(api.confirm(dest.name,r["bytes"],r["sha256"])["id"]==r["id"],"asset replaced")
             else:
                 proof=api.upload(dest,dest.name,sha(dest))
                 ver=api.download_check(dest,dest.name,proof)
                 api.refresh()
                 check(api.confirm(dest.name,proof["bytes"],proof["sha256"])==proof,"readback")
-                write(db,dict(**proof,verified=ship.now(),name=dest.name,tag=TAG,plan=end["plan"],
+                write(db,dict(**proof,verified=ship.now(),name=dest.name,tag=tag,plan=end["plan"],
                               verification=ver,members=sha(out/"members.json")))
             break
         except (OSError,RuntimeError,ship.requests.RequestException) as error:

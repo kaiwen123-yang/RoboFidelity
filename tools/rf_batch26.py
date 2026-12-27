@@ -86,6 +86,14 @@ def create(root, module, source, upstream="scale23", cores=12):
     print(stamp["plan"], len(jobs), flush=True)
 
 
+def receipt(key, h, job, started, ended, duration, row):
+    """Reserve the outer elapsed time and identity fields for the task owner."""
+    meta = dict(id=key, plan=h, job=job, started=started, ended=ended, seconds=duration)
+    check(not (meta.keys() & row.keys()), "reserved receipt fields: "+str(sorted(meta.keys() & row.keys())))
+    check(isinstance(row["eligible"], bool), "explicit result required")
+    return {**meta, **row}
+
+
 def execute(root, key):
     check(__debug__ and os.getenv("CODEX_HOOK") == "0", "isolation")
     plan = read(root/"plan.json")
@@ -115,9 +123,7 @@ def execute(root, key):
     module = importlib.import_module("tools."+plan["module"])
     started, tic = time.time(), time.perf_counter()
     row = module.measure(root, folder, job)
-    check(isinstance(row["eligible"],bool), "explicit result required")
-    write(out,dict(id=key,plan=h,job=job,started=started,ended=time.time(),
-                   seconds=time.perf_counter()-tic,**row))
+    write(out, receipt(key, h, job, started, time.time(), time.perf_counter()-tic, row))
     print(key, row["eligible"], sha(out),flush=True)
 
 

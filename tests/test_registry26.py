@@ -13,7 +13,8 @@ class Registry(unittest.TestCase):
         cfg=read(ROOT/"config/acceleration.json")["current"]
         text=(ROOT/"docs/registry26.md").read_text(encoding="utf8")
         for name in cfg["keep_queues"]:
-            reg=read(ROOT/f"data/review26/{name}.json")
+            self.assertIn(name[-2:], ("26", "27"))
+            reg=read(ROOT/f"data/review{name[-2:]}/{name}.json")
             self.assertIn(name,text)
             self.assertTrue((ROOT/cfg["registered"][name]["source"]).exists())
             self.assertIn(reg["source"][:7],text)

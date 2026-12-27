@@ -455,7 +455,7 @@ def compare_runs(f1, x, f2, y):
         if a["identity"] != b["identity"]:
             states.append(s)
     return dict(eligible=not (first or actors or states), first=first, actor_changed=actors,
-                state_changed=states, seconds=[x["inside_s"], y["inside_s"]])
+                state_changed=states, inside_pair_s=[x["inside_s"], y["inside_s"]])
 
 
 def identity(root, folder, job):

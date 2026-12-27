@@ -91,10 +91,17 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("root",type=Path)
     p.add_argument("names",nargs="*")
-    p.add_argument("--registry",type=Path,default=DEFAULT)
+    p.add_argument("--registry",type=Path)
     p.add_argument("--json",action="store_true")
     a=p.parse_args()
-    known={f.stem:read(f) for f in sorted(a.registry.glob("*26.json")) if "task_count" in read(f)}
+    registries = [a.registry] if a.registry else [DEFAULT, DEFAULT.with_name("review27")]
+    known = {}
+    for registry in registries:
+        for f in sorted(registry.glob("*2[67].json")):
+            reg = read(f)
+            if "task_count" in reg:
+                require(f.stem not in known, "duplicate batch name")
+                known[f.stem] = reg
     names=a.names or list(known)
     require(bool(names),"no deployed registrations found")
     report={}
