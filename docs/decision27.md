@@ -1,6 +1,6 @@
 # 先把合格交付算对，再决定怎样少算
 
-[两序等人数节时、七个问题和反例](overnight27.md) · [配对纠正与时间分解](paired27.md) · [16 组末段结果](joint64.md) · [交互复算](acceleration27.html) · [连续历史与回退成本](core27.md) · [论文与本轮对照](literature27.md)
+[两序等人数节时、七个问题和反例](overnight27.md) · [配对纠正与时间分解](paired27.md) · [16 组末段结果](joint64.md) · [交互复算](acceleration27.html) · [连续历史与回退成本](core27.md) · [名额估值纠错](margins27.md) · [论文与本轮对照](literature27.md)
 
 [研究约定](../RESEARCH.md) · [执行计划](plan.md) · [冻结登记](registry26.md) · [实际工作记录](../logs/daily/2026-12-27.md) · [原科学自审](review26.md)
 

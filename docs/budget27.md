@@ -1,6 +1,6 @@
 # 先决定自己需要多少精算，再共享显卡
 
-[准入实测](core27.md) · [总目标](../RESEARCH.md) · [标注](history27.md) · [数值路径](router27.md) · [数学与分配实现](../robofidelity/budget27.py) · [标定和训练](../tools/rf_budget27.py) · [验证](../tests/test_budget27.py)
+[准入实测](core27.md) · [名额估值纠错](margins27.md) · [总目标](../RESEARCH.md) · [标注](history27.md) · [数值路径](router27.md) · [数学与分配实现](../robofidelity/budget27.py) · [标定和训练](../tools/rf_budget27.py) · [验证](../tests/test_budget27.py)
 
 ## 为什么改变固定名额
 
