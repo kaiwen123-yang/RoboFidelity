@@ -109,17 +109,17 @@ def replace(scene, index, key, world=WORLD):
     check(bool((scene.episode[sl] == 0).all()), "new episode")
 
 
-def run(folder, keys, ms, updates, swap):
+def run(folder, keys, ms, updates, swap, factory=h.Agent):
     """One worker for one, two, three, four or six complete 1024-world policies."""
     check(updates in (16, 512) and len(set(keys)) == len(keys), "worker scope")
-    check((not swap and len(keys) in (1, 2, 3, 6)) or (swap and len(keys) == 6), "worker layout")
+    check((not swap and len(keys) in (1, 2, 3, 4, 6)) or (swap and len(keys) == 6), "worker layout")
     t.set_num_threads(1)
     start = time.perf_counter()
     width = 4 if swap else len(keys)
     active = keys[:width]
     plant = Device(width*WORLD, ms)
     scene = (ActiveScene(plant, "spin", active[0], True) if width == 1 else SharedScene(plant, active))
-    agents = [h.Agent(plant.device, seed) for seed in active]
+    agents = [factory(plant.device, seed) for seed in active]
     results = {seed: dict(initial=h.digest(agent.actor.state_dict()), progress=[], saved={}, evidence={})
                for seed, agent in zip(active, agents, strict=True)}
     for k in keys:
@@ -141,14 +141,14 @@ def run(folder, keys, ms, updates, swap):
                 for i, s in enumerate(keys[4:]):
                     active[i] = s
                     replace(scene, i, s)
-                    agents[i] = h.Agent(plant.device, s)
+                    agents[i] = factory(plant.device, s)
                     results[s] = dict(initial=h.digest(agents[i].actor.state_dict()), progress=[], saved={}, evidence={})
             else:
                 check(sha(path) == transfer["sha256"], "snapshot content")
                 restored = t.load(path, map_location="cpu", weights_only=True)
                 for i, s in enumerate(reversed(keys[:2]), 2):
                     active[i] = s
-                    agents[i] = h.Agent(plant.device, s)
+                    agents[i] = factory(plant.device, s)
                     restore(agents[i], scene, i, s, restored[s])
                 del restored
             t.cuda.synchronize()

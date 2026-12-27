@@ -135,14 +135,14 @@ def identity(a, b):
                 affected=sorted({s for u, s, k in failures}))
 
 
-def training(path, job, mode):
+def training(path, job, mode, *, worker=None, layouts=layout):
     """One timing owner. Independent processes share a single card only inside the reference arm."""
     start = time.perf_counter()
     clock = time.time()
     seeds, updates = job["seeds"], job["updates"]
     runs, observations, costs, files = {}, {}, [], {}
     samples = 0
-    waves = layout(mode, seeds)
+    waves = layouts(mode, seeds)
     workers = 0
     for wave in waves:
         procs = []
@@ -153,7 +153,7 @@ def training(path, job, mode):
                 workers += 1
                 folder = path/name
                 folder.mkdir()
-                cmd = [sys.executable, "-B", "-u", str(Path(__file__)), "worker", str(folder),
+                cmd = [sys.executable, "-B", "-u", str(worker or Path(__file__)), "worker", str(folder),
                        str(updates), mode, *map(str, keys)]
                 with (folder/"worker.txt").open("xb") as log:
                     procs.append((name, keys, subprocess.Popen(cmd, stdout=log, stderr=subprocess.STDOUT)))
@@ -165,9 +165,9 @@ def training(path, job, mode):
         for name, keys, _ in procs:
             f = path/name/"done.json"
             data = read(f)
-            check(data["updates"] == updates and data["keys"] == keys and data["ms"] == MS, "job identity")
+            check(data["updates"] == updates and data["keys"] == keys and data["ms"] == job["ms"], "job identity")
             n = data["width"]
-            check(n == (4 if mode == "swap4" else len(keys)), "active learners")
+            check(n == (4 if mode.removesuffix("g") == "swap4" else len(keys)), "active learners")
             for s in keys:
                 key = str(s)
                 z = data["records"][key]
@@ -229,7 +229,7 @@ def select(root, job):
     return dict(eligible=ok, selected=mode, trials=table, relative_to_independent=ratios)
 
 
-def external(folder, seed):
+def external(folder, seed, ms=MS):
     """CPU process with no visible GPU. All cases, even failures, are scored in chronological order."""
     check(os.environ.get("CUDA_VISIBLE_DEVICES") == "-1", "CPU-only judge")
     from tools.rf_dex26 import evaluate
@@ -245,7 +245,7 @@ def external(folder, seed):
         check(sha(file) == rec["sha256"], "weights")
         cp = h.t.load(file, map_location="cpu", weights_only=True)
         check((cp["seed"], cp["updates"], cp["ms"], cp["task"], cp["arm"]) ==
-              (seed, u, MS, "spin", "motion") and h.digest(cp["actor"]) == rec["actor"], "checkpoint")
+              (seed, u, ms, "spin", "motion") and h.digest(cp["actor"]) == rec["actor"], "checkpoint")
         agent.actor.load_state_dict(cp["actor"])
         a = [evaluate("spin", agent.actor.eval(), k, 32, dt=1.)[0] for k in PANELS]
         for z in a:
@@ -273,17 +273,17 @@ def passing(records):
     return None
 
 
-def full(root, folder, job):
+def full(root, folder, job, *, worker=None, layouts=layout, modes=MODES):
     src = read(root/f"receipts/select-{job['arm']}.json")
     mode = src["selected"]
-    check(src["plan"] == sha(root/"plan.json") and mode in MODES, "selected geometry")
-    study = training(folder, job, mode)
+    check(src["plan"] == sha(root/"plan.json") and mode in modes, "selected geometry")
+    study = training(folder, job, mode, worker=worker, layouts=layouts)
     start = study["start_clock"]
     def one(s):
         loc = folder/study["locations"][str(s)]/str(s)
         cpu = dict(os.environ, CUDA_VISIBLE_DEVICES="-1", OMP_NUM_THREADS="1")
         with (loc/"native.txt").open("xb") as f:
-            subprocess.run([sys.executable, "-B", "-u", str(Path(__file__)), "judge", str(loc), str(s)],
+            subprocess.run([sys.executable, "-B", "-u", str(worker or Path(__file__)), "judge", str(loc), str(s)],
                            env=cpu, stdout=f, stderr=subprocess.STDOUT, check=True)
         results = read(loc/"exam.json")
         for u in POINTS:
