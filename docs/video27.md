@@ -14,6 +14,18 @@
 
 重跑六个检查点的两套 32 例面板，共 384 条场景记录。全部逐例及汇总字段都与原始签收匹配，仅排除耗时。重新从保存的状态核对转角、掉落、指尖集合和末段握持。FFprobe 核对 300 帧、20 Hz、15 秒。GitHub 的 MP4 和 NumPy 位姿包逐字节读回。图像用于诊断，正式控制仍看原裁判，不能把换指位抖动当作经过证实的独立手指技能。
 
+## 同一场景的第二个问题
+
+预先固定继续检查本页三个身份、两套评测中相同的编号和同一场景。保持原始排序，均取 512 轮，在[第一批共享六份](handshare26.md)和[新一批共享六份](palm27.md)间比较 5 ms 与 2 ms 训练。第一批使用原始学习器，第二批用通过两序短测的梯度图。两边输入、控制时钟和 1 ms 原生评分需要逐项验证。若某批未能完成或不能重现，不改挑其他成功身份。该检查和六份布局内的执行复现分开。
+
+[逐场景统计](../tools/rf_handshift27.py)按原身份、评测场景种子和场景编号匹配全部五个保存点。每个时点 768 对，按掉落、越限、支撑转角、接触集合变化、末段保持的顺序找第一项未通过条件，同时保留实际掉落和越限频数。以每组 6 份策略为单位在组内重抽，重复测验和 64 个场景不增加训练身份。三对视频只为检查具体物理行为。
+
+~~~sh
+python -B tools/rf_handshift27.py INPUT NEW-SCENES.json
+CUDA_VISIBLE_DEVICES=-1 python -B tools/rf_pairvideo27.py step INPUT/handshare26 INPUT/palm27 NEW-POSES
+CUDA_VISIBLE_DEVICES=-1 python -B tools/rf_pairvideo27.py render DATA MESH NEW-POSES NEW-VIDEO
+~~~
+
 ## 重放方法
 
 按 [原版环境](handoff.md)用现有的 4.2.0 手部环境和模型，不借助 GPU。SOURCE 是已核验解压后的 handshare26。DATA 是 data/hand26，MESH 是与 [visual.json](../data/hand26/visual.json) 匹配的原显示网格目录。记录和渲染各用一个新的路径。若直接使用已发布的位姿，把文件放在独立的重放目录，命名为 poses.npz，同目录用 [video.json](../data/review27/video.json) 作为 pairs.json 即可跳过 record。

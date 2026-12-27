@@ -40,31 +40,53 @@ def load_series(values, expected):
     return yaw*(180./math.pi), tips, changed, held, live, end
 
 
-def record(root, out):
+SECOND = "df63a0edb4aa07d6b4aef7e512be25108997efefa3a06ad1d0d9254a3d0d2b82"
+PAIRED_TITLES = ("Same training seed, same test case, two step sizes.",
+                 "How far can each policy turn the cube?",
+                 "Turn angle and final grip are separate checks.")
+
+
+def inputs_at(root, other, step):
+    if other is None:
+        return [(root, PLAN, "pool6", 5, step), (root, PLAN, "pool6", 5, 512)]
+    return [(root, PLAN, "pool6", 5, 512), (other, SECOND, "pool6g", 2, 512)]
+
+
+def record(root, out, other=None):
     import numpy as np
     from tools import rf_handshare26 as base
     from tools.rf_dex26 import evaluate
     from robofidelity import dex26 as h
     t = h.t
     t.set_num_threads(1)
-    check(sha(root/"plan.json") == PLAN and read(root/"lanes-complete.json")["plan"] == PLAN, "source")
+    for target,plan in [(root,PLAN)]+([(other,SECOND)] if other is not None else []):
+        check(sha(target/"plan.json")==read(target/"lanes-complete.json")["plan"]==plan, "source")
     out.mkdir(parents=True, exist_ok=False)
     cases = []
     states = []
     for block,seed,panel,idx,u,title in CASES:
         key = f"train-{block}-shared"
-        history = read(root/f"receipts/{key}.json")
         s = str(seed)
-        check(history["eligible"] and history["plan"] == PLAN and history["mode"] == "pool6", "group")
-        folder = root/"runs"/key/history["locations"][s]/s
         group = []
-        for update in (u,512):
+        identity = None
+        if other is not None:
+            title = PAIRED_TITLES[len(cases)]
+        for target,plan,mode,ms,update in inputs_at(root,other,u):
+            history = read(target/f"receipts/{key}.json")
+            check(history["id"]==key and history["eligible"] and history["plan"]==plan and
+                  history["mode"]==mode and history["job"]["ms"]==ms and
+                  history["job"]["panels"]==list(base.PANELS), "group")
+            initial=history["observations"][s]["initial"]
+            if identity is None:
+                identity=initial
+            check(identity==initial,"different policy initializations")
+            folder = target/"runs"/key/history["locations"][s]/s
             file = folder/f"u{update}.pt"
             meta = history["observations"][s]["saved"][str(update)]
             check(sha(file) == meta["sha256"], "checkpoint")
             cp = t.load(file, map_location="cpu", weights_only=True)
             check((cp["seed"], cp["task"], cp["arm"], cp["ms"], cp["updates"]) ==
-                  (seed,"spin","motion",5,update), "protocol")
+                  (seed,"spin","motion",ms,update), "protocol")
             agent = h.Agent(t.device("cpu"),seed)
             agent.actor.load_state_dict(cp["actor"])
             check(h.digest(agent.actor.state_dict()) == meta["actor"] == cp["actor_hash"], "weights")
@@ -86,13 +108,15 @@ def record(root, out):
             group.append(dict(update=update, checkpoint=meta["sha256"], actor=meta["actor"], score=sha(original),
                 all_success=sum(row["success"] for row in rows), all_drop=sum(row["drop"] for row in rows),
                 snapshot_pass=base.qualified(repeats), case=q))
+            if other is not None:
+                group[-1].update(train_ms=ms,layout=mode)
             print(seed,update,idx,q["qualified"],q["hold"],q["support_yaw"],flush=True)
         cases.append(dict(group=key, seed=seed, panel=panel+1, scenario=base.PANELS[panel], case_index=idx,
                           title=title, pair=group))
     path = out/"poses.npz"
     np.savez_compressed(path, series=np.stack(states))
-    write(out/"pairs.json",dict(plan=PLAN, pairs=cases, poses=sha(path), fps=20, commands=100,
-          train_ms=5, judge_ms=1, duration_s=15, verified_panels=12, verified_cases=384,
+    write(out/"pairs.json",dict(plan=PLAN if other is None else [PLAN,SECOND], pairs=cases, poses=sha(path), fps=20, commands=100,
+          train_ms=5 if other is None else [5,2], judge_ms=1, duration_s=15, verified_panels=12, verified_cases=384,
           scope="Selected paired re-evaluations. All fields except elapsed time equal archived native scores."))
 
 
@@ -102,7 +126,10 @@ def render(data, assets, folder, dest):
     from PIL import Image, ImageDraw, ImageFont
     from tools.rf_replay26 import render_model
     proof = read(folder/"pairs.json")
-    check(proof["plan"] == PLAN and proof["poses"] == sha(folder/"poses.npz"), "motion proof")
+    across=proof["plan"]==[PLAN,SECOND]
+    check((proof["plan"]==PLAN or across) and proof["poses"]==sha(folder/"poses.npz"),"motion proof")
+    check(proof["train_ms"]==([5,2] if across else 5) and proof["judge_ms"]==1 and
+          proof["fps"]==20 and proof["commands"]==100, "clock proof")
     dest.mkdir(exist_ok=False, parents=True)
     with np.load(folder/"poses.npz", allow_pickle=False) as r:
         states = r["series"]
@@ -123,22 +150,32 @@ def render(data, assets, folder, dest):
         return ImageFont.truetype(str(fonts/f"DejaVuSans{name}.ttf"), size)
     title, medium, label, small, number = (font("-Bold",32), font("-Bold",22), font("Mono",18),
                                            font("",17), font("-Bold",33))
-    result = dest/"hand-pairs27.mp4"
+    result = dest/("hand-step27.mp4" if across else "hand-pairs27.mp4")
     cmd = ["ffmpeg","-nostdin","-loglevel","error","-f","rawvideo","-pix_fmt","rgb24","-s","1536x936",
            "-r","20","-i","pipe:0","-an","-c:v","libx264","-threads","2","-crf","17","-pix_fmt","yuv420p",
            "-movflags","+faststart",str(result)]
     with mj.Renderer(m,height=462,width=736) as renderer, subprocess.Popen(cmd,stdin=subprocess.PIPE) as video:
         for k,(a,group) in enumerate(zip(CASES,proof["pairs"],strict=True)):
+            check([group["seed"],group["panel"],group["case_index"]]==[a[1],a[2]+1,a[3]],"case binding")
+            if across:
+                check(group["title"]==PAIRED_TITLES[k] and
+                      [(q["update"],q["train_ms"]) for q in group["pair"]]==[(512,5),(512,2)], "step pair")
             pair = states[2*k:2*k+2]
             series = [load_series(v,q["case"]) for v,q in zip(pair,group["pair"],strict=True)]
+            top = 416 if k==2 else 225
+            lower = -20
+            if across:
+                # The two traces must always use the same range, including negative rotations.
+                top=max(225,math.ceil(max(float(r[0].max()) for r in series)/45)*45+10)
+                lower=min(-20,math.floor(min(float(r[0].min()) for r in series)/20)*20-5)
             for frame in range(100):
                 page = Image.new("RGB",(1536,936),"#0b1420")
                 paint = ImageDraw.Draw(page)
                 def text(x,y,txt,face=small,color=light):
                     paint.text((x,y),txt,font=face,fill=color)
                 text(30,17,f"ROBOFIDELITY    /    LEAP HAND     ·     0{k+1} OF 03", label,shades[1])
-                text(28,46,a[-1],title)
-                text(1100,18,f"TRAIN  5 ms     NATIVE TEST  1 ms",label,faint)
+                text(28,46,group["title"],title)
+                text(1100,18,"PPO  512      NATIVE TEST  1 ms" if across else "TRAIN  5 ms     NATIVE TEST  1 ms",label,faint)
                 text(1100,52,f"SEED {a[1]}   PANEL {a[2]+1}   CASE {a[3]:02d}",label)
                 for side in range(2):
                     x = 22+side*756
@@ -148,7 +185,7 @@ def render(data, assets, folder, dest):
                     col = shades[side]
                     paint.rounded_rectangle((x,101,x+735,861),radius=13,fill="#121f30")
                     paint.rectangle((x,106,x+6,166),fill=col)
-                    text(x+20,118,f"PPO  {q['update']}",medium,col)
+                    text(x+20,118,f"TRAIN  {q['train_ms']} ms" if across else f"PPO  {q['update']}",medium,col)
                     text(x+188,121,f"{q['all_success']}/64 passed    {q['all_drop']} drops",label,faint)
                     text(x+533,121,("SNAPSHOT PASS" if q["snapshot_pass"] else "SNAPSHOT FAIL"),label,
                          col if q["snapshot_pass"] else yellow)
@@ -179,9 +216,8 @@ def render(data, assets, folder, dest):
                     text(x+505,644,"Final grip streak",small,faint)
                     text(x+504,666,f"{held[i]} / 10",number)
                     lo,hi = x+21,x+714
-                    top = 416 if k==2 else 225
                     def point(j,val):
-                        return (lo+round((hi-lo)*j/99),826-round(99*float(np.clip((val+20)/(top+20),0,1))))
+                        return (lo+round((hi-lo)*j/99),826-round(99*float(np.clip((val-lower)/(top-lower),0,1))))
                     ty = point(0,180)[1]
                     for bar in range(lo,hi,11):
                         paint.line((bar,ty,bar+5,ty),fill=yellow,width=2)
@@ -209,11 +245,14 @@ def render(data, assets, folder, dest):
 if __name__ == "__main__":
     check(os.getenv("CUDA_VISIBLE_DEVICES") == "-1", "CPU only")
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("mode", choices=("record","render"))
+    p.add_argument("mode", choices=("record","step","render"))
     p.add_argument("paths", nargs="+", type=Path)
     args = p.parse_args()
     if args.mode == "record":
         record(*args.paths)
+    elif args.mode == "step":
+        original,current,dest=args.paths
+        record(original,dest,other=current)
     else:
         os.environ["MUJOCO_GL"] = "osmesa"
         render(*args.paths)
