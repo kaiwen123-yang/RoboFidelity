@@ -27,6 +27,19 @@ def resolve(key):
     p = PurePosixPath(key)
     check(key == p.as_posix() and not p.is_absolute() and not set(p.parts) & {".", ".."} and
           ":" not in key and "\\" not in key and p.suffix == ".pt", "use an indexed relative .pt path")
+    # Additional signed batches each have their own map. The media staging copies are not checkpoints.
+    for path in sorted(HERE.glob("*-clean.json")):
+        bank=read(path)
+        if key not in bank["files"]:
+            continue
+        retained,n,h=bank["files"][key]
+        proof=bank["proof"][p.parts[0]]
+        target=PurePosixPath(retained)
+        check(target.parts[0]==p.parts[0] and not set(target.parts)&{".",".."} and ":" not in retained
+              and "\\" not in retained and retained not in bank["files"] and target.suffix==".pt"
+              and proof["name"]==p.parts[0]+"-"+proof["plan"][:12]+".zip","invalid alias")
+        return dict(tag=proof["tag"],archive=proof["name"],archive_sha256=proof["sha256"],
+                    member="/".join(p.parts[1:]),retained=retained,size=n,sha256=h)
     retained = None
     for name in ("duplicates", "replicas"):
         bank = read(HERE/(name+".json"))

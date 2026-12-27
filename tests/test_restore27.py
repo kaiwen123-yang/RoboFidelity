@@ -52,6 +52,24 @@ class Restore(unittest.TestCase):
         with self.assertRaises(ValueError):
             restore.resolve("../elsewhere.pt")
 
+    def test_delivered_reverse_order_recovery(self):
+        root=restore.HERE
+        d=restore.read(root/"resume-clean.json")
+        linked=restore.read(root/"joint64-results.json")["_evidence"]["verified_ledger"]
+        self.assertEqual(d["proof"]["resume27"],linked)
+        self.assertEqual(d["count"],149)
+        self.assertEqual(len(d["files"]),d["count"])
+        self.assertEqual(sum(row[1] for row in d["files"].values()),169869207)
+        for name,(other,n,h) in d["files"].items():
+            self.assertEqual(name.replace("/d2-","/d1-"),other)
+            z=restore.resolve(name)
+            self.assertEqual(z["member"],name.split("/",1)[1])
+            self.assertEqual([z["retained"],z["size"],z["sha256"]],[other,n,h])
+            self.assertEqual(z["archive_sha256"],linked["sha256"])
+        video=restore.read(root/"video.json")
+        self.assertTrue(video["full_readback"])
+        self.assertEqual({v[3] for v in d["released_media"].values()},{video["poses"],video["sha256"]})
+
     def test_selective_archive_and_no_clobber(self):
         with tempfile.TemporaryDirectory() as folder:
             base = Path(folder)

@@ -40,3 +40,13 @@ python -B tools/rf_restore27.py long23/train/b1-v24/p0/2319001/update-000001.pt 
 ~~~
 
 D54 从任务根目录执行 handoff26/tools/rf_restore27.py 时可指定 --source . 直接核实保留件。历史程序若要求原目录结构，在独立复算路径下重建，不能对冻结作业补写结果。
+
+## 末段反序副本
+
+[原路径、保留件、发布凭证和视频中转记录](../data/review27/resume-clean.json)对应[联合试验](joint64.md)的补测。仅移除经完整成员摘要和发布核对、与首序对应位置逐字节一致、未被使用的反序 .pt。每项还有原机首序文件和原包内的反序成员。原始反序训练记录、指纹、计时、状态、首差、编译物和所有实际恢复依赖保留。两份单独发布的手部媒体按[视频页](video27.md)获取，服务器上的中转件已移除。复算与调度无需视频文件。
+
+~~~sh
+python -B handoff26/tools/rf_restore27.py resume27/runs/d2-energy/policies/2319025/update-000512.pt --source .
+~~~
+
+上例按 D54 项目根目录作为原件根。实际工具位于 handoff26/tools/ 下。

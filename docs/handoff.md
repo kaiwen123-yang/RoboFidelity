@@ -8,7 +8,7 @@ resume27 已签收。16 槽动态补位相对固定波次，两序训练省 19.1
 
 ## 先读 12 月 27 日已签发的工作
 
-[复盘](overnight27.md) · [研究决定](decision27.md) · [登记](registry26.md) · [按批汇总](outcome27.md) · [历史权重恢复](storage27.md)
+[复盘](overnight27.md) · [研究决定](decision27.md) · [登记](registry26.md) · [按批汇总](outcome27.md) · [历史权重与反序恢复](storage27.md)
 
 **D54 原版设备顺序**　resume27 → palm27 → route27 → anchor27 → budget27 → full27 → single27 → prefix27 → twin27。prefix27 测既有裁判，twin27 测同输入的分档求解。各自生成 `runs/report/comparison.json`。旧 relay26 的写入失败与新比较分别记录。Go2 从头按 24 份交 6 份，手部按每组 6 份交 4 份。另起回合的末段结果、固定工作量和从头交齐的时间分开。
 
