@@ -1,6 +1,6 @@
 # G1 与 Franka · 在另两种机器人上直接检验学习计算的价值
 
-[研究定位](../RESEARCH.md) · [原控制与 512 轮基准](platform26.md) · [算法](../robofidelity/transfer27.py) · [执行与统计](../tools/rf_transfer27.py) · [验证](../tests/test_transfer27.py) · [登记](registry26.md)
+[研究定位](../RESEARCH.md) · [原控制与 512 轮基准](platform26.md) · [逐场景翻转](basecases27.md) · [算法](../robofidelity/transfer27.py) · [执行与统计](../tools/rf_transfer27.py) · [验证](../tests/test_transfer27.py) · [登记](registry26.md)
 
 **B 在两种新任务中的问题相同。** 一个环境用更小的步长，能否事先判断这笔额外计算是否有利于学习？用不同的接触、奖励和场景独立验证。在原来 12 个训练起点上，G1 训练后的成功数几乎没有超过纯控制，失效却增加。Franka 的学习结果也难以稳定超过预抓脚本。仅降低采样成本不能解决这种困难。保留它们作为反例，不改已有的反馈、动作、控制器、奖励和终止。
 

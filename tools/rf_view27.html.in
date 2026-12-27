@@ -40,6 +40,7 @@ footer{font-size:13px;color:var(--sub);margin:20px auto 35px}footer a{margin-rig
 <button data-page="ids" aria-pressed="false">48 份策略</button>
 <button data-page="predict" aria-pressed="false">精算分配</button>
 <button data-page="relay" aria-pressed="false">末段对照</button>
+<button data-page="robots" aria-pressed="false">人形与机械臂</button>
 <button data-page="hand" aria-pressed="false">灵巧手</button>
 </nav>
 <section id="cost" aria-label="交付时间">
@@ -105,6 +106,22 @@ footer{font-size:13px;color:var(--sub);margin:20px auto 35px}footer a{margin-rig
 <div class="scroll"><table><thead><tr><th>方法</th><th>末轮通过</th><th>原通过者保持</th><th>严格 / 23,040</th><th>跌倒 / 27,648</th><th>首序训练 / s</th><th>首序返回 / s</th></tr></thead><tbody id="methods"></tbody></table></div>
 <p class="note">分两批测量。训练列为内部计时，返回列到首序外评返回。反序复测用于核对轨迹和次序效应，不增加独立样本数。</p></div>
 </div></section>
+<section id="robots" hidden aria-label="G1 和 Franka 对照"><div class="card">
+<h2>另两种机器人，学习超过原控制了吗？</h2>
+<p>两个固定档各 12 个训练起点。每份策略用同样的 96 个开发场景评测，1 ms 原生物理。改变训练档位后，成败可能向相反方向翻转。</p>
+<div class="controls"><select id="robot" aria-label="机型"><option value="panda">Franka 抓取</option><option value="g1">G1 抗扰</option></select>
+<select id="at" aria-label="保存时点"><option value="initial_eval">初始网络</option><option value="64">64 轮</option><option value="256">256 轮</option><option value="448">448 轮</option><option value="512" selected>512 轮</option></select>
+<select id="policy" aria-label="比较方案"><option value="fine_vs_control">1 ms 对纯控制</option><option value="coarse_vs_control">2 ms 对纯控制</option><option value="coarse_vs_fine">2 ms 对 1 ms</option></select></div>
+<div id="robotStats" class="stats"></div>
+<p id="robotLead" style="margin:15px 0 0"></p></div>
+<div class="card"><div class="split"><div><h3 id="expLabel"></h3>
+<div class="scroll"><table><thead><tr><th>分层</th><th>例数</th><th>丢失</th><th>改善</th><th>净变化</th></tr></thead><tbody id="expRows"></tbody></table></div>
+<p class="note">每一例对应一个训练身份和一个场景。净变化为改善减丢失。纯控制在不同身份下是同一组固定案例，12 份训练才能算 12 个独立起点。</p>
+<div class="box" id="changeAt"></div></div>
+<div><h3>同一场景在多少个起点上改变？</h3>
+<div class="scroll"><table><thead><tr><th>面板 / 场景</th><th>扰动量</th><th>丢失</th><th>改善</th></tr></thead><tbody id="sensitive"></tbody></table></div>
+<p class="note">依翻转次数列前八个，场景从 0 编号。案例已经看过，仅用于定位。正式验证要在独立任务上重验。</p>
+</div></div></div></section>
 <section id="hand" hidden aria-label="灵巧手"><div class="card"><div class="between"><h2>LEAP Hand 旋转方块</h2><a id="video" href="https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-dev27-20261227/hand-pairs27.mp4">查看 15 秒成对视频 ↗</a></div>
 <p>每组六份，按相邻两次通过交四份。每个检查点要求总成功至少 56/64、每面板至少 26/32、掉落至多 1 例，并满足安全条件。</p>
 <div class="controls"><select id="hstep" aria-label="手部训练步长"></select><select id="hgroup" aria-label="手部开发区组"><option value="1">第一组</option><option value="2" selected>第二组</option></select></div>
@@ -230,6 +247,27 @@ function methods(){
   put("methods",Object.entries(d.arms).sort(([,a],[,b])=>field(a)-field(b)||a.returned_s-b.returned_s).map(([k,x])=>row([methodNames[k]||k,x.accepted.length,ratio(x.both.length,x.anchor.length),fmt(x.strict),fmt(x.fall),fmt(x.train_s,1),fmt(x.returned_s,1)],k==="exchange")).join(""));
 }
 $("order").onchange=methods;methods();
+function robotView(){
+  const machine=$("robot").value,z=d.platform[machine],isG1=machine==="g1",q=z[$("at").value][$("policy").value];
+  const [base,newCount,lost,won,oldFail,newFail]=q.totals;
+  put("robotStats",stat("原方案 → 比较方案",fmt(base)+" → "+fmt(newCount),"成功次数，分母 1,152")+
+   stat("成功净变化",delta(won-lost),"丢失 "+lost+"，改善 "+won)+stat("失效次数",fmt(oldFail)+" → "+fmt(newFail),"触发原始终止条件"));
+  const v=q.success_pp;
+  $("robotLead").textContent=(isG1?"G1 用静态前馈与踝反馈，控制器不读取未来的推力。":"Franka 保留预抓与提起脚本，成功还须末段双指接触。")+
+   "成功率变化 "+fmt(v.estimate,2)+" 个百分点，按身份重抽的探索区间为 ["+fmt(v.interval95[0],2)+", "+fmt(v.interval95[1],2)+"]。";
+  $("expLabel").textContent=isG1?"按推力合力分组 · N":"按平面最大轴向偏移分组 · mm";
+  const bins=isG1?["≤ 65","(65, 125]","> 125"]:["≤ 12","(12, 24]","> 24"];
+  put("expRows",q.exposure.map(([total,loss,gain],i)=>row([bins[i],total*12,loss,gain,delta(gain-loss)])).join(""));
+  put("changeAt","<h3>最后 64 轮保持住了吗？</h3>"+["fine","coarse"].map((k,i)=>{
+    const [a,b,minus,plus]=z[k+"_448_to_512"].totals;
+    return line((i+1)+" ms　"+a+" → "+b, "丢失 "+minus+"　改善 "+plus);
+  }).join(""));
+  const cases=d.context[machine].map(([s,i,x,y,a],n)=>[s,i,a,q.flips.lost[n],q.flips.gained[n]]);
+  cases.sort((a,b)=>b[3]+b[4]-a[3]-a[4]);
+  put("sensitive",cases.filter(r=>r[3]+r[4]>0).slice(0,8).map(([s,i,v,l,g])=>row([s+" / "+i,fmt(v,2),l,g])).join("")||row(["没有翻转","–","0","0"]));
+}
+["robot","at","policy"].forEach(k=>$(k).onchange=robotView);
+robotView();
 const hnames={independent:"独立",shared:"固定共享",bounded:"同容量固定",fixed:"固定",dynamic:"动态补位",capacity:"同容量固定",cap:"同容量固定",capped:"同容量固定"};
 put("hstep",Object.keys(d.hands).sort((a,b)=>b-a).map(k=>'<option value="'+k+'">训练 '+k+' ms</option>').join(""));
 function hands(){

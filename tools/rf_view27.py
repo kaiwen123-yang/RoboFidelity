@@ -50,6 +50,19 @@ def payload():
               panels=p["pairing"]["512"]["groups"], thresholds=json.loads(
               (ROOT/"config/acceleration.json").read_bytes())["quality"])
     data["forecast"]={k:v["mean"] for k,v in read("forecast")["rows"].items()}
+    history=read("platform-cases")
+    data["context"]=read("platform-context")["exposure"]
+    if history["context"]!=sources["platform-context"]:
+        raise ValueError("changed scenarios")
+    data["platform"]={}
+    for name,roster in history["results"].items():
+        z={}
+        for k,q in roster.items():
+            if "totals" in q:
+                z[k]=dict(totals=q["totals"])
+            else:
+                z[k]={m:subset(r,"totals flips exposure success_pp") for m,r in q.items()}
+        data["platform"][name]=z
     later=optional("joint64")
     if later:
         data["arms"]={k:subset(x,"accepted anchor batch both fall joint_limit nonfinite strict train_s exam_s returned_s order_s")

@@ -4,35 +4,20 @@
 
 [研究目标与验收标准](RESEARCH.md) · [现在做什么](docs/plan.md) · [开发与最终验证](docs/validation.md) · [接手时怎么查](docs/handoff.md) · [每日日志](logs/daily/README.md)
 
-**12 月 27 日原版开发。** [复算](docs/overnight27.md)显示 Go2 两组各交七份，固定八席学习图和合并评测合计节时 26.83%。同一批换成 0.4 ms，第一组交不齐七份，末轮全组严格率降低 7.88 个百分点。手部 5 ms 固定合批同工作量节时 27.74%，两组都没有交齐事先指定的四份。完整三模块交付按另一份同机开发协议测量，不能把这些数字累乘。
+[交互复算页](docs/acceleration27.html) · [P1–P7 复盘](docs/overnight27.md) · [本轮研究取舍](docs/decision27.md) · [按批登记](docs/registry26.md) · [结果复算](docs/outcome27.md) · [同场景视频](docs/video27.md) · [近期论文](docs/literature27.md) · [历史核验和恢复](docs/storage27.md)
 
-[本轮取舍与 P1–P7](docs/decision27.md) · [按批登记](docs/registry26.md) · [联合训练](docs/full27.md) · [终态交付表](docs/outcome27.md) · [近期论文](docs/literature27.md) · [同场景手部回放](docs/video27.md) · [历史核验与恢复](docs/storage27.md) · [增量发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227)
+## 现在有哪些实测证据
 
-[第四层自主物理仿真引擎规划](docs/engine/README.md) · [评审提纲](docs/engine/review.md) · [工作量](docs/engine/effort.md)　覆盖复杂多刚体、任意凹三角网格、完整软体、流体及刚柔流耦合。范围已确定，技术方案待单独评审。原有三项创新和同质量加速目标不变。
+**十倍是独立运行对完整系统的同质量交付目标。** 新方法还要和原 V3 直接比，并在正式复验中比最快合格固定档节时至少 15%。三个分母不同。开发试验使用已经见过的起点，缺了对应的独立评测或不足交付人数，速度比记 NA。
 
-[12 月 26 日科学自审与 P1–P7 判断](docs/review26.md)　已复现的长期收益来自共享执行。逐世界收益、通用求解覆盖和完整系统的同质量加速仍待验证。
+| 研究问题 | 既有证据和下一项验证 |
+|---|---|
+| **B　精算给谁** | [同一组 Go2 场景](docs/paired27.md)换成 0.4 ms 训练，末轮净损失 3,633 个成功案例。事后能挑出高误差，换一种未来仍有用的部分小得多。先核对[预测空间](docs/forecast27.md)、[连续历史](docs/history27.md)、[不同长度的续采](docs/horizon27.md)和[分配代价](docs/budget27.md) |
+| **A　必要计算怎样省** | [末段 64 轮](docs/joint64.md)中只有 2.11% 的世界动作需回退，却每拍都触发两档通用求解。自研版本尚未稳定胜过全通用。按[真实重放](docs/router27.md)与[同一动作输入](docs/twin27.md)复验，改变数值后要再测行为 |
+| **C　怎样共用一张卡** | [固定八席学习图和合并外评](docs/overnight27.md)两组各交七份，合计省 26.83%。[16 槽动态补位](docs/joint64.md)对固定波次只看末段训练省 19.16%，首序含外评省 10.31%。整卡最佳和同容量要分别比 |
+| **跨机型** | [5 ms 灵巧手](docs/handshare26.md)固定共享完成相同工作量省 27.74%，两组都未交齐四份。另验[2 ms 与四种布局](docs/palm27.md)。[G1 和 Franka](docs/basecases27.md)有明显的分层反例，保留原控制对手，用[七种等额分配](docs/transfer27.md)各自从头验证 |
 
-[自审后优先验证什么](docs/integration26.md)　用等额、同持续时间的选择器对照，计入通用重算和独立裁判，分别核对实际交付与复现。
-
-[精算一个世界，会怎样影响其他样本的学习？](docs/exchange26.md)　比较同一动作的四条未来，单独检验谁能在计算之前选对。
-
-**12 月 26 日恢复 D54 原版研发。** [完整长训和两序复算](docs/restart26.md)显示，旧 V3 通过改变布局缩短同人数交付用时 29.75%。新栈内部 0.2 ms 的固定八席节时 13.01%，跨栈质量仍需改进。按[执行计划](docs/plan.md)优先联合检验逐环境计算分配、自主求解和独立训练共享。每个机型用各自质量判据，最终看更早交齐了多少合格策略。
-
-**最终冲刺目标为 Nature Computational Science（NCS）。** 先完成现有全部规划，再逐步开展以纯仿真为主的 [NCS 后续研究](docs/ncs/README.md)。该路线单独列出三项创新的数学问题、验证与反例，当前只做规划，不改变原开发顺序和验收。
-
-[从建仓前的 P08 到本轮发布](docs/history/origins26.md) · [逐世界精算收益的配对检验](docs/value26.md)
-
-[本轮批次与原始回执](docs/registry26.md) · [三类灵巧手训练](docs/dex26.md) · [1,024 世界 GPU 训练](docs/handgpu26.md) · [混合求解接入](docs/bridge26.md) · [G1 与 Franka 同卡调度](docs/fleet26.md)
-
-[灵巧手六份独立训练与同质量计时](docs/handshare26.md)　每份 1,024 世界。比较多进程、固定合批与四槽动态补位，按原生裁判实际返回时刻计算交付。
-
-[24 份策略的末段联合试验](docs/relay26.md)　从共同第 448 轮权重重新起步，检验持续精算、两档通用重算与离席恢复。
-
-[最近论文与研发决定](docs/literature26.md) · [灵巧手三个实测案例的仿真回放](https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-dev26-20261226/hand26.mp4)
-
-[逐场景核验与时间上限](docs/paired27.md) · [末段联合结果](docs/joint64.md) · [交互复算页](docs/acceleration27.html)
-
-resume27 已签收。16 槽动态补位相对固定波次，两序训练省 19.16%，首序含一次外评省 10.31%。换位未胜周期，自研方案在相同分配规则下未胜全通用。只有第一轮名单完全相同。保留旧批失败，末段没有交付信用。[公共裁判优化](docs/prefix27.md)须同样开放给各方。[分档对照](docs/twin27.md)另行检验同输入费用。[G1 与 Franka](docs/transfer27.md)各有七种等额精算的从头 PPO 与强控制对手，单独按机型核对结果。[事后与事前选点](docs/forecast27.md)用[真实历史和新续采](docs/horizon27.md)再检验。
+**完整系统**　[原 V3 与独立基准](docs/anchor27.md)、[受保护的联合训练及周期对照](docs/full27.md)按同机 24 份交六份计时。[公共裁判优化](docs/prefix27.md)须提供给全部方法，不能将各段比例相乘。作业结束和发布验证分别查 [D54 接续说明](docs/handoff.md)和[本轮 Release](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227)。
 
 ## 哪些计算值得做
 
@@ -54,13 +39,20 @@ resume27 已签收。16 槽动态补位相对固定波次，两序训练省 19.1
 
 旧版 V3 把多份工作合起来算，在 Go2 满队列下每秒处理的决策数提高了 **4.74 倍**。现在要查新方法在这个基础上，能否更早交付相同数量的合格策略。
 
-[同卡正反序](docs/restart26.md)在 512 轮后核对所有身份和外评。固定八席保住了这些对照，直接扩大学习宽度会分叉。混合物理还要计入按实际状态筛选和通用回退，且必须通过独立控制验证。
+[同卡正反序](docs/restart26.md)在 512 轮后核对所有身份和外评。旧 V3 改变布局缩短同人数交付时间 29.75%，新栈原版 0.2 ms 固定八席节时 13.01%。直接扩大学习宽度会分叉。这些历史结果和随后使用学习图及合并外评的结果各有自己的对手。混合物理还要计入按实际状态筛选和通用回退，且必须通过独立控制验证。
 
 **已结项的 [512 轮长期验证](docs/long23.md)** 分开记录 Go2 GPU 训练和外评、G1 与 Franka CPU 配对，以及 Go2 专用 CUDA 求解核的隔离时间。完整系统的合格加速尚未测得。
 
 ## 哪些留到最后测
 
 开发期用 RTX PRO 6000 和 RTX 4090，候选稳定后用 RTX 5090 测同代不同规模。LEAP Hand 从持物到掌内旋转，检验多指换接触时少算的代价。算法冻结后，用未参与调参的 ANYmal C、H1、UR5e、Allegro Hand 和 H100 或 A100 检验跨机型、跨架构和联合迁移。无人船、双臂和软体机器人另设物理与行为标准。每张卡分别与自己的同机基线比较。[完整验证设计](docs/validation.md)
+
+## 历史和后续范围
+
+- [独立建仓前的 P08](docs/history/origins26.md) · [12 月 26 日科学自审](docs/review26.md) · [联合验证顺序](docs/integration26.md) · [近期方法](docs/literature26.md)
+- [逐世界价值](docs/value26.md) · [换位](docs/exchange26.md) · [自研接触进入训练](docs/bridge26.md) · [末段原方案](docs/relay26.md) · [G1 与 Franka 同卡](docs/fleet26.md)
+- [灵巧手的三个训练任务](docs/dex26.md) · [1,024 世界设备训练](docs/handgpu26.md) · [早期手部回放](https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-dev26-20261226/hand26.mp4)
+- [第四层自主引擎](docs/engine/README.md)已有[评审提纲](docs/engine/review.md)和[工作量估计](docs/engine/effort.md)。复杂刚体、凹三角网格、软体、流体及耦合范围保留，单独评审。先完成现有规划，再逐步推进以纯仿真为主的 [Nature Computational Science 后续研究](docs/ncs/README.md)。两条路线都没有自动启动条件，研究贡献仍是 B、A、C。
 
 ## 需要深入时
 
