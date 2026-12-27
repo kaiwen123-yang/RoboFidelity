@@ -1,6 +1,6 @@
 # LEAP Hand · 同质量交付在一个区组成立，另一组未交齐
 
-[协议](palm27.md) · [完整回执复算](../data/review27/hand-results.json) · [逐场景对照](../data/review27/hand-cases.json) · [交互页](acceleration27.html) · [视频与评分](video27.md) · [原始发布件](https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-dev27-20261227/palm27-df63a0edb4aa.zip)
+[协议](palm27.md) · [完整回执复算](../data/review27/hand-results.json) · [逐场景对照](../data/review27/hand-cases.json) · [交互页](acceleration27.html) · [两段视频和逐例判定](video27.md) · [原始发布件](https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-dev27-20261227/palm27-df63a0edb4aa.zip)
 
 **第二组交四份，整卡上固定共享六份比最快独立并发快 2.51 倍。** 同时最多四槽时，动态补位相对固定四槽节时 17.02%。如果整卡允许六份常驻，动态四槽反而多花 25.73%。第一组四种布局均只连续确认一份，所有交四份的时间与速度比均为 NA。不能把一组通过、另一组未交齐的结论扩成两组都成立。这里检验 C，未给 Go2 专核、逐环境预测或整个 B3 记信用。
 

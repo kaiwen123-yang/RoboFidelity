@@ -25,6 +25,26 @@ class Pairs(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"case label"):
             shifts.failure(dict(good,drop=True))
 
+    def test_published_step_clocks_and_cases(self):
+        base=video.ROOT/"data/review27"
+        proofs=video.read(base/"hand-step-video.json")
+        old=video.read(base/"video.json")["pairs"]
+        full=video.read(base/"hand-cases.json")["times"]["512"]["examples"]
+        self.assertTrue(proofs["full_readback"])
+        self.assertEqual(proofs["plan"],[video.PLAN,video.SECOND])
+        self.assertEqual(proofs["train_ms"],[5,2])
+        self.assertEqual(proofs["stream"]["nb_read_frames"],"300")
+        self.assertEqual(proofs["verified_cases"],384)
+        for i,(x,y) in enumerate(zip(old,proofs["pairs"],strict=True)):
+            self.assertEqual(y["title"],video.PAIRED_TITLES[i])
+            for k in ("seed","panel","case_index","scenario"):
+                self.assertEqual(x[k],y[k])
+            self.assertEqual([v["case"] for v in y["pair"]],full[str(x["seed"])]["pair"])
+            self.assertEqual([v["update"] for v in y["pair"]],[512,512])
+            self.assertEqual(x["pair"][1]["actor"],y["pair"][0]["actor"])
+        self.assertEqual([p["case"]["qualified"] for p in proofs["pairs"][2]["pair"]],[False,True])
+        self.assertEqual([p["snapshot_pass"] for p in proofs["pairs"][2]["pair"]],[True,False])
+
     def test_external_decisions(self):
         meta = video.read(Path(video.ROOT)/"data/review27/video.json")
         self.assertTrue(meta["full_readback"])

@@ -186,7 +186,8 @@ def render(data, assets, folder, dest):
                     paint.rounded_rectangle((x,101,x+735,861),radius=13,fill="#121f30")
                     paint.rectangle((x,106,x+6,166),fill=col)
                     text(x+20,118,f"TRAIN  {q['train_ms']} ms" if across else f"PPO  {q['update']}",medium,col)
-                    text(x+188,121,f"{q['all_success']}/64 passed    {q['all_drop']} drops",label,faint)
+                    noun="drop" if across and q["all_drop"]==1 else "drops"
+                    text(x+188,121,f"{q['all_success']}/64 passed    {q['all_drop']} {noun}",label,faint)
                     text(x+533,121,("SNAPSHOT PASS" if q["snapshot_pass"] else "SNAPSHOT FAIL"),label,
                          col if q["snapshot_pass"] else yellow)
                     mj.mj_resetDataKeyframe(m,d,m.key("home").id)
@@ -210,7 +211,8 @@ def render(data, assets, folder, dest):
                         paint.rounded_rectangle((px,181,px+29,211),radius=5,fill=col if touch else "#1f3044")
                         text(px+9,184,s,label,"#0b1420" if touch else faint)
                     text(x+20,644,"Supported turn",small,faint)
-                    text(x+18,666,f"{yaw[i]:.1f}°",number,col)
+                    angle = 0. if across and abs(yaw[i])<.05 else yaw[i]
+                    text(x+18,666,f"{angle:.1f}°",number,col)
                     text(x+269,644,"Contact changes",small,faint)
                     text(x+268,666,f"{int(changes[i])} / 2",number)
                     text(x+505,644,"Final grip streak",small,faint)
@@ -255,4 +257,5 @@ if __name__ == "__main__":
         record(original,dest,other=current)
     else:
         os.environ["MUJOCO_GL"] = "osmesa"
+        os.environ["PYOPENGL_PLATFORM"] = "osmesa"
         render(*args.paths)

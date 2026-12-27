@@ -70,6 +70,21 @@ class Restore(unittest.TestCase):
         self.assertTrue(video["full_readback"])
         self.assertEqual({v[3] for v in d["released_media"].values()},{video["poses"],video["sha256"]})
 
+    def test_same_hand_evidence(self):
+        bank=restore.read(restore.HERE/"palm-clean.json")
+        pub=restore.read(restore.HERE/"hand-results.json")["_evidence"]["verified_ledger"]
+        self.assertEqual(bank["proof"]["palm27"],pub)
+        self.assertEqual(bank["whole_package"]["manifest_verified"],1284)
+        self.assertEqual(bank["count"],len(bank["files"]))
+        self.assertEqual(bank["bytes"],sum(v[1] for v in bank["files"].values()))
+        for path,record in bank["files"].items():
+            self.assertEqual(path.split("/")[-2:],record[0].split("/")[-2:])
+            self.assertNotIn(record[0],bank["files"])
+            self.assertTrue("-shared/" in record[0] or "-solo1/" in record[0])
+            self.assertNotIn("swap.pt",path)
+        for f in list(bank["files"])[::30]:
+            self.assertEqual(restore.resolve(f)["archive_sha256"],pub["sha256"])
+
     def test_selective_archive_and_no_clobber(self):
         with tempfile.TemporaryDirectory() as folder:
             base = Path(folder)

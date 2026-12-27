@@ -1,0 +1,225 @@
+{
+  "bytes": 5227702,
+  "commands": 100,
+  "duration_s": 15,
+  "fps": 20,
+  "full_readback": true,
+  "judge_ms": 1,
+  "name": "hand-step27.mp4",
+  "pairs": [
+    {
+      "case_index": 15,
+      "group": "train-2-shared",
+      "pair": [
+        {
+          "actor": "cca6af66d724902653fd396cd8c6a08f3bdbdd4d9f4f0c4478f236612665ba18",
+          "all_drop": 0,
+          "all_success": 57,
+          "case": {
+            "all_yaw": 3.2621822357177734,
+            "avg_angle": 2.429503917694092,
+            "best_angle": 1.9296962022781372,
+            "drop": false,
+            "first": 100,
+            "goals": 0,
+            "hold": 99,
+            "limited": false,
+            "live": 94.0,
+            "off_axis": 3.5371031761169434,
+            "qualified": true,
+            "support_yaw": 3.2621822357177734,
+            "tip_changes": 33,
+            "two_tip": 31
+          },
+          "checkpoint": "0b8efef032f7e836156bfc386b9a9dff9dcdc3c40de1f09ea361aa885edf1662",
+          "layout": "pool6",
+          "score": "b8261be5a6778740ce5c20c68f4f07263c748347f88ae4944b3f5208d2bc8687",
+          "snapshot_pass": true,
+          "train_ms": 5,
+          "update": 512
+        },
+        {
+          "actor": "89c6fabf2a251ea599ae22e60562447ed7e03b05a0565ceb37070a05fe27735f",
+          "all_drop": 0,
+          "all_success": 63,
+          "case": {
+            "all_yaw": 3.9277703762054443,
+            "avg_angle": 2.4212422370910645,
+            "best_angle": 1.9813212156295776,
+            "drop": false,
+            "first": 100,
+            "goals": 0,
+            "hold": 99,
+            "limited": false,
+            "live": 94.0,
+            "off_axis": 2.224959135055542,
+            "qualified": true,
+            "support_yaw": 3.9277703762054443,
+            "tip_changes": 42,
+            "two_tip": 14
+          },
+          "checkpoint": "19e9231902707396bfd2fd5f31d625c70df6a32910a473b9e376170c95a7bde9",
+          "layout": "pool6g",
+          "score": "6d28f221b390cfae7799d41bdfb498d05895cd6444bd7fca8913e0a8f4ca4f2f",
+          "snapshot_pass": true,
+          "train_ms": 2,
+          "update": 512
+        }
+      ],
+      "panel": 2,
+      "scenario": 2698102,
+      "seed": 2693225,
+      "title": "Same training seed, same test case, two step sizes."
+    },
+    {
+      "case_index": 8,
+      "group": "train-1-shared",
+      "pair": [
+        {
+          "actor": "1f306c6ae6dfb78a349b0ff59f4f3b2757e99872ec665c39029b41398fdc12ee",
+          "all_drop": 0,
+          "all_success": 21,
+          "case": {
+            "all_yaw": 1.4317593574523926,
+            "avg_angle": 1.091166377067566,
+            "best_angle": 0.40771281719207764,
+            "drop": false,
+            "first": 100,
+            "goals": 0,
+            "hold": 39,
+            "limited": false,
+            "live": 94.0,
+            "off_axis": 3.1891369819641113,
+            "qualified": false,
+            "support_yaw": 1.1724094152450562,
+            "tip_changes": 9,
+            "two_tip": 2
+          },
+          "checkpoint": "577a9d76b1c7d5213e76717d70c033af9e1a42e0e5c8fe183a85628f2d42daf4",
+          "layout": "pool6",
+          "score": "19ad491e5c9d8efbbba5cfc2ff6500b445b7713a215b4280eafdf4ae04c80bcd",
+          "snapshot_pass": false,
+          "train_ms": 5,
+          "update": 512
+        },
+        {
+          "actor": "b10f0c33d5615a4927e8181be3e710f160979da7dc17a0f3ffedef4ca851b712",
+          "all_drop": 1,
+          "all_success": 4,
+          "case": {
+            "all_yaw": 2.9820916652679443,
+            "avg_angle": 1.2171396017074585,
+            "best_angle": 0.5553187131881714,
+            "drop": false,
+            "first": 100,
+            "goals": 0,
+            "hold": 100,
+            "limited": false,
+            "live": 94.0,
+            "off_axis": 2.8152053356170654,
+            "qualified": false,
+            "support_yaw": 2.9820916652679443,
+            "tip_changes": 20,
+            "two_tip": 12
+          },
+          "checkpoint": "9ad720e4dee1086d5f43dc36a33ca62f987f1aaddabfcbf453b8a2b3c9e14e89",
+          "layout": "pool6g",
+          "score": "17361e38072009d6e10b064c83d2a81999db1e26a51876eb7ad241a35620fbb3",
+          "snapshot_pass": false,
+          "train_ms": 2,
+          "update": 512
+        }
+      ],
+      "panel": 1,
+      "scenario": 2687801,
+      "seed": 2693205,
+      "title": "How far can each policy turn the cube?"
+    },
+    {
+      "case_index": 7,
+      "group": "train-2-shared",
+      "pair": [
+        {
+          "actor": "6435ff3aeae11be778abfb189fc2d3b7090b9579d0cb3353a44927221ad7df60",
+          "all_drop": 0,
+          "all_success": 63,
+          "case": {
+            "all_yaw": 6.3819403648376465,
+            "avg_angle": 1.8832952976226807,
+            "best_angle": 0.9689121246337891,
+            "drop": false,
+            "first": 100,
+            "goals": 0,
+            "hold": 6,
+            "limited": false,
+            "live": 94.0,
+            "off_axis": 2.412147045135498,
+            "qualified": false,
+            "support_yaw": 6.345463275909424,
+            "tip_changes": 54,
+            "two_tip": 14
+          },
+          "checkpoint": "56e8d72116eed810e3002bf9830eeedd6c3bc55795e07b3978362c8c46b91fa8",
+          "layout": "pool6",
+          "score": "c84bdd045bd0ef19db069d49ba3ce2735b89bdca616efd690070941976640bdb",
+          "snapshot_pass": true,
+          "train_ms": 5,
+          "update": 512
+        },
+        {
+          "actor": "6313e2c4f83de2c1f18062b79c6b670bb28b8d8826f5e7362fd66277f45170a8",
+          "all_drop": 0,
+          "all_success": 47,
+          "case": {
+            "all_yaw": 3.374440908432007,
+            "avg_angle": 1.3810025453567505,
+            "best_angle": 0.9807351231575012,
+            "drop": false,
+            "first": 100,
+            "goals": 0,
+            "hold": 72,
+            "limited": false,
+            "live": 94.0,
+            "off_axis": 2.723361015319824,
+            "qualified": true,
+            "support_yaw": 3.1913840770721436,
+            "tip_changes": 17,
+            "two_tip": 21
+          },
+          "checkpoint": "f7086fb2aaa0367a6ac60e625b94f274b135d2a026af0350ddb3840cc04ef99b",
+          "layout": "pool6g",
+          "score": "160c64864387c13900bb0b31662ffeccf598ce4808f9a5bc9178a2d8a9d8e361",
+          "snapshot_pass": false,
+          "train_ms": 2,
+          "update": 512
+        }
+      ],
+      "panel": 2,
+      "scenario": 2698102,
+      "seed": 2693222,
+      "title": "Turn angle and final grip are separate checks."
+    }
+  ],
+  "plan": [
+    "e5158921af9ac99d19de7ecb422dd802c3545321c72513616293834af4cb84be",
+    "df63a0edb4aa07d6b4aef7e512be25108997efefa3a06ad1d0d9254a3d0d2b82"
+  ],
+  "poses": "756c39ac5a3111f0ec0799a1b67adf230b4e22ec1edf7a90945c22915f031894",
+  "poses_asset": 952475315,
+  "release": "rf-dev27-20261227",
+  "scope": "Selected paired re-evaluations. All fields except elapsed time equal archived native scores.",
+  "sha256": "373629e60b70d61122f64f06584df464c99f24adb7b6650a0e79cf764f95efde",
+  "sha256_asset": 952474739,
+  "stream": {
+    "duration": "15.000000",
+    "height": 936,
+    "nb_read_frames": "300",
+    "width": 1536
+  },
+  "train_ms": [
+    5,
+    2
+  ],
+  "verified_cases": 384,
+  "verified_panels": 12
+}
