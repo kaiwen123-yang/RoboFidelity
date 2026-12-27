@@ -47,7 +47,16 @@ class Registry(unittest.TestCase):
                           [j.get("hold") for j in reg(right)["jobs"].values()])
         reports=reg(waves["reporter"])["jobs"]
         own=waves["own_report"]
-        all_names=set(waves["gpu_order"]+cpu)
+        extra=waves["cpu_parallel"]
+        for member,predecessor in extra.items():
+            stage=reg(member)
+            self.assertTrue(all(v.get("cpu") for v in stage["jobs"].values()))
+            self.assertIn([f"../{predecessor}/lanes-complete.json#plan","==",reg(predecessor)["plan"]],
+                          [j.get("hold") for j in stage["jobs"].values()])
+        self.assertEqual(reg("transfer27")["cpu_capacity"],4)
+        follow=cpu[cpu.index(extra["transfer27"])+1:]
+        self.assertLessEqual(max(reg(k)["cpu_capacity"] for k in follow)+reg("transfer27")["cpu_capacity"],16)
+        all_names=set(waves["gpu_order"]+cpu+list(extra))
         self.assertEqual({v["source"] for v in reports.values()},all_names-set(own))
         self.assertTrue(set(own)<=all_names)
         for name,key in own.items():

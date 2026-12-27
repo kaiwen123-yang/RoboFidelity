@@ -120,7 +120,7 @@
     "execution_plan": "docs/plan.md",
     "handoff": "docs/handoff.md",
     "dated_status": "logs/daily/README.md",
-    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26", "handgpu26", "residual26", "mechanism26", "e26", "long26", "tenure26", "exchange26", "relay26", "handshare26", "resume27", "history27", "palm27", "route27", "anchor27", "budget27", "full27", "single27", "readout27", "grip27", "outcome27", "prefix27", "twin27"],
+    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26", "handgpu26", "residual26", "mechanism26", "e26", "long26", "tenure26", "exchange26", "relay26", "handshare26", "resume27", "history27", "palm27", "route27", "anchor27", "budget27", "full27", "single27", "readout27", "grip27", "outcome27", "prefix27", "twin27", "transfer27"],
     "development_resumed": "2026-12-26",
     "execution_20261227": {
       "decision": "docs/decision27.md",
@@ -137,7 +137,8 @@
         "prefix27",
         "twin27"
       ],
-      "own_report": {"prefix27": "report", "twin27": "report"},
+      "own_report": {"prefix27": "report", "twin27": "report", "transfer27": "report"},
+      "cpu_parallel": {"transfer27": "history27"},
       "cpu_main_order": [
         "history27",
         "readout27",
@@ -174,6 +175,21 @@
     "no_auto_promotion": true,
     "deadline": null,
     "registered": {
+      "transfer27": {
+        "source": "docs/transfer27.md",
+        "after": "history27",
+        "comparison": "matched member choices",
+        "robots": [
+          "g1",
+          "panda"
+        ],
+        "policies_per_robot": 12,
+        "worlds": 16,
+        "updates": 512,
+        "formal": false,
+        "cpu": 4,
+        "report": "report"
+      },
       "twin27": {
         "source": "docs/twin27.md",
         "after": "prefix27",

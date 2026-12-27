@@ -133,7 +133,7 @@ def main():
     if a.current:
         require(not a.names and not a.registry, "current uses the main worktree registration index")
         config=read(DEFAULT.parents[1]/"config/acceleration.json")["current"]["execution_20261227"]
-        names=[*config["gpu_order"], *config["cpu_main_order"], config["reporter"]]
+        names=[*config["gpu_order"], *config["cpu_main_order"], *config["cpu_parallel"], config["reporter"]]
         require(len(set(names))==len(names) and set(names)<=known.keys(), "incomplete handoff map")
     require(bool(names),"no deployed registrations found")
     report={}
