@@ -43,6 +43,7 @@
 | 33 [horizon27](horizon27.md) | [同一状态八条后续与真实更新](horizon27.md) | 27 | transfer27 交接 · 原生 CPU 四路 | 1b12130 | [f5030d5bf477](../data/review27/horizon27.json) |
 | 34 [dense27](dense27.md) | [原 V3 单进程 24 份同裁判复测](dense27.md) | 11 | twin27 交卡 · 独立比较强固定布局 | b496da9 | [2cd4580aafcf](../data/review27/dense27.json) |
 | 35 [cadence27](cadence27.md) | [固定每个世界的名额，比较选择精算时刻](cadence27.md) | 628 | grip27 后 CPU 十二路 · 复用 history27 三组 | 611de5b | [3852ed340eab](../data/review27/cadence27.json) |
+| 36 [trigger27](trigger27.md) | [G1 和 Franka 八拍目标与完整从头训练](trigger27.md) | 450 | transfer27 之后 · 两路低优先级 CPU · 另评新增场景 | b651201 | [dc4a1c751690](../data/review27/trigger27.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 

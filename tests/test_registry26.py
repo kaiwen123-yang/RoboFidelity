@@ -58,6 +58,10 @@ class Registry(unittest.TestCase):
         self.assertEqual(extra["horizon27"],"transfer27")
         follow=cpu[cpu.index(extra["transfer27"])+1:]
         self.assertLessEqual(max(reg(k)["cpu_capacity"] for k in follow)+reg("transfer27")["cpu_capacity"],16)
+        self.assertEqual(extra["trigger27"],"transfer27")
+        self.assertEqual(reg("trigger27")["cpu_capacity"],2)
+        self.assertLessEqual(max(reg(k)["cpu_capacity"] for k in follow)+
+                             sum(reg(k)["cpu_capacity"] for k,p in extra.items() if p=="transfer27"),18)
         all_names=set(waves["gpu_order"]+cpu+list(extra))
         self.assertEqual({v["source"] for v in reports.values()},all_names-set(own))
         self.assertTrue(set(own)<=all_names)

@@ -6,7 +6,7 @@
 
 **D54 原版设备顺序**　resume27 → palm27 → route27 → anchor27 → budget27 → full27 → single27 → prefix27 → twin27 → dense27。最后三批依次核对公共裁判、同输入分档和原 V3 直接 24 份。各自生成 `runs/report/comparison.json`，另读 `dense27/runs/report/delivery.txt`。旧 relay26 的写入失败与新比较分别记录。Go2 从头按 24 份交 6 份，手部按每组 6 份交 4 份。另起回合的末段结果、固定工作量和从头交齐的时间分开。
 
-**CPU 主顺序**　history27 → readout27 → grip27 → cadence27。另有 history27 → transfer27 → horizon27 的四路分支，与主链后续各自的 12 路并行。核对 G1 和 Franka 的真实学习、Go2 的预报时长及[等额分时训练](docs/cadence27.md)。这三批各自汇总在 `runs/report/comparison.json`。budget27 还要等 history27 的拟合和 route27 的实测。outcome27 只读各自终态，产出交付表。暂停六个旧所有者，无日期截止。
+**CPU 主顺序**　history27 → readout27 → grip27 → cadence27。另有 history27 → transfer27 → horizon27 的四路分支，与主链后续各自的 12 路并行。核对 G1 和 Franka 的真实学习、Go2 的预报时长及[等额分时训练](docs/cadence27.md)。transfer27 后另开两路低优先级 [trigger27](docs/trigger27.md)，研究八拍精算的实际学习价值。四批各自汇总在 `runs/report/comparison.json`。budget27 还要等 history27 的拟合和 route27 的实测。outcome27 只读各自终态，产出交付表。暂停六个旧所有者，无日期截止。
 
 跨批等待以终态和计划指纹为准。`--current` 区分自动接续与指纹不符。旧状态页中的“等项目负责人决定”若指向 lanes-complete.json#plan，无需人工签发。
 
