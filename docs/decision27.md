@@ -1,6 +1,6 @@
 # 先把合格交付算对，再决定怎样少算
 
-[两序等人数节时、七个问题和反例](overnight27.md) · [配对纠正与时间分解](paired27.md) · [16 组末段结果](joint64.md) · [交互复算](acceleration27.html) · [连续历史与回退成本](core27.md) · [名额估值纠错](margins27.md) · [论文与本轮对照](literature27.md)
+[两序等人数节时、七个问题和反例](overnight27.md) · [配对纠正与时间分解](paired27.md) · [16 组末段结果](joint64.md) · [交互复算](acceleration27.html) · [连续历史与回退成本](core27.md) · [名额估值纠错](margins27.md) · [跨机型从头实测](cross-results27.md) · [论文与本轮对照](literature27.md)
 
 [研究约定](../RESEARCH.md) · [执行计划](plan.md) · [冻结登记](registry26.md) · [实际工作记录](../logs/daily/2026-12-27.md) · [原科学自审](review26.md)
 
@@ -76,7 +76,7 @@ CPU 校验和新同父实验可并行。单卡长训、短测和外评按指纹�
 
 ## 两种额外机型的从头学习
 
-[G1 与 Franka](transfer27.md)基于[原基准的偏移与推力分层](basecases27.md)，保持原奖励与控制基准，各用 12 个父身份执行七种相同精算工作量的从头训练。对同世界原始场景逐一看丢失与改善，G1 另看失效时刻，Franka 看目标偏移。独立四路 CPU 任务在 history27 签收后推进，和 readout27 或 grip27 并行。新工作使用自身的汇总，不改旧交付表。
+[G1 与 Franka](transfer27.md)基于[原基准的偏移与推力分层](basecases27.md)，保持原奖励与控制基准，各用 12 个父身份执行七种相同精算工作量的从头训练。对同世界原始场景逐一看丢失与改善，G1 另看失效时刻，Franka 看目标偏移。[两任务结果](cross-results27.md)不足以支持原预测器转入 GPU。换位的组合近似已很接近已知分支上的最优名单，优先解决[预报与实际控制的落差](subset27.md)。本批独立汇总。
 
 ## 对事后挑选效果做纠错
 

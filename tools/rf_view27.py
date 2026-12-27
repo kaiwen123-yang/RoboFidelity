@@ -83,6 +83,25 @@ def payload():
             else:
                 z[k]={m:subset(r,"totals flips exposure success_pp") for m,r in q.items()}
         data["platform"][name]=z
+    cross=read("cross-training")
+    decomposed=read("subset")
+    if (cross["receipt_sha256"]!=decomposed["source_receipt"] or not cross["report"]["eligible"]
+            or cross["inputs"]["plan"]!=cross["verified_ledger"]["plan"]):
+        raise ValueError("cross training source")
+    data["cross"]={}
+    for robot,trial in cross["report"]["results"].items():
+        by_panel={}
+        for phase, tables in trial["scores"].items():
+            by_panel[phase]={}
+            for name,values in tables.items():
+                changes={k:dict(lost=v["lost"],gained=v["gained"],
+                           success=subset(v["success"],"estimate interval95"),
+                           unsafe=subset(v["unsafe"],"estimate interval95"))
+                         for k,v in values["comparisons"].items()
+                         if k in ("zero","ankle","periodic","stagger","fixed1","fixed2","mechanical","random")}
+                by_panel[phase][name]=dict(**subset(values,"success unsafe bins timing"),comparisons=changes)
+        data["cross"][robot]=dict(scores=by_panel,subset={age:row["mean"] for age,row in
+                                                        decomposed["rows"][robot].items()})
     later=optional("joint64")
     if later:
         data["arms"]={k:subset(x,"accepted anchor batch both fall joint_limit nonfinite strict train_s exam_s returned_s order_s")

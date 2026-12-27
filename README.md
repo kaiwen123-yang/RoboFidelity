@@ -15,7 +15,7 @@
 | **B　精算给谁** | [同一组 Go2 场景](docs/paired27.md)换成 0.4 ms 训练，末轮净损失 3,633 个成功案例。事后能挑出高误差，换一种未来仍有用的部分小得多。[连续历史和实际 PPO](docs/core27.md)中，新能量对随机有改善，未稳定胜周期。[第 256 轮的预算估值](docs/margins27.md)预计覆盖 49.66%，实测仅 29.33%。另查[预报空间](docs/forecast27.md)、[时长](docs/horizon27.md)、[等额分时训练](docs/cadence27.md)与[实际代价](docs/budget27.md) |
 | **A　必要计算怎样省** | [末段 64 轮](docs/joint64.md)中只有 2.11% 的世界动作需回退，却每拍都触发两档通用求解。[12 轮新实测](docs/core27.md)原容差下循环仅省 0.81%，10⁻⁷ 时省 29.38%，但已改变物理、训练及后续请求。还要[同输入](docs/twin27.md)与长期行为对照 |
 | **C　怎样共用一张卡** | [固定八席学习图和合并外评](docs/overnight27.md)两组各交七份，合计省 26.83%。[16 槽动态补位](docs/joint64.md)对固定波次只看末段训练省 19.16%，首序含外评省 10.31%。整卡最佳和同容量要分别比 |
-| **跨机型** | [5 ms 灵巧手](docs/handshare26.md)固定共享完成相同工作量省 27.74%，两组都未交齐四份。[2 ms 的四种布局](docs/hand-results27.md)同轨，第一组只交一份，第二组交齐四份从独立并发的 1,698.35 秒缩至固定共享的 675.77 秒。[G1 和 Franka](docs/basecases27.md)有明显的分层反例，保留原控制对手，用[七种等额分配](docs/transfer27.md)各自从头验证 |
+| **跨机型** | [5 ms 灵巧手](docs/handshare26.md)固定共享完成相同工作量省 27.74%，两组都未交齐四份。[2 ms 的四种布局](docs/hand-results27.md)同轨，第一组只交一份，第二组交齐四份从独立并发的 1,698.35 秒缩至固定共享的 675.77 秒。[G1 和 Franka 的 168 份从头训练](docs/cross-results27.md)已签收。G1 未胜踝补偿，Franka 的增益也出现在随机和反序，保留[简单对照](docs/basecases27.md) |
 
 **完整系统**　[原 V3 与独立基准](docs/anchor27.md)、[直接 24 份的强固定布局](docs/dense27.md)、[受保护的联合训练及周期对照](docs/full27.md)按同机 24 份交六份计时。[公共裁判优化](docs/prefix27.md)须提供给全部方法，不能将各段比例相乘。作业结束和发布验证分别查 [D54 接续说明](docs/handoff.md)和[本轮 Release](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227)。
 

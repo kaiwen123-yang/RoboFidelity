@@ -1,6 +1,6 @@
 # 人形与机械臂 · 同一场景下，哪些原本能做到的动作丢了
 
-[原基准](platform26.md) · [新的等预算训练](transfer27.md) · [逐例计数](../data/review27/platform-cases.json) · [指令与分层](../data/review27/platform-context.json) · [复算程序](../tools/rf_basecases27.py) · [交互页](acceleration27.html)
+[原基准](platform26.md) · [新的等预算训练](transfer27.md) · [新旧面板实测](cross-results27.md) · [逐例计数](../data/review27/platform-cases.json) · [指令与分层](../data/review27/platform-context.json) · [复算程序](../tools/rf_basecases27.py) · [交互页](acceleration27.html)
 
 **Franka 的净变化很小，掩盖了强烈的偏移依赖。G1 的失效增加，需要单独解释。** 这里重新读取 platform26 的 48 份完整 512 轮训练与两个 48 例面板。控制与学习都按同一个训练身份、场景编号和裁判输入配对。每种方法分别有 12 个起点，不把零残差控制的重复和相同场景的复测当额外独立样本。
 

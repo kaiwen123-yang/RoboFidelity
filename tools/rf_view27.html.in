@@ -148,7 +148,19 @@ footer{font-size:13px;color:var(--sub);margin:20px auto 35px}footer a{margin-rig
 <div><h3>同一场景在多少个起点上改变？</h3>
 <div class="scroll"><table><thead><tr><th>面板 / 场景</th><th>扰动量</th><th>丢失</th><th>改善</th></tr></thead><tbody id="sensitive"></tbody></table></div>
 <p class="note">依翻转次数列前八个，场景从 0 编号。案例已经看过，仅用于定位。正式验证要在独立任务上重验。</p>
-</div></div></div></section>
+</div></div></div>
+<div class="card"><h2>七种分配，512 轮后谁超过了原控制？</h2>
+<p>每种分配从头训练 12 份。每 32 拍恰有四分之一世界动作精算。上面的固定档和无学习控制也参加这次比较。下方只看末轮，每组 96 个场景，旧场景与新增场景分开。</p>
+<div class="controls"><label>机型　<select id="transferRobot"><option value="g1">G1 抗扰</option><option value="panda">Franka 抓取</option></select></label>
+<label>场景　<select id="transferSet"><option value="additional">新增两组</option><option value="previous">已有两组</option></select></label>
+<label>对手　<select id="transferRef"><option value="zero">原控制</option><option id="ankleChoice" value="ankle">仅踝补偿</option><option value="fixed1">固定 1 ms</option><option value="fixed2">固定 2 ms</option><option value="periodic">周期</option><option value="stagger">分相轮换</option><option value="mechanical">运动学</option><option value="random">随机</option></select></label></div>
+<div class="scroll"><table><thead><tr><th>方法</th><th>成功</th><th>失效</th><th>丢失 / 挽回</th><th>成功率差 / 点</th><th>失效率差 / 点</th></tr></thead><tbody id="transferRows"></tbody></table></div>
+<p class="note">每项分母 1,152。失效为该任务定义的终止。成功差为候选减对手，括号中为按两组训练身份重抽的 95% 探索区间。两个无学习对照在各身份中重复相同场景，不给两者之间估计训练区间。CPU 原生试验不计算 GPU 加速。</p>
+<div class="box"><h3 id="quadTitle"></h3><p class="note">同一窗口有 1,820 种名单，各自用同额随机的平均代理误差归一。越低越好。穷举和已知换位两列读取了所有分支结果，不能拿来在线选点。</p>
+<div class="scroll"><table><thead><tr><th>轮次</th><th>穷举最小</th><th>已知换位</th><th>预测换位</th><th>运动学</th></tr></thead><tbody id="quadRows"></tbody></table></div>
+<a href="https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/subset27.md">名单优化和预报之间，哪项还有空间 ↗</a></div>
+</div>
+</section>
 <section id="hand" hidden aria-label="灵巧手"><div class="card"><div class="between"><h2>LEAP Hand 旋转方块</h2><div class="controls"><a id="stepVideo" href="https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-dev27-20261227/hand-step27.mp4">两种步长 ↗</a><a id="video" href="https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-dev27-20261227/hand-pairs27.mp4">相同策略的不同轮次 ↗</a></div></div>
 <p>每组六份，按相邻两次通过交四份。每个检查点要求总成功至少 56/64、每面板至少 26/32、掉落至多 1 例，并满足安全条件。</p>
 <div class="controls"><select id="hstep" aria-label="手部训练步长"></select><select id="hgroup" aria-label="手部开发区组"><option value="1">第一组</option><option value="2" selected>第二组</option></select></div>
@@ -334,6 +346,23 @@ function robotView(){
 }
 ["robot","at","policy"].forEach(k=>$(k).onchange=robotView);
 robotView();
+function transferTable(){
+ const robot=$("transferRobot").value, trial=d.cross[robot], result=trial.scores[$("transferSet").value];
+ $("ankleChoice").hidden=$("ankleChoice").disabled=!result.ankle;
+ if(!result[$("transferRef").value]) $("transferRef").value="zero";
+ const ref=$("transferRef").value;
+ const names={zero:"原控制",ankle:"仅踝补偿",fixed1:"固定 1 ms",fixed2:"固定 2 ms",periodic:"周期",stagger:"分相轮换",random:"同额随机",mechanical:"运动学",energy:"自身能量",exchange:"换位收益",reverse:"逆序"};
+ put("transferRows",Object.keys(names).filter(k=>result[k]).map(k=>{
+  const a=result[k],c=a.comparisons[ref];
+  const val=x=>fmt(Math.abs(x)<.005?0:x,2), control=x=>x==="zero"||x==="ankle";
+  const diff=u=>k===ref?"对手":val(c[u].estimate)+(control(k)&&control(ref)?" · 固定对照":" ["+c[u].interval95.map(val).join(", ")+"]");
+  return row([names[k],fmt(a.success),fmt(a.unsafe),k===ref?"–":ratio(c.lost,c.gained),diff("success"),diff("unsafe")], k===ref);
+ }).join(""));
+ $("quadTitle").textContent=(robot==="g1"?"G1":"Franka")+" · 预报误差与最优名单";
+ put("quadRows",Object.entries(trial.subset).map(([age,z])=>row([age,...[z.best,z.actual_exchange,z.exchange,z.mechanical].map(x=>fmt(x,4))])).join(""));
+}
+["transferRobot","transferSet","transferRef"].forEach(k=>$(k).onchange=transferTable);
+transferTable();
 const hnames={independent:"独立",shared:"固定共享",bounded:"同容量固定",fixed:"固定",dynamic:"动态补位",capacity:"同容量固定",cap:"同容量固定",capped:"同容量固定"};
 put("hstep",Object.keys(d.hands).sort((a,b)=>a-b).map(k=>'<option value="'+k+'">训练 '+k+' ms</option>').join(""));
 put("spinShift",Object.entries(d.spin_shift).map(([u,x])=>row([u+" 轮",...x,delta(x[2]-x[1])],u==="512")).join(""));
