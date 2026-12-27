@@ -1,0 +1,125 @@
+{
+  "handshare26": {
+    "batch": "handshare26",
+    "by_stage_s": {
+      "full": 4650.716655254364,
+      "probe": 695.6007006168365
+    },
+    "gaps_s": 38.87609362602234,
+    "input_sha256": "ba854d3ec474c1a600263c54803b607da4d00ffa0df3fb68373ee63719e34635",
+    "job_count": 22,
+    "occupied_s": 5346.317355871201,
+    "samples": {
+      "full": {
+        "gpu_mean": 56.01298701298701,
+        "gpu_median": 52.0,
+        "max_gpu": 100.0,
+        "memory_max_mib": 6479.0,
+        "memory_median_mib": 1921.0,
+        "min_gpu": 0.0,
+        "samples": 77
+      },
+      "probe": {
+        "gpu_mean": 18.142857142857142,
+        "gpu_median": 0.0,
+        "max_gpu": 55.0,
+        "memory_max_mib": 2162.0,
+        "memory_median_mib": 1083.0,
+        "min_gpu": 0.0,
+        "samples": 7
+      }
+    },
+    "scope": "One-minute points with one active device owner. Reservation includes CPU checks and scoring.",
+    "source": {
+      "members": 783,
+      "plan": "e5158921af9ac99d19de7ecb422dd802c3545321c72513616293834af4cb84be",
+      "source": "52822e24bf38b6996cdb686f2a889c96b609736b",
+      "states": {
+        "done": 30
+      }
+    },
+    "span_s": 5385.193449497223
+  },
+  "long26": {
+    "batch": "long26",
+    "by_stage_s": {
+      "judge": 8743.310756921768,
+      "train": 7953.195603847504
+    },
+    "gaps_s": 45.76324129104614,
+    "input_sha256": "f08952b17a81b400f2de3f9f43c6a7c87466fe68eea9541c110c68239b6c64e2",
+    "job_count": 36,
+    "occupied_s": 16696.506360769272,
+    "samples": {
+      "judge": {
+        "gpu_mean": 81.8551724137931,
+        "gpu_median": 100.0,
+        "max_gpu": 100.0,
+        "memory_max_mib": 52901.0,
+        "memory_median_mib": 51779.0,
+        "min_gpu": 0.0,
+        "samples": 145
+      },
+      "train": {
+        "gpu_mean": 93.76515151515152,
+        "gpu_median": 91.5,
+        "max_gpu": 100.0,
+        "memory_max_mib": 3465.0,
+        "memory_median_mib": 3465.0,
+        "min_gpu": 80.0,
+        "samples": 132
+      }
+    },
+    "scope": "One-minute points with one active device owner. Reservation includes CPU checks and scoring.",
+    "source": {
+      "members": 1069,
+      "plan": "c0a9dc4e498ac60b1445889c2df868c49744eb0eec7eac787f5e13489182aacd",
+      "source": "65f7daeb80e0b51b2fe950f1c1d2705d3288cb8e",
+      "states": {
+        "done": 40
+      }
+    },
+    "span_s": 16742.269602060318
+  },
+  "resume27": {
+    "batch": "resume27",
+    "by_stage_s": {
+      "judge": 2221.2870576381683,
+      "train": 3954.6730670928955
+    },
+    "gaps_s": 56.528159618377686,
+    "input_sha256": "b5492ba7d96adfd6ede8126596054aa129e9fb9d0b27f281ee052d8fd9635e14",
+    "job_count": 22,
+    "occupied_s": 6175.960124731064,
+    "samples": {
+      "judge": {
+        "gpu_mean": 81.75675675675676,
+        "gpu_median": 100.0,
+        "max_gpu": 100.0,
+        "memory_max_mib": 52899.0,
+        "memory_median_mib": 51779.0,
+        "min_gpu": 0.0,
+        "samples": 37
+      },
+      "train": {
+        "gpu_mean": 84.0,
+        "gpu_median": 88.0,
+        "max_gpu": 98.0,
+        "memory_max_mib": 3829.0,
+        "memory_median_mib": 3357.0,
+        "min_gpu": 0.0,
+        "samples": 66
+      }
+    },
+    "scope": "One-minute points with one active device owner. Reservation includes CPU checks and scoring.",
+    "source": {
+      "members": 1175,
+      "plan": "bb5a03a9b312cb7b38a1d2eef716d4bf13ca5ced6149a6c2b5684afb754a651c",
+      "source": "109983c510b249e4e09c1e54b1413433c0bb189a",
+      "states": {
+        "done": 40
+      }
+    },
+    "span_s": 6232.4882843494415
+  }
+}

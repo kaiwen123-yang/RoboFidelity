@@ -4,7 +4,7 @@
 
 [研究目标与验收标准](RESEARCH.md) · [现在做什么](docs/plan.md) · [开发与最终验证](docs/validation.md) · [接手时怎么查](docs/handoff.md) · [每日日志](logs/daily/README.md)
 
-[交互复算页](docs/acceleration27.html) · [P1–P7 复盘](docs/overnight27.md) · [本轮研究取舍](docs/decision27.md) · [按批登记](docs/registry26.md) · [结果复算](docs/outcome27.md) · [同场景视频](docs/video27.md) · [近期论文](docs/literature27.md) · [历史核验和恢复](docs/storage27.md)
+[交互复算页](docs/acceleration27.html) · [P1–P7 复盘](docs/overnight27.md) · [本轮研究取舍](docs/decision27.md) · [按批登记](docs/registry26.md) · [设备采样](docs/utilization27.md) · [结果复算](docs/outcome27.md) · [同场景视频](docs/video27.md) · [近期论文](docs/literature27.md) · [历史核验和恢复](docs/storage27.md)
 
 ## 现在有哪些实测证据
 
