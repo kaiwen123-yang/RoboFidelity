@@ -207,7 +207,7 @@ def advance(t, net, env, noise, uniform, hi, lo, arm, selector, age):
     count = int(roster.sum())
     check(roster.shape == (32, 512) and count == expected and not p.warnings(), "request budget")
     check(arm == "periodic" or bool((roster == roster[0]).all()), "persistence")
-    check(int(p.count[1]) == count*100+(16384-count)*20, "physics accounting")
+    check(int(p.count[1]) == 10*(count*hi[1]+(16384-count)*lo[1]), "physics accounting")
     return data, dict(rollout_s=time.perf_counter()-started, selection_s=select_s,
                       mask=old.fingerprint(roster), high=count, substeps=int(p.count[1]), newton=int(p.count[0]))
 
