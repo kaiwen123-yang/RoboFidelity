@@ -50,6 +50,18 @@ def payload():
               panels=p["pairing"]["512"]["groups"], thresholds=json.loads(
               (ROOT/"config/acceleration.json").read_bytes())["quality"])
     data["forecast"]={k:v["mean"] for k,v in read("forecast")["rows"].items()}
+    matched=read("native-results")
+    details=read("native-traces")
+    physical=read("kernels-results")
+    trials=read("route-traces")
+    if (details["inputs"]!=sources["native-results"] or trials["inputs"]!=sources["kernels-results"]
+            or not matched["complete"] or not physical["complete"]):
+        raise ValueError("incomplete paired results")
+    data["devices"]={k:dict(**cost,**trials["per_order"][k]) for k,cost in trials["clock"].items()}
+    data["native"]={k:{arm:{field:subset(z[field]["versus_reference_pp"],"estimate interval95")
+                     for field in ("strict","falls")} for arm,z in rows.items()}
+                     for k,rows in matched["contrasts"].items()}
+    data["screen"]={k:subset(v,"strict falls") for k,v in details["arms"].items()}
     history=read("platform-cases")
     data["context"]=read("platform-context")["exposure"]
     if history["context"]!=sources["platform-context"]:

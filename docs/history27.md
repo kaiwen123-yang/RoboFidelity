@@ -1,6 +1,6 @@
 # 训练时钟相同，积累的接触历史相同吗
 
-[总目标](../RESEARCH.md) · [前一代分配器](exchange26.md) · [算法](../robofidelity/history27.py) · [同父试验](../tools/rf_history27.py) · [穷举验证](../tests/test_history27.py) · [登记](registry26.md)
+[终态和反例](core27.md) · [总目标](../RESEARCH.md) · [前一代分配器](exchange26.md) · [算法](../robofidelity/history27.py) · [同父试验](../tools/rf_history27.py) · [穷举验证](../tests/test_history27.py) · [登记](registry26.md)
 
 ## 要改变的选择
 

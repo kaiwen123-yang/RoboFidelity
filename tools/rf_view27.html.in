@@ -100,11 +100,23 @@ footer{font-size:13px;color:var(--sub);margin:20px auto 35px}footer a{margin-rig
 <p class="note">第一列成绩允许事后挑选。第二列把检验轨迹完全排除，四条全用于选取时已没有独立检验。模拟多条未来也有费用，不能直接计入线上节时。</p>
 </div></div><p id="forecastNote"></p>
 <p class="note">16 个开发父身份，各自 512 世界，每个年龄对应同一组身份。留一拟合用其余 15 个父身份训练。此处没有使用最终留出任务，也没有重新训练策略。<a href="https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/forecast27.md">计算公式与适用范围 ↗</a></p>
+</div>
+<div class="card">
+<div class="between"><h2>真做 20 次 PPO 后，停走表现如何？</h2>
+<label>比较对手　<select id="baseArm"><option value="periodic">周期</option><option value="random">等额随机</option><option value="event">接触事件</option><option value="oldenergy">旧能量</option><option value="energy">连续历史能量</option></select></label></div>
+<p class="note">另一组 24 个父身份，从第 448 轮起。CPU 原生小面板，两个优化置乱。严格率越高越好，跌倒率越低越好。括号内为按父身份重抽的 95% 探索区间。</p>
+<div class="scroll"><table><thead><tr><th>方法</th><th>成功 / 2,880</th><th>跌倒 / 3,456</th><th>严格率差 / 点</th><th>跌倒率差 / 点</th></tr></thead><tbody id="nativeResult"></tbody></table></div>
+<p class="note">每个起点先合并两个优化顺序。原生小面板与上方误差标签来自不同的测试流程，不能视为同一次实验。<a href="https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/core27.md">实验与逐例核对 ↗</a></p>
 </div></section>
 <section id="relay" hidden aria-label="末段对照"><div class="card"><h2>从同一批第 448 轮权重再训练 64 轮</h2><p>24 个开发起点，仿真重新开局。有真实末轮考试，缺少这次新训练的相邻两次确认。这里的秒数不能代替从头交六份的时间。</p>
 <div id="layout" class="box"></div><div id="methodArea" hidden><div class="controls"><label for="order">排列方式</label><select id="order"><option value="0">末轮通过多的在前</option><option value="1">严格成功多的在前</option><option value="2">跌倒少的在前</option><option value="3">首序返回早的在前</option></select></div>
 <div class="scroll"><table><thead><tr><th>方法</th><th>末轮通过</th><th>原通过者保持</th><th>严格 / 23,040</th><th>跌倒 / 27,648</th><th>首序训练 / s</th><th>首序返回 / s</th></tr></thead><tbody id="methods"></tbody></table></div>
 <p class="note">分两批测量。训练列为内部计时，返回列到首序外评返回。反序复测用于核对轨迹和次序效应，不增加独立样本数。</p></div>
+</div>
+<div class="card"><h2>另做 12 轮，究竟是容量还是容差省了时间？</h2>
+<p>24 份开发策略，0.2 与 1 ms 分档。换重算容量保留数值结果，放宽求解容差则第一轮便出现分歧。两组测试只比较短段费用。</p>
+<div class="scroll"><table><thead><tr><th>容差与回退容量</th><th>首序循环 / s</th><th>反序循环 / s</th><th>通用启动</th><th>填充位置</th><th>循环节时</th><th>含初始化节时</th></tr></thead><tbody id="kernelTable"></tbody></table></div>
+<p class="note">节时按两序时长合计，相对全通用。计数为每个顺序的工作量。虽然两序 10⁻⁷ 都更快，改变数值方案后仍要独立验证长期控制。当前没有给此项同质量交付信用。</p>
 </div></section>
 <section id="robots" hidden aria-label="G1 和 Franka 对照"><div class="card">
 <h2>另两种机器人，学习超过原控制了吗？</h2>
@@ -236,6 +248,19 @@ function forecast(){
 }
 ["agePred","lowPred","quotaPred"].forEach(k=>$(k).onchange=forecast);
 forecast();
+function screenTable(){
+  const opponent=$("baseArm").value, q=d.native[opponent];
+  const labels={high:"全精",low:"全粗",periodic:"周期",random:"等额随机",event:"接触事件",physical:"运动学",oldenergy:"旧能量",oldexchange:"旧换位",energy:"连续历史能量",metric:"含 Adam 度量"};
+  put("nativeResult",Object.entries(labels).map(([name,label])=>{
+    const printSwitch=k=>name===opponent?"基准":fmt(q[name][k].estimate,2)+" ["+q[name][k].interval95.map(v=>fmt(v,2)).join(", ")+"]";
+    return row([label,fmt(d.screen[name].strict),fmt(d.screen[name].falls),printSwitch("strict"),printSwitch("falls")],opponent===name)
+  }).join(""));
+}
+$("baseArm").onchange=screenTable;screenTable();
+put("kernelTable",Object.entries({general:"全通用","strict-small":"10⁻⁸ · 128","strict-two":"10⁻⁸ · 128 + 512","seven-small":"10⁻⁷ · 128","seven-two":"10⁻⁷ · 128 + 512"}).map(([k,label])=>{
+  const x=d.devices[k];
+  return row([label,...x.loop_s.map(n=>fmt(n,3)),fmt(x.launches),fmt(x.padding),pct(1-x.over_general.loop_s),pct(1-x.over_general.seconds)],k==="seven-small")
+}).join(""));
 const methodNames={mj02:"官方全精",mj04:"官方 0.4 ms",mj10:"官方 1 ms",exchange:"换位收益",noC:"换位 · 固定波次",noA:"换位 · 全通用",energy:"能量",physical:"物理",periodic:"周期",random:"随机",event:"接触事件",high:"自研全精",low:"自研全粗",exchange04:"换位 0.4 ms",periodic04:"周期 0.4 ms",random04:"随机 0.4 ms"};
 function methods(){
   if(!d.arms){$("layout").textContent="暂未收录完整末轮复算。";return}

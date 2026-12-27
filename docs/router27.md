@@ -1,6 +1,6 @@
 # 少量重算能否只支付一次启动费
 
-[目标](../RESEARCH.md) · [原保护机制](bridge26.md) · [已有反例](overnight27.md) · [实现](../robofidelity/router27.py) · [任务](../tools/rf_route27.py) · [测试](../tests/test_route27.py) · [登记](registry26.md)
+[终态及适用范围](core27.md) · [目标](../RESEARCH.md) · [原保护机制](bridge26.md) · [已有反例](overnight27.md) · [实现](../robofidelity/router27.py) · [任务](../tools/rf_route27.py) · [测试](../tests/test_route27.py) · [登记](registry26.md)
 
 **要决定 A 在什么条件下值得进入从头训练。** 现行 Go2 专核按每份 512 个世界中的 128 个高档请求和 384 个低档请求分工，无法安全覆盖的世界从动作前原状态重算。前批两档合计可能每拍都要重算。改动分成两件事，独立验收。
 

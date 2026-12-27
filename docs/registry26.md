@@ -2,7 +2,7 @@
 
 [执行边界](plan.md) · [现场及故障恢复](handoff.md) · [每日进展](../logs/daily/README.md) · [新论文](literature27.md) · [27 日发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227) · [26 日发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev26-20261226) · [前身和建仓后历史](history/origins26.md)
 
-[本轮取舍](decision27.md) · [两序复算](overnight27.md) · [自动交付表](outcome27.md) · [末段补测结项](joint64.md) · [手部两组结项](hand-results27.md) · [补发与按路径恢复](storage27.md)
+[本轮取舍](decision27.md) · [两序复算](overnight27.md) · [自动交付表](outcome27.md) · [末段补测结项](joint64.md) · [手部两组结项](hand-results27.md) · [分配与求解结果](core27.md) · [补发与按路径恢复](storage27.md)
 
 每行是一份独立冻结计划，任务数包含校验、拟合、运行和比较，不能当作独立训练数。第一列链接到协议，最后一列为完整登记，内含来源提交、计划 SHA-256 和每项输入。动态计数只在带日期日志和机器现场更新。GPU 在上游签收的计划指纹匹配且空闲后接手。CPU 另看本批作业的依赖和每批并行上限。
 
