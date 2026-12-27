@@ -49,6 +49,7 @@ def payload():
               scope=common["exact_02"], sources=sources, old_final=common["coarser_04"],
               panels=p["pairing"]["512"]["groups"], thresholds=json.loads(
               (ROOT/"config/acceleration.json").read_bytes())["quality"])
+    data["forecast"]={k:v["mean"] for k,v in read("forecast")["rows"].items()}
     later=optional("joint64")
     if later:
         data["arms"]={k:subset(x,"accepted anchor batch both fall joint_limit nonfinite strict train_s exam_s returned_s order_s")

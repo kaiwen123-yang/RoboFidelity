@@ -82,6 +82,7 @@ class Results(unittest.TestCase):
         self.assertEqual(len(data["actors"]),48)
         self.assertEqual(len(data["ages"]),8)
         self.assertEqual(len(data["arms"]),16)
+        self.assertEqual(len(data["forecast"]),18)
         self.assertEqual(set(data["clock"]),{"1","2"})
         self.assertNotIn(b"<script src",view.render())
         self.assertNotIn(b"fetch(",view.render())

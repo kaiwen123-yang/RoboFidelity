@@ -1,6 +1,6 @@
 # 为什么看完轨迹能挑到 86%，真正提前挑只有约 35%
 
-[早期换位协议](exchange26.md) · [四次续采的原始包](https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-dev26-20261226/exchange26-71fc94e9d8f7.zip) · [数字和逐身份记录](../data/review27/forecast.json) · [数学程序](../robofidelity/forecast27.py) · [原数据复算](../tools/rf_forecast27.py)
+[早期换位协议](exchange26.md) · [交互对照](acceleration27.html) · [真实连续历史的时长检验](horizon27.md) · [四次续采的原始包](https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-dev26-20261226/exchange26-71fc94e9d8f7.zip) · [数字和逐身份记录](../data/review27/forecast.json) · [数学程序](../robofidelity/forecast27.py) · [原数据复算](../tools/rf_forecast27.py)
 
 **可事先分配的计算，取决于相同状态换一种未来之后还值得做什么。** 在 448 轮、低档 1 ms 的早期开发样本，事后看完整 32 拍再取误差能量最高的四分之一，覆盖 86.01%。拿三条后续轨迹估计哪批世界敏感，另用第四条检验，降到 34.99%。只读本拍信息、按训练身份逐个留出的能量模型为 35.12%。结果说明事后好选和事前好选要分开。没有证明模型已到最优，也没有证明这里的梯度指标能改善控制。
 

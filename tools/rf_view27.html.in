@@ -38,6 +38,7 @@ footer{font-size:13px;color:var(--sub);margin:20px auto 35px}footer a{margin-rig
 <button data-page="cost" aria-pressed="true">交付时间</button>
 <button data-page="cases" aria-pressed="false">失败归因</button>
 <button data-page="ids" aria-pressed="false">48 份策略</button>
+<button data-page="predict" aria-pressed="false">精算分配</button>
 <button data-page="relay" aria-pressed="false">末段对照</button>
 <button data-page="hand" aria-pressed="false">灵巧手</button>
 </nav>
@@ -81,6 +82,23 @@ footer{font-size:13px;color:var(--sub);margin:20px auto 35px}footer a{margin-rig
 <div class="controls"><select id="filter" aria-label="按开发区组筛选"><option value="0">两个区组</option><option value="1">第一组</option><option value="2">第二组</option></select>
 <select id="sequence" aria-label="排序"><option value="0">按身份编号</option><option value="1" selected>损失最大优先</option><option value="2">改善最大优先</option></select></div>
 <div id="shortPerson" class="mobile-sample" aria-live="polite"></div><div class="split"><div id="roster" class="people"></div><div class="box" id="person" aria-live="polite"></div></div>
+</div></section>
+<section id="predict" hidden aria-label="精算分配的可预报性">
+<div class="card">
+<h2>未来换一遍，这份名单还有多大用？</h2>
+<p>固定一个起点和第一拍动作，独立生成四条后续轨迹。分数反映所选世界占整批末层梯度误差能量的比例。能量集中不等于真的改善控制。</p>
+<div class="controls">
+<label for="agePred">训练年龄</label><select id="agePred"><option>64</option><option>256</option><option selected>448</option></select>
+<label for="lowPred">低档</label><select id="lowPred"><option value="4">0.4 ms</option><option value="10" selected>1 ms</option></select>
+<label for="quotaPred">精算名额</label><select id="quotaPred"><option>64</option><option selected>128</option><option>256</option></select>
+</div>
+<div id="forecastStats" class="stats"></div></div>
+<div class="card"><div class="split"><div><h2>用不同信息选同样数量的世界</h2><p class="note">同一状态内按编号稳定排序。高档为 0.2 ms。</p><div id="selectedBars"></div></div>
+<div class="box"><h3>选取和检验的轨迹是否重合</h3>
+<div class="scroll"><table><thead><tr><th>选取时使用</th><th>用原轨迹检验</th><th>另用其余轨迹</th></tr></thead><tbody id="inout"></tbody></table></div>
+<p class="note">第一列成绩允许事后挑选。第二列把检验轨迹完全排除，四条全用于选取时已没有独立检验。模拟多条未来也有费用，不能直接计入线上节时。</p>
+</div></div><p id="forecastNote"></p>
+<p class="note">16 个开发父身份，各自 512 世界，每个年龄对应同一组身份。留一拟合用其余 15 个父身份训练。此处没有使用最终留出任务，也没有重新训练策略。<a href="https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/forecast27.md">计算公式与适用范围 ↗</a></p>
 </div></section>
 <section id="relay" hidden aria-label="末段对照"><div class="card"><h2>从同一批第 448 轮权重再训练 64 轮</h2><p>24 个开发起点，仿真重新开局。有真实末轮考试，缺少这次新训练的相邻两次确认。这里的秒数不能代替从头交六份的时间。</p>
 <div id="layout" class="box"></div><div id="methodArea" hidden><div class="controls"><label for="order">排列方式</label><select id="order"><option value="0">末轮通过多的在前</option><option value="1">严格成功多的在前</option><option value="2">跌倒少的在前</option><option value="3">首序返回早的在前</option></select></div>
@@ -182,6 +200,20 @@ function roster(){
   person(list[0][0]);
 }
 $("filter").onchange=$("sequence").onchange=roster;roster();
+function forecast(){
+  const key=["agePred","lowPred","quotaPred"].map(k=>$(k).value).join("-");
+  const m=d.forecast[key], a=m.selected;
+  put("forecastStats",stat("事后挑选",pct(m.in_sample[0]),"选取与检验用同一条轨迹")+
+    stat("用另三条估计",pct(m.cross[2]),"在完全分开的第四条上检验")+
+    stat("当拍能量预测",pct(a.energy),"预先选 "+m.k+" / "+m.n+" 个世界"));
+  put("inout",m.in_sample.map((v,i)=>row([(i+1)+" 条",pct(v),pct(m.cross[i])],i===2)).join(""));
+  const methods=[["均匀随机",m.random,"s4"],["运动学",a.physical,"s3"],["接触事件",a.event,"s3"],["留一能量",a.energy,"s0"],["留一换位",a.exchange,"s0"],["另三条估计",m.cross[2],"s2"],["事后挑选",m.in_sample[0],"red"]];
+  put("selectedBars",methods.map(([key,v,color])=>'<div class="barline"><span>'+key+'</span><div class="rail"><i class="'+color+'" style="width:'+100*v+'%"></i></div><b>'+pct(v,1)+'</b></div>').join(""));
+  const diff=100*(a.energy-m.random);
+  $("forecastNote").textContent="能量预测相对随机"+(diff>=0?"多":"少")+"覆盖 "+fmt(Math.abs(diff),2)+" 个百分点。这一差值没有计入预测成本、求解回退和后续学习。";
+}
+["agePred","lowPred","quotaPred"].forEach(k=>$(k).onchange=forecast);
+forecast();
 const methodNames={mj02:"官方全精",mj04:"官方 0.4 ms",mj10:"官方 1 ms",exchange:"换位收益",noC:"换位 · 固定波次",noA:"换位 · 全通用",energy:"能量",physical:"物理",periodic:"周期",random:"随机",event:"接触事件",high:"自研全精",low:"自研全粗",exchange04:"换位 0.4 ms",periodic04:"周期 0.4 ms",random04:"随机 0.4 ms"};
 function methods(){
   if(!d.arms){$("layout").textContent="暂未收录完整末轮复算。";return}
@@ -198,7 +230,7 @@ function methods(){
   put("methods",Object.entries(d.arms).sort(([,a],[,b])=>field(a)-field(b)||a.returned_s-b.returned_s).map(([k,x])=>row([methodNames[k]||k,x.accepted.length,ratio(x.both.length,x.anchor.length),fmt(x.strict),fmt(x.fall),fmt(x.train_s,1),fmt(x.returned_s,1)],k==="exchange")).join(""));
 }
 $("order").onchange=methods;methods();
-const hnames={independent:"独立",shared:"固定共享",bounded:"同容量固定",fixed:"固定",dynamic:"动态补位",capacity:"同容量固定",cap:"同容量固定"};
+const hnames={independent:"独立",shared:"固定共享",bounded:"同容量固定",fixed:"固定",dynamic:"动态补位",capacity:"同容量固定",cap:"同容量固定",capped:"同容量固定"};
 put("hstep",Object.keys(d.hands).sort((a,b)=>b-a).map(k=>'<option value="'+k+'">训练 '+k+' ms</option>').join(""));
 function hands(){
   const series=d.hands[$("hstep").value],base="train-"+$("hgroup").value+"-";
