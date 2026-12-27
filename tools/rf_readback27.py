@@ -60,7 +60,7 @@ def summarize(items):
     return dict(counts=counts,expanded=sizes,member_digest=hashlib.sha256(payload).hexdigest())
 
 
-def inspect(stream,name):
+def inspect(stream,name,decoder=None):
     """All regular member bytes. Zip CRC and any available SHA-256 member catalogue are independent checks."""
     stream.seek(0)
     entries={}
@@ -91,20 +91,27 @@ def inspect(stream,name):
                     validated+=1
     elif name.endswith(".zst"):
         stream.seek(0)
-        with subprocess.Popen(["zstd","-dqc"],stdin=stream,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL) as p:
+        def unpack(pipe):
+            nonlocal nonregular
             if name.endswith(".tar.zst"):
-                with tarfile.open(fileobj=p.stdout,mode="r|") as tar:
+                with tarfile.open(fileobj=pipe,mode="r|") as tar:
                     for ent in tar:
                         if not ent.isfile():
                             nonregular+=1
                             continue
                         with tar.extractfile(ent) as f:
                             take(ent.name,f,ent.size)
-                for chunk in iter(lambda:p.stdout.read(CHUNK),b""):
+                for chunk in iter(lambda:pipe.read(CHUNK),b""):
                     pass
             else:
-                take(name[:-4],p.stdout,None)
-            check(p.wait()==0,"zstd stream")
+                take(name[:-4],pipe,None)
+        if decoder is None:
+            with subprocess.Popen(["zstd","-dqc"],stdin=stream,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL) as p:
+                unpack(p.stdout)
+                check(p.wait()==0,"zstd stream")
+        else:
+            with decoder(stream) as pipe:
+                unpack(pipe)
     else:
         if name.endswith(".json"):
             json.load(stream)
