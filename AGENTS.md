@@ -26,6 +26,8 @@
 
 **自审后负责人重新授权推进原版。** 先读[自审结论](docs/review26.md)和[联合验证顺序](docs/integration26.md)。原有任务不重发。新增任务必须与旧批分开登记，以[清单](docs/registry26.md)和各自回执为准。分配、必要求解与共享在同一训练中对照，保留最强简单对手。
 
+[逐场景核验与时间上限](docs/paired27.md)　先区分成功翻转和两边都失败的换类，再按同一人数核对实际时间。公共裁判优化须同样开放给各方。
+
 ## 每次先做什么
 
 1. 用 `git rev-parse --show-toplevel`、`git status -sb`、`git log -1 --oneline` 确认工作区和他人改动。先读 [RESEARCH.md](RESEARCH.md)、[验收配置](config/acceleration.json)、[当前计划](docs/plan.md)和[最近日志](logs/daily/README.md)。

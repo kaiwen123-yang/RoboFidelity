@@ -2,6 +2,8 @@
 
 **交接目标。** 将可预测的学习收益、自主 CUDA 求解和独立训练的动态共享统一到同质量交付用时上。先看[研究定位](../RESEARCH.md)、[验收配置](../config/acceleration.json)、[当前计划](plan.md)、[最近日志](../logs/daily/README.md)、[首页](../README.md)和[验证设计](validation.md)。每次先说清要省掉什么时间、对照是谁、质量和复现约束是什么。
 
+[逐场景核验与时间上限](paired27.md)　先区分成功翻转和两边都失败的换类，再按同一人数核对实际时间。公共裁判优化须同样开放给各方。
+
 ## 先读 12 月 27 日已签发的工作
 
 [复盘](overnight27.md) · [研究决定](decision27.md) · [登记](registry26.md) · [按批汇总](outcome27.md) · [历史权重恢复](storage27.md)

@@ -2,6 +2,8 @@
 
 [研究目标与验收标准](../RESEARCH.md) · [分阶段验证](validation.md) · [现场怎么查](handoff.md) · [带时间的进度](../logs/daily/README.md) · [证据复盘](acceleration-audit22.md)
 
+[逐场景核验与时间上限](paired27.md)　先区分成功翻转和两边都失败的换类，再按同一人数核对实际时间。公共裁判优化须同样开放给各方。
+
 ## 12 月 27 日 · 已登记的 GPU 和 CPU 队列
 
 [复算和研究取舍](decision27.md) · [上一轮终态与七个问题](overnight27.md) · [登记与指纹](registry26.md) · [发布件](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227)

@@ -1,6 +1,6 @@
 # 从零时刻到考完 · 长训练复算与七个研究问题
 
-[研究目标](../RESEARCH.md) · [历史路线和负结果](history/origins26.md) · [自审](review26.md) · [本轮取舍](decision27.md) · [完整复算表](../data/review27/overnight.json) · [程序](../tools/rf_review27.py) · [输入发布件](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev26-20261226)
+[研究目标](../RESEARCH.md) · [历史路线和负结果](history/origins26.md) · [自审](review26.md) · [本轮取舍](decision27.md) · [完整复算表](../data/review27/overnight.json) · [同一场景的成功与失败翻转](paired27.md) · [程序](../tools/rf_review27.py) · [输入发布件](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev26-20261226)
 
 **已经可以保留两项工程结果。** 同一个 Go2 算法在 48 份训练上换成学习图与合并评测，两个开发区组的等人数交付合计节时 26.83%。另一种多接触机器人 LEAP Hand 上，固定合批完整工作量节时 27.74%，但两个区组均未交四份。前者比较的是固定方案的两个实现，后者只有工作量收益。要争取的目标仍是完整系统同质量交付。
 

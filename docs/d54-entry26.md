@@ -4,6 +4,8 @@
 
 [原版新任务](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/decision27.md) · [独立复算](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/outcome27.md) · [历史数据](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/storage27.md)
 
+[逐场景核验与时间上限](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/paired27.md)　先区分成功翻转和两边都失败的换类，再按同一人数核对实际时间。公共裁判优化须同样开放给各方。
+
 **D54 原版设备顺序**　resume27 → palm27 → route27 → anchor27 → budget27 → full27 → single27。旧 relay26 的写入失败与新比较分别记录。Go2 从头按 24 份交 6 份，手部按每组 6 份交 4 份。另起回合的末段结果、固定工作量和从头交齐的时间分开。
 
 **CPU 主顺序**　history27 → readout27 → grip27。少量前置校验可并行。budget27 还要等 history27 的拟合和 route27 的实测。outcome27 只读各自终态，产出交付表。暂停六个旧所有者，无日期截止。
