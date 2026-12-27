@@ -1,6 +1,6 @@
 # G1 与 Franka · 168 份从头 PPO 的实际价值
 
-[研究目标](../RESEARCH.md) · [冻结设计](transfer27.md) · [区分组合误差与预报误差](subset27.md) · [交互复算](acceleration27.html) · [逐训练身份和场景组](../data/review27/cross-training.json) · [逐身份分解](../data/review27/subset.json) · [原始发布包](https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-dev27-20261227/transfer27-1b32babeb343.zip)
+[研究目标](../RESEARCH.md) · [冻结设计](transfer27.md) · [区分组合误差与预报误差](subset27.md) · [交互复算](acceleration27.html) · [逐拍回放](cross-video27.md) · [逐训练身份和场景组](../data/review27/cross-training.json) · [逐身份分解](../data/review27/subset.json) · [原始发布包](https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-dev27-20261227/transfer27-1b32babeb343.zip)
 
 **暂不将两种任务上的预测分配升级为 GPU 训练候选。** G1 中，按预报换位收益选择的方案在七种混合训练中成功次数最多，但在新旧场景都输给了不用学习的踝补偿。Franka 中，新增开发场景上的学习增益明显，却也出现在同额随机和反向选择中。优先保留简单方案，继续检验什么时候需要精算。
 

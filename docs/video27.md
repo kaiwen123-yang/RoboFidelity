@@ -1,5 +1,7 @@
 # 同场景下的旋转、掉落与握持
 
+另见[G1 抗扰与 Franka 抓取的四组并排回放](cross-video27.md)。
+
 [15 秒并排回放](https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-dev27-20261227/hand-pairs27.mp4) · [逐帧状态](https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-dev27-20261227/hand-pairs27-poses.npz) · [评分、身份与摘要](../data/review27/video.json) · [生成程序](../tools/rf_pairvideo27.py) · [原手部试验](handshare26.md) · [两序结论](overnight27.md)
 
 每一对使用同一策略身份、同一评测场景，不同训练轮次。来自六份同卡固定共享训练，训练步长 5 ms，控制周期 50 ms。加载原始 GPU 训练权重，再在 1 ms 原生 MuJoCo 独立复算。两侧的手指和方块按保存的关节、刚体位姿和速度逐帧绘制。每个例子播放 5 秒，失败后固定最后一帧，保留失败时间。没有插入推测动作。右上角 I、M、R、T 是食指、中指、无名指和拇指在控制采样时刻的接触位。底部接触变化和末段握持连续拍数右边是该项最低要求。

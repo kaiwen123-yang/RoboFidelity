@@ -92,3 +92,7 @@ python -B handoff26/tools/rf_restore27.py palm27/runs/train-1-independent/p0/269
 ~~~sh
 python -B handoff26/tools/rf_restore27.py route27/runs/restore-seven/waves/policies/2319025/update-000452.pt --source .
 ~~~
+
+## 人形与抓取的复核
+
+[transfer27](cross-results27.md)原包经完整读回，训练权重 672 件内容均不同。原始检查点、起点、已签收的逐例判分、拟合器和请求掩码均保留。[四组回放](cross-video27.md)独立发布逐拍位姿与静音成片，两个中转文件在核验整件发布内容和没有在用引用后移除。位姿包可直接配合[判分记录](../data/review27/cross-video.json)重画。视频的案例选择和完整轨迹复核两者有重合，不产生额外独立样本。

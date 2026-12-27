@@ -28,7 +28,7 @@
 
 [逐场景核验与时间上限](docs/paired27.md) · [末段联合结果](docs/joint64.md) · [交互复算页](docs/acceleration27.html) · [人形与机械臂的分层反例](docs/basecases27.md) · [手部交四份对照](docs/hand-results27.md) · [选点及求解结果](docs/core27.md)
 
-[G1 和 Franka 的从头结果](docs/cross-results27.md)已签收。当前预测器没有稳定胜过简单对照，两种任务暂不晋级 GPU 动态分配。
+[G1 和 Franka 的从头结果](docs/cross-results27.md)已签收。当前预测器没有稳定胜过简单对照，两种任务暂不晋级 GPU 动态分配。另核对[逐例时点与回放](docs/cross-video27.md)，不能把看见预警算作增算有益。
 
 history27、route27 已签收。[名额估值复核](docs/margins27.md)显示第 256 轮大幅高估覆盖。原定价保留作对照。连续历史能量未稳定胜周期，原方案的 10⁻⁷ 和 128 槽仅获数值近似开发准入，真实训练交付仍需检验。
 

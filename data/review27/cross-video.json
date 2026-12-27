@@ -1,0 +1,148 @@
+{
+  "action_ms": 20,
+  "bytes": 2372570,
+  "fps": 25,
+  "freeze_frames": 25,
+  "full_readback": true,
+  "name": "cross-control27.mp4",
+  "native_ms": 1,
+  "pairs": [
+    {
+      "checkpoint": "ae34d94144ef2515eb70ffe3ac34898e6c0a6656736654e66f6f437997c705d8",
+      "control": "ankle",
+      "index": 1,
+      "pair": [
+        {
+          "first_failure": -1,
+          "hold": 125,
+          "last10_min_height_m": 0.7825905084609985,
+          "max_drift_m": 0.06375937908887863,
+          "min_up": 0.9942697286605835,
+          "panel_success": 33,
+          "passed": true
+        },
+        {
+          "first_failure": 116,
+          "hold": 0,
+          "last10_min_height_m": 0.31822317838668823,
+          "max_drift_m": 0.7822167277336121,
+          "min_up": 0.3276113271713257,
+          "panel_success": 27,
+          "passed": false
+        }
+      ],
+      "panel": 2729101,
+      "robot": "g1",
+      "seed": 2651001,
+      "strength": 98.15753936767578
+    },
+    {
+      "checkpoint": "ae34d94144ef2515eb70ffe3ac34898e6c0a6656736654e66f6f437997c705d8",
+      "control": "ankle",
+      "index": 27,
+      "pair": [
+        {
+          "first_failure": 99,
+          "hold": 0,
+          "last10_min_height_m": 0.09923909604549408,
+          "max_drift_m": 0.9843157529830933,
+          "min_up": -0.1222224235534668,
+          "panel_success": 30,
+          "passed": false
+        },
+        {
+          "first_failure": -1,
+          "hold": 125,
+          "last10_min_height_m": 0.7832787036895752,
+          "max_drift_m": 0.055986594408750534,
+          "min_up": 0.9982641935348511,
+          "panel_success": 28,
+          "passed": true
+        }
+      ],
+      "panel": 2729102,
+      "robot": "g1",
+      "seed": 2651001,
+      "strength": 99.7699966430664
+    },
+    {
+      "checkpoint": "cd9dc03b4a406dc7ed52b151c39a2094bbbadb3387ec538af19dfdd12b55acff",
+      "control": "zero",
+      "index": 8,
+      "pair": [
+        {
+          "both": 0,
+          "first_both": null,
+          "first_failure": -1,
+          "hold": 0,
+          "last10_min_height_m": 0.019938798621296883,
+          "max_height_m": 0.03618232533335686,
+          "panel_success": 27,
+          "passed": false
+        },
+        {
+          "both": 77,
+          "first_both": 3,
+          "first_failure": -1,
+          "hold": 48,
+          "last10_min_height_m": 0.1534065306186676,
+          "max_height_m": 0.15543539822101593,
+          "panel_success": 30,
+          "passed": true
+        }
+      ],
+      "panel": 2729101,
+      "robot": "panda",
+      "seed": 2651001,
+      "strength": 19.25017738342285
+    },
+    {
+      "checkpoint": "cd9dc03b4a406dc7ed52b151c39a2094bbbadb3387ec538af19dfdd12b55acff",
+      "control": "zero",
+      "index": 14,
+      "pair": [
+        {
+          "both": 77,
+          "first_both": 3,
+          "first_failure": -1,
+          "hold": 39,
+          "last10_min_height_m": 0.12146547436714172,
+          "max_height_m": 0.12394136190414429,
+          "panel_success": 27,
+          "passed": true
+        },
+        {
+          "both": 0,
+          "first_both": null,
+          "first_failure": -1,
+          "hold": 0,
+          "last10_min_height_m": 0.029938798397779465,
+          "max_height_m": 0.034486424177885056,
+          "panel_success": 30,
+          "passed": false
+        }
+      ],
+      "panel": 2729101,
+      "robot": "panda",
+      "seed": 2651001,
+      "strength": 28.47403335571289
+    }
+  ],
+  "plan": "1b32babeb34387f8f8682bdb87dc4fdfc6c87763db467eb5c20f478c5d526d7d",
+  "poses": "93c8536d9c99735d9500161cfa37a34216dad6fe5f43ad690cea9cc3f8e492e8",
+  "poses_asset": 953027662,
+  "release": "rf-dev27-20261227",
+  "scope": "Post-hoc transitions. Exact native panels. Display geometry only. No delivery credit.",
+  "sha256": "e1aa6a819e92d9237ad8c9676af9dc72458b6691970aea793a79dbcd3e908745",
+  "sha256_asset": 953027269,
+  "simulation": true,
+  "stream": {
+    "codec_type": "video",
+    "duration": "20.400000",
+    "height": 936,
+    "nb_read_frames": "510",
+    "r_frame_rate": "25/1",
+    "width": 1536
+  },
+  "verified_cases": 384
+}
