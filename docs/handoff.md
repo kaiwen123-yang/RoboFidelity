@@ -2,6 +2,8 @@
 
 **12 月 27 日接续。** 按[新一轮复算和取舍](decision27.md)补齐 Go2 原联合试验。只接收[另行登记](registry26.md)的批次，保留原失败和阻塞。上次原版的终态与本轮补测查[当日日志](../logs/daily/2026-12-27.md)。
 
+history27　CPU 16 槽与卡内作业并行，保留 long23 两组 tile02 父策略、exchange26 旧拟合和 next22/lib。三年龄标定，末段 20 轮独立分支，72 场景只供诊断。
+
 resume27　从 handshare26 的空卡与签收接手。先复核 relay26 已发布的轨迹和父权重，只执行原缺项。旧失败的 seconds 与新比较的 inside_pair_s 分开，原 448 轮后另起回合。
 
 **交接目标。** 将可预测的学习收益、自主 CUDA 求解和独立训练的动态共享统一到同质量交付用时上。先看[研究定位](../RESEARCH.md)、[验收配置](../config/acceleration.json)、[当前计划](plan.md)、[最近日志](../logs/daily/README.md)、[首页](../README.md)和[验证设计](validation.md)。每次先说清要省掉什么时间、对照是谁、质量和复现约束是什么。

@@ -120,7 +120,7 @@
     "execution_plan": "docs/plan.md",
     "handoff": "docs/handoff.md",
     "dated_status": "logs/daily/README.md",
-    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26", "handgpu26", "residual26", "mechanism26", "e26", "long26", "tenure26", "exchange26", "relay26", "handshare26", "resume27"],
+    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26", "handgpu26", "residual26", "mechanism26", "e26", "long26", "tenure26", "exchange26", "relay26", "handshare26", "resume27", "history27"],
     "development_resumed": "2026-12-26",
     "self_review": "docs/review26.md",
     "integration": "docs/integration26.md",
@@ -139,6 +139,25 @@
     "no_auto_promotion": true,
     "deadline": null,
     "registered": {
+      "history27": {
+        "source": "docs/history27.md",
+        "device": "CPU",
+        "calibration": 48,
+        "fit": 3,
+        "validation": 24,
+        "train": 480,
+        "screen": 480,
+        "pair": 48,
+        "points": [
+          64,
+          256,
+          448
+        ],
+        "updates": 20,
+        "parents": 24,
+        "orders": 2,
+        "formal": false
+      },
       "resume27": {
         "source": "docs/decision27.md",
         "after": "handshare26",

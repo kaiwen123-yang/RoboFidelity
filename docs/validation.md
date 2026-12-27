@@ -2,6 +2,8 @@
 
 **12 月 27 日接续。** 按[新一轮复算和取舍](decision27.md)补齐 Go2 原联合试验。只接收[另行登记](registry26.md)的批次，保留原失败和阻塞。上次原版的终态与本轮补测查[当日日志](../logs/daily/2026-12-27.md)。
 
+history27　CPU 16 槽与卡内作业并行，保留 long23 两组 tile02 父策略、exchange26 旧拟合和 next22/lib。三年龄标定，末段 20 轮独立分支，72 场景只供诊断。
+
 resume27　从 handshare26 的空卡与签收接手。先复核 relay26 已发布的轨迹和父权重，只执行原缺项。旧失败的 seconds 与新比较的 inside_pair_s 分开，原 448 轮后另起回合。
 
 [科学问题与三项创新](../RESEARCH.md) · [执行权限与队列](plan.md) · [接续检查](handoff.md) · [租时估算依据](../logs/daily/2026-12-24.md)
