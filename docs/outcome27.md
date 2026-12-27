@@ -29,3 +29,16 @@ python -B tools/rf_outcome27.py delivery INPUT NEW-DELIVERY.json
 ~~~
 
 若以 26 日的旧回执诊断为起点，另见[上游复算](overnight27.md)和[单文件恢复](storage27.md)。[直接 24 份的原 V3 复测](dense27.md)另有 dense27/runs/report/delivery.txt，核对全部直接分母。后续[评测复用试验](prefix27.md)使用自身的 report 汇总，不改变本表中的任何计时。
+
+## 两组四路 CPU 试验的独立回读
+
+[跨机型训练](transfer27.md)和[Go2 续采](horizon27.md)各自生成 report，超出原来十项汇总的范围。用 [rf_branches27.py](../tools/rf_branches27.py) 在另一个有 NumPy 的环境复算。先核实原 ZIP 的长度和摘要，按批名解压到 INPUT 下，保留其 members.json 以及原目录名。也可以使用含有 upload/members.json 和 upload/verified.json 的批目录。输出文件必须是新路径。
+
+~~~sh
+python -B tools/rf_branches27.py transfer27 INPUT CROSS.json
+python -B tools/rf_branches27.py horizon27 INPUT HORIZON.json
+~~~
+
+- 第一项从全体 1,820 个名单的条件均值重建换位收益，复拟合两个方向的模型、重算测试名单的目标。每次 PPO 的 32 拍都核对 128 个高档世界动作。固定时钟与随机对手逐位核对，学习方法只检查其私有预算、32 拍名单一致、拟合器来源与标注集上的选择，未从逐拍状态重新推理所有线上分数。确认每条训练日志、原始逐例判分及发布清单中的检查点标识。
+- 第二项重算每个起点的 5 种时长和 8 条续采的交叉覆盖。按种子和世界原编号稳定排序，与实际优化的 8 种名单逐一对照。周期、全粗另外计算，10 种方法各自先在同父内部合并置乱和后续噪声。该检查不重放 MuJoCo 或 PPO。
+- 两项都要求全部签收，逐项比对任务、终态、回执和原始报告。数值比较保留原机报告，只允许复算汇总中有限浮点数的绝对误差不超过 10⁻¹²，并记录差异数。标注与线性求解的容差另见源码。命令不产生新的训练证据，不补写失败项或未通过项。故意在两次更新之间挪动预算、调整正负标签、在第一次选择引入未来差异的[反例测试](../tests/test_branches27.py)均应被检出。
