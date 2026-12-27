@@ -74,7 +74,11 @@ class Solver:
               "strided or wrong ABI")
         shapes=[(self.n,k) for k in (19,18,18,12)]+[(self.n,)]+[(10,self.n,k) for k in (2,2,4)]
         check([tuple(r.shape) for r in (*x,*feedback)]==shapes,"action ABI")
-        order=t.argsort(sub,descending=True,stable=True).int() if mode not in ("warp","scalar") else None
+        order=None
+        if mode not in ("warp", "scalar"):
+            # Variable quotas cannot let a partner displace a world from its numerical path.
+            order=(self.private_order(sub) if hasattr(self,"private_order")
+                   else t.argsort(sub,descending=True,stable=True).int())
         def enqueue(k):
             code=self.lib.rf_checked26(self.model,self.n,k,ct.c_void_p(order.data_ptr()) if order is not None else None,
                      *pointers([sub,*x,*feedback,self.clear,self.it,self.tape,self.flags]),stream())
@@ -230,6 +234,9 @@ class Checked:
         high=(req==10).view(32,self.npol,512).sum(2)
         if self.rule=="periodic":
             check((high.sum(0)==8*512).all(),"periodic amount")
+        elif getattr(self,"private_quota",None) is not None:
+            check(self.private_quota.shape==(self.npol,) and
+                  bool((high==self.private_quota[None,:]).all()),"variable private quota")
         else:
             check((high=={"high":512,"low":0}.get(self.rule,128)).all(),"private quota")
         return dict(request=[signature(v) for v in req.view(32,self.npol,512).unbind(1)],

@@ -169,7 +169,11 @@ class Relay(checked26.Checked):
         self.over.zero_()
         self.next_q, self.next_v, self.next_warm = (v.clone() for v in (self.q, self.v, self.warm))
         self.queued = [(t.nonzero(self.sub == k).flatten(), b) for k, b in self.general.items()]
-        check(all(len(ids) == b.n for ids, b in self.queued), "full generic split")
+        if getattr(self, "private_quota", None) is None:
+            check(all(len(ids) == b.n for ids, b in self.queued), "full generic split")
+        else:
+            # The same padded replay handles an incomplete or oversized private request group.
+            check(sum(len(ids) for ids, _ in self.queued) == self.n, "generic coverage")
         self.dispatch(action, bias, down)
         self.q.copy_(self.next_q)
         self.v.copy_(self.next_v)
