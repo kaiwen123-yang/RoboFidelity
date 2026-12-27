@@ -2,6 +2,8 @@
 
 12 月 27 日恢复原版联合试验的缺项，旧批只读。以[复算和取舍](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/decision27.md)和登记中的新指纹为准。
 
+palm27　在 resume27 交卡后核对 2 ms 灵巧手训练、私有梯度图和同容量补位。固定 1 ms 裁判和每组六份交四份。保留 handshare26 全部评测与手部输入。
+
 history27　CPU 16 槽与卡内作业并行，保留 long23 两组 tile02 父策略、exchange26 旧拟合和 next22/lib。三年龄标定，末段 20 轮独立分支，72 场景只供诊断。
 
 resume27　从 handshare26 的空卡与签收接手。先复核 relay26 已发布的轨迹和父权重，只执行原缺项。旧失败的 seconds 与新比较的 inside_pair_s 分开，原 448 轮后另起回合。
