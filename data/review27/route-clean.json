@@ -1,0 +1,290 @@
+{
+  "bytes": 35878944,
+  "columns": [
+    "retained_relative_path",
+    "bytes",
+    "sha256"
+  ],
+  "completed": "2026-12-27T21:52:41.509045+08:00",
+  "count": 48,
+  "files": {
+    "route27/runs/restore-seven/waves/policies/2319025/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319025/update-000452.pt",
+      747478,
+      "5c7b4c70b7325b9932333feeaefa1378efee64acb5d1578b050d47971deb62e9"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319026/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319026/update-000452.pt",
+      747478,
+      "765a034c775e1c875dcd51e108dc79f3f0befd9c144fa4c7bdcf888dbfc85e16"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319027/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319027/update-000452.pt",
+      747478,
+      "78f4828690c30814e96b7d63b8c6bf114269ae99ea040f65405c7e4bb6b2e05c"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319028/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319028/update-000452.pt",
+      747478,
+      "a305dcdc1de70060b85a89f0a718e2ce798a744ab2d6b2fde1fcbd95f84e9746"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319029/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319029/update-000452.pt",
+      747478,
+      "5e2bebbf4a86b6bce432cf0339ebe96226ddab3ac852135600df6251c9112c17"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319030/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319030/update-000452.pt",
+      747478,
+      "353325e584cbda9ca9c4d0796549afae46eaa999b627b0a9038290005ba1baff"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319031/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319031/update-000452.pt",
+      747478,
+      "6232024d4a8007ed38980e62c5264b1337f0b3046375c94804c63d6b451161c2"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319032/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319032/update-000452.pt",
+      747478,
+      "82a3dfcf52b5e3c3f136f243a26284ed9d2024764c053434ba300883f1585126"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319033/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319033/update-000452.pt",
+      747478,
+      "0b3e37b831bbeed7a8837352c677466c97691f3d407d0a82c71eb70662c71222"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319034/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319034/update-000452.pt",
+      747478,
+      "adec385d9e59aa5c90c8cd276a37508099126cfe0120378ffcf18ed85bb475b0"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319035/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319035/update-000452.pt",
+      747478,
+      "80ef4e8ae5c0e6d872122409a4550a5b5d950164f9b716eba70dbecc413ef1aa"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319036/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319036/update-000452.pt",
+      747478,
+      "d38986acdbe85be606f0180a7910f126be2c0f46d2dfd4c5cb600133a47ef078"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319037/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319037/update-000452.pt",
+      747478,
+      "843635e7cde4a08717578a9fdf7fdb1edf40fcf41e560e86103a762a7270460f"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319038/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319038/update-000452.pt",
+      747478,
+      "35f228f803966c13095b22a7ca99f9b870f7e87559602163872f248531a109d5"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319039/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319039/update-000452.pt",
+      747478,
+      "5758a74e250c7ca9ea2a74c3c4837bde87b2ab3d3012d36087db582b4836c093"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319040/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319040/update-000452.pt",
+      747478,
+      "c173eb4621b295d9229a7fda82fe239aeb7b7d55aba1015efde789cb4352e1bb"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319041/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319041/update-000452.pt",
+      747478,
+      "5cbf1417c3f3540f7d9e5c9932811c8a62dd8ae1c45d5e13e9968f8382c19b69"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319042/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319042/update-000452.pt",
+      747478,
+      "e427ba10b8cf6baca993272dd9af057ee894fc6025fc445836918f726fefea37"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319043/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319043/update-000452.pt",
+      747478,
+      "82023cf8a17109ac40f0ec3171ef431742ca97aab5533e8bd447a5d4ef5210ed"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319044/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319044/update-000452.pt",
+      747478,
+      "f2b5eb445cd0dd65daddd14bdbc2b6e686deed9f35f3c4c0af654c07788f8c98"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319045/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319045/update-000452.pt",
+      747478,
+      "fc406448711c968f177f6e569096d1be7a5c0927b47146511b8d52bed1b4e4f4"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319046/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319046/update-000452.pt",
+      747478,
+      "92fc6c628d572ccdfd401039c20eca5a8cb93ace9c3a5cef1c3a0836b134a64c"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319047/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319047/update-000452.pt",
+      747478,
+      "491612f53aee9e031e2b66f89bbc718574c991d6f0a756ffe8417726691ab29b"
+    ],
+    "route27/runs/restore-seven/waves/policies/2319048/update-000452.pt": [
+      "route27/runs/restore-seven/dynamic/policies/2319048/update-000452.pt",
+      747478,
+      "704b74b4679796c30597a0c369b961c2d2986f9ae3ac4d1dff51851d30c58b73"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319025/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319025/update-000452.pt",
+      747478,
+      "97ca9ebbb7624c2c7e528cb016d7f48e851ab13ea54f3c5835c2cce89bdd3434"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319026/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319026/update-000452.pt",
+      747478,
+      "bff72a96d2d3915b028736cb0409107eecbf89dbec136bac92e58646ba06b078"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319027/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319027/update-000452.pt",
+      747478,
+      "4ce4d3d8c46677cbfa3fe38c937b9f0655bcddecb7f4bea628ce6b11150fb816"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319028/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319028/update-000452.pt",
+      747478,
+      "41b30433684edc45c4e47e33349aa127ea83c671ca95c6fc7ae4fb0361ba3c09"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319029/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319029/update-000452.pt",
+      747478,
+      "4bd05bfe74273aae12243a1e532f60ec24013960f11f0dbf1760a0c0878bdf37"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319030/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319030/update-000452.pt",
+      747478,
+      "a013a02d0d211192781ff9a6ab156256e84f59dbe462ec982c59cb09c019440d"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319031/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319031/update-000452.pt",
+      747478,
+      "aa6927dc5bef6624468345c79184e346b62fe7454f475c3bc40b464f8d5dbf07"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319032/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319032/update-000452.pt",
+      747478,
+      "fe93892f3b5aa818aff8aeb17a5f454966b7a17987752f8b1b2ae3d1ccc248e7"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319033/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319033/update-000452.pt",
+      747478,
+      "cff96bc8db4e4630baeee19167bcccfd015f0c4f607222830f409ee82425b718"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319034/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319034/update-000452.pt",
+      747478,
+      "a777f6529f583ff6bc73449f3d45203518536007c4a2a2c3fc32c2fbab58f643"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319035/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319035/update-000452.pt",
+      747478,
+      "910680258f55095456366970cad513c16946e8c342ee650ae1dc968d4754220f"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319036/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319036/update-000452.pt",
+      747478,
+      "69dd834484d5cddb320eee115e77b3b77c18a937d8b64cfb12203d5c25195c34"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319037/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319037/update-000452.pt",
+      747478,
+      "211e3b1c99cf73f4cfea73bcbf72029f8cb97a0e72c9ce65e26f6b9c58ac74aa"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319038/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319038/update-000452.pt",
+      747478,
+      "7948a4d959d0d29a188732f72f19d69bf1fa63f16da5487b4b301c0655f17b27"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319039/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319039/update-000452.pt",
+      747478,
+      "08a6fc32052230878a0af8cabf2e870583887c6976dfc7f318dfbe828b12dc40"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319040/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319040/update-000452.pt",
+      747478,
+      "77c5c6639355fae918ccf6717b9a8d2cbcfd8682c238da4c988d8da5d710d134"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319041/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319041/update-000452.pt",
+      747478,
+      "234f12eabd2f30a9eacf43da9c0b4a9e1b375a77d138973ed6be255aea51f944"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319042/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319042/update-000452.pt",
+      747478,
+      "e58801fbb2e25a33ee8f8fa7445a963ba6da7649c9fe812bde0e9c315143af36"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319043/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319043/update-000452.pt",
+      747478,
+      "fa090258c8251955a2fb5eab9b0ec0cae86af80572bea725c523dcc404556432"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319044/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319044/update-000452.pt",
+      747478,
+      "9769866906499249fc132281f941a5d5f5c9a7045c63c60135a5d6ead8df647b"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319045/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319045/update-000452.pt",
+      747478,
+      "60d8ae15734f3bd7213e3355c393a990caeeb412f816f86919df0d12345dd9cf"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319046/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319046/update-000452.pt",
+      747478,
+      "2af005db977cbd56e181385e801e2a02d16dfa01dc0f7116e5a05c92ec1fdb5f"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319047/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319047/update-000452.pt",
+      747478,
+      "2b4931c568abb09998243c6cdc5fd49fd970884d60d13e290157a8f0cc2df8cf"
+    ],
+    "route27/runs/restore-strict/waves/policies/2319048/update-000452.pt": [
+      "route27/runs/restore-strict/dynamic/policies/2319048/update-000452.pt",
+      747478,
+      "abe7552d7995b845d8abd375271f21542c3eef395b9dc48da6f1ec5a84ebe6f7"
+    ]
+  },
+  "proof": {
+    "route27": {
+      "bytes": 86637474,
+      "id": 952462524,
+      "members": "6d93905e3bf9bcbab630ac11e0e4a1e7a960f05987ecc2deab14617a4cceb4d4",
+      "name": "route27-3b7f9a5b7571.zip",
+      "plan": "3b7f9a5b7571ae1a57a3caa7465225c572c93d6620762ed2a0474aa4b19b7574",
+      "sha256": "ca72545e1ecd27fb6282bb0c4dd53b9fb48f2480ea2b6c7d733895b6a40e3904",
+      "tag": "rf-dev27-20261227"
+    }
+  },
+  "scope": "Verified identical 452-update replay copies only. No live solver or recovery input.",
+  "whole_package": {
+    "asset_id": 952462524,
+    "counts": {
+      ".csv": 1,
+      ".json": 798,
+      ".jsonl": 1,
+      ".log": 21,
+      ".npz": 1,
+      ".pt": 98,
+      ".txt": 1
+    },
+    "expanded": {
+      ".csv": 13456,
+      ".json": 3650406,
+      ".jsonl": 4707,
+      ".log": 10543,
+      ".npz": 807190,
+      ".pt": 96650838,
+      ".txt": 2784
+    },
+    "manifest_verified": 920,
+    "member_digest": "a596b71d10038bea20afb8a34a27ce2a090532f840f9e813c4b49f694b7b1401",
+    "name": "route27-3b7f9a5b7571.zip",
+    "nonregular": 0,
+    "sha256": "ca72545e1ecd27fb6282bb0c4dd53b9fb48f2480ea2b6c7d733895b6a40e3904"
+  }
+}

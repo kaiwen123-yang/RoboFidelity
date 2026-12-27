@@ -84,3 +84,11 @@ python -B handoff26/tools/rf_restore27.py palm27/runs/train-1-independent/p0/269
 ~~~
 
 [第二段视频和位姿](video27.md)已经全量读回，正式发布的中转件移除。显示修订版与预检的物理状态字节相同。
+
+## 同容差数值核验的副本
+
+[重放和恢复清单](../data/review27/route-clean.json)仅涉及 route27 两种容差各自的固定波次和动态布局间在第 452 轮逐字节相同的文件。每项均保留一个动态布局文件和原有发布内容。没有用不同容差的文件互相替代。两份离席记录、数值源、运行库、原始控制、轨迹和 CPU 复算依赖完整保留。history27 的 480 份 Actor 摘要各不相同，且后续任务需要它们和相应评测，不在这次清理范围。
+
+~~~sh
+python -B handoff26/tools/rf_restore27.py route27/runs/restore-seven/waves/policies/2319025/update-000452.pt --source .
+~~~

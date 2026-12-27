@@ -85,6 +85,18 @@ class Restore(unittest.TestCase):
         for f in list(bank["files"])[::30]:
             self.assertEqual(restore.resolve(f)["archive_sha256"],pub["sha256"])
 
+    def test_guarded_restore(self):
+        bank=restore.read(restore.HERE/"route-clean.json")
+        self.assertEqual(bank["proof"]["route27"],
+                         restore.read(restore.HERE/"kernels-results.json")["_evidence"]["verified_ledger"])
+        self.assertEqual(bank["count"],48)
+        self.assertEqual(bank["bytes"],sum(x[1] for x in bank["files"].values()))
+        self.assertEqual(bank["whole_package"]["manifest_verified"],920)
+        for key,(target,size,h) in bank["files"].items():
+            self.assertEqual(key.replace("/waves/","/dynamic/"),target)
+            self.assertTrue(key.endswith("/update-000452.pt") and target!=key)
+            self.assertEqual(restore.resolve(key)["sha256"],h)
+
     def test_selective_archive_and_no_clobber(self):
         with tempfile.TemporaryDirectory() as folder:
             base = Path(folder)
