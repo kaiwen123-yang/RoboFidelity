@@ -120,7 +120,7 @@
     "execution_plan": "docs/plan.md",
     "handoff": "docs/handoff.md",
     "dated_status": "logs/daily/README.md",
-    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26", "handgpu26", "residual26", "mechanism26", "e26", "long26", "tenure26", "exchange26", "relay26", "handshare26", "resume27", "history27", "palm27", "route27", "anchor27", "budget27"],
+    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26", "handgpu26", "residual26", "mechanism26", "e26", "long26", "tenure26", "exchange26", "relay26", "handshare26", "resume27", "history27", "palm27", "route27", "anchor27", "budget27", "full27"],
     "development_resumed": "2026-12-26",
     "self_review": "docs/review26.md",
     "integration": "docs/integration26.md",
@@ -139,6 +139,21 @@
     "no_auto_promotion": true,
     "deadline": null,
     "registered": {
+      "full27": {
+        "source": "docs/full27.md",
+        "after": "budget27",
+        "candidates": [
+          "priced",
+          "periodic"
+        ],
+        "policies": 24,
+        "worlds": 512,
+        "updates": 512,
+        "target": 6,
+        "judge": 16,
+        "development": true,
+        "formal": false
+      },
       "budget27": {
         "source": "docs/budget27.md",
         "after": "anchor27",

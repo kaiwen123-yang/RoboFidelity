@@ -30,6 +30,7 @@
 | 22 [route27](decision27.md) | [精粗请求双容量重算](router27.md) | 21 | palm27 交卡 · 旧能量和 192 步行状态 | acc22eb | [3b7f9a5b7571](../data/review27/route27.json) |
 | 23 [anchor27](decision27.md) | [V3 同名单 B1](anchor27.md) | 10 | route27 交卡 · 三进程各八份 | a38edba | [2c5dad90ad98](../data/review27/anchor27.json) |
 | 24 [budget27](decision27.md) | [私有分配的真实增量费用与合批](budget27.md) | 27 | anchor27 交卡 · 依赖 route27 和 history27 | 06e3e92 | [f2a1b71b382b](../data/review27/budget27.json) |
+| 25 [full27](decision27.md) | [三模块联合与周期长训](full27.md) | 24 | budget27 交卡 · 依据各自短训条件 | a39c783 | [02e1c7d986cd](../data/review27/full27.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 
