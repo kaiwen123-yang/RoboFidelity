@@ -2,27 +2,24 @@
 
 **交接目标。** 将可预测的学习收益、自主 CUDA 求解和独立训练的动态共享统一到同质量交付用时上。先看[研究定位](../RESEARCH.md)、[验收配置](../config/acceleration.json)、[当前计划](plan.md)、[最近日志](../logs/daily/README.md)、[首页](../README.md)和[验证设计](validation.md)。每次先说清要省掉什么时间、对照是谁、质量和复现约束是什么。
 
-**12 月 27 日接续。** 按[新一轮复算和取舍](decision27.md)补齐 Go2 原联合试验。只接收[另行登记](registry26.md)的批次，保留原失败和阻塞。上次原版的终态与本轮补测查[当日日志](../logs/daily/2026-12-27.md)。
+## 先读 12 月 27 日已签发的工作
 
-grip27　同一手部 12 个身份交叉拟合预报，保留 5 ms 原固定训练的共享权重，CPU 主试验等 readout27 交接后开始。原生 1 ms 独立末评不构成 GPU 交付。
+[复盘](overnight27.md) · [研究决定](decision27.md) · [登记](registry26.md) · [按批汇总](outcome27.md) · [历史权重恢复](storage27.md)
 
-readout27　先用两项 CPU 校验原 C 路径，主试验等 history27 终态。三年龄真实足力干预、20 次学习与 72 场景另判，不改变正式裁判。保留 history27 的拟合与回执。
+**D54 原版设备顺序**　resume27 → palm27 → route27 → anchor27 → budget27 → full27 → single27。旧 relay26 的写入失败与新比较分别记录。Go2 从头按 24 份交 6 份，手部按每组 6 份交 4 份。另起回合的末段结果、固定工作量和从头交齐的时间分开。
 
-single27　在 full27 终态交卡后实测 B0，每波 4 个独立单策略进程，共六波。与 anchor27 的 24 个原始身份、512 轮、8 个裁判点和交六份指标保持一致。
+**CPU 主顺序**　history27 → readout27 → grip27。少量前置校验可并行。budget27 还要等 history27 的拟合和 route27 的实测。outcome27 只读各自终态，产出交付表。暂停六个旧所有者，无日期截止。
 
-full27　依赖 budget27 验真与实测，两种长程配置分别准入。保留全部返回和未达标，开销分列。按 physics.json 和逐轮记录解释高低档，不能只读模型头部的高档标志。
+- 保留 long23 的两组 tile02、原审计和裁判，next22/bin、next22/lib、step-cpu.npz、route22/inputs，handshare26 的共享权重和全部回执，history27 拟合、route27 与 budget27 的编译物、标定和首差。不要从文件名判断可清理性。
+- 旧 relay26 中外层计时字段冲突，原终态不改。resume27 只重算已有检查并补缺。对 full27 看每身份 512 轮及 physics.json、trace.json、外评签收。B0 逐波进度在 single27/runs/B0/workers/p编号/live.json。上传单看每批 upload/status.json 和 verified.json，向 GitHub 核对编号、字节、摘要和读回。
+- 计算或发布会话关闭后先查终态，不因 tmux 列表里缺少名字就启动第二份。outcome27 分别在各批终态后核算。先读 runs/joined/delivery.txt，再读 runs/delivery/delivery.txt 和 receipts/delivery.json。缺测、未通过、不可比都不能宣称加速。下方 26 日的接续顺序仅解释旧批。
+- 程序和上传均可在主机脱机后继续。对话停止检查与服务器停止运算分开。原同步工作区 handoff26 保留文件夹名，REVISION 表示说明快照。命令中仍使用 rf_status26.py，它读取两批日期的登记。
 
-budget27　由 anchor27 交卡，先验 history27 的拟合和 route27 实测。用每份策略私有的费用表选 64、128 或 256 个世界。短测核对同轨、补位、费用和强对手，完整长训另登。
+~~~sh
+/root/miniconda3/bin/python -B handoff26/tools/rf_status26.py . --current
+~~~
 
-anchor27　在 route27 签收并空卡后实测 Go2 原 V3 三进程各八份的 512 轮和全部八批 E12。第二组 24 个原开发身份，交付目标固定为六份。其他分母另登。
-
-route27　在 palm27 交卡后验证双容量派发、容差与独立重放。保留 192 个原生输入、旧能量、448 轮父权重。改变容差必须重新验证物理和质量，不能借用同轨结论。
-
-palm27　在 resume27 交卡后核对 2 ms 灵巧手训练、私有梯度图和同容量补位。固定 1 ms 裁判和每组六份交四份。保留 handshare26 全部评测与手部输入。
-
-history27　CPU 16 槽与卡内作业并行，保留 long23 两组 tile02 父策略、exchange26 旧拟合和 next22/lib。三年龄标定，末段 20 轮独立分支，72 场景只供诊断。
-
-resume27　从 handshare26 的空卡与签收接手。先复核 relay26 已发布的轨迹和父权重，只执行原缺项。旧失败的 seconds 与新比较的 inside_pair_s 分开，原 448 轮后另起回合。
+## 12 月 26 日的上游和冻结输入
 
 **12 月 26 日已恢复原版研发。** 先看[12 月 23 日终态与本轮设计](restart26.md)。在 D54 任务根目录，从各批同名目录的 plan.json 与 registration.json 核对新登记。先查 tmux、子进程、显存、计划 SHA-256、status.md、state、receipts 和上传账，再核对 lanes-complete.json。新代码独立部署，根目录 repo 保留原作业版本。旧六个暂停进程不是可用启动器。执行范围查[当前计划](plan.md)，无自动跨入 NCS 或付费机器。
 

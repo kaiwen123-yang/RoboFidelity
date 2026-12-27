@@ -120,8 +120,40 @@
     "execution_plan": "docs/plan.md",
     "handoff": "docs/handoff.md",
     "dated_status": "logs/daily/README.md",
-    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26", "handgpu26", "residual26", "mechanism26", "e26", "long26", "tenure26", "exchange26", "relay26", "handshare26", "resume27", "history27", "palm27", "route27", "anchor27", "budget27", "full27", "single27", "readout27", "grip27"],
+    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26", "handgpu26", "residual26", "mechanism26", "e26", "long26", "tenure26", "exchange26", "relay26", "handshare26", "resume27", "history27", "palm27", "route27", "anchor27", "budget27", "full27", "single27", "readout27", "grip27", "outcome27"],
     "development_resumed": "2026-12-26",
+    "execution_20261227": {
+      "decision": "docs/decision27.md",
+      "basis": "docs/overnight27.md",
+      "registry": "docs/registry26.md",
+      "gpu_order": [
+        "resume27",
+        "palm27",
+        "route27",
+        "anchor27",
+        "budget27",
+        "full27",
+        "single27"
+      ],
+      "cpu_main_order": [
+        "history27",
+        "readout27",
+        "grip27"
+      ],
+      "gpu_cross_dependencies": {
+        "budget27": [
+          "history27",
+          "route27"
+        ]
+      },
+      "reporter": "outcome27",
+      "release": "rf-dev27-20261227",
+      "development_targets": {
+        "go2": 6,
+        "hand_spin": 4
+      },
+      "formal": false
+    },
     "self_review": "docs/review26.md",
     "integration": "docs/integration26.md",
     "exploratory_delivery_ratio_T0_over_T3": 10,
@@ -139,6 +171,13 @@
     "no_auto_promotion": true,
     "deadline": null,
     "registered": {
+      "outcome27": {
+        "source": "docs/outcome27.md",
+        "device": "CPU",
+        "max_workers": 1,
+        "reports": 10,
+        "formal": false
+      },
       "grip27": {
         "source": "docs/grip27.md",
         "after": "readout27",

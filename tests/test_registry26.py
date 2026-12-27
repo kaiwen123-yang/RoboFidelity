@@ -9,6 +9,32 @@ ROOT=Path(__file__).resolve().parents[1]
 
 
 class Registry(unittest.TestCase):
+    def test_device_and_cpu_dependency_map(self):
+        config=read(ROOT/"config/acceleration.json")["current"]
+        waves=config["execution_20261227"]
+        self.assertFalse(waves["formal"])
+        self.assertEqual(waves["development_targets"],dict(go2=6,hand_spin=4))
+        def reg(k):
+            return read(ROOT/f"data/review{k[-2:]}/{k}.json")
+        before="handshare26"
+        for next_name in waves["gpu_order"]:
+            self.assertEqual(reg(next_name)["gpu_after"],
+                             [f"../{before}/lanes-complete.json#plan","==",reg(before)["plan"]])
+            before=next_name
+        for group in ("cpu_main_order", "gpu_order"):
+            for name in ("AGENTS.md","docs/plan.md","docs/handoff.md","docs/d54-entry26.md"):
+                self.assertIn(" → ".join(waves[group]),(ROOT/name).read_text(encoding="utf8"))
+        cpu=waves["cpu_main_order"]
+        for name in cpu:
+            self.assertTrue(all(v.get("cpu") for v in reg(name)["jobs"].values()))
+        for left, right in zip(cpu,cpu[1:]):
+            self.assertIn([f"../{left}/lanes-complete.json#plan","==",reg(left)["plan"]],
+                          [j.get("hold") for j in reg(right)["jobs"].values()])
+        reports=reg(waves["reporter"])["jobs"]
+        self.assertEqual({v["source"] for v in reports.values()},set(waves["gpu_order"]+cpu))
+        for x in reports.values():
+            self.assertEqual(x["hold"][2],reg(x["source"])["plan"])
+
     def test_protocol(self):
         cfg=read(ROOT/"config/acceleration.json")["current"]
         text=(ROOT/"docs/registry26.md").read_text(encoding="utf8")

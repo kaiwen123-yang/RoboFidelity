@@ -1,6 +1,8 @@
 # D54 原版研发登记与证据入口
 
-[执行边界](plan.md) · [现场及故障恢复](handoff.md) · [每日进展](../logs/daily/README.md) · [最新论文与实验关系](literature26.md) · [本轮发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev26-20261226) · [前身和建仓后历史](history/origins26.md)
+[执行边界](plan.md) · [现场及故障恢复](handoff.md) · [每日进展](../logs/daily/README.md) · [新论文](literature27.md) · [27 日发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227) · [26 日发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev26-20261226) · [前身和建仓后历史](history/origins26.md)
+
+[本轮取舍](decision27.md) · [两序复算](overnight27.md) · [自动交付表](outcome27.md) · [补发与按路径恢复](storage27.md)
 
 每行是一份独立冻结计划，任务数包含校验、拟合、运行和比较，不能当作独立训练数。第一列链接到协议，最后一列为完整登记，内含来源提交、计划 SHA-256 和每项输入。动态计数只在带日期日志和机器现场更新。GPU 在上游签收的计划指纹匹配且空闲后接手。CPU 另看本批作业的依赖和每批并行上限。
 
@@ -25,15 +27,16 @@
 | 17 [relay26](relay26.md) | 逐世界分配、受保护 CUDA 与补位后恢复的 64 轮共同检验 | 74 | long26 交卡，预测器来自 exchange26 | ef117fd | [d01fa2e85417](../data/review26/relay26.json) |
 | 18 [handshare26](handshare26.md) | 灵巧手六份策略并行和四槽补位，512 轮两组反序 | 30 | relay26 交卡，handgpu26 给出原生资格 | 52822e2 | [e5158921af9a](../data/review26/handshare26.json) |
 | 19 [resume27](decision27.md) | 原轨迹重判，补齐 Go2 末段联合试验 | 40 | handshare26 交卡 · relay26 原始记录 | 109983c | [bb5a03a9b312](../data/review27/resume27.json) |
-| 20 [history27](decision27.md) | [连续历史、分配和跨轮行为](history27.md) | 1083 | 独立 CPU · long23 父策略和 exchange26 旧拟合 | 024c1f6 | [8a27e37ea8bf](../data/review27/history27.json) |
-| 21 [palm27](decision27.md) | [灵巧手 2 ms 和同容量对照](palm27.md) | 59 | resume27 交卡 · 接收 handgpu26 与 handshare26 | a50cc39 | [df63a0edb4aa](../data/review27/palm27.json) |
-| 22 [route27](decision27.md) | [精粗请求双容量重算](router27.md) | 21 | palm27 交卡 · 旧能量和 192 步行状态 | acc22eb | [3b7f9a5b7571](../data/review27/route27.json) |
-| 23 [anchor27](decision27.md) | [V3 同名单 B1](anchor27.md) | 10 | route27 交卡 · 三进程各八份 | a38edba | [2c5dad90ad98](../data/review27/anchor27.json) |
-| 24 [budget27](decision27.md) | [私有分配的真实增量费用与合批](budget27.md) | 27 | anchor27 交卡 · 依赖 route27 和 history27 | 06e3e92 | [f2a1b71b382b](../data/review27/budget27.json) |
-| 25 [full27](decision27.md) | [三模块联合与周期长训](full27.md) | 24 | budget27 交卡 · 依据各自短训条件 | a39c783 | [02e1c7d986cd](../data/review27/full27.json) |
-| 26 [single27](decision27.md) | [24 份完整独立 B0](anchor27.md) | 10 | full27 交卡 · 独立训练四进程、共六波 | a1ed125 | [ceb20997541c](../data/review27/single27.json) |
-| 27 [readout27](decision27.md) | [同轨足力与后续学习](readout27.md) | 604 | 原生 CPU · 主试验等 history27 | 2a37206 | [a374b0f0ad26](../data/review27/readout27.json) |
-| 28 [grip27](decision27.md) | [手部风险与实际增算收益](grip27.md) | 536 | 原生 CPU · 主试验等 readout27 交接 | 46a0a4f | [c27ba25ebe03](../data/review27/grip27.json) |
+| 20 [history27](history27.md) | [连续历史、分配和跨轮行为](history27.md) | 1083 | 独立 CPU · long23 父策略和 exchange26 旧拟合 | 024c1f6 | [8a27e37ea8bf](../data/review27/history27.json) |
+| 21 [palm27](palm27.md) | [灵巧手 2 ms 和同容量对照](palm27.md) | 59 | resume27 交卡 · 接收 handgpu26 与 handshare26 | a50cc39 | [df63a0edb4aa](../data/review27/palm27.json) |
+| 22 [route27](router27.md) | [精粗请求双容量重算](router27.md) | 21 | palm27 交卡 · 旧能量和 192 步行状态 | acc22eb | [3b7f9a5b7571](../data/review27/route27.json) |
+| 23 [anchor27](anchor27.md) | [V3 同名单 B1](anchor27.md) | 10 | route27 交卡 · 三进程各八份 | a38edba | [2c5dad90ad98](../data/review27/anchor27.json) |
+| 24 [budget27](budget27.md) | [私有分配的真实增量费用与合批](budget27.md) | 27 | anchor27 交卡 · 依赖 route27 和 history27 | 06e3e92 | [f2a1b71b382b](../data/review27/budget27.json) |
+| 25 [full27](full27.md) | [三模块联合与周期长训](full27.md) | 24 | budget27 交卡 · 依据各自短训条件 | a39c783 | [02e1c7d986cd](../data/review27/full27.json) |
+| 26 [single27](anchor27.md) | [24 份完整独立 B0](anchor27.md) | 10 | full27 交卡 · 独立训练四进程、共六波 | a1ed125 | [ceb20997541c](../data/review27/single27.json) |
+| 27 [readout27](readout27.md) | [同轨足力与后续学习](readout27.md) | 604 | 原生 CPU · 主试验等 history27 | 2a37206 | [a374b0f0ad26](../data/review27/readout27.json) |
+| 28 [grip27](grip27.md) | [手部风险与实际增算收益](grip27.md) | 536 | 原生 CPU · 主试验等 readout27 交接 | 46a0a4f | [c27ba25ebe03](../data/review27/grip27.json) |
+| 29 [outcome27](outcome27.md) | [逐批复核与最终表](outcome27.md) | 10 | 只读上游回执 · 逐批终态 · CPU | 18e7089 | [24406d83fd27](../data/review27/outcome27.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 
