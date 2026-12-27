@@ -4,6 +4,8 @@
 
 12 月 27 日恢复原版联合试验的缺项，旧批只读。以[复算和取舍](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/decision27.md)和登记中的新指纹为准。
 
+single27　在 full27 终态交卡后实测 B0，每波 4 个独立单策略进程，共六波。与 anchor27 的 24 个原始身份、512 轮、8 个裁判点和交六份指标保持一致。
+
 full27　依赖 budget27 验真与实测，两种长程配置分别准入。保留全部返回和未达标，开销分列。按 physics.json 和逐轮记录解释高低档，不能只读模型头部的高档标志。
 
 budget27　由 anchor27 交卡，先验 history27 的拟合和 route27 实测。用每份策略私有的费用表选 64、128 或 256 个世界。短测核对同轨、补位、费用和强对手，完整长训另登。
