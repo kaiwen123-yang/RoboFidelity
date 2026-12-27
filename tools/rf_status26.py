@@ -36,6 +36,30 @@ def observed_pid(ref):
         return False
 
 
+def pending_inputs(root, p, waiting):
+    """Report signed external handoffs without inferring human approval from a missing receipt."""
+    conditions = {}
+    for task in p["tasks"]:
+        if task["id"] not in waiting:
+            continue
+        for gate in (task.get("hold"), p["gpu_after"] if task.get("lane") == "gpu" else None):
+            if gate is None:
+                continue
+            ref, op, wanted = gate
+            if not ref.endswith("/lanes-complete.json#plan") or op != "==":
+                continue
+            path = root/ref.split("#")[0]
+            name = path.parent.name
+            if name in conditions:
+                require(conditions[name]["expected"] == wanted, "contradictory handoff")
+                continue
+            result = "pending"
+            if path.is_file():
+                result = "matched" if read(path)["plan"] == wanted else "mismatch"
+            conditions[name] = dict(expected=wanted, status=result)
+    return {k:v for k,v in conditions.items() if v["status"]!="matched"}
+
+
 def inspect(root,expected):
     stamp=read(root/"registration.json")
     h=sha(root/"plan.json")
@@ -49,6 +73,7 @@ def inspect(root,expected):
         require(terminal["plan"]==h and terminal["states"].keys()==p["jobs"].keys(),"termination")
     counts=Counter()
     live,issues,negative=[],[],[]
+    waiting=set()
     for task in p["tasks"]:
         key=task["id"]
         f=root/"state"/(key+".json")
@@ -70,6 +95,7 @@ def inspect(root,expected):
             issues.append([key,status])
         else:
             require(status=="waiting","unexpected state "+status)
+            waiting.add(key)
     db=root/"upload/verified.json"
     stat=root/"upload/status.json"
     publication=read(stat).get("state") if stat.exists() else "pending"
@@ -83,7 +109,7 @@ def inspect(root,expected):
     upstream=(root/path)
     return dict(plan=h,source=p["source"],total=len(p["tasks"]),counts=dict(counts),live=live,
                 issues=issues,negative=negative,terminal=terminal["at"] if terminal else None,
-                paused=(root/"PAUSE").exists(),publish=publication,
+                paused=(root/"PAUSE").exists(),publish=publication,external=pending_inputs(root,p,waiting),
                 device_upstream=read(upstream)[field]==gate[2] if upstream.is_file() else None)
 
 
@@ -130,6 +156,17 @@ def main():
                 print("   ",k,why)
             for k in r["negative"]:
                 print("   ",k,"negative")
+            if a.current and r["live"]:
+                keys=[x["id"] for x in r["live"]]
+                print("    active",", ".join(keys[:3]),"... " if len(keys)>3 else "")
+                for proc in r["live"]:
+                    if proc["same_process"] is False:
+                        print("    CHECK PID",proc["id"],proc["pid"])
+            if a.current:
+                for status,meaning in (("pending","awaiting signed terminal record"), ("mismatch","CHECK PLAN")):
+                    names=[k for k,x in r["external"].items() if x["status"] == status]
+                    if names:
+                        print("   ",meaning,", ".join(names))
             if r["paused"]:
                 print("    PAUSE")
     if any("error" in v for v in report.values()):

@@ -10,6 +10,8 @@
 
 **CPU 主顺序**　history27 → readout27 → grip27。少量前置校验可并行。budget27 还要等 history27 的拟合和 route27 的实测。outcome27 只读各自终态，产出交付表。暂停六个旧所有者，无日期截止。
 
+冻结版 status.md 若把 lanes-complete.json#plan 写成“等项目负责人决定”，请查 `handoff26/tools/rf_status26.py . --current`。上游尚未签收时自动等待，指纹不符时显示 CHECK PLAN，须核实登记与实际终态。不要补造回执或人为解除条件。
+
 - 保留 long23 的两组 tile02、原审计和裁判，next22/bin、next22/lib、step-cpu.npz、route22/inputs，handshare26 的共享权重和全部回执，history27 拟合、route27 与 budget27 的编译物、标定和首差。不要从文件名判断可清理性。
 - 旧 relay26 中外层计时字段冲突，原终态不改。resume27 只重算已有检查并补缺。对 full27 看每身份 512 轮及 physics.json、trace.json、外评签收。B0 逐波进度在 single27/runs/B0/workers/p编号/live.json。上传单看每批 upload/status.json 和 verified.json，向 GitHub 核对编号、字节、摘要和读回。
 - 计算或发布会话关闭后先查终态，不因 tmux 列表里缺少名字就启动第二份。outcome27 分别在各批终态后核算。先读 runs/joined/delivery.txt，再读 runs/delivery/delivery.txt 和 receipts/delivery.json。缺测、未通过、不可比都不能宣称加速。下方 26 日的接续顺序仅解释旧批。

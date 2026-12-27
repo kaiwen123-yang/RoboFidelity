@@ -6,7 +6,7 @@
 
 **12 月 27 日原版开发。** [复算](docs/overnight27.md)显示 Go2 两组各交七份，固定八席学习图和合并评测合计节时 26.83%。同一批换成 0.4 ms，第一组交不齐七份，末轮全组严格率降低 7.88 个百分点。手部 5 ms 固定合批同工作量节时 27.74%，两组都没有交齐事先指定的四份。完整三模块交付按另一份同机开发协议测量，不能把这些数字累乘。
 
-[本轮取舍与 P1–P7](docs/decision27.md) · [按批登记](docs/registry26.md) · [联合训练](docs/full27.md) · [终态交付表](docs/outcome27.md) · [近期论文](docs/literature27.md) · [同场景手部回放](docs/video27.md) · [权重恢复](docs/storage27.md) · [增量发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227)
+[本轮取舍与 P1–P7](docs/decision27.md) · [按批登记](docs/registry26.md) · [联合训练](docs/full27.md) · [终态交付表](docs/outcome27.md) · [近期论文](docs/literature27.md) · [同场景手部回放](docs/video27.md) · [历史核验与恢复](docs/storage27.md) · [增量发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227)
 
 [第四层自主物理仿真引擎规划](docs/engine/README.md) · [评审提纲](docs/engine/review.md) · [工作量](docs/engine/effort.md)　覆盖复杂多刚体、任意凹三角网格、完整软体、流体及刚柔流耦合。范围已确定，技术方案待单独评审。原有三项创新和同质量加速目标不变。
 

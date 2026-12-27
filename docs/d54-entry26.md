@@ -8,6 +8,8 @@
 
 **CPU 主顺序**　history27 → readout27 → grip27。少量前置校验可并行。budget27 还要等 history27 的拟合和 route27 的实测。outcome27 只读各自终态，产出交付表。暂停六个旧所有者，无日期截止。
 
+跨批等待以终态和计划指纹为准。`--current` 区分自动接续与指纹不符。旧状态页中的“等项目负责人决定”若指向 lanes-complete.json#plan，无需人工签发。
+
 outcome27 的 runs/joined/delivery.txt 和 runs/delivery/delivery.txt 分开给出独立组前后的交付账。保留 handshare26 共享权重和原始 native 结果、long23 及 next22 的原输入、编译物、启动器和暂停约束。复算只读，不唤醒旧进程。
 
 目标是大规模、多种机器人强化学习的同质量加速。先研究逐世界的学习损害和计算分配，再检验自主 CUDA 物理与回退，最后验证私有状态下的 CPU–GPU 动态共享。分开报告相对于独立运行、原 V3 和最快合格固定档的结果。10 倍是探索目标，完整验收仍要比最快合格固定档节时至少 15% 并通过质量和复现要求。保护各类机器人自己的独立裁判。LEAP Hand 包含持物、绕轴旋转与三维重定向训练。

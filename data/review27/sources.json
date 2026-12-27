@@ -1,0 +1,458 @@
+{
+  "archive_branch": "c8948e4cfa29b1d806eaada27f26bb02ca365bb5",
+  "git": {
+    "bytes": {
+      "blob": 72661966,
+      "commit": 62442,
+      "tree": 2017866
+    },
+    "head_bytes": 63510637,
+    "head_files": {
+      ".github": {
+        "bytes": 567,
+        "files": 1,
+        "lines": 22
+      },
+      "<root>": {
+        "bytes": 47869,
+        "files": 7,
+        "lines": 381
+      },
+      "config": {
+        "bytes": 18392,
+        "files": 2,
+        "lines": 718
+      },
+      "data": {
+        "binary": 1,
+        "bytes": 54182317,
+        "files": 957,
+        "lines": 193516
+      },
+      "docs": {
+        "bytes": 1489128,
+        "files": 134,
+        "lines": 10242
+      },
+      "experiments": {
+        "bytes": 20022,
+        "files": 6,
+        "lines": 507
+      },
+      "logs": {
+        "bytes": 345024,
+        "files": 11,
+        "lines": 1682
+      },
+      "results": {
+        "bytes": 2572250,
+        "files": 96,
+        "lines": 95653
+      },
+      "robofidelity": {
+        "bytes": 324653,
+        "files": 63,
+        "lines": 7234
+      },
+      "scripts": {
+        "bytes": 719529,
+        "files": 97,
+        "lines": 14277
+      },
+      "studies": {
+        "bytes": 1062775,
+        "files": 55,
+        "lines": 44739
+      },
+      "tests": {
+        "bytes": 358701,
+        "files": 86,
+        "lines": 7304
+      },
+      "tools": {
+        "bytes": 2369410,
+        "files": 339,
+        "lines": 49582
+      }
+    },
+    "objects": {
+      "blob": 2503,
+      "commit": 207,
+      "tree": 1403
+    },
+    "tracked": 1854
+  },
+  "releases": {
+    "dev26": {
+      "bridge26-d79ff7fef2a8.zip": [
+        945212375,
+        4922362,
+        "1b0481eb425b66b012bdb7a8fa2c25cff4d8e1b8df4b0b5e0d67ab1886e6d387"
+      ],
+      "dex26-fc1134616900.zip": [
+        945172236,
+        180870286,
+        "224a2115ce2cd05938a79ae0cdcfeecc18fb342916dd24035b8f6b955c0108fc"
+      ],
+      "e26-a110133161da.zip": [
+        945925683,
+        425770,
+        "18eddca39bbfad7f8f06484f09f0d3c9bcc11843ae29128de40de23d08edd0fc"
+      ],
+      "engine26-4049f1d94ef6.zip": [
+        945071796,
+        146332205,
+        "157221508f4276056171105a9dca0414fb973833e5af047c7312cb001811d3c1"
+      ],
+      "exchange26-71fc94e9d8f7.zip": [
+        946277625,
+        123701407,
+        "b181f5a79d6153c0997ec45793e18198068d835e8cf9611cad26ac56dbdc81fe"
+      ],
+      "fleet26-260d06a45d33.zip": [
+        945264072,
+        10254439,
+        "abe697cee71ce27d5fde04d5bafdac28bb3472a33ad0260dbf80c3c263e42100"
+      ],
+      "hand26.mp4": [
+        945184315,
+        2532290,
+        "742ca3780ecf15e3d310a43da06888aba940e0672a7d8ef3d29aaa334a1f93a4"
+      ],
+      "handgpu26-c17e130118c1.zip": [
+        945725733,
+        90543952,
+        "d2b919500e5bb3e0b63e9c236c795c537ab3bc4278442c4c10c83f9a0760e8e7"
+      ],
+      "handshare26-e5158921af9a.zip": [
+        948026982,
+        179393615,
+        "399e8697def4579221efa0b6e94b6131791ba9a091c59601073cccb10c0e3af7"
+      ],
+      "long26-c0a9dc4e498a.zip": [
+        947175987,
+        532729526,
+        "5b69de999059eb628ed85255b9ffd923f811fd7df0f7016dc0d7dcf248ba2d19"
+      ],
+      "mechanism26-89de1c87eb8f.zip": [
+        945292157,
+        198018,
+        "0e7be4eb0160ec905dcee4b3819d947857eb6a82ef73a8dbf5bbb887bd52d44c"
+      ],
+      "next22-b1-c10.log.zst": [
+        944791094,
+        125432,
+        "53ef1361ee2e9ff32919db3c3f984b89b0041a905e0d7405cfcaa1a2cd5d16de"
+      ],
+      "next22-b1-c4.log.zst": [
+        944792674,
+        2008876,
+        "ddb09631ac01f8dd6edf871ef67de333b0defc4c9e30dce124ebd5c7ccdbf7f4"
+      ],
+      "next22-b1-c6.log.zst": [
+        944792087,
+        1140036,
+        "e0de4064ae58274d8e28ea9bb2660f9a12f0c055d7d4a748bf8df0d604ec5d3e"
+      ],
+      "next22-b1-c8.log.zst": [
+        944791559,
+        447047,
+        "0f42c3e9dd9d06d339f0b589e796302c5c12b0606bfa306c0e23a7132348dfa1"
+      ],
+      "next22-b2-c10.log.zst": [
+        944791315,
+        121077,
+        "84f50f22f39ea05509759e5ab17586e1a157bc0f9eb7ea89d9e602670977d8ce"
+      ],
+      "next22-b2-c4.log.zst": [
+        944793047,
+        2006482,
+        "9b86ff0a9bfbb95275e71ac8a3d34493ba264b50a69b34966ee0a035751094f0"
+      ],
+      "next22-b2-c6.log.zst": [
+        944792336,
+        1130260,
+        "35b26edd0be00adac0d4dca5ae03a4317f8532eda004c0844d0cc82ad8ec6f1d"
+      ],
+      "next22-b2-c8.log.zst": [
+        944791854,
+        438918,
+        "75c4ab298d1328ee5f7ed2301b24960e017db84134f55736df4ae51a143a1d53"
+      ],
+      "next22-manifest.json": [
+        944793441,
+        2517,
+        "ba1f12a5fc4e48109da2129c1b3e70b7e0b3360383624fdd8cc3e14b958e99d2"
+      ],
+      "opportunity26-4070d8fbba0d.zip": [
+        945080731,
+        32290697,
+        "ee5cfd5041777db6f387306182a735328851f68bffdff4e3efae6afd7c534915"
+      ],
+      "platform26-cdcc480314ba.zip": [
+        945038091,
+        50804832,
+        "2c33d519e410ee299a66cfd796bfa0ccc21addf3c2ebd0dcee86a6e279511124"
+      ],
+      "progress-20261226-2045.md": [
+        946433006,
+        9996,
+        "2ff2380567b0be850071930d78ee1a4a47466f4ef337c8500479067a2a80f687"
+      ],
+      "pulse26-c0b8e98d4c36.zip": [
+        945228393,
+        30688277,
+        "7f0a5e0695e730c79cf97ab9a5b71284bccdcf550019b52792560be9fa8e7f03"
+      ],
+      "relay26-d01fa2e85417.zip": [
+        947630865,
+        431975984,
+        "49feb89047de4864710c0e012576fe978f7a2a50b4a98569112f658b8cbb06dc"
+      ],
+      "residual26-866457180df4.zip": [
+        945800314,
+        2650611,
+        "b8d000306dd0e2466d1fd8ffdc3c1b0f23c1c71db9b41d6459909bc98ec3eb47"
+      ],
+      "tenure26-592dc452ca89.zip": [
+        945850295,
+        156411835,
+        "d923b91adfd45e8ad8b9186fd2a5199ba9c655c41413c88eea31cd19ceec1d6c"
+      ],
+      "value26-bcc7b2f74a44.zip": [
+        944949790,
+        41898112,
+        "b4e885f35d20e84d7653a3786105a370807240cfcbd896e84577f0a5fd25fad7"
+      ],
+      "verify26-a2db92d6cccc.zip": [
+        944954339,
+        110891600,
+        "233e8a8e3777f848e9479452e9f11132911f20b9b696d92a7c59dd701e75c888"
+      ]
+    },
+    "earlier_details": "data/review26/releases.json",
+    "github_columns": [
+      "id",
+      "size",
+      "sha256"
+    ],
+    "predecessor": {
+      "read_D57_raw": 88429497,
+      "remote_bytes": 229415485440,
+      "source": "data/review26/p08.json",
+      "starters": 1,
+      "tags": 11,
+      "valid": 702
+    },
+    "rf": {
+      "rf-8015-20261217": {
+        "assets": 1,
+        "bytes": 149234323
+      },
+      "rf-accel-20261220": {
+        "assets": 31,
+        "bytes": 288027863,
+        "directory_entries": 1408,
+        "directory_sha256": "5dde0e03f845f2f333d574e47afa8766d85a3c810717cb026523f102882a5288",
+        "member_hashes": 0,
+        "range_zips": 26
+      },
+      "rf-basis-20261216": {
+        "assets": 2,
+        "bytes": 42037859,
+        "directory_entries": 37,
+        "directory_sha256": "1f0624a8846afc25c148a9a112300c2500681e110b621f5646499d5ebc5a314b",
+        "member_hashes": 0,
+        "range_zips": 2
+      },
+      "rf-behavior-20261218": {
+        "assets": 361,
+        "bytes": 7804315486,
+        "directory_entries": 3864,
+        "directory_sha256": "c138c972a183c587fa6ea54709c4329f651aa0a2c04e74b445324069470b3ee3",
+        "member_hashes": 0,
+        "range_zips": 221,
+        "zstd_tar": 44
+      },
+      "rf-blend-20261221": {
+        "assets": 34,
+        "bytes": 694799339,
+        "directory_entries": 1686,
+        "directory_sha256": "629ba7393259e1f5f68e4c6dd757c7802a6cdb8d2f45738d64de5425e70553d5",
+        "member_hashes": 0,
+        "range_zips": 29
+      },
+      "rf-cost-20261221": {
+        "assets": 74,
+        "bytes": 802411096,
+        "directory_entries": 3972,
+        "directory_sha256": "beb9135e0d42b3230ab8a55d2d3fa6d9d818fb92915a9bf3f07f8d74f0e7e351",
+        "member_hashes": 0,
+        "range_zips": 70
+      },
+      "rf-cross-20261222": {
+        "assets": 35,
+        "bytes": 34356050,
+        "directory_entries": 746,
+        "directory_sha256": "f4ef6a4408811fe5d28f361e837f90e04746c3d7231da9b82376c8f44b373922",
+        "full_zips": 25,
+        "member_hashes": 737,
+        "range_zips": 8
+      },
+      "rf-dev26-20261226": {
+        "assets": 29,
+        "bytes": 2136946459,
+        "catalog_members": 12347,
+        "extra_full_zips": 3,
+        "verified_catalog_zips": 18,
+        "videos": 1
+      },
+      "rf-fuse-20261220": {
+        "assets": 47,
+        "bytes": 492805029,
+        "directory_entries": 2436,
+        "directory_sha256": "33b475bacac6dfa348e21e7f88f8a0c386efcedb869481a9340b8d16d79badfc",
+        "member_hashes": 0,
+        "range_zips": 43
+      },
+      "rf-gain-20261218": {
+        "assets": 8,
+        "bytes": 216356673,
+        "directory_entries": 225,
+        "directory_sha256": "227a79466d186de5f3ff05fa2afcad35c5a877429a343ea2ff72e3e4c18c71c5",
+        "member_hashes": 0,
+        "range_zips": 7
+      },
+      "rf-go2-20261217": {
+        "assets": 3,
+        "bytes": 567620768,
+        "zstd_tar": 3
+      },
+      "rf-go2-20261220": {
+        "assets": 29,
+        "bytes": 7639918,
+        "videos": 2
+      },
+      "rf-go2-balance-20261220": {
+        "assets": 238,
+        "bytes": 3258720091,
+        "directory_entries": 1754,
+        "directory_sha256": "33b658526688f80ecc0b16f2d2d2f70935d9c9ce626ae7f242309e7bd1a11b07",
+        "member_hashes": 0,
+        "range_zips": 91,
+        "zstd_tar": 18
+      },
+      "rf-impact-20261221": {
+        "assets": 43,
+        "bytes": 246032900,
+        "directory_entries": 957,
+        "directory_sha256": "627b6f2a62dbaa5218d3ee103021f4abcf2bc4511ad13219fc62b4a9b4926a25",
+        "member_hashes": 0,
+        "range_zips": 34
+      },
+      "rf-joint-20261220": {
+        "assets": 45,
+        "bytes": 857588792,
+        "directory_entries": 2823,
+        "directory_sha256": "2bb66aa890ed1d1bd2f7b164db8a5852aadb4e960949dda1a5e6ca7e3818854f",
+        "member_hashes": 0,
+        "range_zips": 33
+      },
+      "rf-long23-20261223": {
+        "assets": 231,
+        "bytes": 3030823396,
+        "directory_entries": 7323,
+        "directory_sha256": "15521092e8fd469d0f2dabf67190b57791c9f62adbd05a96eb90791cef471547",
+        "full_zips": 58,
+        "member_hashes": 7140,
+        "range_zips": 142
+      },
+      "rf-next22-20261222": {
+        "assets": 132,
+        "bytes": 1587894776,
+        "directory_entries": 3088,
+        "directory_sha256": "d8de0f0b59015a3a25b1e9a172aa830e0d0f2c58fe9015173c3fd7ca8af1b17b",
+        "full_zips": 57,
+        "member_hashes": 2957,
+        "range_zips": 74
+      },
+      "rf-quality-20261218": {
+        "assets": 28,
+        "bytes": 1915078548,
+        "directory_entries": 2360,
+        "directory_sha256": "4a7a28ff45764a942b5d8f7aaf840b495ea7483e28cf3f35aef068f4559e28d1",
+        "member_hashes": 0,
+        "range_zips": 26
+      },
+      "rf-route-20261222": {
+        "assets": 77,
+        "bytes": 734868
+      },
+      "rf-six-20261217": {
+        "assets": 6,
+        "bytes": 309006592,
+        "zstd_tar": 6
+      },
+      "rf-speed-20261220": {
+        "assets": 38,
+        "bytes": 326223793,
+        "directory_entries": 1669,
+        "directory_sha256": "806b64ce7c8866efe7ac5162d523a177ddf418b86887972fbc794a5570165920",
+        "member_hashes": 0,
+        "range_zips": 31
+      },
+      "rf-stages-20261218": {
+        "assets": 27,
+        "bytes": 413838551,
+        "directory_entries": 120,
+        "directory_sha256": "2c5314e955938801229d714415c0c1e256e6a7d5f6b6543f5bea4c4b9014e050",
+        "member_hashes": 0,
+        "range_zips": 1,
+        "zstd_tar": 8
+      },
+      "rf-study-20261222": {
+        "assets": 9,
+        "bytes": 173133324,
+        "directory_entries": 547,
+        "directory_sha256": "1d17a7af715416097469ea471343243fb06ea7b71e6442b40696b063f15b2a17",
+        "member_hashes": 0,
+        "range_zips": 5
+      },
+      "rf-temporal-20261217": {
+        "assets": 1,
+        "bytes": 194107953,
+        "zstd_tar": 1
+      },
+      "rf-worlds-20261218": {
+        "assets": 10,
+        "bytes": 454357723,
+        "directory_entries": 334,
+        "directory_sha256": "b58aa63a7bebdecdefb2fa1170b8fe71a43fde01ec8af8a0edbcf81fbf0a73ab",
+        "member_hashes": 0,
+        "range_zips": 9
+      }
+    },
+    "totals": {
+      "assets": 1539,
+      "bytes": 26004092170,
+      "catalog_members": 12347,
+      "directory_entries": 35349,
+      "extra_full_zips": 3,
+      "full_zips": 140,
+      "member_hashes": 10834,
+      "range_zips": 852,
+      "verified_catalog_zips": 18,
+      "videos": 3,
+      "zstd_tar": 80
+    }
+  },
+  "restore": {
+    "bytes": 602670376,
+    "locations": 1496,
+    "redundant_bytes": 1009846672,
+    "redundant_files": 1424,
+    "unique_pilots": 870
+  },
+  "revision": "23c1ef1ed47368b37d75621858ab4baed2690fd8",
+  "scope": "At start of Dec 27 work, before new launches. Index and content verification levels differ. No credential or chat storage."
+}

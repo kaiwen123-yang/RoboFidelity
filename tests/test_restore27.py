@@ -8,6 +8,26 @@ from tools import rf_restore27 as restore
 
 
 class Restore(unittest.TestCase):
+    def test_catalogue_counts_and_release_identity(self):
+        directory = restore.HERE
+        src = restore.read(directory/"sources.json")
+        published = src["releases"]
+        old = restore.read(directory.parent/"review26/releases.json")
+        groups = {k:v["assets"] for k,v in old["releases"].items()}
+        groups["rf-dev26-20261226"] = published["dev26"]
+        self.assertEqual(published["totals"]["assets"],sum(len(x) for x in groups.values()))
+        self.assertEqual(published["totals"]["bytes"],sum(v[1] for z in groups.values() for v in z.values()))
+        for name, items in groups.items():
+            row=published["rf"][name]
+            self.assertEqual(row["assets"],len(items))
+            self.assertEqual(row["bytes"],sum(x[1] for x in items.values()))
+            self.assertEqual(sum(k.endswith(".zip") for k in items),
+                sum(row.get(k,0) for k in ("full_zips","range_zips","verified_catalog_zips")))
+        predecessor=restore.read(directory.parent/"review26/p08.json")["releases"]
+        self.assertEqual(sum(len(z["rows"]) for z in predecessor.values()),published["predecessor"]["valid"])
+        self.assertEqual(sum(r["raw_bytes"] for z in predecessor.values() for r in z["rows"].values()),
+                         published["predecessor"]["read_D57_raw"])
+
     def test_index(self):
         d = restore.read(restore.HERE/"supplement.json")
         records = restore.read(restore.HERE/"pilots.json")

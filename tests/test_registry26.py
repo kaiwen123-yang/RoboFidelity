@@ -3,12 +3,27 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
-from tools.rf_status26 import inspect,read,sha
+from tools.rf_status26 import inspect,read,sha,pending_inputs
 
 ROOT=Path(__file__).resolve().parents[1]
 
 
 class Registry(unittest.TestCase):
+    def test_terminal_handoff_is_not_a_human_decision(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root/"batch").mkdir()
+            gate = ["batch/lanes-complete.json#plan","==","digest"]
+            p = dict(gpu_after=gate, tasks=[dict(id="one",lane="cpu",hold=gate),
+                                         dict(id="two",lane="cpu",hold=["approval.json#permit","==",True]),dict(id="three",lane="gpu")])
+            self.assertEqual(pending_inputs(root,p,{"two"}),{})
+            self.assertEqual(pending_inputs(root,p,{"one"})["batch"]["status"],"pending")
+            path = root/"batch/lanes-complete.json"
+            path.write_text(json.dumps(dict(plan="unexpected")))
+            self.assertEqual(pending_inputs(root,p,{"three"})["batch"]["status"],"mismatch")
+            path.write_text(json.dumps(dict(plan="digest")))
+            self.assertFalse(pending_inputs(root,p,{"one","three"}))
+
     def test_device_and_cpu_dependency_map(self):
         config=read(ROOT/"config/acceleration.json")["current"]
         waves=config["execution_20261227"]
