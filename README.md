@@ -30,7 +30,9 @@
 
 [最近论文与研发决定](docs/literature26.md) · [灵巧手三个实测案例的仿真回放](https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-dev26-20261226/hand26.mp4)
 
-[逐场景核验与时间上限](docs/paired27.md)　先区分成功翻转和两边都失败的换类，再按同一人数核对实际时间。[公共裁判优化](docs/prefix27.md)须同样开放给各方。
+[逐场景核验与时间上限](docs/paired27.md) · [末段联合结果](docs/joint64.md) · [交互复算页](docs/acceleration27.html)
+
+resume27 已签收。16 槽动态补位相对固定波次，两序训练省 19.16%，首序含一次外评省 10.31%。换位未胜周期，自研方案在相同分配规则下未胜全通用。只有第一轮名单完全相同。保留旧批失败，末段没有交付信用。[公共裁判优化](docs/prefix27.md)须同样开放给各方。
 
 ## 哪些计算值得做
 

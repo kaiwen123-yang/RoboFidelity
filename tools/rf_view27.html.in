@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<title>RoboFidelity · 策略交付与计算成本</title>
+<style>
+:root{--ink:#152d33;--sub:#50666b;--line:#d8e0dc;--warm:#f6f6f0;--green:#066358;--green2:#239080;--loss:#b84626;--ochre:#9e631b;--blue:#315889;--light:#e5f3ed}
+*{box-sizing:border-box}html{background:var(--warm);color:var(--ink);font:16px/1.65 "Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif;font-variant-numeric:tabular-nums;scroll-padding-top:15px}body{margin:0}
+.container{width:min(1180px,93%);margin:auto}header{background:#102e32;color:#f8fbf8;padding:22px 0 27px;border-top:5px solid #52be9c}header p{color:#c2d8d3;margin:0;font-size:15px;max-width:930px}
+.top,.controls,.between{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.top{font-size:13px;letter-spacing:.055em;color:#cbe6df}.top strong{font-family:Consolas,monospace;font-size:18px;letter-spacing:.015em}.top b{color:#65d9b6}.top a{color:#dcf6ee}
+h1{font-size:clamp(24px,3.1vw,39px);letter-spacing:-.03em;margin:20px 0 6px;line-height:1.35}h2{font-size:23px;line-height:1.4;margin:0 0 7px}h3{font-size:17px;margin:0 0 7px}p{margin:3px 0 10px}.note,small{color:var(--sub);font-size:14px}
+a{color:var(--green);text-underline-offset:3px}button,input,select{font:inherit;color:inherit}button,select{border-radius:6px;border:1px solid #bccdc9;padding:6px 12px;background:white;cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #cc721e;outline-offset:3px}
+nav{display:flex;gap:6px;align-items:center;margin:16px 0;flex-wrap:wrap}nav button{font-size:15px;font-weight:600;border:1px solid transparent;background:none;padding:10px 18px}nav button[aria-pressed=true]{background:var(--green);color:white}nav button:hover:not([aria-pressed=true]),button:hover{background:#e5f1ec}
+section{display:grid;gap:14px}section[hidden],[hidden]{display:none!important}.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px 24px;min-width:0}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.stats>div{border-top:3px solid var(--green);padding:15px 19px;background:white;border-radius:3px 3px 10px 10px;box-shadow:0 1px 2px #152d3316}.stats>div:nth-child(2){border-color:var(--ochre)}.stats>div:nth-child(3){border-color:var(--blue)}.stats strong{display:block;font-size:clamp(28px,2.6vw,36px);line-height:1.3;letter-spacing:-1px;margin:4px 0}.stats small{display:block;line-height:1.5}.split{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:20px}.grid{display:grid;gap:16px}.box{background:#f0f5f2;border-radius:9px;padding:18px}.box h3{font-size:16px}.value{font-weight:700;font-size:28px;letter-spacing:-.04em;color:var(--green)}
+.tag{font:600 12px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;border:1px solid #c8e3d9;color:var(--green);border-radius:5px;padding:2px 7px;background:var(--light);display:inline-block}.alert{color:var(--loss);border-color:#f5d6c8;background:#fff4ec}
+.strip{display:flex;height:36px;border-radius:6px;overflow:hidden;background:#e3ebe7;margin:15px 0 8px}.strip i{font-style:normal;display:grid;align-items:center;text-align:center;font-size:13px;color:white;white-space:nowrap;overflow:hidden;transition:width .2s}.s0{background:#08675b}.s1{background:#78ac9f}.s2{background:#375e91}.s3{background:#ad6e28}.s4{background:#bdc7c6}.swatch{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+.costline{border-bottom:1px solid #e9eeea;display:flex;justify-content:space-between;padding:6px 0;font-size:14px;gap:8px}.controls{justify-content:flex-start;margin:9px 0;font-size:14px}.sliders{display:grid;gap:12px;margin:14px 0}.sliders label{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:8px}.sliders input{width:100%;grid-column:1/-1;accent-color:var(--green);min-height:20px;cursor:pointer}.sliders output{font-weight:700}
+table{border-collapse:collapse;white-space:nowrap;width:100%;font-size:14px;text-align:right}th,td{padding:10px 9px;border-bottom:1px solid #e5ebe6}th{font-weight:600;font-size:13px;color:#40575b;background:#f0f4f2}td:first-child,th:first-child{text-align:left}tbody tr:hover{background:#f1f5f0}tr.em{background:#e8f4ed;font-weight:600}.scroll{overflow:auto;margin:12px 0;max-width:100%}.up{color:var(--green);font-weight:600}.down{color:var(--loss);font-weight:600}
+.ages{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;margin:15px 0}.ages button{padding:8px 4px;background:#f3f5f1;position:relative;border-color:transparent}.ages button[aria-pressed=true],.people button[aria-pressed=true]{border:2px solid var(--green);background:#dcf0e8}.ages small{display:block;font-size:12px}.axis{display:flex;align-items:flex-end;height:78px;gap:2px;justify-content:center}.axis i{width:min(20px,35%);border-radius:2px 2px 0 0}.red{background:var(--loss)}.teal{background:var(--green2)}
+.barline{display:grid;grid-template-columns:95px 1fr 55px;align-items:center;gap:10px;font-size:14px;padding:5px 0}.rail{height:10px;background:#eef1ef;display:flex;overflow:hidden;border-radius:3px}.barline b{text-align:right}.rail i{display:block}.people{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:10px}.people button{padding:6px 1px;font-size:12px;line-height:1.4;background:#fafbf8;border:2px solid #edf0eb}.people button b{display:block;font-size:14px}.people button:hover{border-color:#80bdaa}.mobile-sample{display:none}.mix{font-size:13px;display:flex;gap:15px;flex-wrap:wrap}
+footer{font-size:13px;color:var(--sub);margin:20px auto 35px}footer a{margin-right:12px}details{margin-top:12px}summary{cursor:pointer}code{display:block;overflow-wrap:anywhere;padding:8px 0}#video{background:var(--green);color:white;padding:7px 12px;border-radius:6px;text-decoration:none;font-size:14px;display:inline-block}noscript{display:block;padding:1rem}button:disabled{opacity:.5;cursor:default}
+@media(max-width:850px){.split{grid-template-columns:minmax(0,1fr)}.mobile-sample{display:block;position:sticky;top:4px;background:#e9f3ee;padding:8px;font-size:14px;border-radius:4px;z-index:2}.card{padding:17px}.people{grid-template-columns:repeat(8,minmax(0,1fr))}.stats{gap:8px}.stats>div{padding:12px}.stats strong{font-size:26px}.stats small{font-size:12px}nav button{padding:8px 10px}.ages button{font-size:13px}}
+@media(max-width:550px){html{font-size:15px}.stats{grid-template-columns:1fr}.stats>div{display:grid;grid-template-columns:108px 1fr;gap:3px 10px;align-items:center}.stats strong{font-size:23px;grid-column:1;grid-row:1/3}.stats span,.stats small{grid-column:2}.people{grid-template-columns:repeat(4,minmax(0,1fr))}.ages{grid-template-columns:repeat(4,minmax(0,1fr))}.axis{height:50px}.top strong{font-size:16px}h1{margin-top:13px}.card{padding:14px}h2{font-size:20px}.box{padding:13px}.barline{grid-template-columns:84px 1fr 45px;gap:7px}.top{font-size:11px}.value{font-size:24px}nav{gap:2px;margin:10px 0}nav button{font-size:14px}.controls{gap:6px}.stats span{font-weight:600}.stats small{line-height:1.3}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<body>
+<header><div class="container">
+<div class="top"><strong>Robo<b>Fidelity</b></strong><span>开发数据　/　D54　/　RTX PRO 6000 Blackwell</span><a href="https://github.com/kaiwen123-yang/RoboFidelity/blob/main/RESEARCH.md">验收约定 ↗</a></div>
+<h1>一张卡，多久能交齐合格策略？</h1>
+<p>用同一批初始策略，追踪物理精度、评测和独立训练怎样改变交付时间。这里分开显示已测数据、条件推算和仍缺证据的比较。</p>
+</div></header>
+<main class="container">
+<noscript>本页的交互图表需要启用 JavaScript。全部原始表见仓库 docs/paired27.md 和 docs/overnight27.md。</noscript>
+<nav aria-label="数据视图">
+<button data-page="cost" aria-pressed="true">交付时间</button>
+<button data-page="cases" aria-pressed="false">失败归因</button>
+<button data-page="ids" aria-pressed="false">48 份策略</button>
+<button data-page="relay" aria-pressed="false">末段对照</button>
+<button data-page="hand" aria-pressed="false">灵巧手</button>
+</nav>
+<section id="cost" aria-label="交付时间">
+<div class="stats">
+<div><span>固定图和合并外评</span><strong id="fixedGain"></strong><small>两组各交七份，和旧固定八席比较</small></div>
+<div><span>外评占完整交付时间</span><strong id="examPart"></strong><small id="examSub"></small></div>
+<div><span>同质量交付十倍目标</span><strong>未证实</strong><small>仍需独立分母、完整候选和正式复验</small></div>
+</div>
+<div class="card"><div class="between"><div><h2>省掉哪一段，才有机会达到目标？</h2><p class="note">Go2 停走 · 固定 0.2 ms · 每组 24 份独立策略 · 各 512 轮 · 交六份</p></div>
+<select id="cohort" aria-label="选择开发区组"><option value="1">第一组　2319001–24</option><option value="2" selected>第二组　2319025–48</option></select></div>
+<div class="split">
+<div><span class="tag">实测墙钟</span><div class="between"><div id="time" class="value"></div><span id="kept" class="note"></span></div>
+<div id="composition" class="strip" aria-label="交付成本分解"></div><div id="pieces"></div>
+<p id="limit" class="note" style="margin-top:12px"></p>
+</div>
+<div class="box">
+<div class="between"><h3>调整成本，检查时间条件</h3><button id="reset">恢复实测值</button></div>
+<div class="sliders">
+<label>训练采样少用 <output id="showR" for="reduceR"></output><input id="reduceR" type="range" min="0" max="100" step="1" value="0"></label>
+<label>外评主循环少用 <output id="showE" for="reduceE"></output><input id="reduceE" type="range" min="0" max="100" step="1" value="0"></label>
+<label>新增调度与摊销 <output id="showC" for="extra"></output><input id="extra" type="range" min="0" max="1500" step="5" value="0"></label>
+</div>
+<div id="project" aria-live="polite"></div></div>
+</div></div>
+<div class="card"><h2>同一名单，从头训练后交六份</h2><p class="note">2319025–48 · 已见开发组。每份独立检查八个时点，首次连续两次通过才签收。固定图用于计算成本，最快合格固定档 B2 尚未冻结。</p>
+<div class="scroll"><table><thead><tr><th>对照</th><th>连续合格</th><th>末轮保持</th><th>训练 / s</th><th>交六份 / s</th><th>末轮严格率</th><th>跌倒率</th></tr></thead><tbody id="direct"></tbody></table></div>
+<p class="note">NA 表示缺少完整证据或没有交齐。同质量判定还要求全组严格率损失至多 2 个百分点、跌倒不增加、连续人数不减少、执行复现与安全检查通过。本页不签发正式速度比。</p>
+</div></section>
+<section id="cases" hidden aria-label="失败归因"><div class="card">
+<h2>一个净差，背后有多少反向变化？</h2>
+<p>细档 0.2 ms 与粗档 0.4 ms。选择保存点，查看同一身份在同一场景的严格成败变化。</p>
+<div class="mix"><span><i class="swatch red"></i>细成功，粗失败</span><span><i class="swatch teal"></i>细失败，粗成功</span><span>每个时点 46,080 个停走案例</span></div>
+<div id="ages" class="ages"></div><div id="change" class="stats"></div>
+</div>
+<div class="card"><div class="split"><div><h2 id="reasons"></h2><div id="loss"></div></div><div><h2>反向恢复</h2><div id="gain"></div></div></div>
+<p class="note">按原裁判逐项扣除，多个条件失败时只计第一项。提前终止无后续成功信用。按场景配对剔除了两边都失败的换类。不能把归类当成真实物理原因。</p></div>
+<div class="card"><h2>末轮各命令的双向变化</h2><div class="scroll"><table><thead><tr><th>命令</th><th>均成功</th><th>丢失</th><th>恢复</th><th>均失败</th><th>净成功变化</th></tr></thead><tbody id="bycase"></tbody></table></div><p class="note">每类 9,216 个匹配案例。相同初始状态的三个面板部分共用命令，统计不确定性按 48 个训练身份计算。</p></div></section>
+<section id="ids" hidden aria-label="48 份策略"><div class="card"><h2>换精度后，哪些策略失去或得到资格？</h2>
+<p>每格为一份独立训练。数字是粗档相对细档的末轮严格成功数变化，每份共 960 个停走案例。点击身份可查连续确认轮次和末轮成绩。</p>
+<div class="controls"><select id="filter" aria-label="按开发区组筛选"><option value="0">两个区组</option><option value="1">第一组</option><option value="2">第二组</option></select>
+<select id="sequence" aria-label="排序"><option value="0">按身份编号</option><option value="1" selected>损失最大优先</option><option value="2">改善最大优先</option></select></div>
+<div id="shortPerson" class="mobile-sample" aria-live="polite"></div><div class="split"><div id="roster" class="people"></div><div class="box" id="person" aria-live="polite"></div></div>
+</div></section>
+<section id="relay" hidden aria-label="末段对照"><div class="card"><h2>从同一批第 448 轮权重再训练 64 轮</h2><p>24 个开发起点，仿真重新开局。有真实末轮考试，缺少这次新训练的相邻两次确认。这里的秒数不能代替从头交六份的时间。</p>
+<div id="layout" class="box"></div><div id="methodArea" hidden><div class="controls"><label for="order">排列方式</label><select id="order"><option value="0">末轮通过多的在前</option><option value="1">严格成功多的在前</option><option value="2">跌倒少的在前</option><option value="3">首序返回早的在前</option></select></div>
+<div class="scroll"><table><thead><tr><th>方法</th><th>末轮通过</th><th>原通过者保持</th><th>严格 / 23,040</th><th>跌倒 / 27,648</th><th>首序训练 / s</th><th>首序返回 / s</th></tr></thead><tbody id="methods"></tbody></table></div>
+<p class="note">分两批测量。训练列为内部计时，返回列到首序外评返回。反序复测用于核对轨迹和次序效应，不增加独立样本数。</p></div>
+</div></section>
+<section id="hand" hidden aria-label="灵巧手"><div class="card"><div class="between"><h2>LEAP Hand 旋转方块</h2><a id="video" href="https://github.com/kaiwen123-yang/RoboFidelity/releases/download/rf-dev27-20261227/hand-pairs27.mp4">查看 15 秒成对视频 ↗</a></div>
+<p>每组六份，按相邻两次通过交四份。每个检查点要求总成功至少 56/64、每面板至少 26/32、掉落至多 1 例，并满足安全条件。</p>
+<div class="controls"><select id="hstep" aria-label="手部训练步长"></select><select id="hgroup" aria-label="手部开发区组"><option value="1">第一组</option><option value="2" selected>第二组</option></select></div>
+<div class="scroll"><table><thead><tr><th>布局</th><th>模式</th><th>确认</th><th>末轮保持</th><th>训练 / s</th><th>交四份 / s</th><th>完整工作 / s</th></tr></thead><tbody id="handcost"></tbody></table></div>
+<div id="handDetail"></div><div class="box"><h3>视频应该怎么看</h3>前五秒的 2693225 在 5 ms 训练的两次考试中都成功 57 例，掉落却从 3 次变成 0 次。最后五秒有一个场景转过 363.6°，仍然因末段只握住 6 拍而失败。视频按已知反例选取，不能用于估计总体成功率。</div>
+</div></section>
+<footer><p><a href="https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/paired27.md">配对与推导</a><a href="https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/registry26.md">试验登记</a><a href="https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/outcome27.md">复算口径</a><a href="https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227">原始发布件</a></p>
+本页是随提交生成的离线快照。使用当前目录内的签收数据，不发起网络请求。外链仅在点击后访问。
+<details><summary>输入文件和 SHA-256</summary><div id="hashes"></div></details></footer>
+</main>
+<script type="application/json" id="proof">__SIGNED_DATA__</script>
+<script>
+"use strict";
+const $=k=>document.getElementById(k), d=JSON.parse($("proof").textContent);
+const fmt=(x,n=0)=>x==null?"NA":Number(x).toLocaleString("zh-CN",{minimumFractionDigits:n,maximumFractionDigits:n});
+const pct=(x,n=2)=>x==null?"NA":fmt(x*100,n)+"%";
+const plus=x=>(x>0?"+":"")+fmt(x), delta=x=>'<span class="'+(x<0?"down":x>0?"up":"")+'">'+plus(x)+'</span>';
+const put=(key,html)=>{$(key).innerHTML=html};
+const row=(items,mark=false)=>'<tr'+(mark?' class="em"':'')+'>'+items.map(x=>'<td>'+x+'</td>').join("")+'</tr>';
+const sum=a=>a.reduce((x,y)=>x+y,0);
+const stat=(label,value,note)=>'<div><span>'+label+'</span><strong>'+value+'</strong><small>'+note+'</small></div>';
+const line=(label,value)=>'<div class="costline"><span>'+label+'</span><b>'+value+'</b></div>';
+const ratio=(x,total)=>fmt(x)+" / "+fmt(total);
+const tag=(yes,text)=>'<span class="tag '+(yes?"":"alert")+'">'+text+'</span>';
+document.querySelectorAll("nav button").forEach(btn=>btn.addEventListener("click",()=>{
+  document.querySelectorAll("section").forEach(s=>s.hidden=s.id!==btn.dataset.page);
+  document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-pressed",String(b===btn)));
+}));
+function cost(){
+  const b=$("cohort").value, x=d.clock[b], exam=x.exam_loop+x.exam_other;
+  $("fixedGain").textContent="省 "+pct(d.scope.saving);
+  $("examPart").textContent=pct(exam/x.t);
+  $("examSub").textContent="第"+(b==1?"一":"二")+"组固定图，外评 "+fmt(exam,1)+" 秒";
+  $("time").textContent=fmt(x.t,2)+" 秒";
+  $("kept").textContent=fmt(x.confirmed)+" 份连续确认，交六份时已完成八次考试";
+  const fields=["rollout","train_other","exam_loop","exam_other","idle"],names=["训练采样","其余训练","独立外评主循环","其余外评","等待与返回差额"];
+  put("composition",fields.map((k,i)=>'<i class="s'+i+'" style="width:'+100*x[k]/x.t+'%" title="'+names[i]+'">'+(x[k]/x.t>.12?pct(x[k]/x.t,1):"")+'</i>').join(""));
+  put("pieces",fields.map((k,i)=>line('<i class="swatch s'+i+'"></i>'+names[i],fmt(x[k],2)+" s　"+pct(x[k]/x.t,1))).join(""));
+  $("limit").textContent="若只省训练采样，相对这份固定图省 15% 需要采样至少少用 "+pct(x.rollout_fraction_needed_for_15pct)+"。即使采样免费，其他成本不变也只到 "+fmt(x.rollout_only_ceiling,2)+" 倍。";
+  const r=+$("reduceR").value,e=+$("reduceE").value,c=+$("extra").value;
+  const t=x.t-r*x.rollout/100-e*x.exam_loop/100+c;
+  $("showR").textContent=r+"%";$("showE").textContent=e+"%";$("showC").textContent=c+" s";
+  put("project",'<div class="between">'+tag(false,"条件推算")+'<b>'+fmt(t,2)+' 秒</b></div>'+
+    line("相对原固定图节时",pct(1-t/x.t))+line("达到十倍所需 B0 时间","≥ "+fmt(10*t,1)+" s")+
+    '<p class="note" style="margin-top:11px">固定第六份确认时点与其他工作量。只检查时间条件，未测质量变化。十倍的分母为完整候选时间，分子为同样条件下独立运行的交付时间。</p>');
+}
+["cohort","reduceR","reduceE","extra"].forEach(k=>$(k).addEventListener("input",cost));
+$("reset").onclick=()=>{["reduceR","reduceE","extra"].forEach(k=>$(k).value="0");cost()};
+cost();
+function direct(){
+  const list=Object.entries(d.actors).filter(([k,x])=>x[0]===2).map(([k,x])=>x[1]);
+  const fixed={n:list.filter(x=>x[2]!=null).length,retained:list.filter(x=>x[2]!=null&&x[3]).length,
+    train_s:d.clock[2].rollout+d.clock[2].train_other,t6:d.clock[2].t6,
+    control:{strict:sum(list.map(x=>x[0])),fall:sum(list.map(x=>x[1]))}};
+  const arms={fixed,...d.trials};
+  put("direct",Object.entries({B0:"独立 B0",B1:"原 V3 合批 B1",fixed:"固定图 0.2 ms",periodic:"周期",joint:"三项联合候选"}).map(([k,s])=>{
+    const q=arms[k];return row(q?[s,q.n,q.retained,fmt(q.train_s,2),fmt(q.t6,2),pct(q.control.strict/23040),pct(q.control.fall/27648)]:[s,...Array(6).fill("NA")],k==="joint");
+  }).join(""));
+}
+direct();
+const ages=Object.keys(d.ages).sort((a,b)=>a-b);
+const highest=Math.max(...Object.values(d.ages).map(z=>Math.max(sum(z.lost),sum(z.gained))));
+const causes=["提前终止","停令前前进","停稳保持","重启速度","重启前进","投影位移","换支"];
+function age(u){
+  const z=d.ages[u], a=sum(z.lost),b=sum(z.gained),max=Math.max(1,...z.lost,...z.gained);
+  for(let btn of $("ages").children)btn.setAttribute("aria-pressed",String(btn.dataset.t==u));
+  put("change",stat("丢失",fmt(a),"细成功，粗失败")+stat("恢复",fmt(b),"细失败，粗成功")+stat("严格成功净变化",delta(b-a),"两边都成功 "+fmt(z.both)+" 例"));
+  $("reasons").textContent="第 "+u+" 轮丢失的成功";
+  for(let [key,series,color] of [["loss",z.lost,"red"],["gain",z.gained,"teal"]]){
+    put(key,series.map((n,i)=>'<div class="barline"><span>'+causes[i]+'</span><div class="rail"><i class="'+color+'" style="width:'+n*100/max+'%"></i></div><b>'+fmt(n)+'</b></div>').join(""));
+  }
+}
+put("ages",ages.map(u=>{const z=d.ages[u],a=sum(z.lost),b=sum(z.gained);
+  return '<button data-t="'+u+'" aria-label="第 '+u+' 轮，丢失 '+a+'，恢复 '+b+'"><span class="axis"><i class="red" style="height:'+100*a/highest+'%"></i><i class="teal" style="height:'+100*b/highest+'%"></i></span>'+u+' 轮<small>'+plus(b-a)+'</small></button>'}).join(""));
+for(let b of $("ages").children)b.onclick=()=>age(b.dataset.t);
+age(512);
+put("bycase",Object.entries({stop_short:"短停",stop_long:"长停",load:"负载",bias:"偏置",unseen_combo:"组合扰动"}).map(([k,s])=>{const x=d.panels[k];return row([s,...[x.both,x.lost,x.gained,x.neither].map(v=>fmt(v)),delta(x.gained-x.lost)])}).join(""));
+function person(s){
+  for(let btn of $("roster").children)btn.setAttribute("aria-pressed",String(btn.dataset.seed==s));
+  const [g,a,b,c]=d.actors[s];
+  $("shortPerson").textContent=s+"　严格 "+a[0]+" → "+b[0]+"　跌倒 "+a[1]+" → "+b[1]+"。下方可查完整身份记录。";
+  const cells=(tag,x)=>'<h3 style="margin-top:16px">'+tag+'　'+(x[2]==null?"未连续确认":"第 "+x[2]+" 轮确认")+'</h3>'+
+    line("末轮严格",ratio(x[0],960))+line("末轮跌倒",ratio(x[1],1152))+line("末轮单次过线",x[3]?"是":"否");
+  put("person",'<div class="between"><h2>'+s+'</h2>'+tag(true,"区组 "+g)+'</div>'+cells("0.2 ms",a)+cells("0.4 ms",b)+'<h3 style="margin-top:18px">同一场景的变化</h3>'+
+    ["均成功","精成功，粗失败","精失败，粗成功","均失败"].map((k,i)=>line(k,fmt(c[i]))).join("")+'<p class="note" style="margin-top:10px">资格还包括各面板 256/320、总数 816/960、跌倒至多 11 次和数值条件，需连续两次通过。</p>');
+}
+function roster(){
+  const option=+$("filter").value, order=+$("sequence").value;
+  let list=Object.entries(d.actors).filter(([s,x])=>!option||x[0]===option).map(([s,x])=>[s,x[2][0]-x[1][0]]);
+  list.sort((a,b)=>(order===0?0:(order===1?1:-1)*(a[1]-b[1]))||a[0]-b[0]);
+  put("roster",list.map(([s,v])=>'<button data-seed="'+s+'">'+s+'<b>'+delta(v)+'</b></button>').join(""));
+  for(let b of $("roster").children)b.onclick=()=>person(b.dataset.seed);
+  person(list[0][0]);
+}
+$("filter").onchange=$("sequence").onchange=roster;roster();
+const methodNames={mj02:"官方全精",mj04:"官方 0.4 ms",mj10:"官方 1 ms",exchange:"换位收益",noC:"换位 · 固定波次",noA:"换位 · 全通用",energy:"能量",physical:"物理",periodic:"周期",random:"随机",event:"接触事件",high:"自研全精",low:"自研全粗",exchange04:"换位 0.4 ms",periodic04:"周期 0.4 ms",random04:"随机 0.4 ms"};
+function methods(){
+  if(!d.arms){$("layout").textContent="暂未收录完整末轮复算。";return}
+  $("methodArea").hidden=false;
+  const layout=d.layout;
+  if(layout&&layout.exact){
+    put("layout",'<div class="between"><h3>换位收益 · 动态补位对固定波次</h3>'+tag(true,"逐身份复现实验通过")+'</div>'+
+      line("两序合计内部训练节时",pct(layout.training_saving))+
+      line("首序含一次外评节时",pct(layout.with_one_exam_saving))+
+      line("通用重放批次",fmt(layout.waves.launches)+" → "+fmt(layout.dynamic.launches))+
+      '<p class="note">两种布局处理同一份精算请求。反序仅复核训练，不虚构第二次外评。</p>');
+  } else $("layout").textContent="布局比较未完成或未通过同轨核对。";
+  const order=+$("order").value, field=x=>[-x.accepted.length,-x.strict,x.fall,x.returned_s][order];
+  put("methods",Object.entries(d.arms).sort(([,a],[,b])=>field(a)-field(b)||a.returned_s-b.returned_s).map(([k,x])=>row([methodNames[k]||k,x.accepted.length,ratio(x.both.length,x.anchor.length),fmt(x.strict),fmt(x.fall),fmt(x.train_s,1),fmt(x.returned_s,1)],k==="exchange")).join(""));
+}
+$("order").onchange=methods;methods();
+const hnames={independent:"独立",shared:"固定共享",bounded:"同容量固定",fixed:"固定",dynamic:"动态补位",capacity:"同容量固定",cap:"同容量固定"};
+put("hstep",Object.keys(d.hands).sort((a,b)=>b-a).map(k=>'<option value="'+k+'">训练 '+k+' ms</option>').join(""));
+function hands(){
+  const series=d.hands[$("hstep").value],base="train-"+$("hgroup").value+"-";
+  const rows=Object.entries(series).filter(([k])=>k.startsWith(base)).map(([k,x])=>[k.slice(base.length),x]);
+  put("handcost",rows.length?rows.map(([k,x])=>row([hnames[k]||k,x.mode,x.n,x.retained,fmt(x.train_s,2),fmt(x.t4,2),fmt(x.complete_s,2)])).join(""):row(["未收录完整签收",...Array(6).fill("NA")]));
+  const x=series[base+"independent"];
+  if(!x){$("handDetail").textContent="缺独立训练回执。";return}
+  const stages=[128,256,384,448,512];
+  put("handDetail",'<h3>独立训练　成功数 / 掉落数</h3><p class="note">高亮表示该保存点达标。每份成绩来自两套面板共 64 例，1 ms 原生评测。</p><div class="scroll"><table><thead><tr><th>身份</th>'+stages.map(n=>'<th>'+n+' 轮</th>').join("")+'<th>连续确认</th></tr></thead><tbody>'+
+    Object.entries(x.scores).map(([s,r])=>row([s,...stages.map(n=>{const a=r[n];const label=(a[0]+a[1])+" / "+a[2];return a[4]?tag(true,label+" ✓"):label}),x.confirmations[s]!=null?"已确认":"未确认"],s==="2693225")).join("")+
+    '</tbody></table></div>');
+}
+$("hstep").onchange=$("hgroup").onchange=hands;hands();
+put("hashes",Object.entries(d.sources).map(([key,val])=>'<code>data/review27/'+key+'.json　'+val+'</code>').join(""));
+</script>
+</body>
+</html>

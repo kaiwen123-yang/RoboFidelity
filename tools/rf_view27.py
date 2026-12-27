@@ -1,0 +1,90 @@
+"""Build the self-contained Chinese evidence explorer from reviewed, tracked results."""
+from pathlib import Path
+import argparse
+import hashlib
+import json
+
+ROOT=Path(__file__).resolve().parents[1]
+BASE=ROOT/"data/review27"
+OUTPUT=ROOT/"docs/acceleration27.html"
+TEMPLATE=Path(__file__).with_suffix(".html.in")
+
+
+def subset(d,fields):
+    return {k:d[k] for k in fields.split()}
+
+
+def payload():
+    sources={}
+    def read(name):
+        f=BASE/(name+".json")
+        raw=f.read_bytes()
+        sources[name]=hashlib.sha256(raw).hexdigest()
+        return json.loads(raw)
+    def optional(key):
+        filename=key+"-results"
+        if not (BASE/(filename+".json")).is_file():
+            return None
+        d=read(filename)
+        if d["_evidence"]["report_job"]!=key:
+            raise ValueError(key)
+        return d
+    source=read("overnight")
+    p=read("paired")
+    if p["input"]!=sources["overnight"]:
+        raise ValueError("changed inputs")
+    common=source["long"]
+    ids=p["pairing"]["512"]["by_seed"]
+    actors={}
+    for s,comb in sorted(ids.items()):
+        b=(int(s)-2319001)//24+1
+        def one(c):
+            m=common["arms"][f"graph-{b}-{c}"]
+            return [*m["per_seed"][s],m["confirmations"].get(s,[None])[0],int(s) in m["accepted"]]
+        actors[s]=[b,one(2),one(4),comb]
+    ages={}
+    for u,z in p["pairing"].items():
+        ages[u]=dict(lost=z["lost"], gained=z["gained"], both=z["matrix"][-1][-1])
+    data=dict(clock={str(b):p["clock"][f"graph-{b}-2"] for b in (1,2)}, ages=ages, actors=actors,
+              scope=common["exact_02"], sources=sources, old_final=common["coarser_04"],
+              panels=p["pairing"]["512"]["groups"], thresholds=json.loads(
+              (ROOT/"config/acceleration.json").read_bytes())["quality"])
+    later=optional("joint64")
+    if later:
+        data["arms"]={k:subset(x,"accepted anchor batch both fall joint_limit nonfinite strict train_s exam_s returned_s order_s")
+                      for k,x in later["arms"].items()}
+        data["layout"]=later["layout"]
+    data["hands"]={}
+    for step,study in (("5",source["spin"]),("2",optional("hand"))):
+        if study:
+            data["hands"][step]={k:subset(x,"mode n retained scores t4 train_s complete_s confirmations")
+                      for k,x in study["arms"].items() if k.startswith("train-")}
+    data["trials"]={}
+    for key in ("delivery","joined","v3"):
+        d=optional(key)
+        if not d:
+            continue
+        groups={"B1":d["trial"]} if key=="v3" else d["cases"]
+        for k,x in groups.items():
+            data["trials"][k]=subset(x,"n retained train_s t6 full_s policies_per_h control reproducible") if x["available"] else None
+        break
+    return data
+
+
+def render():
+    data=json.dumps(payload(),sort_keys=True,separators=(",",":"),ensure_ascii=False,allow_nan=False)
+    template=TEMPLATE.read_text(encoding="utf8")
+    if template.count("__SIGNED_DATA__")!=1:
+        raise ValueError("data slot")
+    return template.replace("__SIGNED_DATA__",data.replace("<",r"\u003c")).encode("utf8")
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--check",action="store_true")
+    if p.parse_args().check:
+        if OUTPUT.read_bytes()!=render():
+            raise SystemExit("dashboard drift")
+    else:
+        OUTPUT.write_bytes(render())
+    print(OUTPUT.name,OUTPUT.stat().st_size)
