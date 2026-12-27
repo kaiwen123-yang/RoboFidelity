@@ -10,7 +10,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from tools.rf_pool import check, read, sha, write
+from tools.rf_pool import check, read, sha
 from tools.rf_reconcile26 import STEPS, score, timeline, signature
 from tools import rf_handshare26 as hand, rf_relay26 as relay, rf_wide_eval
 
@@ -363,4 +363,8 @@ if __name__ == "__main__":
     cli.add_argument("directory", type=Path)
     cli.add_argument("output", type=Path)
     args = cli.parse_args()
-    write(args.output, overnight(args.directory))
+    result=overnight(args.directory)
+    args.output.parent.mkdir(parents=True,exist_ok=True)
+    with args.output.open("x",encoding="utf8",newline="\n") as f:
+        json.dump(result,f,sort_keys=True,allow_nan=False)
+        f.write("\n")

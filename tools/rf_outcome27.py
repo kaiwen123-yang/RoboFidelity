@@ -519,7 +519,7 @@ if __name__ == "__main__":
     p.add_argument("output",type=Path)
     a=p.parse_args()
     result = ANALYSES[a.name](a.directory)
-    with a.output.open("x", encoding="utf8") as f:
+    with a.output.open("x", encoding="utf8", newline="\n") as f:
         json.dump(result, f, sort_keys=True, allow_nan=False)
         f.write("\n")
     print(summary_text(a.name,result) or f"{a.name} {result['complete']}")

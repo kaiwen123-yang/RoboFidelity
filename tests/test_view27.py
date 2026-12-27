@@ -74,6 +74,10 @@ class Results(unittest.TestCase):
 
     def test_offline(self):
         data=view.payload()
+        for name in data["sources"]:
+            raw=(view.BASE/(name+".json")).read_bytes()
+            self.assertNotIn(b"\r",raw,name)
+            self.assertTrue(raw.endswith(b"\n"),name)
         self.assertEqual(view.render(),view.OUTPUT.read_bytes())
         self.assertEqual(len(data["actors"]),48)
         self.assertEqual(len(data["ages"]),8)
