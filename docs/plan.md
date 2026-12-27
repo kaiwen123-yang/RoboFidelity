@@ -16,6 +16,8 @@ palm27 两组均同轨，第一组交一份，第二组交四份。动态补位�
 
 [复算和研究取舍](decision27.md) · [上一轮终态与七个问题](overnight27.md) · [登记与指纹](registry26.md) · [发布件](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227)
 
+[各批完成时间与估算方法](finish28.md)按北京时间查看。实际终态、交齐和上传分开。估时不控制进程。
+
 **D54 原版设备顺序**　resume27 → palm27 → route27 → anchor27 → budget27 → full27 → single27 → prefix27 → twin27 → dense27。最后三批依次核对公共裁判、同输入分档和原 V3 直接 24 份。各自生成 `runs/report/comparison.json`，另读 `dense27/runs/report/delivery.txt`。旧 relay26 的写入失败与新比较分别记录。Go2 从头按 24 份交 6 份，手部按每组 6 份交 4 份。另起回合的末段结果、固定工作量和从头交齐的时间分开。
 
 **CPU 主顺序**　history27 → readout27 → grip27 → cadence27。另有 history27 → transfer27 → horizon27 的四路分支，与主链后续各自的 12 路并行。核对 G1 和 Franka 的真实学习、Go2 的预报时长及[等额分时训练](cadence27.md)。transfer27 后另开两路低优先级 [trigger27](trigger27.md)，研究八拍精算的实际学习价值。四批各自汇总在 `runs/report/comparison.json`。budget27 还要等 history27 的拟合和 route27 的实测。outcome27 只读各自终态，产出交付表。暂停六个旧所有者，无日期截止。

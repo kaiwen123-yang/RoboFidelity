@@ -2,7 +2,7 @@
 
 **让同一张显卡用更短的时间，训练出同样多、同样可靠的机器人控制策略。** 一份策略就是一个根据机器人当前状态决定下一步动作的程序。核心开发范围包括 Go2 四足停走、G1 人形平衡、Franka 抓取和 LEAP Hand 多指操作。它们分别学习、独立考试，可以共用显卡。
 
-[研究目标与验收标准](RESEARCH.md) · [现在做什么](docs/plan.md) · [开发与最终验证](docs/validation.md) · [接手时怎么查](docs/handoff.md) · [每日日志](logs/daily/README.md)
+[研究目标与验收标准](RESEARCH.md) · [现在做什么](docs/plan.md) · [开发与最终验证](docs/validation.md) · [接手时怎么查](docs/handoff.md) · [每日日志](logs/daily/README.md) · [D54 各批完成时间](docs/finish28.md)
 
 [交互复算页](docs/acceleration27.html) · [P1–P7 复盘](docs/overnight27.md) · [本轮研究取舍](docs/decision27.md) · [按批登记](docs/registry26.md) · [设备采样](docs/utilization27.md) · [结果复算](docs/outcome27.md) · [灵巧手视频](docs/video27.md) · [G1 和 Franka 回放](docs/cross-video27.md) · [近期论文](docs/literature27.md) · [历史核验和恢复](docs/storage27.md)
 
