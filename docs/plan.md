@@ -2,6 +2,8 @@
 
 **12 月 28 日后续执行决定**　负责人已授权现有 D54 上的[六方向原版验证](wave28.md)。重点核对换栈与精算的真实学习价值。灵巧手、G1 和 Franka 并行，GPU 按 dense27 终态和空卡接续。实际批次以[登记](registry26.md)为准。无日历截止，不调整三项创新、十倍探索与正式质量门。
 
+先查 cause28 的四个年龄报告与 multi28 的分机型配对。CPU 14 + 6 路，GPU dense27 → exam28。各批读 runs/report/comparison.json 与 upload/verified.json。原批、交付与发布分别判断。
+
 [研究目标与验收标准](../RESEARCH.md) · [分阶段验证](validation.md) · [现场怎么查](handoff.md) · [带时间的进度](../logs/daily/README.md) · [证据复盘](acceleration-audit22.md)
 
 **12 月 28 日前次复盘。** [从头交付复盘与 P1–P7](review28.md) · [下一轮建议](design28.md) · [早期试验、视频和论文](evidence28.md)

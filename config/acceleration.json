@@ -120,8 +120,14 @@
     "execution_plan": "docs/plan.md",
     "handoff": "docs/handoff.md",
     "dated_status": "logs/daily/README.md",
-    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26", "handgpu26", "residual26", "mechanism26", "e26", "long26", "tenure26", "exchange26", "relay26", "handshare26", "resume27", "history27", "palm27", "route27", "anchor27", "budget27", "full27", "single27", "readout27", "grip27", "outcome27", "prefix27", "twin27", "transfer27", "horizon27", "dense27", "cadence27", "trigger27"],
+    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26", "handgpu26", "residual26", "mechanism26", "e26", "long26", "tenure26", "exchange26", "relay26", "handshare26", "resume27", "history27", "palm27", "route27", "anchor27", "budget27", "full27", "single27", "readout27", "grip27", "outcome27", "prefix27", "twin27", "transfer27", "horizon27", "dense27", "cadence27", "trigger27", "cause28", "multi28", "exam28"],
     "development_resumed": "2026-12-26",
+    "execution_20261228": {
+      "gpu_order": ["exam28"],
+      "cpu_parallel": {"cause28": 14, "multi28": 6},
+      "release": "rf-dev28-20261228",
+      "formal": false
+    },
     "execution_20261227": {
       "decision": "docs/decision27.md",
       "basis": "docs/overnight27.md",
@@ -177,6 +183,9 @@
     "no_auto_promotion": true,
     "deadline": null,
     "registered": {
+      "cause28": {"source":"docs/wave28.md","device":"CPU","max_workers":14,"new_branches":1536,"report":"report","formal":false},
+      "multi28": {"source":"docs/wave28.md","device":"CPU","max_workers":6,"new_branches":384,"new_runs":48,"report":"report","formal":false},
+      "exam28": {"source":"docs/wave28.md","device":"GPU","after":"dense27","report":"report","formal":false},
       "trigger27": {
         "source": "docs/trigger27.md",
         "after": "transfer27",
