@@ -208,9 +208,12 @@ class Registration(unittest.TestCase):
         self.assertEqual(group["swap_sizes"],list(s.SIZES.values()))
         self.assertEqual(reg("cause28")["plan"],study.CAUSE)
         self.assertEqual(study.ORIGINAL,reg(study.PILOT)["plan"])
+        self.assertEqual(group["pilots"],{"seatgo28":study.PILOT,study.HAND_RETRY:study.HAND_CHECK})
+        self.assertEqual(set(group["pilots"]),set(group["cpu_after_release"]))
+        self.assertNotIn(group["superseded_hand"],group["pilots"])
+        self.assertEqual(reg(study.HAND_CHECK)["source"],reg(study.HAND_RETRY)["source"])
+        self.assertEqual(reg("seatgo28")["source"],reg(study.PILOT)["source"])
         for name in [study.PILOT,*study.MAINS,study.HAND_CHECK,study.HAND_RETRY]:
-            if name in (study.HAND_CHECK,study.HAND_RETRY) and name not in cfg["registered"]:
-                continue
             actual=reg(name)
             expected=study.design(name,reg(study.pilot_for(name))["plan"])
             self.assertEqual(list(expected),actual["order"])

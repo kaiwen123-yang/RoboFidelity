@@ -8,7 +8,7 @@
 
 **第一项创新 · [固定 128 个名额的学习收益对照](seat28.md)。** 负责人已授权原版 Go2 和 LEAP Hand 每拍各精算 128 个世界。先做单换、十六换位与独立随机，再按未参与拟合的身份持续验证。手部为 128/1,024，与旧 256 名额区分。仅限 CPU 开发证据。原七批、显卡顺序、三项创新和同质量十倍目标不变。
 
-seatpilot28 只用一名空闲优先级 CPU 工作者，隐藏显卡。seatgo28 和 seathand28 等 cause28 终态释放 14 路及各自先导核验，分配 9 + 5 路，原六路接续不动。先读各自 runs/report/comparison.json、runs/effect-轮次/comparison.json 与 upload/verified.json。只核对先导复现和后续控制，不能给设备交付记信用。
+Go2 使用 seatpilot28 → seatgo28，手部使用 seatcheck28 → seatspin28。两个先导各一名空闲优先级 CPU 工作者，均隐藏显卡。原 seatpilot28 的手部角度统计出错，原 seathand28 按其冻结条件不能进入训练，保留失败与阻塞。主实验等 cause28 终态释放 14 路及各自机型的先导配对通过，再分配 9 + 5 路，原六路接续不动。先读各自 runs/report/comparison.json、runs/effect-轮次/comparison.json 与 upload/verified.json。只核对先导复现和后续控制，不能给设备交付记信用。
 
 **12 月 28 日前次复盘。** [从头交付复盘与 P1–P7](review28.md) · [下一轮建议](design28.md) · [早期试验、视频和论文](evidence28.md)
 
