@@ -54,10 +54,13 @@
 | 42 [layout28](wave28.md) | 定价、补位与固定合批 | 67 | route28 | 7f7ed0d | [099e691a34ba](../data/review28/layout28.json) |
 | 43 [recovery28](wave28.md) | 六核换序干预，等 cause28 汇总 | 578 | multi28 | 7f7ed0d | [d41dded1bfa1](../data/review28/recovery28.json) |
 | 44 [seatpilot28](seat28.md) | 单路空闲优先级 · 两机型恢复和同名单重复 | 17 | 独立 CPU 先导 | b7c44e8 | [cf876b7dc6da](../data/review28/seatpilot28.json) |
-| 45 [seatgo28](seat28.md) | 九路 · Go2 同额干预与分折复验 | 1640 | cause28 和 seatpilot28 | b7c44e8 | [f158657b6bb1](../data/review28/seatgo28.json) |
+| 45 [seatgo28](seat28.md) | 原 Go2 接续 · 旧配对维度错误，保留 | 1640 | cause28 和 seatpilot28 | b7c44e8 | [f158657b6bb1](../data/review28/seatgo28.json) |
 | 46 [seathand28](seat28.md) | 手部旧接续 · 原先导手部配对被挡，保留 | 824 | cause28 和 seatpilot28 | b7c44e8 | [4f21117ceee9](../data/review28/seathand28.json) |
 | 47 [seatcheck28](seat28.md) | 空闲优先级 · 手部角度明细修复后复核同名单 | 9 | 独立 CPU 先导 | 72a5b03 | [6ced98276a2b](../data/review28/seatcheck28.json) |
-| 48 [seatspin28](seat28.md) | 五路 · 手部 128 名额绕轴、保持与掉落 | 824 | cause28 和 seatcheck28，核对旧手部被挡 | 72a5b03 | [64dcd8e1cb22](../data/review28/seatspin28.json) |
+| 48 [seatspin28](seat28.md) | 手部旧接续 · 旧配对维度错误，保留 | 824 | cause28 和 seatcheck28，核对旧手部被挡 | 72a5b03 | [64dcd8e1cb22](../data/review28/seatspin28.json) |
+| 49 [seatpair28](seat28.md) | 逐拍重读原始名单及两个同名单重复，不重训 | 3 | seatpilot28、seatcheck28 | 86f0b13 | [c3c9604a0e98](../data/review28/seatpair28.json) |
+| 50 [seatdog28](seat28.md) | 九路 · Go2 单次换位和持续验证 | 1640 | cause28、seatpair28 | 86f0b13 | [d3fa0cbdd8d6](../data/review28/seatdog28.json) |
+| 51 [seatleap28](seat28.md) | 五路 · 手部单次换位和持续验证 | 824 | cause28、seatpair28 | 86f0b13 | [f047e34145a3](../data/review28/seatleap28.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 

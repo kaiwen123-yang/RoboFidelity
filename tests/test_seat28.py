@@ -260,12 +260,24 @@ class Registration(unittest.TestCase):
         self.assertEqual(group["swap_sizes"],list(s.SIZES.values()))
         self.assertEqual(reg("cause28")["plan"],study.CAUSE)
         self.assertEqual(study.ORIGINAL,reg(study.PILOT)["plan"])
-        self.assertEqual(group["pilots"],{"seatgo28":study.PILOT,study.HAND_RETRY:study.HAND_CHECK})
+        self.assertEqual(group["pilots"],dict.fromkeys(study.ACTIVE,study.RECOUNT))
         self.assertEqual(set(group["pilots"]),set(group["cpu_after_release"]))
-        self.assertNotIn(group["superseded_hand"],group["pilots"])
+        self.assertEqual(set(group["superseded"]),{*study.MAINS,study.HAND_RETRY})
+        self.assertEqual(group["raw_pilots"],{k:v[0] for k,v in study.REPLAY.items()})
+        for key,v in study.REPLAY.values():
+            self.assertEqual(reg(key)["plan"],v)
+        for name,robot in study.ACTIVE.items():
+            self.assertEqual(reg(name)["source"],reg(study.RECOUNT)["source"])
+            self.assertEqual(reg(name)["cpu_capacity"],group["cpu_after_release"][name])
+            orig="seatgo28" if robot=="go" else "seathand28"
+            a,b=reg(name)["jobs"],reg(orig)["jobs"]
+            k="build-"+study.PY[robot]
+            self.assertEqual(a[k]["hold"][2],reg(study.RECOUNT)["plan"])
+            b[k]["hold"]=a[k]["hold"]
+            self.assertEqual(a,b)
         self.assertEqual(reg(study.HAND_CHECK)["source"],reg(study.HAND_RETRY)["source"])
         self.assertEqual(reg("seatgo28")["source"],reg(study.PILOT)["source"])
-        for name in [study.PILOT,*study.MAINS,study.HAND_CHECK,study.HAND_RETRY]:
+        for name in [study.PILOT,*study.MAINS,study.HAND_CHECK,study.HAND_RETRY,study.RECOUNT,*study.ACTIVE]:
             actual=reg(name)
             expected=study.design(name,reg(study.pilot_for(name))["plan"])
             self.assertEqual(list(expected),actual["order"])
