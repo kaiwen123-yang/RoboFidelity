@@ -47,6 +47,30 @@ class Schedule(unittest.TestCase):
                     self.assertEqual(q["points"],[1,8,32])
                     self.assertEqual(jobs[q["state"]]["phase"],"warm")
 
+    def test_hand_recovery_preserves_all_main_branches(self):
+        pilot=study.design(study.HAND_CHECK)
+        self.assertEqual(len(pilot),9)
+        self.assertTrue(all(j["robot"]=="hand" for j in pilot.values()))
+        old=study.design("seathand28",study.ORIGINAL)
+        new=study.design(study.HAND_RETRY,"c"*64)
+        self.assertEqual(new["build-py42"]["hold"],["../seatcheck28/lanes-complete.json#plan","==","c"*64])
+        old["build-py42"]["hold"]=new["build-py42"]["hold"]
+        self.assertEqual(old,new)
+
+    def test_hand_judge_error_boundaries(self):
+        import math
+        x=dict(support_yaw=[math.pi-.001]+[math.pi]*31,hold=[9]+[10]*31,
+               drop=[False]*32,limited=[False]*32,tip_changes=[2,1]+[2]*30,
+               qualified=[False,False]+[True]*30)
+        panels=[dict(scenario=k,per_case=x,success=30,drop=0,limit=0) for k in (3,4)]
+        r=study.sim.hand_detail([3,4],panels)
+        self.assertEqual((r["below_angle"],r["short_hold"],r["few_changes"]),(2,2,2))
+        with self.assertRaisesRegex(ValueError,"scene identity"):
+            study.sim.hand_detail([4,3],panels)
+        x["qualified"][0]=True
+        with self.assertRaisesRegex(ValueError,"verdict"):
+            study.sim.hand_detail([3,4],panels)
+
     def test_streams(self):
         stream=study.sim.stream
         q=dict(seed=3,age=448,robot="go",phase="label",order=0,future=0)
@@ -183,9 +207,12 @@ class Registration(unittest.TestCase):
         self.assertEqual(group["high_per_action"],s.K)
         self.assertEqual(group["swap_sizes"],list(s.SIZES.values()))
         self.assertEqual(reg("cause28")["plan"],study.CAUSE)
-        for name in [study.PILOT,*study.MAINS]:
+        self.assertEqual(study.ORIGINAL,reg(study.PILOT)["plan"])
+        for name in [study.PILOT,*study.MAINS,study.HAND_CHECK,study.HAND_RETRY]:
+            if name in (study.HAND_CHECK,study.HAND_RETRY) and name not in cfg["registered"]:
+                continue
             actual=reg(name)
-            expected=study.design(name,reg(study.PILOT)["plan"])
+            expected=study.design(name,reg(study.pilot_for(name))["plan"])
             self.assertEqual(list(expected),actual["order"])
             self.assertIsNone(actual["deadline"])
             self.assertEqual(actual["cpu_capacity"],cfg["registered"][name]["max_workers"])

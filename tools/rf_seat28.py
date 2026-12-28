@@ -18,9 +18,17 @@ AGES={"go":(448,256),"hand":(384,448)}
 PY={"go":"py40","hand":"py42"}
 MAINS={"seatgo28":"go","seathand28":"hand"}
 PILOT="seatpilot28"
+HAND_CHECK="seatcheck28"
+HAND_RETRY="seatspin28"
+PILOTS={PILOT:(("hand",HAND[0],128),("go",2319017,256)),HAND_CHECK:(("hand",HAND[0],128),)}
+ORIGINAL="cf876b7dc6da1f1881c0b51deb0fd8d85ce9cacbd857f8e3c31f72e0a10e0c1a"
 CAUSE="12d9416ed0f24f8b7c990c4d8348fbcc0b292b77525f6a03f0c4597fa22f97d6"
 ROLES=("base","one","sixteen","other","copy")
 DRAWS=((0,0),(0,1),(1,0),(1,1))
+
+
+def pilot_for(name):
+    return HAND_CHECK if name==HAND_RETRY else PILOT
 
 
 def fold(robot,seed):
@@ -56,20 +64,20 @@ def group(plan,robot,source,phase,future,order,arms,count,points,model=None):
 
 def design(name,pilot_hash=None):
     plan={}
-    if name==PILOT:
-        for robot,s,age in (("hand",HAND[0],128),("go",2319017,256)):
+    if name in PILOTS:
+        for robot,s,age in PILOTS[name]:
             k="build-"+PY[robot]
             plan[k]=node(robot,"build")
             state=prepare(plan,robot,s,age,1,k)
             group(plan,robot,state,"pilot",0,0,ROLES,2,(2,))
-        plan["report"]=node("go","summary",after=list(plan))
+        plan["report"]=node(robot,"summary",after=list(plan))
         return plan
-    robot=MAINS[name]
+    robot="hand" if name==HAND_RETRY else MAINS[name]
     check(isinstance(pilot_hash,str) and len(pilot_hash)==64,"verified pilot source")
     plan["release"]=node(robot,"release",hold=["../cause28/lanes-complete.json#plan","==",CAUSE])
     build="build-"+PY[robot]
     plan[build]=node(robot,"build",needs=["release"],
-                      hold=[f"../{PILOT}/lanes-complete.json#plan","==",pilot_hash])
+                      hold=[f"../{pilot_for(name)}/lanes-complete.json#plan","==",pilot_hash])
     labels={}
     states={}
     for age in AGES[robot]:
@@ -150,16 +158,23 @@ def inputs(root,plan):
 
 def jobs(root):
     pilot=None
-    if root.name!=PILOT:
+    if root.name not in PILOTS:
         check(sha(root.parent/"cause28/plan.json")==CAUSE,"scheduled release")
-        pilot=sha(root.parent/PILOT/"plan.json")
-        check(pilot==read(root.parent/PILOT/"registration.json")["plan"],"pilot binding")
+        folder=root.parent/pilot_for(root.name)
+        pilot=sha(folder/"plan.json")
+        check(pilot==read(folder/"registration.json")["plan"],"pilot binding")
     return inputs(root,design(root.name,pilot))
 
 
 def build(root,folder,j):
-    if root.name!=PILOT:
-        pilot=root.parent/PILOT
+    if root.name not in PILOTS:
+        pilot=root.parent/pilot_for(root.name)
+        if root.name==HAND_RETRY:
+            # The old owner's blocked pilot is immutable. Never allow two hand cohorts.
+            old=root.parent/PILOT
+            name=f"pair-pilot-hand-128-{HAND[0]}-0-0"
+            check(sha(old/"plan.json")==ORIGINAL and read(old/f"state/{name}.json")["state"]=="blocked",
+                  "old hand pilot must remain blocked")
         check(sha(pilot/"plan.json")==j["hold"][2],"pilot plan")
         for src in ("tools/rf_seat28.py","tools/rf_seat_native28.py","robofidelity/seat28.py"):
             check(sha(root/"repo"/src)==sha(pilot/"repo"/src),"unchanged code after pilot")
@@ -284,9 +299,8 @@ def audit_one(root,k,r):
         check(z["sha256"]==sha(folder/f"actor-{t}.pt") and z["score"]["actor"]==rows[int(t)-1]["actor"],"binding")
         raw=z["score"]["detail"]["raw"]
         if j["robot"]=="hand":
-            for panel in raw:
-                grip=sim.grip.baseline
-                grip.validate_panel(panel)
+            detail=z["score"]["detail"]
+            check(sim.hand_detail(detail["panels"],raw)==detail,"hand error counts")
             counts=[sum(p[key] for p in raw) for key in ("success","drop","limit")]
         else:
             counts=[int(raw["mask"],16).bit_count(),sum(bool(i&1) for i in raw["reason"]),
@@ -387,9 +401,9 @@ def summary(root,j):
                 formal_speedup=None,scope="CPU development contrasts. No GPU timing or qualification.")
     if missing:
         return result
-    if root.name==PILOT:
+    if root.name in PILOTS:
         pilots=[receipt(root,k) for k in states if k.startswith("pair-pilot-")]
-        check(len(pilots)==2 and all(x["sham_equal"] for x in pilots),"two pilot controls")
+        check(len(pilots)==len(PILOTS[root.name]) and all(x["sham_equal"] for x in pilots),"pilot controls")
         return dict(**result,sham_equal=True)
     import numpy as np
     robot=j["robot"]
@@ -459,7 +473,7 @@ def summary(root,j):
 
 def measure(root,folder,job):
     kind=job["kind"]
-    if root.name==PILOT:
+    if root.name in PILOTS:
         check(os.sched_getscheduler(0)==os.SCHED_IDLE,"idle CPU only")
     if kind=="release":
         prior=root.parent/"cause28"

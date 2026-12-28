@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import hashlib
+import math
 from types import SimpleNamespace
 from unittest.mock import patch
 from tools import rf_cause28 as c, rf_grip27 as grip, rf_cpu_lane as lane
@@ -183,6 +184,19 @@ def save_actor(s,file):
     return stamp(actor)
 
 
+def hand_detail(panels,scores):
+    """Overlapping error counts. Qualification still comes from the frozen spin judge."""
+    check(len(scores)==len(panels)==2,"two hand panels")
+    for scene,r in zip(panels,scores,strict=True):
+        check(scene==r["scenario"],"hand scene identity")
+        grip.baseline.validate_panel(r)
+    errors=[(angle<math.pi,hold<10,changes<2) for r in scores
+            for angle,hold,changes in zip(*(r["per_case"][k] for k in
+                                            ("support_yaw","hold","tip_changes")),strict=True)]
+    return dict(panels=panels,raw=scores,below_angle=sum(a for a,b,c in errors),
+                short_hold=sum(b for a,b,c in errors),few_changes=sum(c for a,b,c in errors))
+
+
 def judge(s,file,validation):
     """Reload only this policy and drive independent fixed-fidelity scenes."""
     t=s.t
@@ -208,11 +222,7 @@ def judge(s,file,validation):
         check(set(HAND_TEST).isdisjoint(grip.baseline.PANELS),"case split")
         scores=[evaluate("spin",actor.eval(),k,32,dt=1.)[0] for k in panels]
         for r in scores:
-            grip.baseline.validate_panel(r)
             r.pop("seconds")
         values=[sum(r[k] for r in scores) for k in ("success","drop","limit")]
-        errors=[(a<math.pi,b<10,c<2) for r in scores
-                for a,b,c in zip(*(r["per_case"][k] for k in ("support_yaw","hold","tip_changes")),strict=True)]
-        detail=dict(panels=panels,raw=scores,below_angle=sum(a for a,b,c in errors),
-                    short_hold=sum(b for a,b,c in errors),few_changes=sum(c for a,b,c in errors))
+        detail=hand_detail(panels,scores)
     return dict(values=values,actor=stamp(actor.state_dict()),detail=detail)
