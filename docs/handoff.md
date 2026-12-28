@@ -10,7 +10,7 @@
 
 **第一项创新 · [固定 128 个名额的学习收益对照](seat28.md)。** 负责人已授权原版 Go2 和 LEAP Hand 每拍各精算 128 个世界。先做单换、十六换位与独立随机，再按未参与拟合的身份持续验证。手部为 128/1,024，与旧 256 名额区分。仅限 CPU 开发证据。原七批、显卡顺序、三项创新和同质量十倍目标不变。
 
-**有效接续为 seatpair28 → seatdog28 与 seatleap28。** 先读 seatpilot28 的 Go2 和 seatcheck28 的手部各五条原始回执，再查 seatpair28 的同名单重复及逐拍换位复算。保留原手部角度统计错误和旧配对维度错误。seatgo28、seathand28、seatspin28 按冻结门槛不能进入训练，不重发，不计入样本。两主批等 cause28 终态与本机型复算合格，再分用释放的 9 + 5 路 CPU。显卡和原六路接续不动。先读各自 runs/report/comparison.json、runs/effect-轮次/comparison.json 与 upload/verified.json。只核对先导复现和后续控制，不能给设备交付记信用。
+**有效接续为 seatpair28 → seatdog28 与 seatleap28。** 先读 seatpilot28 的 Go2 和 seatcheck28 的手部各五条原始回执，再查 seatpair28 的同名单重复及逐拍换位复算。保留原手部角度统计错误和旧配对维度错误。seatgo28、seathand28、seatspin28 按冻结门槛不能进入训练，不重发，不计入样本。两主批等 cause28 终态与本机型复算合格，再分用释放的 9 + 5 路 CPU。显卡和原六路接续不动。现场工具的 `--current` 标明旧批对应的新入口，`--current --json` 保留逐项阻塞明细。先读各自 runs/report/comparison.json、runs/effect-轮次/comparison.json 与 upload/verified.json。只核对先导复现和后续控制，不能给设备交付记信用。
 
 **先看 12 月 28 日的[交付表](review28.md)与[当日日志](../logs/daily/2026-12-28.md)。** outcome27 的全组质量门未过。prefix27 仅有外评信号，twin27 否定全宽晋级。[V24 交付与发布](../data/review28/v24.json)已核验。新批依赖见[执行说明](wave28.md)。
 

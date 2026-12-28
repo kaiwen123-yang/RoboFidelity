@@ -263,6 +263,11 @@ class Registration(unittest.TestCase):
         self.assertEqual(group["pilots"],dict.fromkeys(study.ACTIVE,study.RECOUNT))
         self.assertEqual(set(group["pilots"]),set(group["cpu_after_release"]))
         self.assertEqual(set(group["superseded"]),{*study.MAINS,study.HAND_RETRY})
+        replaced={k:v["superseded_by"] for k,v in cfg["registered"].items() if "superseded_by" in v}
+        self.assertEqual(set(group["superseded"]),set(replaced))
+        self.assertEqual(set(replaced.values()),set(study.ACTIVE))
+        for old,new in replaced.items():
+            self.assertEqual(reg(old)["jobs"]["release"],reg(new)["jobs"]["release"])
         self.assertEqual(group["raw_pilots"],{k:v[0] for k,v in study.REPLAY.items()})
         for key,v in study.REPLAY.values():
             self.assertEqual(reg(key)["plan"],v)

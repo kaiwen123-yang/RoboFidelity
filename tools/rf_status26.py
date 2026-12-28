@@ -130,9 +130,14 @@ def main():
                 require(f.stem not in known, "duplicate batch name")
                 known[f.stem] = reg
     names=a.names or list(known)
+    replacements={}
     if a.current:
         require(not a.names and not a.registry, "current uses the main worktree registration index")
-        config=read(DEFAULT.parents[1]/"config/acceleration.json")["current"]["execution_20261227"]
+        current=read(DEFAULT.parents[1]/"config/acceleration.json")["current"]
+        config=current["execution_20261227"]
+        replacements={k:row["superseded_by"] for k,row in current["registered"].items()
+                      if row.get("superseded_by")}
+        require(all(k in known and v in known and k!=v for k,v in replacements.items()),"unknown replacement")
         names=[*config["gpu_order"], *config["cpu_main_order"], *config["cpu_parallel"], config["reporter"]]
         names.extend(k for k in known if k.endswith("28"))
         require(len(set(names))==len(names) and set(names)<=known.keys(), "incomplete handoff map")
@@ -141,6 +146,8 @@ def main():
     for name in names:
         try:
             report[name]=inspect(a.root/name,known[name])
+            if name in replacements:
+                report[name]["superseded_by"]=replacements[name]
         except (KeyError,ValueError,OSError) as exc:
             report[name]=dict(error=str(exc))
     if a.json:
@@ -153,8 +160,16 @@ def main():
                 continue
             fields=[r["counts"].get(k,0) for k in (*TERMINAL,"running","waiting")]
             print(f"{name:<17} {r['plan'][:12]} {r['total']:5d}"," ".join(f"{v:4d}" for v in fields),r["publish"])
+            if "superseded_by" in r:
+                print("    superseded by",r["superseded_by"],"for training (original record preserved)")
+            blocked=0
             for k,why in r["issues"]:
+                if "superseded_by" in r and why=="blocked":
+                    blocked+=1
+                    continue
                 print("   ",k,why)
+            if blocked:
+                print("   ",blocked,"blocked dependencies detailed in --json")
             for k in r["negative"]:
                 print("   ",k,"negative")
             if a.current and r["live"]:
