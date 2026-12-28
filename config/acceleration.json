@@ -76,6 +76,21 @@
     "scientific_question": "物理精度对学习的影响有多不均匀，求解前能预见多少，在独立训练和真实硬件上能节省多少时间？",
     "mathematical_problem": "在质量、物理可信度、训练独立性和资源约束下，联合选择逐环境预算、数值执行路径和共享调度，缩短按任务交齐合格策略的时间。",
     "decision_order": ["B", "A", "C"],
+    "action_validation": {
+      "decision_date": "2026-12-28",
+      "scope": "planning_only",
+      "execution_authorized": false,
+      "document": "docs/actions.md",
+      "protocol": "docs/action-protocol.md",
+      "evaluation_unit": ["robot", "task", "skill"],
+      "separate_tests": ["independent_skills", "single_policy_transitions", "mixed_delivery"],
+      "skills": {
+        "Go2": ["stop_restart", "run", "jump_land", "stairs_up", "stairs_down", "obstacle_traversal"],
+        "G1": ["balance", "walk_turn", "single_support", "squat_rise", "run", "jump_land", "step_up", "get_up", "whole_body_imitation"],
+        "Franka": ["free_space_tracking", "pick_place", "push", "insertion", "open_door_or_drawer"],
+        "LEAP Hand": ["grasp_hold", "axis_rotation", "finger_gaiting", "controlled_slip", "reorient_3d", "sequential_targets", "tool_use"]
+      }
+    },
     "independent_engine": {
       "decision_date": "2026-12-26",
       "level": 4,

@@ -4,6 +4,8 @@
 
 先查 cause28 的四个年龄报告与 multi28 的分机型配对。CPU 14 路 cause28 与六路 multi28 → recovery28 并行。GPU dense27 → exam28 → stack28 → route28 → layout28。新批读 runs/report/comparison.json 与 upload/verified.json。rf_status26.py --current 含新批，rf_finish28.py 只估原 27 日登记。原批、交付与发布分别判断。
 
+**[跨动作验证](actions.md)目前只做规划。** [验收草案](action-protocol.md)不改变当前登记或终态依赖。现有队列结束后不自动转入多动作试验。
+
 **交接目标。** 将可预测的学习收益、自主 CUDA 求解和独立训练的动态共享统一到同质量交付用时上。先看[研究定位](../RESEARCH.md)、[验收配置](../config/acceleration.json)、[当前计划](plan.md)、[最近日志](../logs/daily/README.md)、[首页](../README.md)和[验证设计](validation.md)。每次先说清要省掉什么时间、对照是谁、质量和复现约束是什么。
 
 **先看 12 月 28 日的[交付表](review28.md)与[当日日志](../logs/daily/2026-12-28.md)。** outcome27 的全组质量门未过。prefix27 仅有外评信号，twin27 否定全宽晋级。[V24 交付与发布](../data/review28/v24.json)已核验。新批依赖见[执行说明](wave28.md)。
