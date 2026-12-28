@@ -1,12 +1,12 @@
 # RoboFidelity 交接 · 接手时先查什么
 
-**12 月 28 日后续执行决定**　负责人已授权现有 D54 上的[六方向原版验证](wave28.md)。重点核对换栈与精算的真实学习价值。灵巧手、G1 和 Franka 并行，GPU 按 dense27 终态和空卡接续。实际批次以[登记](registry26.md)为准。无日历截止，不调整三项创新、十倍探索与正式质量门。
+**12 月 28 日后续执行决定**　负责人已授权现有 D54 上的[六方向原版验证](wave28.md)。重点核对换栈与精算的真实学习价值。灵巧手、G1 和 Franka 并行，[原 V3 直接 24 份](dense27.md)已交六份，同名单相对独立快 5.795 倍。GPU 已自动交接。实际批次以[登记](registry26.md)为准。无日历截止，不调整三项创新、十倍探索与正式质量门。
 
 先查 cause28 的四个年龄报告与 multi28 的分机型配对。CPU 14 路 cause28 与六路 multi28 → recovery28 并行。GPU dense27 → exam28 → stack28 → route28 → layout28。新批读 runs/report/comparison.json 与 upload/verified.json。rf_status26.py --current 含新批，rf_finish28.py 只估原 27 日登记。原批、交付与发布分别判断。
 
 **交接目标。** 将可预测的学习收益、自主 CUDA 求解和独立训练的动态共享统一到同质量交付用时上。先看[研究定位](../RESEARCH.md)、[验收配置](../config/acceleration.json)、[当前计划](plan.md)、[最近日志](../logs/daily/README.md)、[首页](../README.md)和[验证设计](validation.md)。每次先说清要省掉什么时间、对照是谁、质量和复现约束是什么。
 
-**先看 12 月 28 日的[交付表](review28.md)与[当日日志](../logs/daily/2026-12-28.md)。** outcome27 的全组质量门未过。prefix27 仅有外评信号，twin27 否定全宽晋级。另读 dense27/runs/report/delivery.txt、comparison.json、计划与发布账，未出终态不补填。[下一轮建议](design28.md)没有运行入口。
+**先看 12 月 28 日的[交付表](review28.md)与[当日日志](../logs/daily/2026-12-28.md)。** outcome27 的全组质量门未过。prefix27 仅有外评信号，twin27 否定全宽晋级。[V24 交付与发布](../data/review28/v24.json)已核验。新批依赖见[执行说明](wave28.md)。
 
 [逐场景核验与时间上限](paired27.md) · [末段联合结果](joint64.md) · [交互复算页](acceleration27.html) · [人形与机械臂的分层反例](basecases27.md) · [手部交四份对照](hand-results27.md) · [选点及求解结果](core27.md)
 

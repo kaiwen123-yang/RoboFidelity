@@ -2,7 +2,7 @@
 
 [执行边界](plan.md) · [现场及故障恢复](handoff.md) · [每日进展](../logs/daily/README.md) · [新论文](literature27.md) · [27 日发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227) · [26 日发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev26-20261226) · [前身和建仓后历史](history/origins26.md)
 
-[12 月 28 日按登记核对的结果](review28.md) · [签收与发布件对应表](../data/review28/sources.json)　本次只追加复算证据，未改变登记、指纹或依赖。dense27 的独立报告另查现场及当日日志。
+[12 月 28 日按登记核对的结果](review28.md) · [签收与发布件对应表](../data/review28/sources.json)　本次只追加复算证据，未改变登记、指纹或依赖。[dense27 的独立终态](dense27.md)另列。后续 28 日新增登记见表尾。
 
 [本轮取舍](decision27.md) · [两序复算](overnight27.md) · [自动交付表](outcome27.md) · [末段补测结项](joint64.md) · [手部两组结项](hand-results27.md) · [分配与求解结果](core27.md) · [名额估值纠错](margins27.md) · [跨机型从头实测](cross-results27.md) · [补发与按路径恢复](storage27.md)
 

@@ -22,3 +22,23 @@ class Dense(unittest.TestCase):
         self.assertIn("NA",d.table(cases,rows))
         self.assertIn("V24_to_joint",rows)
         self.assertNotIn("B2_to_joint",rows)
+
+    def test_same_cohort_delivery_receipt(self):
+        evidence=d.read(a.ROOT/"data/review28/v24.json")
+        cases=evidence["cases"]
+        self.assertEqual(evidence["source"],d.read(a.ROOT/"data/review27/dense27.json")["plan"])
+        self.assertEqual(d.comparisons(cases),evidence["comparisons"])
+        self.assertEqual(set(evidence["raw_sha256"]),{f"V24-u{s}" for s in d.STEPS})
+        self.assertEqual({k:cases[k] for k in d.PEERS},d.read(a.ROOT/"data/review28/delivery.json")["cases"])
+        ref=cases["B1"]
+        new=cases["V24"]
+        self.assertEqual(new["by_id"],ref["by_id"])
+        self.assertEqual(new["details"]["matched"],576)
+        for key in (new,ref):
+            hits=sorted(v[1] for v in key["confirmed"].values())
+            self.assertEqual(key["t6"],hits[5] if len(hits)>=6 else None)
+            self.assertEqual(key["n"],len(hits))
+            self.assertEqual(key["work"],24*512*512*32)
+        self.assertEqual({k:v[0] for k,v in ref["confirmed"].items()},
+                         {k:v[0] for k,v in new["confirmed"].items()})
+        self.assertIsNone(evidence["comparisons"]["V24_to_joint"]["speed_credit"])
