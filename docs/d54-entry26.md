@@ -1,5 +1,7 @@
 # D54 RoboFidelity 作业入口
 
+**12 月 28 日后续执行决定**　负责人已授权现有 D54 上的[六方向原版验证](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/wave28.md)。重点核对换栈与精算的真实学习价值。灵巧手、G1 和 Franka 并行，GPU 按 dense27 终态和空卡接续。实际批次以[登记](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/registry26.md)为准。无日历截止，不调整三项创新、十倍探索与正式质量门。
+
 从[主仓研究定位](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/RESEARCH.md)、[执行计划](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/plan.md)、[冻结登记清单](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/registry26.md)和[交接](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/handoff.md)开始。本机 handoff26 目录只提供 G 盘主仓的只读交接快照，版本记录在其 REVISION 文件。根目录 repo 与各批次 repo 分别属于各自的历史或在运作业，不用其中旧计划解释其他批次，也不在运行副本开发。
 
 [12 月 28 日复盘](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/review28.md) · [拟议对照](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/design28.md)　联合候选在开发组未过严格率门，先按原版本核对 dense27。复盘没有新作业或部署指令。

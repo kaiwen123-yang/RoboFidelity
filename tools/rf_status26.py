@@ -121,10 +121,10 @@ def main():
     p.add_argument("--json",action="store_true")
     p.add_argument("--current",action="store_true",help="show current device, CPU and report plans in handoff order")
     a=p.parse_args()
-    registries = [a.registry] if a.registry else [DEFAULT, DEFAULT.with_name("review27")]
+    registries = [a.registry] if a.registry else [DEFAULT, DEFAULT.with_name("review27"), DEFAULT.with_name("review28")]
     known = {}
     for registry in registries:
-        for f in sorted(registry.glob("*2[67].json")):
+        for f in sorted(registry.glob("*2[678].json")):
             reg = read(f)
             if "task_count" in reg:
                 require(f.stem not in known, "duplicate batch name")
@@ -134,6 +134,7 @@ def main():
         require(not a.names and not a.registry, "current uses the main worktree registration index")
         config=read(DEFAULT.parents[1]/"config/acceleration.json")["current"]["execution_20261227"]
         names=[*config["gpu_order"], *config["cpu_main_order"], *config["cpu_parallel"], config["reporter"]]
+        names.extend(k for k in known if k.endswith("28"))
         require(len(set(names))==len(names) and set(names)<=known.keys(), "incomplete handoff map")
     require(bool(names),"no deployed registrations found")
     report={}
