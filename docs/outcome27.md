@@ -1,5 +1,7 @@
 # 不依赖本机的结果复算与交付
 
+**复算结果已入主仓。** [交付表与失败条件](review28.md) · [原报告](../data/review28/delivery.json) · [逐保存点配对](../data/review28/paired.json) · [重新核算步骤](evidence28.md)。原 V3 单进程 24 份按 dense27 单列，不能用下文的 B1 数值填入。
+
 [16 种末段方法的签收与计时](joint64.md) · [灵巧手两组结果](hand-results27.md) · [Go2 原生控制和设备短测](core27.md) · [名额估值纠错](margins27.md) · [跨机型从头实测](cross-results27.md) · [离线交互页](acceleration27.html) · [任务登记](registry26.md) · [复算程序](../tools/rf_outcome27.py) · [失败与质量检查](../tests/test_outcome27.py) · [本轮发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227)
 
 每个对应批次产生正式终态后，D54 在独立的 CPU 进程复算。任务图在 tmux 中执行一次，不需要 Windows 或对话保持在线，不设日历截止。结果可先从 outcome27/receipts/ 读取。全部结束后以原发布流程核对文件名、长度、编号、摘要和首中尾分段。发布件中的 runs/delivery/delivery.txt 是人可读的 Go2 分母与交付表，receipts/delivery.json 是带逐身份、质量门和摊销敏感性的原始汇总。若联合组先于独立训练结束，可先读 runs/joined/delivery.txt，保留 B0 缺项。核对失败查对应日志，不往旧批补写成功。

@@ -2,13 +2,15 @@
 
 从[主仓研究定位](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/RESEARCH.md)、[执行计划](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/plan.md)、[冻结登记清单](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/registry26.md)和[交接](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/handoff.md)开始。本机 handoff26 目录只提供 G 盘主仓的只读交接快照，版本记录在其 REVISION 文件。根目录 repo 与各批次 repo 分别属于各自的历史或在运作业，不用其中旧计划解释其他批次，也不在运行副本开发。
 
+[12 月 28 日复盘](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/review28.md) · [拟议对照](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/design28.md)　联合候选在开发组未过严格率门，先按原版本核对 dense27。复盘没有新作业或部署指令。
+
 [原版新任务](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/decision27.md) · [独立复算](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/outcome27.md) · [历史数据和反序恢复](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/storage27.md)
 
 [逐场景核验与时间上限](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/paired27.md) · [末段联合结果](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/joint64.md) · [交互复算页](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/acceleration27.html) · [人形与机械臂的分层反例](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/basecases27.md) · [手部交四份对照](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/hand-results27.md) · [选点及求解结果](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/core27.md)
 
 [G1 和 Franka 的从头结果](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/cross-results27.md)已签收。当前预测器没有稳定胜过简单对照，两种任务暂不晋级 GPU 动态分配。另核对[逐例时点与回放](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/cross-video27.md)，不能把看见预警算作增算有益。
 
-history27、route27 已签收。[名额估值复核](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/margins27.md)显示第 256 轮大幅高估覆盖。原定价保留作对照。连续历史能量未稳定胜周期，原方案的 10⁻⁷ 和 128 槽仅获数值近似开发准入，真实训练交付仍需检验。
+history27、route27 已签收。[名额估值复核](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/margins27.md)显示第 256 轮大幅高估覆盖。原定价保留作对照。连续历史能量未稳定胜周期，原方案的 10⁻⁷ 和 128 槽先获数值近似开发准入，后续从头比较已交六份，全组严格率未通过。
 
 palm27 两组均同轨，第一组交一份，第二组交四份。动态补位胜过同容量固定方案，整卡最快为固定六份。resume27 已签收。16 槽动态补位相对固定波次，两序训练省 19.16%，首序含一次外评省 10.31%。换位未胜周期。自研与全通用使用同一分配规则，仅第一次更新的完整名单相同。保留旧批失败，末段没有交付信用。公共裁判优化须同样开放给各方。
 
