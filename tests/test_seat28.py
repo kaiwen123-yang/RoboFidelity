@@ -1,0 +1,172 @@
+"""Check split independence, paired decision contracts, fixed 128 and failure accounting."""
+import tempfile
+import unittest
+from pathlib import Path
+from collections import Counter
+from unittest.mock import patch
+
+from tools import rf_seat28 as study
+from robofidelity import seat28 as s
+try:
+    import numpy as np
+except ImportError:
+    np=None
+
+
+class Schedule(unittest.TestCase):
+    def test_isolated_dependencies(self):
+        for name,expected in ((study.PILOT,10),("seatgo28",1248),("seathand28",624)):
+            jobs=study.design(name,"a"*64)
+            seen=set()
+            for key,j in jobs.items():
+                self.assertTrue(j["cpu"])
+                self.assertTrue(set(j.get("needs",[])+j.get("after",[]))<=seen)
+                self.assertEqual(j["python"],study.PY[j["robot"]])
+                seen.add(key)
+            self.assertEqual(Counter(q["kind"] for q in jobs.values())["branch"],expected)
+            self.assertEqual(jobs["report"]["after"],list(jobs)[:-1])
+            if name==study.PILOT:
+                continue
+            platform=study.MAINS[name]
+            self.assertEqual(jobs["release"]["hold"],["../cause28/lanes-complete.json#plan","==",study.CAUSE])
+            self.assertEqual(jobs["build-"+study.PY[platform]]["needs"],["release"])
+            splits=[q for q in jobs.values() if q["kind"]=="fit"]
+            cross=Counter(i for v in splits for i in v["test"])
+            self.assertEqual(cross,dict.fromkeys(study.SEEDS[platform],1))
+            for fit in splits:
+                self.assertFalse(set(fit["train"])&set(fit["test"]))
+                self.assertEqual(set(fit["train"]),{jobs[k]["seed"] for k in fit["needs"]})
+            for q in jobs.values():
+                if q["kind"]!="branch":
+                    continue
+                if q["phase"]=="test":
+                    self.assertIn(q["seed"],jobs[q["needs"][1]]["test"])
+                    self.assertEqual(jobs[q["state"]]["phase"],"warm-test")
+                else:
+                    self.assertEqual(q["phase"],"label")
+                    self.assertEqual(q["points"],[1,8,32])
+                    self.assertEqual(jobs[q["state"]]["phase"],"warm")
+
+    def test_streams(self):
+        stream=study.sim.stream
+        q=dict(seed=3,age=448,robot="go",phase="label",order=0,future=0)
+        for key in ("first","roster","noise","order"):
+            self.assertEqual(stream(q,key,0),stream(dict(q,arm="sixteen"),key,0))
+            self.assertNotEqual(stream(q,key,0),stream(dict(q,phase="test"),key,0))
+        for key in ("first","roster"):
+            self.assertEqual(stream(q,key,0),stream(dict(q,future=1),key,0))
+        self.assertNotEqual(stream(q,"noise",0),stream(dict(q,future=1),"noise",0))
+        self.assertNotEqual(stream(q,"order",1),stream(dict(q,order=1),"order",1))
+        self.assertEqual(stream(q,"noise",3),stream(dict(q,order=1),"noise",3))
+
+    def test_incomplete(self):
+        with tempfile.TemporaryDirectory() as f:
+            root=Path(f)
+            study.write(root/"state/a.json",dict(state="blocked"))
+            report=study.summary(root,dict(after=["a"]))
+            self.assertFalse(report["eligible"])
+            self.assertIsNone(report["formal_speedup"])
+            self.assertNotIn("contrasts",report)
+
+
+@unittest.skipUnless(np is not None,"NumPy")
+class Decisions(unittest.TestCase):
+    def signals(self,n):
+        z=np.random.default_rng(308)
+        return dict(x=z.normal(size=(n,6)),prior=z.normal(size=n),event=z.normal(size=n))
+
+    def test_exact_allowance(self):
+        for task,n in s.WIDTH.items():
+            signals=self.signals(n)
+            models={a:np.ones((6,3)) for a in s.SIZES}
+            self.assertEqual(s.steps(task),655360 if task=="go" else 389120)
+            for u in (0,1,6,31):
+                for k in s.RULES+s.LABELS+("copy",):
+                    m=s.decision(k,1048+u,u,signals,models)
+                    blob=s.validate(m,n)
+                    self.assertEqual(len(blob),32*n//8)
+                    self.assertEqual(int(m.sum()),4096)
+                    if k=="rotate":
+                        self.assertTrue((m.sum(0)==4096//n).all())
+                    if u and k in s.LABELS:
+                        np.testing.assert_array_equal(m,s.decision("base",1048+u,u,signals))
+                    m[3,np.flatnonzero(~m[3])[0]]=True
+                    with self.assertRaises(ValueError):
+                        s.validate(m,n)
+
+    def test_signed(self):
+        for n in (512,1024):
+            for key in range(8):
+                choices,_=s.proposal(n,key)
+                x=self.signals(n)["x"]
+                for arm,count in s.SIZES.items():
+                    a,b=choices["base"],choices[arm]
+                    self.assertEqual(len(set(a)&set(b)),128-count)
+                    np.testing.assert_array_equal(s.difference(x,a,b),-s.difference(x,b,a))
+            sets,_=s.proposal(n,21)
+            sig=self.signals(n)
+            diff=s.difference(x,sets["base"],sets["sixteen"])
+            model={"sixteen":np.column_stack([diff,diff,-diff])}
+            base=s.decision("base",21,0,sig)
+            np.testing.assert_array_equal(base,s.decision("safe16",21,0,sig,model))
+            np.testing.assert_array_equal(base,s.decision("reverse16",21,0,sig,model))
+            self.assertEqual(int((base!=s.decision("gain16",21,0,sig,model)).sum()),32*32)
+
+    def test_predictor_rejects_leaks(self):
+        z=[dict(seed=i,age=256,size=a,x=[.1]*6,delta=[1.,2.,3.]) for i in range(4) for a in s.SIZES]
+        train=list(range(4))
+        self.assertEqual(set(s.fit(z,train,[4])),set(s.SIZES))
+        for bad in (z+[z[0]],z[:-1]):
+            with self.assertRaises(ValueError):
+                s.fit(bad,train,[4])
+        with self.assertRaises(ValueError):
+            s.fit(z,train,[2])
+
+    def test_persistent_second_intervention(self):
+        rows={}
+        j=dict(seed=13,order=1,age=448,robot="go",future=1,phase="label")
+        x=self.signals(512)
+        draw=study.sim.stream(j,"roster",0)
+        for arm in s.LABELS:
+            rows[arm]=dict(job=dict(j,arm=arm),parent=1,learner=2,first=dict(input=3,noise=4,seed=draw),
+                           points={"32":dict(score=dict(values=[30,1,0]))},final=9,requests=1)
+        def audit(root,k,r):
+            a=s.decision(k,draw,0,x)
+            late=s.decision(k if k=="one" else "base",draw+5,0,x)
+            return x,np.stack([a,late]),[dict(noise=0,order=0,actor=0)]
+        with patch.object(study,"receipt",lambda root,k:rows[k]),patch.object(study,"audit_one",audit):
+            with self.assertRaisesRegex(ValueError,"only the first"):
+                study.pair(None,dict(j,needs=list(rows)))
+
+    def test_model_to_summary_with_known_effect(self):
+        for name,robot in study.MAINS.items():
+            ids=study.SEEDS[robot]
+            p=study.design(name,"c"*64)
+            rows={}
+            def get(_,k):
+                return rows[k]
+            with patch.object(study,"receipt",get),patch.object(study,"read",return_value={"state":"done"}):
+                for k,j in p.items():
+                    kind=j["kind"]
+                    if kind=="pair" and j["phase"]=="label":
+                        d=dict(x=[1.,0,0,0,0,0],ranks=dict(prior=1,event=-1),
+                               delta={t:[1.,-1.,0.] for t in ("1","8","32")})
+                        rows[k]=dict(job=j,parent=1,learner=2,observation=3,first_noise=4,seed_draw=5,
+                                     contrasts=dict(one=d,sixteen=d))
+                    elif kind=="label":
+                        rows[k]=dict(job=j,**study.label(None,j))
+                    elif kind=="fit":
+                        rows[k]=dict(job=j,**study.fit(None,j))
+                    elif kind=="pair":
+                        scores={a:{"32":[1 if a=="gain16" else 0,0,0]} for a in s.RULES}
+                        rows[k]=dict(job=j,results=scores,parent=1,change_world_actions={"gain16":[512,0]})
+                    elif kind=="control":
+                        rows[k]=dict(job=j,**study.control(None,j))
+                # Exercise the real resampling code on each platform, with a small synthetic draw count.
+                with patch.object(study.review,"DRAWS",30):
+                    result=study.summary(Path("."),p["report"])
+                    self.assertEqual(result["identities"],list(ids))
+                    self.assertEqual(result["changed"]["gain16"]["changed"],len(ids)*2)
+                    self.assertAlmostEqual(result["held_exchange_vs_coin"]["448"]["one"]["success_pp"]["estimate"],.5)
+                    point=study.summary(Path("."),p["effect-448"])
+                    self.assertGreater(point["exchange"]["one"]["versus_coin"]["prior"]["local_slope"]["success_pp"]["estimate"],0)

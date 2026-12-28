@@ -8,6 +8,8 @@
 
 从[主仓研究定位](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/RESEARCH.md)、[执行计划](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/plan.md)、[冻结登记清单](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/registry26.md)和[交接](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/handoff.md)开始。本机 handoff26 目录只提供 G 盘主仓的只读交接快照，版本记录在其 REVISION 文件。根目录 repo 与各批次 repo 分别属于各自的历史或在运作业，不用其中旧计划解释其他批次，也不在运行副本开发。
 
+**第一项创新 · [固定 128 个名额的学习收益对照](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/seat28.md)。** 负责人已授权原版 Go2 和 LEAP Hand 每拍各精算 128 个世界。先做单换、十六换位与独立随机，再按未参与拟合的身份持续验证。手部为 128/1,024，与旧 256 名额区分。仅限 CPU 开发证据。原七批、显卡顺序、三项创新和同质量十倍目标不变。
+
 [12 月 28 日复盘](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/review28.md) · [拟议对照](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/design28.md)　联合候选在开发组未过严格率门，先按原版本核对 dense27。复盘没有新作业或部署指令。
 
 [原版新任务](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/decision27.md) · [独立复算](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/outcome27.md) · [历史数据和反序恢复](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/storage27.md)
