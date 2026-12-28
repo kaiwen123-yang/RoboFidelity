@@ -64,3 +64,23 @@ class Controls(unittest.TestCase):
             self.assertEqual((row["arm"],row["second"]),r.SWITCH[row["label"]])
             self.assertEqual(sum(k=="high" for k in r.SWITCH[row["label"]]),1)
             self.assertEqual(row["updates"],64)
+
+    def test_active_fingerprints(self):
+        base=Path(__file__).resolve().parents[1]
+        current=dev.read(base/"config/acceleration.json")["current"]
+        cfg=current["execution_20261228"]
+        def reg(name):
+            return dev.read(base/f"data/review{name[-2:]}/{name}.json")
+        parent="dense27"
+        for k in cfg["gpu_order"]:
+            self.assertEqual(reg(k)["gpu_after"],[f"../{parent}/lanes-complete.json#plan","==",reg(parent)["plan"]])
+            if k in dev.SETS:
+                self.assertEqual(reg(k)["jobs"],dev.design(k))
+            parent=k
+        self.assertEqual(sum(cfg["cpu_parallel"].values()),20)
+        for k,n in cfg["cpu_parallel"].items():
+            self.assertEqual(reg(k)["cpu_capacity"],n)
+        for k,v in cfg["cpu_next"].items():
+            self.assertEqual(reg(v)["cpu_capacity"],reg(k)["cpu_capacity"])
+            self.assertEqual(reg(v)["jobs"]["build-py40"]["hold"],[f"../{k}/lanes-complete.json#plan","==",reg(k)["plan"]])
+            self.assertEqual(reg(v)["jobs"]["report"]["hold"][-1],reg("cause28")["plan"])

@@ -49,6 +49,10 @@
 | 37 [cause28](wave28.md) | CPU 14 路 · 跨栈与同父分配 | 1735 | 按独立计划终态 | 03da112 | [12d9416ed0f2](../data/review28/cause28.json) |
 | 38 [multi28](wave28.md) | CPU 6 路 · 灵巧手、G1 与 Franka | 868 | 按独立计划终态 | 03da112 | [d5d1ff870872](../data/review28/multi28.json) |
 | 39 [exam28](wave28.md) | dense27 交卡 · 公共分叉评测 | 52 | 按独立计划终态 | 03da112 | [9a84060fe963](../data/review28/exam28.json) |
+| 40 [stack28](wave28.md) | 设备换栈与原始 PPO 输入复用 | 31 | exam28 | 7f7ed0d | [03bac522b521](../data/review28/stack28.json) |
+| 41 [route28](wave28.md) | 两档物理路线与八组消融 | 64 | stack28 | 7f7ed0d | [652957168c56](../data/review28/route28.json) |
+| 42 [layout28](wave28.md) | 定价、补位与固定合批 | 67 | route28 | 7f7ed0d | [099e691a34ba](../data/review28/layout28.json) |
+| 43 [recovery28](wave28.md) | 六核换序干预，等 cause28 汇总 | 578 | multi28 | 7f7ed0d | [d41dded1bfa1](../data/review28/recovery28.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 

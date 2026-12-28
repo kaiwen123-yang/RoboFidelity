@@ -2,7 +2,7 @@
 
 **12 月 28 日后续执行决定**　负责人已授权现有 D54 上的[六方向原版验证](docs/wave28.md)。重点核对换栈与精算的真实学习价值。灵巧手、G1 和 Franka 并行，GPU 按 dense27 终态和空卡接续。实际批次以[登记](docs/registry26.md)为准。无日历截止，不调整三项创新、十倍探索与正式质量门。
 
-先查 cause28 的四个年龄报告与 multi28 的分机型配对。CPU 14 + 6 路，GPU dense27 → exam28。各批读 runs/report/comparison.json 与 upload/verified.json。原批、交付与发布分别判断。
+先查 cause28 的四个年龄报告与 multi28 的分机型配对。CPU 14 路 cause28 与六路 multi28 → recovery28 并行。GPU dense27 → exam28 → stack28 → route28 → layout28。新批读 runs/report/comparison.json 与 upload/verified.json。rf_status26.py --current 含新批，rf_finish28.py 只估原 27 日登记。原批、交付与发布分别判断。
 
 **研究主目标是大规模机器人强化学习的计算加速。** 在同一硬件、任务、训练预算与质量要求下，更早交齐各类合格策略，提高每 GPU 小时合格产出。先读 [RESEARCH.md](RESEARCH.md)。科学问题是精算对学习的作用何时能事先判断并转化为节时。数学问题是在质量、可信度、独立性与资源约束下，联合优化计算分配、数值求解和调度，缩短分任务交齐用时。
 
