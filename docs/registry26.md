@@ -53,6 +53,9 @@
 | 41 [route28](wave28.md) | 两档物理路线与八组消融 | 64 | stack28 | 7f7ed0d | [652957168c56](../data/review28/route28.json) |
 | 42 [layout28](wave28.md) | 定价、补位与固定合批 | 67 | route28 | 7f7ed0d | [099e691a34ba](../data/review28/layout28.json) |
 | 43 [recovery28](wave28.md) | 六核换序干预，等 cause28 汇总 | 578 | multi28 | 7f7ed0d | [d41dded1bfa1](../data/review28/recovery28.json) |
+| 44 [seatpilot28](seat28.md) | 单路空闲优先级 · 两机型恢复和同名单重复 | 17 | 独立 CPU 先导 | b7c44e8 | [cf876b7dc6da](../data/review28/seatpilot28.json) |
+| 45 [seatgo28](seat28.md) | 九路 · Go2 同额干预与分折复验 | 1640 | cause28 和 seatpilot28 | b7c44e8 | [f158657b6bb1](../data/review28/seatgo28.json) |
+| 46 [seathand28](seat28.md) | 五路 · LEAP 手部旋转、保持与掉落 | 824 | cause28 和 seatpilot28 | b7c44e8 | [4f21117ceee9](../data/review28/seathand28.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 

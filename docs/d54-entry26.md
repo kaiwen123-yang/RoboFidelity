@@ -10,6 +10,8 @@
 
 **第一项创新 · [固定 128 个名额的学习收益对照](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/seat28.md)。** 负责人已授权原版 Go2 和 LEAP Hand 每拍各精算 128 个世界。先做单换、十六换位与独立随机，再按未参与拟合的身份持续验证。手部为 128/1,024，与旧 256 名额区分。仅限 CPU 开发证据。原七批、显卡顺序、三项创新和同质量十倍目标不变。
 
+seatpilot28 只用一名空闲优先级 CPU 工作者，隐藏显卡。seatgo28 和 seathand28 等 cause28 终态释放 14 路及各自先导核验，分配 9 + 5 路，原六路接续不动。先读各自 runs/report/comparison.json、runs/effect-轮次/comparison.json 与 upload/verified.json。只核对先导复现和后续控制，不能给设备交付记信用。
+
 [12 月 28 日复盘](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/review28.md) · [拟议对照](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/design28.md)　联合候选在开发组未过严格率门，先按原版本核对 dense27。复盘没有新作业或部署指令。
 
 [原版新任务](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/decision27.md) · [独立复算](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/outcome27.md) · [历史数据和反序恢复](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/storage27.md)

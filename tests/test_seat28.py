@@ -170,3 +170,31 @@ class Decisions(unittest.TestCase):
                     self.assertAlmostEqual(result["held_exchange_vs_coin"]["448"]["one"]["success_pp"]["estimate"],.5)
                     point=study.summary(Path("."),p["effect-448"])
                     self.assertGreater(point["exchange"]["one"]["versus_coin"]["prior"]["local_slope"]["success_pp"]["estimate"],0)
+
+
+class Registration(unittest.TestCase):
+    def test_remote_plans(self):
+        root=Path(__file__).resolve().parents[1]
+        def reg(name):
+            return study.read(root/f"data/review28/{name}.json")
+        cfg=study.read(root/"config/acceleration.json")["current"]
+        group=cfg["fixed_128_20261228"]
+        self.assertEqual(sum(group["cpu_after_release"].values()),reg("cause28")["cpu_capacity"])
+        self.assertEqual(group["high_per_action"],s.K)
+        self.assertEqual(group["swap_sizes"],list(s.SIZES.values()))
+        self.assertEqual(reg("cause28")["plan"],study.CAUSE)
+        for name in [study.PILOT,*study.MAINS]:
+            actual=reg(name)
+            expected=study.design(name,reg(study.PILOT)["plan"])
+            self.assertEqual(list(expected),actual["order"])
+            self.assertIsNone(actual["deadline"])
+            self.assertEqual(actual["cpu_capacity"],cfg["registered"][name]["max_workers"])
+            for k,j in expected.items():
+                q=dict(actual["jobs"][k])
+                if j["kind"]=="state":
+                    self.assertEqual(len(q.pop("parent")),64)
+                    self.assertEqual(len(q.pop("prior")),64)
+                    if j["robot"]=="hand":
+                        self.assertIn(j["seed"],study.sim.grip.BLOCKS[q.pop("group")])
+                        self.assertEqual(len(q.pop("actor")),64)
+                self.assertEqual(j,q)
