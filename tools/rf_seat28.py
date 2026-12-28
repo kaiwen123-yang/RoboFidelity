@@ -22,12 +22,18 @@ HAND_CHECK="seatcheck28"
 HAND_RETRY="seatspin28"
 PILOTS={PILOT:(("hand",HAND[0],128),("go",2319017,256)),HAND_CHECK:(("hand",HAND[0],128),)}
 ORIGINAL="cf876b7dc6da1f1881c0b51deb0fd8d85ce9cacbd857f8e3c31f72e0a10e0c1a"
+RECOUNT="seatpair28"
+REPLAY={"hand":(HAND_CHECK,"6ced98276a2b3de88292762f56d88bbcf0dd593c7554ea222f7008e8265b3e51"),
+        "go":(PILOT,ORIGINAL)}
+ACTIVE={"seatdog28":"go","seatleap28":"hand"}
 CAUSE="12d9416ed0f24f8b7c990c4d8348fbcc0b292b77525f6a03f0c4597fa22f97d6"
 ROLES=("base","one","sixteen","other","copy")
 DRAWS=((0,0),(0,1),(1,0),(1,1))
 
 
 def pilot_for(name):
+    if name in ACTIVE:
+        return RECOUNT
     return HAND_CHECK if name==HAND_RETRY else PILOT
 
 
@@ -64,6 +70,12 @@ def group(plan,robot,source,phase,future,order,arms,count,points,model=None):
 
 def design(name,pilot_hash=None):
     plan={}
+    if name==RECOUNT:
+        for robot,(batch,digest) in REPLAY.items():
+            k=next(k for k in design(batch) if k.startswith("pair-pilot-"+robot+"-"))
+            plan[k]=node(robot,"recount",batch=batch,key=k,hold=[f"../{batch}/lanes-complete.json#plan","==",digest])
+        plan["report"]=node("go","summary",after=list(plan))
+        return plan
     if name in PILOTS:
         for robot,s,age in PILOTS[name]:
             k="build-"+PY[robot]
@@ -72,7 +84,7 @@ def design(name,pilot_hash=None):
             group(plan,robot,state,"pilot",0,0,ROLES,2,(2,))
         plan["report"]=node(robot,"summary",after=list(plan))
         return plan
-    robot="hand" if name==HAND_RETRY else MAINS[name]
+    robot="hand" if name==HAND_RETRY else (MAINS|ACTIVE)[name]
     check(isinstance(pilot_hash,str) and len(pilot_hash)==64,"verified pilot source")
     plan["release"]=node(robot,"release",hold=["../cause28/lanes-complete.json#plan","==",CAUSE])
     build="build-"+PY[robot]
@@ -157,6 +169,10 @@ def inputs(root,plan):
 
 
 def jobs(root):
+    if root.name==RECOUNT:
+        for batch,h in REPLAY.values():
+            check(sha(root.parent/batch/"plan.json")==h,"frozen replay source")
+        return design(RECOUNT)
     pilot=None
     if root.name not in PILOTS:
         check(sha(root.parent/"cause28/plan.json")==CAUSE,"scheduled release")
@@ -343,7 +359,9 @@ def pair(root,j):
     diffs={}
     menus,_=rule.proposal(n,seed)
     for name,size in rule.SIZES.items():
-        check(np.array_equal((masks[name]!=masks["base"]).sum(1)[0],size*2),
+        # [update, action, world]. Check outgoing and incoming seats on all 32 actions.
+        a,b=masks["base"][0],masks[name][0]
+        check(((a&~b).sum(axis=-1)==size).all() and ((b&~a).sum(axis=-1)==size).all(),
               "exchange count")
         left,right=menus["base"],menus[name]
         d=rule.difference(x["x"],left,right)
@@ -356,6 +374,39 @@ def pair(root,j):
             u:rule.contrast(results["base"][u],v,j["robot"]) for u,v in results[name].items()})
     return dict(eligible=same,sham_equal=same if pilot else None,parent=parent,learner=init,observation=obs,
                 first_noise=noise,seed_draw=seed,results=results,contrasts=diffs)
+
+
+def recount(root,j):
+    """Read only signed raw runs. Never edit the original failed pairing or retry the optimizer."""
+    robot,old_key=j["robot"],j["key"]
+    batch,digest=REPLAY[robot]
+    old=root.parent/batch
+    end=read(old/"lanes-complete.json")
+    check(j["batch"]==batch and sha(old/"plan.json")==end["plan"]==digest==j["hold"][2],"raw source")
+    plan=read(old/"plan.json")
+    registration=read(Path(__file__).resolve().parents[1]/f"data/review28/{batch}.json")
+    check(registration==read(old/"registration.json") and registration["plan"]==digest,"pilot registration")
+    spec=plan["jobs"][old_key]
+    check(spec==design(batch)[old_key] and spec["robot"]==robot and
+          end["states"][old_key]=="failed","no replacement for a successful or incomplete pair")
+    error=old/f"logs/{old_key}.log"
+    check(error.read_text().strip().endswith("ValueError: exchange count"),"unexpected pilot failure")
+    for path in ("robofidelity/seat28.py","tools/rf_seat28.py","tools/rf_seat_native28.py"):
+        check(sha(old/"repo"/path)==plan["pins"][path],"pilot inputs")
+    check(sha(root/"repo/robofidelity/seat28.py")==plan["pins"]["robofidelity/seat28.py"],"decision code")
+    ids={}
+    for k in spec["needs"]:
+        r=receipt(old,k)
+        check(end["states"][k]=="done" and r["job"]==plan["jobs"][k]==design(batch)[k],"verified branch")
+        p=r["job"]["state"]
+        state=receipt(old,p)
+        check(end["states"][p]=="done" and state["job"]==plan["jobs"][p] and
+              state["file"]==sha(old/f"runs/{p}/state.pt") and r["parent"]==state["initial"] and
+              r["learner"]==state["learner"],"verified parent")
+        ids[k]=sha(old/f"receipts/{k}.json")
+    answer=pair(old,spec)
+    return dict(**answer,source_plan=digest,source_receipts=ids,error_sha256=sha(error),
+                recover_only=True,learning_updates=0)
 
 
 def label(root,j):
@@ -401,9 +452,10 @@ def summary(root,j):
                 formal_speedup=None,scope="CPU development contrasts. No GPU timing or qualification.")
     if missing:
         return result
-    if root.name in PILOTS:
+    if root.name in PILOTS or root.name==RECOUNT:
         pilots=[receipt(root,k) for k in states if k.startswith("pair-pilot-")]
-        check(len(pilots)==len(PILOTS[root.name]) and all(x["sham_equal"] for x in pilots),"pilot controls")
+        expected=len(REPLAY) if root.name==RECOUNT else len(PILOTS[root.name])
+        check(len(pilots)==expected and all(x["sham_equal"] for x in pilots),"pilot controls")
         return dict(**result,sham_equal=True)
     import numpy as np
     robot=j["robot"]
@@ -473,8 +525,10 @@ def summary(root,j):
 
 def measure(root,folder,job):
     kind=job["kind"]
-    if root.name in PILOTS:
+    if root.name in PILOTS or root.name==RECOUNT:
         check(os.sched_getscheduler(0)==os.SCHED_IDLE,"idle CPU only")
+    if kind=="recount":
+        return recount(root,job)
     if kind=="release":
         prior=root.parent/"cause28"
         check(sha(prior/"plan.json")==read(prior/"lanes-complete.json")["plan"]==CAUSE,"released CPU")

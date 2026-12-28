@@ -71,6 +71,24 @@ class Schedule(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"verdict"):
             study.sim.hand_detail([3,4],panels)
 
+    def test_recount_depends_on_unchanged_branches(self):
+        audit=study.design(study.RECOUNT)
+        self.assertEqual(len(audit),3)
+        for key,j in list(audit.items())[:-1]:
+            self.assertEqual(j["kind"],"recount")
+            batch,h=study.REPLAY[j["robot"]]
+            self.assertEqual(j["hold"],[f"../{batch}/lanes-complete.json#plan","==",h])
+            self.assertEqual(key,j["key"])
+            self.assertEqual(study.design(batch)[key]["kind"],"pair")
+        for name,robot in study.ACTIVE.items():
+            orig="seatgo28" if robot=="go" else "seathand28"
+            old=study.design(orig,"f"*64)
+            new=study.design(name,"e"*64)
+            k="build-"+study.PY[robot]
+            self.assertEqual(new[k]["hold"],["../seatpair28/lanes-complete.json#plan","==","e"*64])
+            old[k]["hold"]=new[k]["hold"]
+            self.assertEqual(old,new)
+
     def test_streams(self):
         stream=study.sim.stream
         q=dict(seed=3,age=448,robot="go",phase="label",order=0,future=0)
@@ -145,6 +163,40 @@ class Decisions(unittest.TestCase):
                 s.fit(bad,train,[4])
         with self.assertRaises(ValueError):
             s.fit(z,train,[2])
+
+    def test_complete_pairs_count_swaps_across_worlds_at_each_action(self):
+        for robot,n in s.WIDTH.items():
+            for phase in ("pilot","label","test"):
+                x=self.signals(n)
+                models={a:np.ones((6,3)) for a in s.SIZES}
+                arms={"pilot":study.ROLES,"label":s.LABELS,"test":s.RULES}[phase]
+                j=dict(seed=309,age=448,robot=robot,future=1,order=0,phase=phase)
+                draw=study.sim.stream(j,"roster",0)
+                rows={}
+                masks={}
+                for arm in arms:
+                    masks[arm]=np.stack([s.decision(arm,study.sim.stream(j,"roster",u),u,x,models) for u in range(2)])
+                    rows[arm]=dict(job=dict(j,arm=arm),parent=1,learner=2,first=dict(input=3,noise=4,seed=draw),
+                                   points={"2":dict(score=dict(values=[19,1,0]))},final=9,requests=1)
+                def audit(root,k,r):
+                    return x,masks[k],[dict(noise=u,order=u,actor=0) for u in range(2)]
+                def invoke():
+                    return study.pair(None,dict(j,needs=list(arms)))
+                with patch.object(study,"receipt",lambda root,k:rows[k]),patch.object(study,"audit_one",audit):
+                    result=invoke()
+                    self.assertTrue(result["eligible"])
+                    if phase=="test":
+                        self.assertEqual(set(result["results"]),set(s.RULES))
+                        continue
+                    self.assertEqual(set(result["contrasts"]),set(s.SIZES))
+                    if phase=="pilot":
+                        rows["copy"]["final"]=10
+                        self.assertFalse(invoke()["eligible"])
+                        rows["copy"]["final"]=9
+                    # One corrupt action among 32 with the correct total seat count.
+                    masks["sixteen"][0,17]=masks["one"][0,17]
+                    with self.assertRaisesRegex(ValueError,"exchange count"):
+                        invoke()
 
     def test_persistent_second_intervention(self):
         rows={}
