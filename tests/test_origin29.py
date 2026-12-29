@@ -6,6 +6,9 @@ from tools import rf_origin29 as o, rf_interleave29 as w
 
 
 class Probe(unittest.TestCase):
+    def test_source_digest_of_imported_module(self):
+        self.assertEqual(o.module_digest(o),o.sha(Path(o.__file__)))
+
     def test_factorial(self):
         d=o.design()
         self.assertEqual(set(o.CASES),{format(k,"03b")for k in range(8)})

@@ -11,6 +11,10 @@ FACTORS=("order","cone","grad")
 CASES=("111","010","001","100","000","110","011","101")
 
 
+def module_digest(module):
+    return sha(Path(module.__file__))
+
+
 def design():
     p={}
     for i in (1,2):
@@ -26,6 +30,14 @@ def jobs(root):
     d.dev.full.jobs(root)
     for src in ("robofidelity/rf_train.py","scripts/p08/v3_order.py","scripts/p08/v3_reduce.py"):
         check(sha(root/"repo"/src)==sha(root.parent/"dense27/repo"/src),"V3 provenance")
+    if root.name=="detail29":
+        old=root.parent/"origin29"
+        check(sha(old/"plan.json")==read(ROOT/"data/review29/origin29.json")["plan"]==
+              read(old/"lanes-complete.json")["plan"],"first attempt")
+        for k,j in design().items():
+            if j["kind"]=="probe":
+                check("AttributeError: 'str' object has no attribute 'read_bytes'" in
+                      (old/f"logs/{k}.log").read_text(),"old failure")
     return design()
 
 
@@ -39,7 +51,7 @@ def corrections(mode):
     flags=tuple(c=="1" for c in mode)
     check(fit.SOLVERS["fixed"]==(True,True,True),"original flags")
     with patch.dict(fit.SOLVERS,{"probe":flags}), fit.physics(gpu,base,"probe") as counts:
-        yield dict(enabled=flags,calls=counts,solver=sha(solver.__file__),assembly=sha(constraint.__file__))
+        yield dict(enabled=flags,calls=counts,solver=module_digest(solver),assembly=module_digest(constraint))
 
 
 def measure(root,folder,job):

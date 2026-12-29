@@ -12,7 +12,7 @@ def read(path):
 
 
 def run(root):
-    assert root.name=="origin29"
+    assert root.name in ("origin29","detail29")
     other=root.parent/"rescue29"
     for d in (root,other):
         h=hashlib.sha256((d/"plan.json").read_bytes()).hexdigest()
@@ -29,7 +29,7 @@ def run(root):
         return True
     idle()
     flag=other/"PAUSE"
-    token="origin29 "+read(root/"registration.json")["plan"]
+    token=root.name+" "+read(root/"registration.json")["plan"]
     with flag.open("x") as f:
         f.write(token)
     try:
