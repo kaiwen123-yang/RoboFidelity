@@ -1,6 +1,6 @@
 # 为什么选择这三项研究
 
-**12 月 29 日 GPU 接续**　[质量恢复与复现](restore29.md)。layout28 → drift29 → substep29 → rescue29 → timing29 → rank29。原开关探针 origin29 读路径失败，补测看 detail29。两次各在 rescue29 的短先导之间独占、结束自动归还。在单独的 runs/repair-原批名/comparison.json 查重建报告，原失败保留。查看各方法 gate 的 stable 及原始差异。原 14 + 6 路和待接手的 9 + 5 路 CPU 不变。seatleap28 完全结束后再由 finger29 接手其五路，不设日历截止。
+**12 月 29 日 GPU 接续**　[质量恢复与复现](restore29.md)。layout28 → drift29 → substep29 → rescue29 → timing29 → rank29 → confirm29。原开关探针 origin29 读路径失败，补测看 detail29。两次各在 rescue29 的短先导之间独占、结束自动归还。在单独的 runs/repair-原批名/comparison.json 查重建报告，原失败保留。查看各方法 gate 的 stable 及原始差异。原 14 + 6 路和待接手的 9 + 5 路 CPU 不变。seatleap28 完全结束后再由 finger29 接手其五路，不设日历截止。
 
 [RESEARCH.md](../RESEARCH.md) 定义科学问题、数学模型和验收口径，[验证设计](validation.md)区分开发与最终确认，[当前计划](plan.md)列出获准任务，[接续说明](handoff.md)用于查回执。本页保留判断依据和反例，不派发实验。
 

@@ -36,3 +36,12 @@ class Check(unittest.TestCase):
                 self.assertTrue(c.allow(root/"confirm29","legacy")["eligible"])
                 self.assertTrue(c.allow(root/"confirm29","restored")["eligible"])
                 self.assertFalse(c.allow(root/"confirm29","rowcone")["eligible"])
+
+    def test_registration(self):
+        cfg=c.read(c.ROOT/"config/acceleration.json")["current"]["execution_20261229"]
+        data=c.read(c.ROOT/"data/review29/confirm29.json")
+        self.assertIn("confirm29",cfg["gpu_order"])
+        self.assertEqual(data["order"],list(c.design()))
+        self.assertEqual(data["jobs"],c.design())
+        self.assertEqual(data["gpu_after"][2],c.read(c.ROOT/"data/review29/rank29.json")["plan"])
+        self.assertIsNone(data["deadline"])
