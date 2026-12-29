@@ -1,6 +1,6 @@
 # RoboFidelity
 
-**12 月 29 日 GPU 接续**　[质量恢复与复现](docs/restore29.md)。layout28 → drift29 → substep29 → rescue29 → timing29 → rank29。在单独的 runs/repair-原批名/comparison.json 查重建报告，原失败保留。查看各方法 gate 的 stable 及原始差异。原 14 + 6 路和待接手的 9 + 5 路 CPU 不变，不设日历截止。
+**12 月 29 日 GPU 接续**　[质量恢复与复现](docs/restore29.md)。layout28 → drift29 → substep29 → rescue29 → timing29 → rank29。在单独的 runs/repair-原批名/comparison.json 查重建报告，原失败保留。查看各方法 gate 的 stable 及原始差异。原 14 + 6 路和待接手的 9 + 5 路 CPU 不变。seatleap28 完全结束后再由 finger29 接手其五路，不设日历截止。
 
 **12 月 28 日后续执行决定**　按[研究目标](RESEARCH.md)，负责人已授权现有 D54 上的[六方向原版验证](docs/wave28.md)。重点核对换栈与精算的真实学习价值。灵巧手、G1 和 Franka 并行，[原 V3 直接 24 份](docs/dense27.md)已交六份，同名单相对独立快 5.795 倍。GPU 已自动交接。实际批次以[登记](docs/registry26.md)为准。无日历截止，不调整三项创新、十倍探索与正式质量门。
 

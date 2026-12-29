@@ -51,3 +51,18 @@ class Hand(unittest.TestCase):
             r=hand.aggregate(Path("."),p["turn-384"])
             self.assertTrue(r["eligible"])
             self.assertAlmostEqual(r["outcomes"]["slow16"]["32"]["success"]["estimate"],100/64)
+
+    def test_signed_handoff(self):
+        root=Path(__file__).resolve().parents[1]
+        sig=hand.read(root/"data/review29/finger29.json")
+        old=hand.read(root/"data/review28/seatleap28.json")
+        self.assertEqual(old["plan"],hand.PRIOR)
+        self.assertEqual(sig["cpu_capacity"],old["cpu_capacity"])
+        self.assertEqual(sig["order"],list(hand.design()))
+        for k,j in hand.design().items():
+            task=dict(sig["jobs"][k])
+            if j["kind"]=="state":
+                for name in ("actor","parent","prior"):
+                    self.assertEqual(len(task.pop(name)),64)
+                self.assertIn(j["seed"],hand.sim.grip.BLOCKS[task.pop("group")])
+            self.assertEqual(j,task)
