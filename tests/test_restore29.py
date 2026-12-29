@@ -83,3 +83,26 @@ class Controls(unittest.TestCase):
         v=r.urgency(t,s,p,t.zeros(512,3))
         self.assertEqual(tuple(v.shape),(1,512))
         self.assertTrue(bool((v==2).all()))
+
+class Registration(unittest.TestCase):
+    def test_registered_studies(self):
+        from tools import rf_drift29,rf_substep29
+        current=gpu.read(gpu.ROOT/"config/acceleration.json")["current"]
+        plan=current["execution_20261229"]
+        def rec(name):
+            return gpu.read(gpu.ROOT/f"data/review{name[-2:]}/{name}.json")
+        prior=plan["prior"]
+        for name in plan["gpu_order"]:
+            info=rec(name)
+            self.assertEqual(info["gpu_after"],[f"../{prior}/lanes-complete.json#plan","==",rec(prior)["plan"]])
+            prior=name
+            if name in gpu.SETS:
+                p=gpu.design(name)
+            elif name in ("drift29","substep29"):
+                p=(rf_drift29 if name=="drift29" else rf_substep29).design()
+            else:
+                continue
+            self.assertEqual(info["jobs"],p)
+            self.assertEqual(info["order"],list(p))
+            self.assertIsNone(info["deadline"])
+        self.assertEqual(sum(len(a) for a in gpu.SETS.values()),15)
