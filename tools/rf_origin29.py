@@ -32,7 +32,7 @@ def jobs(root):
         check(sha(root/"repo"/src)==sha(root.parent/"dense27/repo"/src),"V3 provenance")
     if root.name=="detail29":
         old=root.parent/"origin29"
-        check(sha(old/"plan.json")==read(ROOT/"data/review29/origin29.json")["plan"]==
+        check(sha(old/"plan.json")==read(root/"repo/data/review29/origin29.json")["plan"]==
               read(old/"lanes-complete.json")["plan"],"first attempt")
         for k,j in design().items():
             if j["kind"]=="probe":

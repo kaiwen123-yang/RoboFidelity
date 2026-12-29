@@ -9,6 +9,26 @@ class Probe(unittest.TestCase):
     def test_source_digest_of_imported_module(self):
         self.assertEqual(o.module_digest(o),o.sha(Path(o.__file__)))
 
+    def test_recovery_plan_validates_all_original_failures(self):
+        with tempfile.TemporaryDirectory() as temp, patch.object(o.d.dev.full,"jobs"):
+            d=Path(temp)/"detail29"
+            old=Path(temp)/"origin29"
+            o.write(old/"plan.json",{})
+            for path in (old/"lanes-complete.json",d/"repo/data/review29/origin29.json"):
+                o.write(path,dict(plan=o.sha(old/"plan.json")))
+            for root in (d,Path(temp)/"dense27"):
+                for p in ("robofidelity/rf_train.py","scripts/p08/v3_order.py","scripts/p08/v3_reduce.py"):
+                    o.write(root/"repo"/p,{})
+            (old/"logs").mkdir()
+            for k,j in o.design().items():
+                if j["kind"]=="probe":
+                    f=old/f"logs/{k}.log"
+                    f.write_text("AttributeError: 'str' object has no attribute 'read_bytes'")
+            self.assertEqual(o.jobs(d),o.design())
+            f.write_text("unrelated")
+            with self.assertRaises(ValueError):
+                o.jobs(d)
+
     def test_factorial(self):
         d=o.design()
         self.assertEqual(set(o.CASES),{format(k,"03b")for k in range(8)})
