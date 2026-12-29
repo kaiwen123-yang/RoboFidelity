@@ -62,6 +62,7 @@
 | 50 [seatdog28](seat28.md) | 九路 · Go2 单次换位和持续验证 | 1640 | cause28、seatpair28 | 86f0b13 | [d3fa0cbdd8d6](../data/review28/seatdog28.json) |
 | 51 [seatleap28](seat28.md) | 五路 · 手部单次换位和持续验证 | 824 | cause28、seatpair28 | 86f0b13 | [f047e34145a3](../data/review28/seatleap28.json) |
 | 52 [drift29](restore29.md) | 三份原报告重建、4.0 两类顺序开关与 4.2 | 40 | layout28 | 02816d7 | [ec722a8d1a64](../data/review29/drift29.json) |
+| 53 [substep29](restore29.md) | 第一拍 100 子步，区分约束组装与求解阶段 | 28 | drift29 | e807748 | [3f7803b41da2](../data/review29/substep29.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 
