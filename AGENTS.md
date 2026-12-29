@@ -10,6 +10,8 @@
 
 [12 月 29 日晚间复查](logs/daily/2026-12-29.md) · [逐身份数据](data/review29/paired-evening.json)。rescue29 的 control 完整复跑与旧 price-direct 对齐，末段改 256 没有恢复整组质量。两组沿用 4.2，不能作为 4.0 修复后的长期复现。
 
+[末 64 轮复核](data/review29/last64-audit.json)显示 tail512 满足交齐时间，整组严格率未过。用时与同质量倍率分开。tight 的两次短测和长期质量应分开，最新回执见[当日日志](logs/daily/2026-12-29.md)。
+
 **12 月 29 日回执更正**　见[逐组复查](logs/daily/2026-12-29.md)和[配对数据](data/review28/observed-20261229.json)。stack28、route28 和 layout28 的最终汇总因 ROOT 未定义失败，按各方法的 `receipts/<方法>-report.json` 与八次原始外评复算。stack28 的 4.0 同布局长训另因复现未过而被挡。保留失败，不能按上传状态判断合格。route28 的固定 128 对照是旧排序，新收益模型只看 seatdog28 和 seatleap28。
 
 **12 月 28 日后续执行决定**　负责人已授权现有 D54 上的[六方向原版验证](docs/wave28.md)。重点核对换栈与精算的真实学习价值。灵巧手、G1 和 Franka 并行，[原 V3 直接 24 份](docs/dense27.md)已交六份，同名单相对独立快 5.795 倍。GPU 已自动交接。实际批次以[登记](docs/registry26.md)为准。无日历截止，不调整三项创新、十倍探索与正式质量门。
