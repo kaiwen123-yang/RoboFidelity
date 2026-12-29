@@ -70,6 +70,12 @@
 | 58 [origin29](restore29.md) | 在短试验边界插入原 V3 三项数值开关的全因子比较 | 25 | substep29 | c17fd02 | [c050b6ebfaf3](../data/review29/origin29.json) |
 | 59 [detail29](restore29.md) | 原探针路径修复，原 V3 三个开关八组合重测 | 25 | substep29 与 origin29 原失败 | a3280fd | [3668cc527d98](../data/review29/detail29.json) |
 | 60 [confirm29](restore29.md) | 4.0 原底层标志和定序组合的同学习器长训 | 72 | rank29 | 9712dde | [319e52981f36](../data/review29/confirm29.json) |
+| 61 [watch29](alert29.md) | 两种基准记录训练信号、分折拟合预警和干预收益 | 32 | confirm29 | fc7a750 | [d983103caf9c](../data/review29/watch29.json) |
+| 62 [pulse29](alert29.md) | 每份只增加一次 64 轮，七种等额时机 | 100 | watch29 | fc7a750 | [29c505881004](../data/review29/pulse29.json) |
+| 63 [replay29](alert29.md) | 4.0 通过者独立重训 512 轮及八次外评 | 47 | pulse29 | fc7a750 | [1a755274f105](../data/review29/replay29.json) |
+| 64 [triage29](alert29.md) | 末段加算的七种条件选择和同前缀核验 | 100 | replay29 | fc7a750 | [2f1b27c6c3c8](../data/review29/triage29.json) |
+| 65 [protect29](alert29.md) | 动态价目下六种有限时长保护 | 86 | triage29 | fc7a750 | [c102ac64c468](../data/review29/protect29.json) |
+| 66 [turnalarm29](alert29.md) | 灵巧手前缀预警、慢转与快转换位 | 630 | finger29 | fc7a750 | [0e949fb9d5e0](../data/review29/turnalarm29.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 
