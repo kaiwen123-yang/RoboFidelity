@@ -12,6 +12,7 @@ from tools import rf_full27 as full, rf_budget27 as b, rf_relay26 as relay, rf_t
 from robofidelity import budget27 as policy, twin27 as twin, relay26 as backend, router27
 from tools.rf_pool import sha,read,write,check
 
+ROOT=Path(__file__).resolve().parents[1]
 IDS=tuple(full.ROSTER)
 POINTS=tuple(full.STEPS)
 # Each method is a private allocator, a physical route and one of three independent schedules.

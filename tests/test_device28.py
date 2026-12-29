@@ -44,6 +44,17 @@ class Controls(unittest.TestCase):
             with patch.object(dev.b,"compare",return_value={"eligible":False}):
                 self.assertFalse(dev.gate(root,dict(config="constant-direct"))["eligible"])
 
+    def test_reports_read_pinned_baseline_even_when_empty(self):
+        # The old summary crashed before examining its missing arms.
+        with tempfile.TemporaryDirectory() as tmp:
+            for name in dev.LONG:
+                d=Path(tmp)/name
+                dev.write(d/"plan.json",{})
+                r=dev.aggregate(d,{"after":[]})
+                self.assertFalse(r["eligible"])
+                self.assertEqual(r["measured"],{})
+                self.assertIsNone(r["formal_speedup"])
+
     def test_quality(self):
         base=dict(n=6,t6=3891.,fall=3019,strict=18238,joint_limit=0,nonfinite=0)
         self.assertEqual(dev.quality(base,dict(base,strict=17778))["failed"],[])
