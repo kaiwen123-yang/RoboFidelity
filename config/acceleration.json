@@ -135,7 +135,14 @@
     "execution_plan": "docs/plan.md",
     "handoff": "docs/handoff.md",
     "dated_status": "logs/daily/README.md",
-    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26", "handgpu26", "residual26", "mechanism26", "e26", "long26", "tenure26", "exchange26", "relay26", "handshare26", "resume27", "history27", "palm27", "route27", "anchor27", "budget27", "full27", "single27", "readout27", "grip27", "outcome27", "prefix27", "twin27", "transfer27", "horizon27", "dense27", "cadence27", "trigger27", "cause28", "multi28", "exam28", "stack28", "route28", "layout28", "recovery28", "seatpilot28", "seatgo28", "seathand28", "seatcheck28", "seatspin28", "seatpair28", "seatdog28", "seatleap28"],
+    "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26", "handgpu26", "residual26", "mechanism26", "e26", "long26", "tenure26", "exchange26", "relay26", "handshare26", "resume27", "history27", "palm27", "route27", "anchor27", "budget27", "full27", "single27", "readout27", "grip27", "outcome27", "prefix27", "twin27", "transfer27", "horizon27", "dense27", "cadence27", "trigger27", "cause28", "multi28", "exam28", "stack28", "route28", "layout28", "recovery28", "seatpilot28", "seatgo28", "seathand28", "seatcheck28", "seatspin28", "seatpair28", "seatdog28", "seatleap28", "drift29"],
+    "execution_20261229": {
+      "document": "docs/restore29.md",
+      "gpu_order": ["drift29"],
+      "prior": "layout28",
+      "release": "rf-dev29-20261229",
+      "formal": false
+    },
     "development_resumed": "2026-12-26",
     "fixed_128_20261228": {
       "document": "docs/seat28.md",
@@ -212,6 +219,7 @@
     "no_auto_promotion": true,
     "deadline": null,
     "registered": {
+      "drift29": {"source":"docs/restore29.md","after":"layout28","device":"GPU","report":"report","formal":false},
       "seatpilot28": {"source":"docs/seat28.md","device":"CPU","max_workers":1,"new_branches":10,"report":"report","formal":false},
       "seatgo28": {"source":"docs/seat28.md","after":"cause28","device":"CPU","max_workers":9,"new_branches":1248,"report":"report","formal":false,"superseded_by":"seatdog28"},
       "seathand28": {"source":"docs/seat28.md","after":"cause28","device":"CPU","max_workers":5,"new_branches":624,"report":"report","formal":false,"superseded_by":"seatleap28"},
