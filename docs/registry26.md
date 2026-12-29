@@ -68,6 +68,7 @@
 | 56 [rank29](restore29.md) | 固定 128，物理规则、十六换位及反向对照 | 80 | timing29 | d2657ef | [56f29001466a](../data/review29/rank29.json) |
 | 57 [finger29](restore29.md) | 手部 128 名额，有支撑的慢转和快转换位 | 364 | seatleap28 | 081e417 | [d625a4bd5c83](../data/review29/finger29.json) |
 | 58 [origin29](restore29.md) | 在短试验边界插入原 V3 三项数值开关的全因子比较 | 25 | substep29 | c17fd02 | [c050b6ebfaf3](../data/review29/origin29.json) |
+| 59 [detail29](restore29.md) | 原探针路径修复，原 V3 三个开关八组合重测 | 25 | substep29 与 origin29 原失败 | a3280fd | [3668cc527d98](../data/review29/detail29.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 

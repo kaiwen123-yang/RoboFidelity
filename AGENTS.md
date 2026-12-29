@@ -1,6 +1,6 @@
 # RoboFidelity 接手约定
 
-**12 月 29 日 GPU 接续**　[质量恢复与复现](docs/restore29.md)。layout28 → drift29 → substep29 → rescue29 → timing29 → rank29。origin29 在 rescue29 的短先导之间独占一次，结束后自动归还。在单独的 runs/repair-原批名/comparison.json 查重建报告，原失败保留。查看各方法 gate 的 stable 及原始差异。原 14 + 6 路和待接手的 9 + 5 路 CPU 不变。seatleap28 完全结束后再由 finger29 接手其五路，不设日历截止。
+**12 月 29 日 GPU 接续**　[质量恢复与复现](docs/restore29.md)。layout28 → drift29 → substep29 → rescue29 → timing29 → rank29。原开关探针 origin29 读路径失败，补测看 detail29。两次各在 rescue29 的短先导之间独占、结束自动归还。在单独的 runs/repair-原批名/comparison.json 查重建报告，原失败保留。查看各方法 gate 的 stable 及原始差异。原 14 + 6 路和待接手的 9 + 5 路 CPU 不变。seatleap28 完全结束后再由 finger29 接手其五路，不设日历截止。
 
 **研究主目标是大规模机器人强化学习的计算加速。** 在同一硬件、任务、训练预算与质量要求下，更早交齐各类合格策略，提高每 GPU 小时合格产出。先读 [RESEARCH.md](RESEARCH.md)。科学问题是精算对学习的作用何时能事先判断并转化为节时。数学问题是在质量、可信度、独立性与资源约束下，联合优化计算分配、数值求解和调度，缩短分任务交齐用时。
 
