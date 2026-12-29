@@ -1,6 +1,8 @@
 # RoboFidelity 交接 · 接手时先查什么
 
-**12 月 29 日 GPU 接续**　[质量恢复与复现](restore29.md)。layout28 → drift29 → substep29 → rescue29 → timing29 → rank29 → confirm29。原开关探针 origin29 读路径失败，补测看 detail29。两次各在 rescue29 的短先导之间独占、结束自动归还。在单独的 runs/repair-原批名/comparison.json 查重建报告，原失败保留。查看各方法 gate 的 stable 及原始差异。原 14 + 6 路和待接手的 9 + 5 路 CPU 不变。seatleap28 完全结束后再由 finger29 接手其五路，不设日历截止。
+**12 月 29 日 GPU 接续**　[质量恢复与复现](restore29.md)。layout28 → drift29 → substep29 → rescue29 → timing29 → rank29 → confirm29。原开关探针 origin29 读路径失败，补测看 detail29。两次均已自动归还显卡。在单独的 runs/repair-原批名/comparison.json 查重建报告，原失败保留。查看各方法 gate 的 stable 及原始差异。原 14 + 6 路和待接手的 9 + 5 路 CPU 不变。seatleap28 完全结束后再由 finger29 接手其五路，不设日历截止。
+
+[4.0 首轮复现证据](restore29.md)显示，原约束行排序与椭圆摩擦锥海森项累加顺序同时恢复时，110、111 两组首轮相同。另六组均在第一拍分叉。长期能否复现看 confirm29，整组质量与同质量时间另验。
 
 **12 月 29 日回执更正**　见[逐组复查](../logs/daily/2026-12-29.md)和[配对数据](../data/review28/observed-20261229.json)。stack28、route28 和 layout28 的最终汇总因 ROOT 未定义失败，按各方法的 `receipts/<方法>-report.json` 与八次原始外评复算。stack28 的 4.0 同布局长训另因复现未过而被挡。保留失败，不能按上传状态判断合格。route28 的固定 128 对照是旧排序，新收益模型只看 seatdog28 和 seatleap28。
 

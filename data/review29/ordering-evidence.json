@@ -1,0 +1,1195 @@
+{
+  "cells": {
+    "000": {
+      "difference": {
+        "action0": {
+          "q": {
+            "max_abs": 0.00014126300811767578,
+            "worlds": 9161
+          },
+          "trace": {
+            "max_abs": 45.09843444824219,
+            "worlds": 9249
+          },
+          "u": {
+            "max_abs": 0.0,
+            "worlds": 0
+          },
+          "v": {
+            "max_abs": 0.18323388695716858,
+            "worlds": 9568
+          },
+          "warm": {
+            "max_abs": 243.4835205078125,
+            "worlds": 9574
+          }
+        },
+        "changed_ticks": 32,
+        "first": {
+          "fields": [
+            "pos",
+            "q",
+            "trace",
+            "v",
+            "warm",
+            "xy"
+          ],
+          "tick": 0
+        },
+        "tensors": [
+          0,
+          1,
+          3,
+          4,
+          7,
+          8,
+          9,
+          13,
+          14
+        ],
+        "updated": true
+      },
+      "hooks": [
+        {
+          "cone": 0,
+          "grad": 0,
+          "order": 0
+        },
+        {
+          "cone": 0,
+          "grad": 0,
+          "order": 0
+        }
+      ],
+      "post": [
+        "2f4db1bccdf1621c71f6ce2ad6294c447814e6d9d2e38327b6a5688baa1d7279",
+        "27f5aa3e61b04b50ded30c28baa5554de37f07ea47e4bfa7bd17d7989abb8633"
+      ],
+      "stable": false
+    },
+    "001": {
+      "difference": {
+        "action0": {
+          "q": {
+            "max_abs": 3.5762786865234375e-07,
+            "worlds": 9194
+          },
+          "trace": {
+            "max_abs": 0.130950927734375,
+            "worlds": 9248
+          },
+          "u": {
+            "max_abs": 0.0,
+            "worlds": 0
+          },
+          "v": {
+            "max_abs": 4.7534704208374023e-05,
+            "worlds": 9576
+          },
+          "warm": {
+            "max_abs": 0.20725440979003906,
+            "worlds": 9576
+          }
+        },
+        "changed_ticks": 32,
+        "first": {
+          "fields": [
+            "pos",
+            "q",
+            "trace",
+            "v",
+            "warm",
+            "xy"
+          ],
+          "tick": 0
+        },
+        "tensors": [
+          0,
+          1,
+          3,
+          4,
+          7,
+          8,
+          9,
+          13,
+          14
+        ],
+        "updated": true
+      },
+      "hooks": [
+        {
+          "cone": 0,
+          "grad": 205,
+          "order": 0
+        },
+        {
+          "cone": 0,
+          "grad": 205,
+          "order": 0
+        }
+      ],
+      "post": [
+        "2b33672884d9f2bf9f00936aeeea9d4a2a4e04417bb817b91cbbcdb9a77a72a1",
+        "720ad34ff438decf2b431bd1b824ce615097a509c46eeaa2c425bee449f1ef48"
+      ],
+      "stable": false
+    },
+    "010": {
+      "difference": {
+        "action0": {
+          "q": {
+            "max_abs": 2.384185791015625e-07,
+            "worlds": 8226
+          },
+          "trace": {
+            "max_abs": 0.130950927734375,
+            "worlds": 8361
+          },
+          "u": {
+            "max_abs": 0.0,
+            "worlds": 0
+          },
+          "v": {
+            "max_abs": 5.4389238357543945e-05,
+            "worlds": 8673
+          },
+          "warm": {
+            "max_abs": 0.20696640014648438,
+            "worlds": 8684
+          }
+        },
+        "changed_ticks": 32,
+        "first": {
+          "fields": [
+            "pos",
+            "q",
+            "trace",
+            "v",
+            "warm",
+            "xy"
+          ],
+          "tick": 0
+        },
+        "tensors": [
+          0,
+          1,
+          3,
+          4,
+          7,
+          8,
+          9,
+          13,
+          14
+        ],
+        "updated": true
+      },
+      "hooks": [
+        {
+          "cone": 205,
+          "grad": 0,
+          "order": 0
+        },
+        {
+          "cone": 205,
+          "grad": 0,
+          "order": 0
+        }
+      ],
+      "post": [
+        "dc5546dbb1bb014fe91b76f1bac4fe2bf54f77d776be9058c8f0b3d8ee1e4a34",
+        "eca6fbe1b879d2ad8365cba278cf0754666092c2cd4a77866602fde6c482ab33"
+      ],
+      "stable": false
+    },
+    "011": {
+      "difference": {
+        "action0": {
+          "q": {
+            "max_abs": 2.5570392608642578e-05,
+            "worlds": 8260
+          },
+          "trace": {
+            "max_abs": 209.5409393310547,
+            "worlds": 8409
+          },
+          "u": {
+            "max_abs": 0.0,
+            "worlds": 0
+          },
+          "v": {
+            "max_abs": 0.12789013981819153,
+            "worlds": 8740
+          },
+          "warm": {
+            "max_abs": 640.2610473632812,
+            "worlds": 8751
+          }
+        },
+        "changed_ticks": 32,
+        "first": {
+          "fields": [
+            "pos",
+            "q",
+            "trace",
+            "v",
+            "warm",
+            "xy"
+          ],
+          "tick": 0
+        },
+        "tensors": [
+          0,
+          1,
+          3,
+          4,
+          7,
+          8,
+          9,
+          13,
+          14
+        ],
+        "updated": true
+      },
+      "hooks": [
+        {
+          "cone": 205,
+          "grad": 205,
+          "order": 0
+        },
+        {
+          "cone": 205,
+          "grad": 205,
+          "order": 0
+        }
+      ],
+      "post": [
+        "8d4fcf79833ac5acffec1cb9392af8ead5ac1ca574efa3dc1c04c677f23d2e70",
+        "274b09075b2854bafad61fe05bd11a343ed3f0fac523c7321afc469e2bc69ed4"
+      ],
+      "stable": false
+    },
+    "100": {
+      "difference": {
+        "action0": {
+          "q": {
+            "max_abs": 2.5570392608642578e-05,
+            "worlds": 7539
+          },
+          "trace": {
+            "max_abs": 209.54014587402344,
+            "worlds": 8045
+          },
+          "u": {
+            "max_abs": 0.0,
+            "worlds": 0
+          },
+          "v": {
+            "max_abs": 0.1278889775276184,
+            "worlds": 8121
+          },
+          "warm": {
+            "max_abs": 640.2564086914062,
+            "worlds": 8123
+          }
+        },
+        "changed_ticks": 32,
+        "first": {
+          "fields": [
+            "pos",
+            "q",
+            "trace",
+            "v",
+            "warm",
+            "xy"
+          ],
+          "tick": 0
+        },
+        "tensors": [
+          0,
+          1,
+          3,
+          4,
+          7,
+          8,
+          9,
+          13,
+          14
+        ],
+        "updated": true
+      },
+      "hooks": [
+        {
+          "cone": 0,
+          "grad": 0,
+          "order": 102
+        },
+        {
+          "cone": 0,
+          "grad": 0,
+          "order": 102
+        }
+      ],
+      "post": [
+        "e9267a692b62d65dd291edcc0bfee4eebe6e4da00b145d0dd14c46be2991e50b",
+        "5eaa0e38b7da79601a589cb9184b0faef398d6b5320d935a06635571e289b418"
+      ],
+      "stable": false
+    },
+    "101": {
+      "difference": {
+        "action0": {
+          "q": {
+            "max_abs": 0.00014126300811767578,
+            "worlds": 7561
+          },
+          "trace": {
+            "max_abs": 45.09877014160156,
+            "worlds": 8029
+          },
+          "u": {
+            "max_abs": 0.0,
+            "worlds": 0
+          },
+          "v": {
+            "max_abs": 0.18323364853858948,
+            "worlds": 8116
+          },
+          "warm": {
+            "max_abs": 243.4844970703125,
+            "worlds": 8117
+          }
+        },
+        "changed_ticks": 32,
+        "first": {
+          "fields": [
+            "pos",
+            "q",
+            "trace",
+            "v",
+            "warm",
+            "xy"
+          ],
+          "tick": 0
+        },
+        "tensors": [
+          0,
+          1,
+          3,
+          4,
+          7,
+          8,
+          9,
+          13,
+          14
+        ],
+        "updated": true
+      },
+      "hooks": [
+        {
+          "cone": 0,
+          "grad": 205,
+          "order": 102
+        },
+        {
+          "cone": 0,
+          "grad": 205,
+          "order": 102
+        }
+      ],
+      "post": [
+        "a89ebbf98a755d797df0583535e42cdd2f62a111b3e3b6a0c5d3a49aa949cc2c",
+        "67240f124888244a4a67f78ada1e9015b9f23221d67555dfb80c74de00f46fad"
+      ],
+      "stable": false
+    },
+    "110": {
+      "difference": {
+        "action0": {
+          "q": {
+            "max_abs": 0.0,
+            "worlds": 0
+          },
+          "trace": {
+            "max_abs": 0.0,
+            "worlds": 0
+          },
+          "u": {
+            "max_abs": 0.0,
+            "worlds": 0
+          },
+          "v": {
+            "max_abs": 0.0,
+            "worlds": 0
+          },
+          "warm": {
+            "max_abs": 0.0,
+            "worlds": 0
+          }
+        },
+        "changed_ticks": 0,
+        "first": null,
+        "tensors": [],
+        "updated": false
+      },
+      "hooks": [
+        {
+          "cone": 205,
+          "grad": 0,
+          "order": 102
+        },
+        {
+          "cone": 205,
+          "grad": 0,
+          "order": 102
+        }
+      ],
+      "post": [
+        "8b400a36d1bf684edd2235743751619c894b30b30416374445e3dd4d69a87cb1",
+        "8b400a36d1bf684edd2235743751619c894b30b30416374445e3dd4d69a87cb1"
+      ],
+      "stable": true
+    },
+    "111": {
+      "difference": {
+        "action0": {
+          "q": {
+            "max_abs": 0.0,
+            "worlds": 0
+          },
+          "trace": {
+            "max_abs": 0.0,
+            "worlds": 0
+          },
+          "u": {
+            "max_abs": 0.0,
+            "worlds": 0
+          },
+          "v": {
+            "max_abs": 0.0,
+            "worlds": 0
+          },
+          "warm": {
+            "max_abs": 0.0,
+            "worlds": 0
+          }
+        },
+        "changed_ticks": 0,
+        "first": null,
+        "tensors": [],
+        "updated": false
+      },
+      "hooks": [
+        {
+          "cone": 205,
+          "grad": 205,
+          "order": 102
+        },
+        {
+          "cone": 205,
+          "grad": 205,
+          "order": 102
+        }
+      ],
+      "post": [
+        "8b400a36d1bf684edd2235743751619c894b30b30416374445e3dd4d69a87cb1",
+        "8b400a36d1bf684edd2235743751619c894b30b30416374445e3dd4d69a87cb1"
+      ],
+      "stable": true
+    }
+  },
+  "conditions": "Independent first rollout on 24 Go2 policies, 512 worlds each. 32 actions at 0.2 ms microsteps, one PPO update. No qualification from these probes.",
+  "drift": {
+    "base": {
+      "changes_12": 24,
+      "first": [
+        {
+          "action0": {
+            "q": {
+              "max_abs": 3.5762786865234375e-07,
+              "worlds": 9146
+            },
+            "trace": {
+              "max_abs": 0.04366493225097656,
+              "worlds": 9264
+            },
+            "u": {
+              "max_abs": 0.0,
+              "worlds": 0
+            },
+            "v": {
+              "max_abs": 4.7326087951660156e-05,
+              "worlds": 9570
+            },
+            "warm": {
+              "max_abs": 0.10178184509277344,
+              "worlds": 9573
+            }
+          },
+          "changed_ticks": 32,
+          "first": {
+            "fields": [
+              "pos",
+              "q",
+              "trace",
+              "v",
+              "warm",
+              "xy"
+            ],
+            "tick": 0
+          },
+          "tensors": [
+            0,
+            1,
+            3,
+            4,
+            7,
+            8,
+            9,
+            13,
+            14
+          ],
+          "updated": true
+        },
+        {
+          "action0": {
+            "q": {
+              "max_abs": 2.5570392608642578e-05,
+              "worlds": 9172
+            },
+            "trace": {
+              "max_abs": 209.54014587402344,
+              "worlds": 9262
+            },
+            "u": {
+              "max_abs": 0.0,
+              "worlds": 0
+            },
+            "v": {
+              "max_abs": 0.12788909673690796,
+              "worlds": 9571
+            },
+            "warm": {
+              "max_abs": 640.2557983398438,
+              "worlds": 9577
+            }
+          },
+          "changed_ticks": 32,
+          "first": {
+            "fields": [
+              "pos",
+              "q",
+              "trace",
+              "v",
+              "warm",
+              "xy"
+            ],
+            "tick": 0
+          },
+          "tensors": [
+            0,
+            1,
+            3,
+            4,
+            7,
+            8,
+            9,
+            13,
+            14
+          ],
+          "updated": true
+        }
+      ],
+      "repeat_12": false
+    },
+    "new": {
+      "changes_12": 0,
+      "first": [
+        {
+          "action0": {
+            "q": {
+              "max_abs": 0.0,
+              "worlds": 0
+            },
+            "trace": {
+              "max_abs": 0.0,
+              "worlds": 0
+            },
+            "u": {
+              "max_abs": 0.0,
+              "worlds": 0
+            },
+            "v": {
+              "max_abs": 0.0,
+              "worlds": 0
+            },
+            "warm": {
+              "max_abs": 0.0,
+              "worlds": 0
+            }
+          },
+          "changed_ticks": 0,
+          "first": null,
+          "tensors": [],
+          "updated": false
+        },
+        {
+          "action0": {
+            "q": {
+              "max_abs": 0.0,
+              "worlds": 0
+            },
+            "trace": {
+              "max_abs": 0.0,
+              "worlds": 0
+            },
+            "u": {
+              "max_abs": 0.0,
+              "worlds": 0
+            },
+            "v": {
+              "max_abs": 0.0,
+              "worlds": 0
+            },
+            "warm": {
+              "max_abs": 0.0,
+              "worlds": 0
+            }
+          },
+          "changed_ticks": 0,
+          "first": null,
+          "tensors": [],
+          "updated": false
+        }
+      ],
+      "repeat_12": true
+    },
+    "sort": {
+      "changes_12": 24,
+      "first": [
+        {
+          "action0": {
+            "q": {
+              "max_abs": 2.5570392608642578e-05,
+              "worlds": 9155
+            },
+            "trace": {
+              "max_abs": 209.540771484375,
+              "worlds": 9256
+            },
+            "u": {
+              "max_abs": 0.0,
+              "worlds": 0
+            },
+            "v": {
+              "max_abs": 0.12789016962051392,
+              "worlds": 9561
+            },
+            "warm": {
+              "max_abs": 640.2609252929688,
+              "worlds": 9564
+            }
+          },
+          "changed_ticks": 32,
+          "first": {
+            "fields": [
+              "pos",
+              "q",
+              "trace",
+              "v",
+              "warm",
+              "xy"
+            ],
+            "tick": 0
+          },
+          "tensors": [
+            0,
+            1,
+            3,
+            4,
+            7,
+            8,
+            9,
+            13,
+            14
+          ],
+          "updated": true
+        },
+        {
+          "action0": {
+            "q": {
+              "max_abs": 2.384185791015625e-07,
+              "worlds": 9153
+            },
+            "trace": {
+              "max_abs": 0.690155029296875,
+              "worlds": 9248
+            },
+            "u": {
+              "max_abs": 0.0,
+              "worlds": 0
+            },
+            "v": {
+              "max_abs": 5.125999450683594e-05,
+              "worlds": 9560
+            },
+            "warm": {
+              "max_abs": 0.25394439697265625,
+              "worlds": 9562
+            }
+          },
+          "changed_ticks": 32,
+          "first": {
+            "fields": [
+              "pos",
+              "q",
+              "trace",
+              "v",
+              "warm",
+              "xy"
+            ],
+            "tick": 0
+          },
+          "tensors": [
+            0,
+            1,
+            3,
+            4,
+            7,
+            8,
+            9,
+            13,
+            14
+          ],
+          "updated": true
+        }
+      ],
+      "repeat_12": false
+    }
+  },
+  "factor_order": [
+    "row_order",
+    "elliptic_cone_hessian",
+    "newton_gradient"
+  ],
+  "formal_speedup": null,
+  "inputs": {
+    "confirm29": {
+      "cpu_capacity": 1,
+      "gpu_after": [
+        "../rank29/lanes-complete.json#plan",
+        "==",
+        "56f29001466a464c9fb7f5fa755cf2f77b6538cc83e3d276fec825da44866389"
+      ],
+      "module": "rf_confirm29",
+      "plan": "319e52981f363789a9500d2b96bac7de2cd074796934ecce9e893bda5d996113",
+      "registration_sha256": "bef4008146945b6d7150a50bdcadc5d822e55260762a1ed8ce1083347c2b1084",
+      "source": "9712dde454b6898c426cb3b5d256c3d55cec857c",
+      "source_hashes": {
+        "tools/rf_batch26.py": "fcf513d373eb0bd84cf14de51391d03df7dd7b7beb2e98660eb6e60e9be0268b",
+        "tools/rf_confirm29.py": "7f90a85227f3e90c69e6fd39a85bd147410d029ca26bf2a5b728d71e1ca2ba82",
+        "tools/rf_lanes.py": "47da14c5895eafa99053da6b03f288aaf028fe09a61aa242c2fdcf7f0257e3a1",
+        "tools/rf_ship26.py": "ed12904ae8438b85738ea14650ca32d9b328574f6f222c94368f15bc4582884a"
+      },
+      "task_count": 72
+    },
+    "detail29": {
+      "asset": {
+        "bytes": 56081441,
+        "id": 963889882,
+        "members": "33c9389a2434f6276edceeb8c5ed4cf9185636c410e07b4b4a96d9f9f947547c",
+        "name": "detail29-3668cc527d98.zip",
+        "sha256": "5bac29cde5ad71ab21cce3ed177f906041d85b8e65f5648fa539b80c48a99064",
+        "verified": "2026-12-29T16:41:05+08:00"
+      },
+      "cpu_capacity": 1,
+      "gpu_after": [
+        "../substep29/lanes-complete.json#plan",
+        "==",
+        "3f7803b41da2e9cf9c1d8e1079dea3808cbd8e7a09c85729f76b5364c0974f30"
+      ],
+      "module": "rf_origin29",
+      "plan": "3668cc527d9849c724c935eb05a1643e478f993d346e0d263a5877666c8d46a7",
+      "registration_sha256": "7505e27a6be9f60360ee427f7544e9c6884add93d98456c0af90da81e120ac8e",
+      "source": "a3280fd8d05f35e9cc8b3409dc1a392df6e598c7",
+      "source_hashes": {
+        "tools/rf_batch26.py": "fcf513d373eb0bd84cf14de51391d03df7dd7b7beb2e98660eb6e60e9be0268b",
+        "tools/rf_interleave29.py": "4cfe2151c9e34b6f310b7819bfaf9228e6d65021d8a65fad75e6cd5fa599c00c",
+        "tools/rf_lanes.py": "47da14c5895eafa99053da6b03f288aaf028fe09a61aa242c2fdcf7f0257e3a1",
+        "tools/rf_origin29.py": "be75667091fe3f2cd2c2d1675fab403b11aebc45ade1ad2efa6e5364e7d17a8a",
+        "tools/rf_ship26.py": "ed12904ae8438b85738ea14650ca32d9b328574f6f222c94368f15bc4582884a"
+      },
+      "task_count": 25
+    },
+    "drift29": {
+      "asset": {
+        "bytes": 130948549,
+        "id": 963811938,
+        "members": "be80a4d7f579b24c426bf2be48e8dc602d88532a034316f8a9536f408b100bbb",
+        "name": "drift29-ec722a8d1a64.zip",
+        "sha256": "c93f847d5cf32d05fbfb9c36e69f8b7cb89bf9b38c41104359f0a01a1965738b",
+        "verified": "2026-12-29T16:25:04+08:00"
+      },
+      "cpu_capacity": 1,
+      "gpu_after": [
+        "../layout28/lanes-complete.json#plan",
+        "==",
+        "099e691a34baa2cc9154e226e0542bfd17d6af12b09c982fd8a10493f4dbe320"
+      ],
+      "module": "rf_drift29",
+      "plan": "ec722a8d1a64edd68c171c8c80a30284539d05e489b992f27800341515d2c5f3",
+      "registration_sha256": "87894ddb04c55d30a9b5051b1c0e7ec9fb3b8fcb5038c11eef185bd5201b20f8",
+      "source": "02816d7034dbf424ed9513a8012ba58a1c67586c",
+      "source_hashes": {
+        "tools/rf_batch26.py": "fcf513d373eb0bd84cf14de51391d03df7dd7b7beb2e98660eb6e60e9be0268b",
+        "tools/rf_drift29.py": "483f72eb8e2bc603ff7015b22cb274287ec573dc0052f73c9cff1082fe60d371",
+        "tools/rf_lanes.py": "47da14c5895eafa99053da6b03f288aaf028fe09a61aa242c2fdcf7f0257e3a1",
+        "tools/rf_ship26.py": "ed12904ae8438b85738ea14650ca32d9b328574f6f222c94368f15bc4582884a"
+      },
+      "task_count": 40
+    },
+    "finger29": {
+      "cpu_capacity": 5,
+      "gpu_after": [
+        "../seatleap28/lanes-complete.json#plan",
+        "==",
+        "f047e34145a3dc6f4905ecb73ad4d8a21845de3cfbd8b586cddb451f9bcf48f8"
+      ],
+      "module": "rf_finger29",
+      "plan": "d625a4bd5c8394669025b7812301ec5a4ab7866495958fea35d0dfc3717ed689",
+      "registration_sha256": "c1b99fb1bd24173d86e0c25357e95ff17992c7508ae74f4348fa09d47d1f3639",
+      "source": "081e417f47b70ae5662d057925872e5e0f2ac585",
+      "source_hashes": {
+        "tools/rf_batch26.py": "fcf513d373eb0bd84cf14de51391d03df7dd7b7beb2e98660eb6e60e9be0268b",
+        "tools/rf_finger29.py": "975568fc136f434cc7c530ea269196be39bcd4b9d0922bf415a2d8c8c2ada627",
+        "tools/rf_lanes.py": "47da14c5895eafa99053da6b03f288aaf028fe09a61aa242c2fdcf7f0257e3a1",
+        "tools/rf_ship26.py": "ed12904ae8438b85738ea14650ca32d9b328574f6f222c94368f15bc4582884a"
+      },
+      "task_count": 364
+    },
+    "origin29": {
+      "asset": {
+        "bytes": 54199,
+        "id": 963850675,
+        "members": "7c42ec4545cb80450c9aa7d5a3a4cc516401911f7aa3922e37b135f320d79b53",
+        "name": "origin29-c050b6ebfaf3.zip",
+        "sha256": "d2bfedb2e110c1079ec8b7e5ef03058cc6927c291c9f9172007d3938e77b319a",
+        "verified": "2026-12-29T16:32:48+08:00"
+      },
+      "cpu_capacity": 1,
+      "gpu_after": [
+        "../substep29/lanes-complete.json#plan",
+        "==",
+        "3f7803b41da2e9cf9c1d8e1079dea3808cbd8e7a09c85729f76b5364c0974f30"
+      ],
+      "module": "rf_origin29",
+      "plan": "c050b6ebfaf3da7c2de53996bc85b4d4b9525a47d3bde841864f006e8e6627a7",
+      "registration_sha256": "eb4b8003d8aa8d274474624dcb2b88fdc74df3d6b26dcdb4d9ad476f7a251e96",
+      "source": "c17fd0270f275daaf3183b7d375f47b9ed08fbef",
+      "source_hashes": {
+        "tools/rf_batch26.py": "fcf513d373eb0bd84cf14de51391d03df7dd7b7beb2e98660eb6e60e9be0268b",
+        "tools/rf_interleave29.py": "5bf43562097dde70e07fed94f6474fb9960456db10434990b42629666e348133",
+        "tools/rf_lanes.py": "47da14c5895eafa99053da6b03f288aaf028fe09a61aa242c2fdcf7f0257e3a1",
+        "tools/rf_origin29.py": "40b12274b67bf316a4f53a2d247ac4a3aa6cf3ef10f2ddcec73a812e44e829c4",
+        "tools/rf_ship26.py": "ed12904ae8438b85738ea14650ca32d9b328574f6f222c94368f15bc4582884a"
+      },
+      "task_count": 25
+    },
+    "rank29": {
+      "cpu_capacity": 1,
+      "gpu_after": [
+        "../timing29/lanes-complete.json#plan",
+        "==",
+        "9259bfde1a2891636ce77d6889d7d4143d25a4dca287e1789e22be8dee6a43fe"
+      ],
+      "module": "rf_rescue29",
+      "plan": "56f29001466a464c9fb7f5fa755cf2f77b6538cc83e3d276fec825da44866389",
+      "registration_sha256": "7b631b8d00952dfaf155ddc25483ccedc96f66e910df0c3f4800f9ab3026320c",
+      "source": "d2657efa0351567d86894ded0b5270fcb67659dc",
+      "source_hashes": {
+        "robofidelity/restore29.py": "ae05d804b490d820f9ce439829076bf06406d05b42486e7f74d9e639bc29983c",
+        "tools/rf_batch26.py": "fcf513d373eb0bd84cf14de51391d03df7dd7b7beb2e98660eb6e60e9be0268b",
+        "tools/rf_lanes.py": "47da14c5895eafa99053da6b03f288aaf028fe09a61aa242c2fdcf7f0257e3a1",
+        "tools/rf_rescue29.py": "af8459fab2dc15a52c5961195bf59ed4a22fe72aa660a395c726446b6908048f",
+        "tools/rf_ship26.py": "ed12904ae8438b85738ea14650ca32d9b328574f6f222c94368f15bc4582884a"
+      },
+      "task_count": 80
+    },
+    "rescue29": {
+      "cpu_capacity": 1,
+      "gpu_after": [
+        "../substep29/lanes-complete.json#plan",
+        "==",
+        "3f7803b41da2e9cf9c1d8e1079dea3808cbd8e7a09c85729f76b5364c0974f30"
+      ],
+      "module": "rf_rescue29",
+      "plan": "5e70975d4b74afcf4e0d4cad34ff05ada658ea46d0b1d121ac5749066522f3d7",
+      "registration_sha256": "ef5ced4d378d1a3efd7ca9de0a55dfc5b9ff5c6e9634eff44598ba4987359757",
+      "source": "d2657efa0351567d86894ded0b5270fcb67659dc",
+      "source_hashes": {
+        "robofidelity/restore29.py": "ae05d804b490d820f9ce439829076bf06406d05b42486e7f74d9e639bc29983c",
+        "tools/rf_batch26.py": "fcf513d373eb0bd84cf14de51391d03df7dd7b7beb2e98660eb6e60e9be0268b",
+        "tools/rf_lanes.py": "47da14c5895eafa99053da6b03f288aaf028fe09a61aa242c2fdcf7f0257e3a1",
+        "tools/rf_rescue29.py": "af8459fab2dc15a52c5961195bf59ed4a22fe72aa660a395c726446b6908048f",
+        "tools/rf_ship26.py": "ed12904ae8438b85738ea14650ca32d9b328574f6f222c94368f15bc4582884a"
+      },
+      "task_count": 70
+    },
+    "substep29": {
+      "asset": {
+        "bytes": 964458,
+        "id": 963832423,
+        "members": "d62ce420b0c8486acd6c87d6087e12e8f6d704eb7189dfa9fd40ff45482b8aaa",
+        "name": "substep29-3f7803b41da2.zip",
+        "sha256": "6642fed8385ce4c67f0c2dc1ce3d334c20ed81d17112100d28ae78523fd19285",
+        "verified": "2026-12-29T16:29:05+08:00"
+      },
+      "cpu_capacity": 1,
+      "gpu_after": [
+        "../drift29/lanes-complete.json#plan",
+        "==",
+        "ec722a8d1a64edd68c171c8c80a30284539d05e489b992f27800341515d2c5f3"
+      ],
+      "module": "rf_substep29",
+      "plan": "3f7803b41da2e9cf9c1d8e1079dea3808cbd8e7a09c85729f76b5364c0974f30",
+      "registration_sha256": "1b6df2421ddc364771d804916de4c8e1ee92f2c76508aae85e53635cc4bc8acd",
+      "source": "e807748836da58ce56952b7f6b5410edae0c9414",
+      "source_hashes": {
+        "tools/rf_batch26.py": "fcf513d373eb0bd84cf14de51391d03df7dd7b7beb2e98660eb6e60e9be0268b",
+        "tools/rf_lanes.py": "47da14c5895eafa99053da6b03f288aaf028fe09a61aa242c2fdcf7f0257e3a1",
+        "tools/rf_ship26.py": "ed12904ae8438b85738ea14650ca32d9b328574f6f222c94368f15bc4582884a",
+        "tools/rf_substep29.py": "17b19fe1eeb6f7e682e822ede48c27718b058f1aa65e2a8814cd7ccbeadba6fc"
+      },
+      "task_count": 28
+    },
+    "timing29": {
+      "cpu_capacity": 1,
+      "gpu_after": [
+        "../rescue29/lanes-complete.json#plan",
+        "==",
+        "5e70975d4b74afcf4e0d4cad34ff05ada658ea46d0b1d121ac5749066522f3d7"
+      ],
+      "module": "rf_rescue29",
+      "plan": "9259bfde1a2891636ce77d6889d7d4143d25a4dca287e1789e22be8dee6a43fe",
+      "registration_sha256": "e2e87cd340b80bd8741bc920650da6a840e7a1ddf23d743b9ba4d2af0cb990ae",
+      "source": "d2657efa0351567d86894ded0b5270fcb67659dc",
+      "source_hashes": {
+        "robofidelity/restore29.py": "ae05d804b490d820f9ce439829076bf06406d05b42486e7f74d9e639bc29983c",
+        "tools/rf_batch26.py": "fcf513d373eb0bd84cf14de51391d03df7dd7b7beb2e98660eb6e60e9be0268b",
+        "tools/rf_lanes.py": "47da14c5895eafa99053da6b03f288aaf028fe09a61aa242c2fdcf7f0257e3a1",
+        "tools/rf_rescue29.py": "af8459fab2dc15a52c5961195bf59ed4a22fe72aa660a395c726446b6908048f",
+        "tools/rf_ship26.py": "ed12904ae8438b85738ea14650ca32d9b328574f6f222c94368f15bc4582884a"
+      },
+      "task_count": 54
+    }
+  },
+  "invariant_across_110_111": {
+    "frames": true,
+    "post": true,
+    "tensors": true
+  },
+  "matched_initial_control_rng": true,
+  "micro": {
+    "all8": {
+      "ctrl": "983d209211995059880c001a7093ff6b64a3b580f9db8cfb5b99f0ca1b06bf36",
+      "first": {
+        "Jqvel": 35,
+        "acc": 1,
+        "aref": 2,
+        "constraint_force": 1,
+        "force": 1,
+        "free_acc": 2,
+        "iterations": 8,
+        "q": 1,
+        "v": 1,
+        "warm": 1
+      },
+      "first_contact_or_constraint": 1,
+      "initial": "d7f415c12ed5c84b112ce72498af99825276dddf07b18baadb8df1a03a77d840",
+      "stable": false
+    },
+    "base24": {
+      "ctrl": "8a6d1037ffe0d0831ef0bb06ff258c13661dcb721b6b36b3e27c5df103e96997",
+      "first": {
+        "Jqvel": 32,
+        "acc": 1,
+        "aref": 2,
+        "constraint_force": 1,
+        "force": 1,
+        "free_acc": 2,
+        "iterations": 12,
+        "q": 1,
+        "rows": 98,
+        "v": 1,
+        "warm": 1
+      },
+      "first_contact_or_constraint": 1,
+      "initial": "ea835e28fb1f94da3aed8477ccae87f31229d5d0e83f1258281fe001c7f5d1f1",
+      "stable": false
+    },
+    "base8": {
+      "ctrl": "983d209211995059880c001a7093ff6b64a3b580f9db8cfb5b99f0ca1b06bf36",
+      "first": {
+        "Jqvel": 35,
+        "acc": 1,
+        "aref": 2,
+        "constraint_force": 1,
+        "force": 1,
+        "free_acc": 2,
+        "iterations": 36,
+        "q": 1,
+        "v": 1,
+        "warm": 1
+      },
+      "first_contact_or_constraint": 1,
+      "initial": "d7f415c12ed5c84b112ce72498af99825276dddf07b18baadb8df1a03a77d840",
+      "stable": false
+    },
+    "check42": {
+      "ctrl": "8a6d1037ffe0d0831ef0bb06ff258c13661dcb721b6b36b3e27c5df103e96997",
+      "first": {},
+      "first_contact_or_constraint": 1,
+      "initial": "ea835e28fb1f94da3aed8477ccae87f31229d5d0e83f1258281fe001c7f5d1f1",
+      "stable": true
+    },
+    "reduce8": {
+      "ctrl": "983d209211995059880c001a7093ff6b64a3b580f9db8cfb5b99f0ca1b06bf36",
+      "first": {
+        "Jqvel": 35,
+        "acc": 1,
+        "aref": 2,
+        "constraint_force": 1,
+        "force": 1,
+        "free_acc": 2,
+        "iterations": 12,
+        "q": 1,
+        "v": 1,
+        "warm": 1
+      },
+      "first_contact_or_constraint": 1,
+      "initial": "d7f415c12ed5c84b112ce72498af99825276dddf07b18baadb8df1a03a77d840",
+      "stable": false
+    },
+    "solve24": {
+      "ctrl": "8a6d1037ffe0d0831ef0bb06ff258c13661dcb721b6b36b3e27c5df103e96997",
+      "first": {
+        "Jqvel": 32,
+        "acc": 1,
+        "aref": 2,
+        "constraint_force": 1,
+        "force": 1,
+        "free_acc": 2,
+        "iterations": 6,
+        "q": 1,
+        "v": 1,
+        "warm": 1
+      },
+      "first_contact_or_constraint": 1,
+      "initial": "ea835e28fb1f94da3aed8477ccae87f31229d5d0e83f1258281fe001c7f5d1f1",
+      "stable": false
+    },
+    "solve8": {
+      "ctrl": "983d209211995059880c001a7093ff6b64a3b580f9db8cfb5b99f0ca1b06bf36",
+      "first": {
+        "Jqvel": 34,
+        "acc": 1,
+        "aref": 2,
+        "constraint_force": 1,
+        "force": 1,
+        "free_acc": 2,
+        "iterations": 12,
+        "q": 1,
+        "v": 1,
+        "warm": 1
+      },
+      "first_contact_or_constraint": 1,
+      "initial": "d7f415c12ed5c84b112ce72498af99825276dddf07b18baadb8df1a03a77d840",
+      "stable": false
+    },
+    "sort24": {
+      "ctrl": "8a6d1037ffe0d0831ef0bb06ff258c13661dcb721b6b36b3e27c5df103e96997",
+      "first": {
+        "Jqvel": 32,
+        "acc": 1,
+        "aref": 2,
+        "constraint_force": 1,
+        "force": 1,
+        "free_acc": 2,
+        "iterations": 6,
+        "q": 1,
+        "rows": 92,
+        "v": 1,
+        "warm": 1
+      },
+      "first_contact_or_constraint": 1,
+      "initial": "ea835e28fb1f94da3aed8477ccae87f31229d5d0e83f1258281fe001c7f5d1f1",
+      "stable": false
+    },
+    "sortsolve24": {
+      "ctrl": "8a6d1037ffe0d0831ef0bb06ff258c13661dcb721b6b36b3e27c5df103e96997",
+      "first": {
+        "Jqvel": 32,
+        "acc": 1,
+        "aref": 2,
+        "constraint_force": 1,
+        "force": 1,
+        "free_acc": 2,
+        "iterations": 12,
+        "q": 1,
+        "v": 1,
+        "warm": 1
+      },
+      "first_contact_or_constraint": 1,
+      "initial": "ea835e28fb1f94da3aed8477ccae87f31229d5d0e83f1258281fe001c7f5d1f1",
+      "stable": false
+    }
+  },
+  "repairs": {
+    "layout28": {
+      "comparison_sha256": "fdd788fb079af5dc598a5593b1079da2d497af084ae70087dc6c8082c31f7969",
+      "complete": true,
+      "observed": [
+        "constant-dynamic",
+        "price-direct",
+        "price-waves",
+        "price-dynamic",
+        "constant-direct"
+      ],
+      "source": "099e691a34baa2cc9154e226e0542bfd17d6af12b09c982fd8a10493f4dbe320"
+    },
+    "route28": {
+      "comparison_sha256": "825b5853692eca2326e813c5ff18b4545db4021d0c1036098c3ecff2800ea043",
+      "complete": true,
+      "observed": [
+        "fixed-coarse-direct",
+        "fixed-generic-direct",
+        "shuffle-coarse-direct",
+        "fixed-coarse-dynamic"
+      ],
+      "source": "652957168c561722ef6cf5e83d97f1a2ce9f11f6fda54cef00e793cf8d9ba5f7"
+    },
+    "stack28": {
+      "comparison_sha256": "bae0d3d7d742dbc46667a88b9d687ebc474511278fa3bf5827541c892b102259",
+      "complete": false,
+      "observed": [
+        "stack42"
+      ],
+      "source": "03bac522b52105374c71e0bbe615b3eaa78bf68591b6cec105cbc0bb40c795cb"
+    }
+  },
+  "solver_files": {
+    "assembly": "aa2e774fc4662125eb911b4557a16c722e8ed953a13ce55707ca5fa6ccd234b3",
+    "solver": "2c0c526b07cdd287f40c41e959728a032a99b7d89d079991d51ee3120ca0d761"
+  },
+  "workspace_failures": [
+    "trace-sum-1",
+    "trace-all-1",
+    "trace-all-2",
+    "trace-sum-2",
+    "trace-sum-3",
+    "trace-all-3",
+    "p1-sum",
+    "p1-all",
+    "p2-all",
+    "p2-sum"
+  ]
+}
