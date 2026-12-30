@@ -1,5 +1,7 @@
 # RoboFidelity 交接 · 接手时先查什么
 
+**12 月 30 日接续**　[研究目标](../RESEARCH.md) · [提前保护与分档容差](../docs/guard30.md) · [当日复算](../logs/daily/2026-12-30.md)。GPU 按 protect29 → anchor30 → window30 → guard30 → tier30 → joint30 → grade30 → bridge30 自动接续。scan30 只读旧回执，CPU 按 turnalarm29 → hand30 接手原五路。无日历截止。先核对 anchor30 的同前缀与末段收益上限。4.0 须看 replay29 同配置全程核验。预警、实际收益、整组质量与交付用时分开判断。
+
 **12 月 29 日晚接续**　[研究目标](../RESEARCH.md) · [训练预警与按需精算](../docs/alert29.md)。GPU 在原链末端按 confirm29 → watch29 → pulse29 → replay29 → triage29 → protect29 自动接续。CPU 按 finger29 → turnalarm29 接手原五路。无日期截止。预警、加算后的真实收益、同质量时间分开判断。4.0 完整重复只看 replay29 的 check-方法，首轮及 12 轮通过不替代 512 轮第二次独立复跑。
 
 **12 月 29 日 GPU 接续**　[质量恢复与复现](restore29.md)。layout28 → drift29 → substep29 → rescue29 → timing29 → rank29 → confirm29。原开关探针 origin29 读路径失败，补测看 detail29。两次均已自动归还显卡。在单独的 runs/repair-原批名/comparison.json 查重建报告，原失败保留。查看各方法 gate 的 stable 及原始差异。原 14 + 6 路和待接手的 9 + 5 路 CPU 不变。seatleap28 完全结束后再由 finger29 接手其五路，不设日历截止。

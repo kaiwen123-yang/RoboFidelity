@@ -136,6 +136,26 @@
     "handoff": "docs/handoff.md",
     "dated_status": "logs/daily/README.md",
     "keep_queues": ["verify26", "value26", "engine26", "platform26", "opportunity26", "bridge26", "fleet26", "dex26", "pulse26", "handgpu26", "residual26", "mechanism26", "e26", "long26", "tenure26", "exchange26", "relay26", "handshare26", "resume27", "history27", "palm27", "route27", "anchor27", "budget27", "full27", "single27", "readout27", "grip27", "outcome27", "prefix27", "twin27", "transfer27", "horizon27", "dense27", "cadence27", "trigger27", "cause28", "multi28", "exam28", "stack28", "route28", "layout28", "recovery28", "seatpilot28", "seatgo28", "seathand28", "seatcheck28", "seatspin28", "seatpair28", "seatdog28", "seatleap28", "drift29", "substep29", "rescue29", "timing29", "rank29", "finger29", "origin29", "detail29", "confirm29", "watch29", "pulse29", "replay29", "triage29", "protect29", "turnalarm29"],
+    "execution_20261230": {
+      "source": "docs/guard30.md",
+      "formal": false,
+      "gpu_after": "protect29",
+      "gpu_order": [
+        "anchor30",
+        "window30",
+        "guard30",
+        "tier30",
+        "joint30",
+        "grade30",
+        "bridge30"
+      ],
+      "cpu_after": {
+        "scan30": "watch29",
+        "hand30": "turnalarm29"
+      },
+      "reproduction": "replay29",
+      "deadline": null
+    },
     "execution_20261229": {
       "document": "docs/restore29.md",
       "gpu_order": ["drift29", "substep29", "rescue29", "timing29", "rank29", "confirm29", "watch29", "pulse29", "replay29", "triage29", "protect29"],

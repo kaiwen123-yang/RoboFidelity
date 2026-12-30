@@ -1,6 +1,6 @@
 # D54 原版研发登记与证据入口
 
-[执行边界](plan.md) · [现场及故障恢复](handoff.md) · [每日进展](../logs/daily/README.md) · [新论文](literature27.md) · [27 日发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227) · [26 日发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev26-20261226) · [前身和建仓后历史](history/origins26.md)
+[提前保护与分档容差](guard30.md) · [30 日发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev30-20261230) · [执行边界](plan.md) · [现场及故障恢复](handoff.md) · [每日进展](../logs/daily/README.md) · [新论文](literature27.md) · [27 日发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227) · [26 日发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev26-20261226) · [前身和建仓后历史](history/origins26.md)
 
 [12 月 28 日按登记核对的结果](review28.md) · [签收与发布件对应表](../data/review28/sources.json)　本次只追加复算证据，未改变登记、指纹或依赖。[dense27 的独立终态](dense27.md)另列。后续 28 日新增登记见表尾。
 

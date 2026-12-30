@@ -72,12 +72,14 @@ def archive(root,entries,dest):
 def follow(root):
     import fcntl
     from tools import rf_behavior_ship_d54 as ship
-    check(root.name.isalnum() and root.name.endswith(("26", "27", "28", "29")) and root.resolve()==root,"batch path")
+    check(root.name.isalnum() and root.name.endswith(("26", "27", "28", "29", "30")) and root.resolve()==root,"batch path")
     tag, rid = ("rf-dev27-20261227", 499348370) if root.name.endswith("27") else (TAG, RID)
     if root.name.endswith("28"):
         tag, rid = "rf-dev28-20261228", 500578877
     if root.name.endswith("29"):
         tag, rid = "rf-dev29-20261229", 502056457
+    if root.name.endswith("30"):
+        tag, rid = "rf-dev30-20261230", 503906021
     out=root/"upload"
     out.mkdir(exist_ok=True)
     check(out.resolve()==out,"upload path")
