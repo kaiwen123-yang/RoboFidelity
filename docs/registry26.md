@@ -76,6 +76,15 @@
 | 64 [triage29](alert29.md) | 末段加算的七种条件选择和同前缀核验 | 100 | replay29 | fc7a750 | [2f1b27c6c3c8](../data/review29/triage29.json) |
 | 65 [protect29](alert29.md) | 动态价目下六种有限时长保护 | 86 | triage29 | fc7a750 | [c102ac64c468](../data/review29/protect29.json) |
 | 66 [turnalarm29](alert29.md) | 灵巧手前缀预警、慢转与快转换位 | 630 | finger29 | fc7a750 | [0e949fb9d5e0](../data/review29/turnalarm29.json) |
+| 67 [scan30](guard30.md) | 旧长训回执复算、末段上限与分折预警 | 3 | watch29 | 3a95516 | [6b84e14e58b4](../data/review30/scan30.json) |
+| 68 [anchor30](guard30.md) | 固定 128 的选点复现、末段全算和早算 | 87 | protect29 | 3a95516 | [9bea76007f5d](../data/review30/anchor30.json) |
+| 69 [window30](guard30.md) | 等工作量比较预警、突变、固定和随机时点 | 114 | anchor30 | 3a95516 | [53d7472efcf0](../data/review30/window30.json) |
+| 70 [guard30](guard30.md) | 逐策略挑选末段保护，复核完整分支 | 100 | window30 | 3a95516 | [e344db29286e](../data/review30/guard30.json) |
+| 71 [tier30](guard30.md) | 精算和粗算分档容差主效应 | 72 | guard30 | 3a95516 | [d6fd7136bc01](../data/review30/tier30.json) |
+| 72 [joint30](guard30.md) | 提前干预后重新判断末段是否增算 | 86 | tier30 | 3a95516 | [b60ef659b948](../data/review30/joint30.json) |
+| 73 [grade30](guard30.md) | 混合容差与原动态定价的分档对照 | 72 | joint30 | 3a95516 | [1a5d4bc2e68d](../data/review30/grade30.json) |
+| 74 [bridge30](guard30.md) | 4.0 独立长训通过后的混合求解 | 44 | grade30 | 3a95516 | [2fa3de648d40](../data/review30/bridge30.json) |
+| 75 [hand30](guard30.md) | 灵巧手保留 128 个名额，按预警换位 | 462 | turnalarm29 | 3a95516 | [e43b2f0973d3](../data/review30/hand30.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 
