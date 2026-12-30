@@ -1,0 +1,194 @@
+{
+  "source": "3a9551677ceea76c79b98e7195942fe8e52c439a",
+  "plan": "6b84e14e58b4c5d5f75cf7a35ff27e59681618140dc40300ff3733ad31774a84",
+  "asset": {
+    "id": 971696408,
+    "name": "scan30-6b84e14e58b4.zip",
+    "sha256": "05837366a6c14fc720d6a9682be50e25aaebd7157f6db22224b7d05e91b15e49",
+    "bytes": 59324
+  },
+  "signed_reports": 20,
+  "paired": {
+    "eligible": true,
+    "first_exam": [],
+    "reference": "rescue29/tail512",
+    "trace_ids": [],
+    "updates": 448
+  },
+  "price_bound": {
+    "best": 16905,
+    "fall_limit": 3019,
+    "formal_speedup": null,
+    "unrestricted": 16905
+  },
+  "individuals": 24,
+  "rows": 192,
+  "model_sha256": "2d512620da1f4328dd1f8427a21f893bbb2c69c70abfacda462417a8305e2fdc",
+  "diagnostics": {
+    "control": {
+      "256": {
+        "fade": {
+          "auc": null,
+          "events": 0,
+          "fp": 0,
+          "missed": 0,
+          "n": 24,
+          "tn": 24,
+          "tp": 0
+        },
+        "lost": {
+          "auc": 0.7962962962962963,
+          "events": 18,
+          "fp": 1,
+          "missed": 9,
+          "n": 24,
+          "tn": 5,
+          "tp": 9
+        }
+      },
+      "320": {
+        "fade": {
+          "auc": null,
+          "events": 0,
+          "fp": 0,
+          "missed": 0,
+          "n": 24,
+          "tn": 24,
+          "tp": 0
+        },
+        "lost": {
+          "auc": 0.9357142857142857,
+          "events": 10,
+          "fp": 1,
+          "missed": 4,
+          "n": 24,
+          "tn": 13,
+          "tp": 6
+        }
+      },
+      "384": {
+        "fade": {
+          "auc": 0.43478260869565216,
+          "events": 1,
+          "fp": 9,
+          "missed": 1,
+          "n": 24,
+          "tn": 14,
+          "tp": 0
+        },
+        "lost": {
+          "auc": 0.9481481481481482,
+          "events": 9,
+          "fp": 2,
+          "missed": 1,
+          "n": 24,
+          "tn": 13,
+          "tp": 8
+        }
+      },
+      "448": {
+        "fade": {
+          "auc": 0.4772727272727273,
+          "events": 2,
+          "fp": 6,
+          "missed": 2,
+          "n": 24,
+          "tn": 16,
+          "tp": 0
+        },
+        "lost": {
+          "auc": 0.95,
+          "events": 4,
+          "fp": 5,
+          "missed": 0,
+          "n": 24,
+          "tn": 15,
+          "tp": 4
+        }
+      }
+    },
+    "plain": {
+      "256": {
+        "fade": {
+          "auc": null,
+          "events": 0,
+          "fp": 0,
+          "missed": 0,
+          "n": 24,
+          "tn": 24,
+          "tp": 0
+        },
+        "lost": {
+          "auc": 0.9263157894736842,
+          "events": 19,
+          "fp": 0,
+          "missed": 10,
+          "n": 24,
+          "tn": 5,
+          "tp": 9
+        }
+      },
+      "320": {
+        "fade": {
+          "auc": null,
+          "events": 0,
+          "fp": 0,
+          "missed": 0,
+          "n": 24,
+          "tn": 24,
+          "tp": 0
+        },
+        "lost": {
+          "auc": 0.9440559440559441,
+          "events": 13,
+          "fp": 0,
+          "missed": 4,
+          "n": 24,
+          "tn": 11,
+          "tp": 9
+        }
+      },
+      "384": {
+        "fade": {
+          "auc": 0.7625,
+          "events": 4,
+          "fp": 6,
+          "missed": 2,
+          "n": 24,
+          "tn": 14,
+          "tp": 2
+        },
+        "lost": {
+          "auc": 0.9925925925925926,
+          "events": 9,
+          "fp": 1,
+          "missed": 0,
+          "n": 24,
+          "tn": 14,
+          "tp": 9
+        }
+      },
+      "448": {
+        "fade": {
+          "auc": 0.7391304347826086,
+          "events": 1,
+          "fp": 5,
+          "missed": 1,
+          "n": 24,
+          "tn": 18,
+          "tp": 0
+        },
+        "lost": {
+          "auc": 0.9747899159663865,
+          "events": 7,
+          "fp": 4,
+          "missed": 0,
+          "n": 24,
+          "tn": 13,
+          "tp": 7
+        }
+      }
+    }
+  },
+  "formal_speedup": null
+}
