@@ -6,6 +6,7 @@
 
 | 工作日 | 主要工作 |
 |---|---|
+| [2026-12-31](2026-12-31.md) | [4.0 完整复跑和等精算量随机对照](../../data/review31/observed.json) · 末段按收益选择、固定 128 的灵巧手与 D54 接续估时 |
 | [2026-12-30](2026-12-30.md) | [同人数随机比较](../../data/review30/pulses.json) · [发布读回](../../data/review30/calibration.json) · [旧末段保护上限与容差长训](../../data/review30/baseline.json) · [提前干预、分档求解和灵巧手](../../docs/guard30.md) |
 | [2026-12-29](2026-12-29.md) | [末 64 轮全精算、容差代价与预警回看](../../data/review29/last64-audit.json) · [训练预警与分配](../../docs/alert29.md) · [离线预警反例](../../data/review29/early-warning.json) · [晚间复跑和末段补算反例](../../data/review29/paired-evening.json) · [物理复现与质量恢复](../../docs/restore29.md) · D54 等额 128 对随机、换栈首步、手部转角、交六份耗时与剩余排期 · [逐组复算数据](../../data/review28/observed-20261229.json) · [执行登记](../../docs/registry26.md) |
 | [2026-12-28](2026-12-28.md) | [固定 128 个名额的真实学习、手部补测与配对复核](../../docs/seat28.md) · [第一项创新与随机对照](../../docs/value28.md) · [等额交换推导与论文](../../docs/value-theory28.md) · [八篇论文的加速倍数和计时范围](../../docs/speedups28.md) · [多动作规划](../../docs/actions.md) · [实验衔接与验收](../../docs/action-protocol.md) · [V24 同质量 5.795 倍](../../docs/dense27.md) · [六方向原版执行](../../docs/wave28.md) · [同质量交付和 P1–P7](../../docs/review28.md) · [下一轮建议](../../docs/design28.md) · [全程证据、视频与论文](../../docs/evidence28.md) · [各批完成时间](../../docs/finish28.md) · [原 V3 和独立分母](../../docs/anchor27.md) · [联合长程](../../docs/full27.md) · [跨机型八拍试验](../../docs/trigger27.md) · [读力与共同参照](../../docs/readout27.md) · [登记](../../docs/registry26.md) |
