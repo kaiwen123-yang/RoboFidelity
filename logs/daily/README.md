@@ -6,6 +6,7 @@
 
 | 工作日 | 主要工作 |
 |---|---|
+| [2027-01-01](2027-01-01.md) | [末段全精算、随机 128、四份低分策略和预警选择](../../data/review01/observed.json) · 手部与固定名额完整验证、容差及剩余估时 |
 | [2026-12-31](2026-12-31.md) | [下午动态保护与四份低分策略](../../data/review31/afternoon.json) · [4.0 完整复跑和等精算量随机对照](../../data/review31/observed.json) · 末段按收益选择、固定 128 的灵巧手与 D54 接续估时 |
 | [2026-12-30](2026-12-30.md) | [同人数随机比较](../../data/review30/pulses.json) · [发布读回](../../data/review30/calibration.json) · [旧末段保护上限与容差长训](../../data/review30/baseline.json) · [提前干预、分档求解和灵巧手](../../docs/guard30.md) |
 | [2026-12-29](2026-12-29.md) | [末 64 轮全精算、容差代价与预警回看](../../data/review29/last64-audit.json) · [训练预警与分配](../../docs/alert29.md) · [离线预警反例](../../data/review29/early-warning.json) · [晚间复跑和末段补算反例](../../data/review29/paired-evening.json) · [物理复现与质量恢复](../../docs/restore29.md) · D54 等额 128 对随机、换栈首步、手部转角、交六份耗时与剩余排期 · [逐组复算数据](../../data/review28/observed-20261229.json) · [执行登记](../../docs/registry26.md) |
