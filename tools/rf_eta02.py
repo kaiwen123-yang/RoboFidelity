@@ -38,6 +38,8 @@ def family(name,j):
     k=j["kind"]
     if k=="effect":
         return k,j["robot"]
+    if name in ("support02","supportb02") and k=="g1":
+        return k,j["arm"] if j["arm"] in ("fixed1","fixed2") else "mixed"
     if k=="matched":
         return k,j["mode"][-1]
     if name in ("cross02","shadow02"):
@@ -73,6 +75,14 @@ def rate(name,j,history,latest):
     if k=="effect":
         similar=latest["fork02"].get(family("fork02",j))
         return median(similar) if similar else (220. if j["robot"]=="g1" else 75.)
+    if name in ("support02","supportb02"):
+        if k=="control":
+            return 65.
+        if k=="g1":
+            f=family(name,j)
+            similar=latest["support02"].get(f)
+            train=latest["cross02"].get(("train","g1",f[1]))
+            return median(similar) if similar else ((median(train) if train else 165.)+90.)
     if k=="matched":
         prior=j["prior"]
         base=latest[prior].get(("branch",None))
@@ -191,7 +201,7 @@ def estimate(base,now=None):
                     h=key.split("-")[0][8:]
                     if states.get("gate-"+h,{}).get("state")!="done":
                         cost=0.
-                if j["kind"] in ("pilot","train","v3","judge","branch","matched","render","verify","measure","clock","effect"):
+                if j["kind"] in ("pilot","train","v3","judge","branch","matched","render","verify","measure","clock","effect","g1"):
                     cost*=factor
                 duration[key]=max(0.,cost)+(1.5 if cost>0. else 0.)
             times=states.copy()
