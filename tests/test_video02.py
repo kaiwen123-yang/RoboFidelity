@@ -1,9 +1,21 @@
 import unittest
+from pathlib import Path
+import tempfile
+from tools.rf_batch26 import receipt
 
 from tools import rf_video02 as movie
 
 
 class VideoCases(unittest.TestCase):
+    def test_video_and_process_durations(self):
+        with tempfile.TemporaryDirectory() as name:
+            root=Path(name)
+            f=root/"policy-pairs02.mp4"
+            f.write_bytes(b"unit test")
+            movie.write(root/"movie.json",dict(sha256=movie.sha(f),duration_s=60,frames=1500,fps=25))
+            row=receipt("render","x",{},0,75,75,movie.movie_receipt(root))
+            self.assertEqual((row["duration_s"],row["seconds"]),(60,75))
+
     def test_old_gpu_bits(self):
         bits="0102"+"00"*38
         x=dict(mask={k:bits for k in ("exchange_joint","before","dense_settled")},

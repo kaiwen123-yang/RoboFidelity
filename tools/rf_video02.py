@@ -279,7 +279,14 @@ def render(root,folder):
     check(stream["codec_type"]=="video" and int(stream["nb_frames"])==total and
           stream["avg_frame_rate"]=="25/1" and (stream["width"],stream["height"])==(W,H),"encoded frames")
     write(folder/"movie.json",dict(name=dest.name,sha256=sha(dest),bytes=dest.stat().st_size,frames=total,
-          fps=FPS,seconds=total/FPS,inputs=sha(root/"receipts/report.json"),stream=stream))
+          fps=FPS,duration_s=total/FPS,inputs=sha(root/"receipts/report.json"),stream=stream))
+
+
+def movie_receipt(folder):
+    r=read(folder/"movie.json")
+    check(sha(folder/"policy-pairs02.mp4")==r["sha256"] and
+          r["frames"]==r["fps"]*r["duration_s"],"encoded file")
+    return dict(eligible=True,**r)
 
 
 def measure(root,folder,j):
@@ -298,9 +305,7 @@ def measure(root,folder,j):
              LD_PRELOAD="/usr/lib/x86_64-linux-gnu/libstdc++.so.6")
     subprocess.run([sys.executable,"-B","-u",str(Path(__file__).resolve()),str(root),str(folder)],
                    check=True,env=env)
-    r=read(folder/"movie.json")
-    check(sha(folder/"policy-pairs02.mp4")==r["sha256"],"encoded file")
-    return dict(eligible=True,**r)
+    return movie_receipt(folder)
 
 
 if __name__=="__main__":
