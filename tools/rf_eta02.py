@@ -68,6 +68,8 @@ def rate(name,j,history,latest):
         return 58. if name.startswith("fixed") else 44.
     if k=="verify":
         return 60.
+    if k=="clock":
+        return 65.
     if k=="v3":
         return history[j["layout"]]+5
     if k=="judge":
@@ -81,8 +83,8 @@ def rate(name,j,history,latest):
         base=history["signal"]
         if name=="lean02":
             return base
-        if name.startswith("twin"):
-            return 1.30*base
+        if name.startswith("twin") or name in ("price02","repack02"):
+            return (1.45 if name=="price02" else 1.30)*base
         return base*(1.10 if j.get("interval")==32 else 1.17)
     return 4.
 
