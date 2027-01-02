@@ -2,6 +2,8 @@
 
 [交付账](layouts02.md) · [求解器入口](../robofidelity/width02.py) · [试验设计](../tools/rf_width02.py) · [事后复算](../tools/rf_trade02.py) · [验证](../tests/test_width02.py)
 
+[映射验证](../data/review02/width02.json) · [192 个名额](../data/review02/medium02.json) · [256 个名额](../data/review02/half02.json) · [同时钟复核](../data/review02/trade02.json)
+
 ## 为什么还要改变精算总量
 
 原开发组的从头独立基线交六份用时 39,811.19 秒。只按十倍探索线，时间预算为 3,981.12 秒。相同名单直接 24 份、每轮精算 128 个世界的实际交付为 3,179.45 秒，还有 801.67 秒，但成功不足 438、摔倒超出 324。反复把同一份 128 名额换给别人能检验排序，无法回答这种总量本身是否足够。

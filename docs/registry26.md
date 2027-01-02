@@ -132,6 +132,10 @@
 | 116 [supportb02](online02.md) | 原生 G1 训练与部署的第二组同条件重复 | 74 | forkb02 | 69566ec | [47b37be44a43](../data/review02/supportb02.json) |
 | 117 [fleet02](online02.md) | 六任务共享 24 至 144 席，同轨与 12、64 轮两序时间 | 23 | bsolo02 | 5a06f4f | [4cd0d28c22b5](../data/review02/fleet02.json) |
 | 118 [fleetlong02](online02.md) | 通过双序节时才做 144 份 512 轮和 48 次完整外评 | 58 | fleet02 | 5a06f4f | [4b4d0c7d81d5](../data/review02/fleetlong02.json) |
+| 119 [width02](online02.md) | 高档协作范围与原 128 分工，固定输入与两序核对 | 21 | fleetlong02 | ff17697 | [30bf31f8e435](../data/review02/width02.json) |
+| 120 [medium02](online02.md) | 每份 192 名额，四条原规则和完整外评 | 55 | width02 | ff17697 | [dbb08da791c3](../data/review02/medium02.json) |
+| 121 [half02](online02.md) | 每份 256 名额，反序训练与完整外评 | 55 | medium02 | ff17697 | [e83e808af80f](../data/review02/half02.json) |
+| 122 [trade02](online02.md) | 同一新开发名单三档总量、四种规则与原始时钟 | 4 | half02 | ff17697 | [c76fa9162852](../data/review02/trade02.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 
