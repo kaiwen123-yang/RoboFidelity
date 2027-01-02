@@ -7,6 +7,27 @@ from tools import rf_video02 as movie
 
 
 class VideoCases(unittest.TestCase):
+    def test_released_cases(self):
+        here=Path(__file__).resolve().parents[1]/"data/review02"
+        z=movie.read(here/"replays.json")
+        r=z["receipt"]
+        self.assertEqual(r["duration_s"]*r["fps"],1500)
+        self.assertEqual(r["sha256"],z["movie"]["sha256"])
+        self.assertEqual(r["plan"],movie.read(here/"film02.json")["plan"])
+        self.assertEqual(r["plan"],z["archive"]["plan"])
+        self.assertEqual(z["results"]["source"],movie.sha(Path(movie.__file__)))
+        same=0
+        for (seed,a,b,_,_),row,diag in zip(movie.CASES,z["results"]["pairs"],z["motion"],strict=True):
+            self.assertEqual(row["seed"],seed)
+            self.assertEqual(diag["seed"],seed)
+            self.assertEqual(row["chosen"],diag["panel"])
+            for k,m,t in zip((a,b),row["records"],diag["sides"],strict=True):
+                self.assertEqual(k,m["original"]["key"])
+                self.assertEqual(m["native_pass"],m["original_case"]["pass"])
+                self.assertEqual(m["duration"]/50,t["last_sec"])
+                same+=m["native_cases_match"]
+        self.assertEqual(same,298)
+
     def test_video_and_process_durations(self):
         with tempfile.TemporaryDirectory() as name:
             root=Path(name)
