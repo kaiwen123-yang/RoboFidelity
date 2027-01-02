@@ -1,6 +1,6 @@
 # RoboFidelity 研究定位与算法设计
 
-**1 月 2 日晚重新接手**　[研究判断](docs/assessment02.md) · [工作目标](RESEARCH.md) · [接续图](docs/round02.md) · [登记](docs/registry26.md) · [逐日实测](logs/daily/README.md) · [新视频](docs/native-replays02.md) · [Go2 回放](docs/cases02.md) · [发布和恢复](docs/storage02.md)。D54 原版研究沿用三项创新。旧组直接 24 份同质量 5.795 倍，混合方案的十倍尚未通过。有效执行取 execution_20270102 与 rf_status26.py . --round02。首组决策查 recount02，独立复验查 beval02，新增预算查 trade02。旧七个未执行入口不重发，不设日历截止。
+**1 月 3 日接续**　[研究判断](docs/assessment02.md) · [工作目标](RESEARCH.md) · [接续图](docs/round02.md) · [登记](docs/registry26.md) · [逐日实测](logs/daily/README.md) · [新视频](docs/native-replays02.md) · [Go2 回放](docs/cases02.md) · [发布和恢复](docs/storage02.md)。D54 原版研究沿用三项创新。旧组直接 24 份同质量 5.795 倍，混合方案的十倍尚未通过。有效执行取 execution_20270102 与 rf_status26.py . --round02。首组决策查 recount02，独立复验查 beval02，新增预算查 trade02。旧七个未执行入口不重发，不设日历截止。
 
 <details>
 <summary>早期接续与当时判断，仅查历史证据</summary>

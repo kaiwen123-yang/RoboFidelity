@@ -6,6 +6,7 @@
 
 | 工作日 | 主要工作 |
 |---|---|
+| [2027-01-03](2027-01-03.md) | [新名单与接续](../../docs/round02.md) · [研究判断](../../docs/assessment02.md) · [交叉干预](../../docs/fork02.md) · [同世界探针](../../docs/probes02.md) · [手部续训](../../docs/continue02.md) · [计算量和分工](../../docs/dose02.md) · [发布与恢复](../../docs/storage02.md) |
 | [2027-01-02](2027-01-02.md) | [研究判断与论文边界](../../docs/assessment02.md) · [有效任务与现场](../../docs/round02.md) · [历史恢复](../../docs/storage02.md) · [Go2 三种布局](../../docs/layouts02.md) · [原生配对](../../docs/probes02.md) · [真实分支](../../docs/fork02.md) · [手部续训](../../docs/continue02.md) · [Go2 录像](../../docs/cases02.md) · [跨机型录像](../../docs/native-replays02.md) · [末三批与早期材料](../../docs/review02.md) |
 | [2027-01-01](2027-01-01.md) | [末段全精算、随机 128、四份低分策略和预警选择](../../data/review01/observed.json) · 手部与固定名额完整验证、容差及剩余估时 |
 | [2026-12-31](2026-12-31.md) | [下午动态保护与四份低分策略](../../data/review31/afternoon.json) · [4.0 完整复跑和等精算量随机对照](../../data/review31/observed.json) · 末段按收益选择、固定 128 的灵巧手与 D54 接续估时 |

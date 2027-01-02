@@ -74,6 +74,29 @@ def owns(sessions,d,ship):
     return False
 
 
+def workload(names,known):
+    """Registration ceilings only. Never infer distinct identities or successful outcomes from job counts."""
+    counts=Counter()
+    for name in names:
+        for j in known[name]["jobs"].values():
+            kind=j["kind"]
+            cpu=j.get("cpu",False)
+            n=j.get("updates",j.get("steps"))
+            if cpu and kind in ("train","g1","span") and n==512:
+                counts["native_512"]+=1
+            elif cpu and kind in ("branch","matched") and n==32:
+                counts["native_32"]+=1
+            elif cpu and kind=="effect":
+                counts["crossed_parents_and_ages"]+=1
+            elif not cpu and kind in ("train","v3","fleet") and n==512:
+                check(len(j["seeds"])==24,"full Go2 group")
+                counts["gpu_24_policy_workloads"]+=len(j["rules"]) if kind=="fleet" else 1
+            elif not cpu and kind=="judge":
+                counts["gpu_exams"]+=1
+    check(counts["gpu_exams"]==8*counts["gpu_24_policy_workloads"],"planned exam coverage")
+    return dict(counts)
+
+
 def collect(site):
     started=stamp()
     site=site.resolve()
@@ -139,6 +162,7 @@ def collect(site):
                                   "--format=csv,noheader,nounits"],text=True).strip()
     cap=Path("/sys/fs/cgroup/cpu.max").read_text().split()
     return dict(began=started,ended=stamp(),plans=len(names),registered=sum(counts.values()),statuses=dict(counts),
+                workload_ceiling=workload(names,known),
                 retired_not_restarted=len(retired),pinned_paths=sum(v["pins"] for v in batch.values()),
                 compute_owners=sum(v["compute_owner"] for v in batch.values()),
                 publication_owners=sum(v["publishing_owner"] for v in batch.values()),

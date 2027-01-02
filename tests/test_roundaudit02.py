@@ -12,6 +12,19 @@ from tools.rf_pool import write
 
 
 class Evidence(unittest.TestCase):
+    def test_do_not_count_superseded_or_conditional_jobs_twice(self):
+        cfg=site.read(site.ROOT/"config/acceleration.json")["current"]
+        names=[k for k in cfg["keep_queues"] if k.endswith("02")]
+        regs={k:site.read(site.ROOT/f"data/review02/{k}.json") for k in names}
+        counts=site.workload(names,regs)
+        self.assertFalse(set(names)&set(cfg["withdrawn_20270102"]))
+        self.assertEqual(counts,dict(native_512=1008,native_32=1728,crossed_parents_and_ages=144,
+                                     gpu_24_policy_workloads=62,gpu_exams=496))
+        self.assertEqual(sum(x["task_count"] for x in regs.values()),4377)
+        regs["roster02"]["jobs"].pop("V24-u512")
+        with self.assertRaisesRegex(ValueError,"exam coverage"):
+            site.workload(names,regs)
+
     def test_never_confirm_one_shot_or_skipped_exams(self):
         def exams(n):
             return {s:dict(panels=dict(straight=272,lag30=272,now=272),strict=816,

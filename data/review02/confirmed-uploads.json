@@ -123,6 +123,37 @@
     "verified_bytes": 88332595,
     "verified_files": 399
   },
+  "forkb02": {
+    "changed": [],
+    "ledger": {
+      "bytes": 78245317,
+      "id": 990572318,
+      "members": "c571c1897901ae2468dbd702ada2485bfc49138bb2d108f67d7feeac6f5cd60f",
+      "name": "forkb02-6816897b4f93.zip",
+      "plan": "6816897b4f93cdec464bcff9494aa25d591ae30f8d36b6c8011b7540ce5529c0",
+      "sha256": "8fcce2ad1d7cf11ede61938c8fef83a4618e14d093c32b8c017e85baf2424c68",
+      "tag": "rf-dev02-20270102",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          39118562,
+          78237125
+        ]
+      },
+      "verified": "2027-01-03T00:03:58+08:00"
+    },
+    "missing": {},
+    "plan": "6816897b4f93cdec464bcff9494aa25d591ae30f8d36b6c8011b7540ce5529c0",
+    "source": "0002eb04f04eb48c9d7d617cb924a3f8e0b8f32b",
+    "states": {
+      "done": 81
+    },
+    "terminal": "2027-01-03T00:03:29+08:00",
+    "verified_bytes": 88338748,
+    "verified_files": 399
+  },
   "isolate02": {
     "changed": [],
     "ledger": {

@@ -6,7 +6,7 @@ from pathlib import Path
 from tools import rf_nativeaudit02 as a, rf_forkaudit02 as b
 
 
-class HandEvidence(unittest.TestCase):
+class NativeEvidence(unittest.TestCase):
     def test_complete_hand_age_with_two_replicates(self):
         source=Path(__file__).resolve().parents[1]/"data/review02"
         actual=a.read(source/"hand02-age384.json")
@@ -67,3 +67,33 @@ class HandEvidence(unittest.TestCase):
         bad["values"].pop()
         with self.assertRaises(ValueError):
             b.expand(bad)
+
+    def test_entire_crossed_design_is_recorded(self):
+        root=Path(__file__).resolve().parents[1]/"data/review02"
+        tables=[b.read(root/(k+"-effects.json")) for k in ("fork02","forkb02")]
+        for row in tables:
+            self.assertEqual(row["plan"],b.read(root/(row["batch"]+".json"))["plan"])
+            self.assertEqual(len(row["cases"]),6)
+            for group in row["cases"].values():
+                self.assertEqual(len(group),12)
+                for z in group.values():
+                    self.assertEqual(len(b.expand(z)["outcomes"]),4)
+                    self.assertTrue(all(len(x)==7 for x in z["values"]))
+        try:
+            import numpy as np
+        except ImportError:
+            return
+        merged=b.combine(tables)
+        reference=b.read(root/"fork-effects-2.json")
+        for name,d in merged["arms"].items():
+            self.assertEqual(d["identities"],24)
+            self.assertEqual(d["decisions"],96)
+            for k in ("tied_first","equal_success_four"):
+                self.assertEqual(d[k],reference["arms"][name][k])
+            for key in ("repeat/success/same","repeat/success/both_new","components/success/repeatable"):
+                v=d["metrics"][key]
+                ref=reference["arms"][name]["metrics"][key]
+                self.assertAlmostEqual(v["estimate"],ref["estimate"])
+                np.testing.assert_allclose(v["interval95"],ref["interval95"],atol=1e-9)
+        with self.assertRaises(ValueError):
+            b.combine([tables[0],tables[0]])
