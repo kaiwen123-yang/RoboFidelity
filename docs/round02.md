@@ -1,6 +1,6 @@
 # 原版开发接手指南
 
-[研究目标](../RESEARCH.md) · [P1–P7 与证据范围](review02.md) · [原始问题和测量设计](online02.md) · [登记表](registry26.md) · [最新实测及时间](../logs/daily/README.md) · [存储与恢复](storage02.md)
+[核心结论与下一步](assessment02.md) · [研究目标](../RESEARCH.md) · [P1–P7 与证据范围](review02.md) · [原始问题和测量设计](online02.md) · [登记表](registry26.md) · [最新实测及时间](../logs/daily/README.md) · [存储与恢复](storage02.md)
 
 这轮先回答一个问题。相同任务、相同起点数和训练预算下，能否用更少的整卡时间，交齐至少同样多、同样可靠的策略。Go2 主试验用 24 份从头训练、连续两次通过、交六份和末轮整组质量。G1、Franka、LEAP Hand 分别检验机型差异，保留各自的任务、行为和风险定义。不允许合并四种任务的分数。
 
@@ -35,9 +35,17 @@
 tmux list-panes -a -F '#{session_name} #{pane_pid} #{pane_current_command} #{pane_dead}'
 nvidia-smi --query-gpu=name,memory.used,memory.total,utilization.gpu --format=csv
 /root/miniconda3/bin/python -B handoff26/tools/rf_status26.py . --round02
+/root/miniconda3/bin/python -B handoff26/tools/rf_roundaudit02.py .
 /root/miniconda3/bin/python -B handoff26/tools/rf_eta02.py . --json
 ~~~
 
 [现场工具](../tools/rf_status26.py)默认覆盖历史，--current 还保留 12 月接续。--round02 只显示本次有效登记。--json 可与任一范围合用。若状态文件刚落后于子进程退出，先核其回执的 id、plan、job 以及原始返回值。暂停、指纹不符、训练失败、有效阴性、依赖阻塞、未交齐和发布失败要区分。
 
 各批的 rf_批名 执行计算和条件判断，rf_ship_批名 另管发布。核对 [Release](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev02-20270102) 的资产编号、字节、摘要和本批 upload/verified.json。只移除验明完整且再无依赖的中转件与重复件。各自的 repo 和 plan.json 是冻结记录，更新 handoff26 不会替换运行程序。D57 只读历史，保留原复现、恢复、原生控制和后续任务所需资料。
+
+
+[全量文件核对](../tools/rf_roundaudit02.py)验证每一份冻结目录的源文件、解释器、运行参数、CPU 限额和原始指纹，查 tmux 的计算、发布和实际子进程。查 [新 V3 直接训练及已经结束的考试](../tools/rf_rosterread02.py)时，先确认 V24 的训练节点有有效回执，再用相同根目录运行下列命令。它把第一份训练建成参照，尚未完成的考试保持未知。
+
+~~~sh
+CUDA_VISIBLE_DEVICES=-1 next22/bin/py40 -B handoff26/tools/rf_rosterread02.py .
+~~~

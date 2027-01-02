@@ -1,6 +1,6 @@
 # RoboFidelity
 
-**1 月 2 日晚重新接手**　[本轮交接](docs/round02.md) · [研究目标](RESEARCH.md) · [七阶段与反例](docs/review02.md) · [三种布局](docs/layouts02.md) · [六路合批](docs/fleet02.md) · [精算预算](docs/dose02.md) · [全部登记](docs/registry26.md) · [实测日志](logs/daily/README.md) · [恢复](docs/storage02.md)。D54 的有效计划看 execution_20270102 和 rf_status26.py . --round02。rf_eta02.py . --json 只估时，无日历截止。首组看 recount02，第二组由 bwide02 决定准入，验收看 beval02。Franka 连续精算看 span02。GPU 尾段按 fleet02 → fleetlong02 → width02 → medium02 → half02，trade02 复查。原七个零执行入口已撤下。三项创新与质量门均保留。
+**1 月 2 日晚重新接手**　[研究判断](docs/assessment02.md) · [工作目标](RESEARCH.md) · [接续图](docs/round02.md) · [登记](docs/registry26.md) · [逐日实测](logs/daily/README.md) · [新视频](docs/native-replays02.md) · [Go2 回放](docs/cases02.md) · [发布和恢复](docs/storage02.md)。D54 原版研究沿用三项创新。旧组直接 24 份同质量 5.795 倍，混合方案的十倍尚未通过。有效执行取 execution_20270102 与 rf_status26.py . --round02。首组决策查 recount02，独立复验查 beval02，新增预算查 trade02。旧七个未执行入口不重发，不设日历截止。
 
 <details>
 <summary>早期接续与当时判断，仅查历史证据</summary>
@@ -21,17 +21,21 @@
 
 **让同一张显卡用更短的时间，训练出同样多、同样可靠的机器人控制策略。** 一份策略就是一个根据机器人当前状态决定下一步动作的程序。核心开发范围包括 Go2 四足停走、G1 人形平衡、Franka 抓取和 LEAP Hand 多指操作。它们分别学习、独立考试，可以共用显卡。
 
+**优先看[本轮判断与后续决定](docs/assessment02.md)。** 时间已经可以压进十倍探索范围，但旧组去定价的固定 128 仍少 438 次严格成功、超 324 次摔倒。[三种完整布局](docs/layouts02.md)证明动态 16 席相对固定两波交六份省 6.12%，显存足够时直接 24 份更快。接下来分别看[计算总量](docs/dose02.md)、[六个并行任务](docs/fleet02.md)和[学习效果能否重复](docs/fork02.md)。
+
+[跨机型逐场景结果](docs/forecast02.md) · [同动作探针](docs/probes02.md) · [手部判分](docs/continue02.md) · [本轮开发发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev02-20270102) · [当前一次性估时](tools/rf_eta02.py)
+
 **换动作以后还能省多少时间？** [多动作路线](docs/actions.md)把机器狗跑跳、上下楼与越障，人形全身动作，机械臂接触操作和灵巧手连续换指列入未来验证。[实验设计](docs/action-protocol.md)分开考单项训练、多技能切换和混合交付。仅做规划，原有结果只覆盖已测任务。
 
 **12 月 28 日开发结果**　[从头交付复盘与 P1–P7](docs/review28.md) · [下一轮建议](docs/design28.md) · [早期试验、视频和论文](docs/evidence28.md)
 
 D54 的 Go2 同一组 24 份训练中，交齐六份连续合格策略，独立运行用 39,811 秒，原 V3 三组各八份用 10,278 秒，直接合并 24 份用 6,870 秒，**固定布局同质量分别快 3.87 和 5.795 倍**。三项联合候选用 4,012 秒交六份，但全组末轮严格成功率从 79.16% 降至 70.83%，超过允许的 2 个百分点退化。十倍与对最快合格固定档的 15% 节时均未证实。
 
-[研究目标与验收标准](RESEARCH.md) · [现在做什么](docs/plan.md) · [开发与最终验证](docs/validation.md) · [接手时怎么查](docs/handoff.md) · [每日日志](logs/daily/README.md) · [D54 各批完成时间](docs/finish28.md)
+[研究目标与验收标准](RESEARCH.md) · [现在做什么](docs/plan.md) · [开发与最终验证](docs/validation.md) · [接手时怎么查](docs/handoff.md) · [每日日志](logs/daily/README.md) · [12 月 27 日登记的估算](docs/finish28.md)
 
-[交互复算页](docs/acceleration27.html) · [前轮 P1–P7](docs/overnight27.md) · [本轮研究取舍](docs/decision27.md) · [按批登记](docs/registry26.md) · [设备采样](docs/utilization27.md) · [结果复算](docs/outcome27.md) · [灵巧手视频](docs/video27.md) · [G1 和 Franka 回放](docs/cross-video27.md) · [近期论文](docs/literature27.md) · [历史核验和恢复](docs/storage27.md)
+[交互复算页](docs/acceleration27.html) · [前轮 P1–P7](docs/overnight27.md) · [12 月 27 日研究取舍](docs/decision27.md) · [按批登记](docs/registry26.md) · [设备采样](docs/utilization27.md) · [结果复算](docs/outcome27.md) · [灵巧手视频](docs/video27.md) · [G1 和 Franka 回放](docs/cross-video27.md) · [近期论文](docs/literature27.md) · [历史核验和恢复](docs/storage27.md)
 
-## 现在有哪些实测证据
+## 12 月 28 日及以前的实测证据
 
 **十倍是独立运行对完整系统的同质量交付目标。** 新方法还要和原 V3 直接比，并在正式复验中比最快合格固定档节时至少 15%。三个分母不同。开发试验使用已经见过的起点，缺了对应的独立评测或不足交付人数，速度比记 NA。
 
@@ -42,7 +46,7 @@ D54 的 Go2 同一组 24 份训练中，交齐六份连续合格策略，独立�
 | **C　怎样共用一张卡** | [固定八席学习图和合并外评](docs/overnight27.md)两组各交七份，合计省 26.83%。[16 槽动态补位](docs/joint64.md)对固定波次只看末段训练省 19.16%，首序含外评省 10.31%。整卡最佳和同容量要分别比 |
 | **跨机型** | [5 ms 灵巧手](docs/handshare26.md)固定共享完成相同工作量省 27.74%，两组都未交齐四份。[2 ms 的四种布局](docs/hand-results27.md)同轨，第一组只交一份，第二组交齐四份从独立并发的 1,698.35 秒缩至固定共享的 675.77 秒。[G1 和 Franka 的 168 份从头训练](docs/cross-results27.md)已签收。G1 未胜踝补偿，Franka 的增益也出现在随机和反序，[八拍试验](docs/trigger27.md)也未稳定胜过同频随机，见[各机型实测](docs/evidence28.md) |
 
-**完整系统**　[原 V3 与独立基准](docs/anchor27.md)、[直接 24 份的强固定布局](docs/dense27.md)、[受保护的联合训练及周期对照](docs/full27.md)按同机 24 份交六份计时。[公共裁判优化](docs/prefix27.md)须提供给全部方法，不能将各段比例相乘。作业结束和发布验证分别查 [D54 接续说明](docs/handoff.md)和[本轮 Release](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227)。
+**完整系统**　[原 V3 与独立基准](docs/anchor27.md)、[直接 24 份的强固定布局](docs/dense27.md)、[受保护的联合训练及周期对照](docs/full27.md)按同机 24 份交六份计时。[公共裁判优化](docs/prefix27.md)须提供给全部方法，不能将各段比例相乘。作业结束和发布验证分别查 [D54 接续说明](docs/handoff.md)和[12 月 27 日 Release](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227)。
 
 ## 哪些计算值得做
 

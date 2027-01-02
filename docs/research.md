@@ -1,6 +1,6 @@
 # 为什么选择这三项研究
 
-**1 月 2 日晚重新接手**　[本轮交接](../docs/round02.md) · [研究目标](../RESEARCH.md) · [七阶段与反例](../docs/review02.md) · [三种布局](../docs/layouts02.md) · [六路合批](../docs/fleet02.md) · [精算预算](../docs/dose02.md) · [全部登记](../docs/registry26.md) · [实测日志](../logs/daily/README.md) · [恢复](../docs/storage02.md)。D54 的有效计划看 execution_20270102 和 rf_status26.py . --round02。rf_eta02.py . --json 只估时，无日历截止。首组看 recount02，第二组由 bwide02 决定准入，验收看 beval02。Franka 连续精算看 span02。GPU 尾段按 fleet02 → fleetlong02 → width02 → medium02 → half02，trade02 复查。原七个零执行入口已撤下。三项创新与质量门均保留。
+**1 月 2 日晚重新接手**　[研究判断](../docs/assessment02.md) · [工作目标](../RESEARCH.md) · [接续图](../docs/round02.md) · [登记](../docs/registry26.md) · [逐日实测](../logs/daily/README.md) · [新视频](../docs/native-replays02.md) · [Go2 回放](../docs/cases02.md) · [发布和恢复](../docs/storage02.md)。D54 原版研究沿用三项创新。旧组直接 24 份同质量 5.795 倍，混合方案的十倍尚未通过。有效执行取 execution_20270102 与 rf_status26.py . --round02。首组决策查 recount02，独立复验查 beval02，新增预算查 trade02。旧七个未执行入口不重发，不设日历截止。
 
 <details>
 <summary>早期接续与当时判断，仅查历史证据</summary>
@@ -15,9 +15,9 @@
 
 [RESEARCH.md](../RESEARCH.md) 定义科学问题、数学模型和验收口径，[验证设计](validation.md)区分开发与最终确认，[当前计划](plan.md)列出获准任务，[接续说明](handoff.md)用于查回执。本页保留判断依据和反例，不派发实验。
 
-**第一项创新 · [固定 128 个名额的学习收益对照](seat28.md)。** 负责人已授权原版 Go2 和 LEAP Hand 每拍各精算 128 个世界。先做单换、十六换位与独立随机，再按未参与拟合的身份持续验证。手部为 128/1,024，与旧 256 名额区分。仅限 CPU 开发证据。原七批、显卡顺序、三项创新和同质量十倍目标不变。
+**12 月 28 日的第一项创新检验 · [固定 128 个名额的学习收益对照](seat28.md)。** 负责人已授权原版 Go2 和 LEAP Hand 每拍各精算 128 个世界。先做单换、十六换位与独立随机，再按未参与拟合的身份持续验证。手部为 128/1,024，与旧 256 名额区分。仅限 CPU 开发证据。原七批、显卡顺序、三项创新和同质量十倍目标不变。
 
-**当前证据。** [从头交付复盘与 P1–P7](review28.md) · [下一轮建议](design28.md) · [早期试验、视频和论文](evidence28.md)。先查换栈和分配的独立影响。不能将相同的物理步长视为相同控制结果。
+**12 月 28 日证据。** [从头交付复盘与 P1–P7](review28.md) · [下一轮建议](design28.md) · [早期试验、视频和论文](evidence28.md)。先查换栈和分配的独立影响。不能将相同的物理步长视为相同控制结果。
 
 [第四层引擎的规划依据](engine/README.md)来自固定步长损失质量、少数异常触发整批重算、跨分支接触与共享恢复。工程范围扩展，三项贡献保持原义。是否替换原栈看[同质量时间和反例](engine/validation.md)。
 

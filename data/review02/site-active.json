@@ -1,0 +1,855 @@
+{
+  "alerts": [],
+  "batches": {
+    "arena02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 67
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "roster02"
+      ],
+      "pins": 599,
+      "plan": "d72eeb094da0afe13716148967dd87599964d80378baf99bb274e233f87c6fc6",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "987964a291ce7e262063735c6c39b12cd2e00649",
+      "terminal": null
+    },
+    "bbench02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 42
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "bshare02"
+      ],
+      "pins": 618,
+      "plan": "eff89afdaa3f03ecd0a0be1f081c163decdb0f4b082dc1ae81da8d8865f13c2c",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "512746d30b880020cd08eb3f1e76567a5e715808",
+      "terminal": null
+    },
+    "beval02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 6
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "bbench02",
+        "bshare02",
+        "bsolo02",
+        "btest02",
+        "bwide02"
+      ],
+      "pins": 618,
+      "plan": "7071b28a239e1b907123f0e13ad5fc522c8990fe93fd22fdd7044a0e16e06c60",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "512746d30b880020cd08eb3f1e76567a5e715808",
+      "terminal": null
+    },
+    "bshare02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 11
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "bwide02"
+      ],
+      "pins": 618,
+      "plan": "a70d8432e99c3119344afac404fa440081c3241bd5d1fa33aef3a0a9a9b4b6d6",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "512746d30b880020cd08eb3f1e76567a5e715808",
+      "terminal": null
+    },
+    "bsolo02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 11
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "btest02"
+      ],
+      "pins": 618,
+      "plan": "0bb20e0ccb1819b6b29e5ed43621380a59cc6ccb67ea3d7263bf0d298961e253",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "512746d30b880020cd08eb3f1e76567a5e715808",
+      "terminal": null
+    },
+    "btest02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 42
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "bbench02"
+      ],
+      "pins": 618,
+      "plan": "57ad5f847834aed1141ce7d7f43db0944c8d83f58ab4ad024eb596ec6ae5f3ce",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "512746d30b880020cd08eb3f1e76567a5e715808",
+      "terminal": null
+    },
+    "bwide02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 11
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "pipeline02",
+        "recount02"
+      ],
+      "pins": 618,
+      "plan": "4040df6ce4248c02dedab8bd20f677cb6571782754ad596d3f20b88c0d839335",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "512746d30b880020cd08eb3f1e76567a5e715808",
+      "terminal": null
+    },
+    "compact02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "done": 1,
+        "waiting": 39
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "move02",
+        "roster02"
+      ],
+      "pins": 601,
+      "plan": "ca24b05b56359078230994ce70ff532f5debc951a72fd5afcdcd5d7a3210d1a9",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "d128c7af2acc8fc89e6fa80ae2d8536533c614cf",
+      "terminal": null
+    },
+    "cross02": {
+      "active": [],
+      "compute_owner": false,
+      "counts": {
+        "done": 489
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [],
+      "pins": 596,
+      "plan": "6257538d7618fe5fb2f3a59ab9d21b397fd8899e3451d6fb1c766a5ad82478f5",
+      "publication": "ledger:990007150",
+      "publishing_owner": false,
+      "source": "389e023e480966b1e6b547cb02f3836361dfb80f",
+      "terminal": "2027-01-02T22:05:46+08:00"
+    },
+    "crossfilm02": {
+      "active": [],
+      "compute_owner": false,
+      "counts": {
+        "done": 2
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [],
+      "pins": 622,
+      "plan": "5f96c9a16246bb66ecef9041cadced1384fec0b557bf26645b7aec46c210d1db",
+      "publication": "ledger:990079423",
+      "publishing_owner": false,
+      "source": "57333a680c24ace807436ae278e2a7a10ec0701c",
+      "terminal": "2027-01-02T22:21:49+08:00"
+    },
+    "dog02": {
+      "active": [
+        "learning02-go-448-2319036-0-0-random",
+        "learning02-go-448-2319036-1-1-random",
+        "learning02-go-448-2319036-1-1-physical",
+        "learning02-go-448-2319036-1-1-mixed",
+        "learning02-go-448-2319036-1-1-signed",
+        "learning02-go-448-2319036-1-1-reverse",
+        "learning02-go-448-2319036-1-1-magnitude",
+        "learning02-go-448-2319036-1-1-stable"
+      ],
+      "compute_owner": true,
+      "counts": {
+        "done": 199,
+        "running": 8,
+        "waiting": 614
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [],
+      "pins": 597,
+      "plan": "da246e181c02b0bdd60f3955049c752cc3a825f63e963f265cff16a8e515eec3",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "c197e70a8c4e67b649417803b3ce8cfa7a95be78",
+      "terminal": null
+    },
+    "dogpair02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 580
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "dog02"
+      ],
+      "pins": 609,
+      "plan": "066257a354ca42e3628405409a511351e8a5c21429a39ee9473a59925a7468a3",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "7ba2df31d1bfbcf7f9fee059e3007e4de332f7bb",
+      "terminal": null
+    },
+    "film02": {
+      "active": [],
+      "compute_owner": false,
+      "counts": {
+        "done": 8
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [],
+      "pins": 602,
+      "plan": "c2b0be3a43f61902b4db15acbe9d6ac5ea2d2d309a4e2e574d526cc7914bb1ec",
+      "publication": "ledger:989562109",
+      "publishing_owner": false,
+      "source": "637b0784b3ac4d6ee1ddcc0ca12b5ef53687ed51",
+      "terminal": "2027-01-02T20:28:58+08:00"
+    },
+    "fingerpair02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 292
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "hand02"
+      ],
+      "pins": 609,
+      "plan": "fd39c09117169c967873a7ecfe77a2262a76e9b2e0738452b8e87e5b75494e00",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "7ba2df31d1bfbcf7f9fee059e3007e4de332f7bb",
+      "terminal": null
+    },
+    "fixed02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 67
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "compact02",
+        "roster02"
+      ],
+      "pins": 603,
+      "plan": "7c59dbf8520309f490fef15df9a4896d93f05c2789ad3462ce58c1aecb866dde",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "5150c7ff273916a56cf422d84c82c22aeb7fb5af",
+      "terminal": null
+    },
+    "fleet02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 23
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "arena02",
+        "bsolo02",
+        "pipeline02",
+        "sign02"
+      ],
+      "pins": 627,
+      "plan": "4cd0d28c22b5499b67580414c5e6c4a635d5e588ca3d274b27f9a7b6260f2198",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "5a06f4f40712f61eb294d6a766c222a054c327b9",
+      "terminal": null
+    },
+    "fleetlong02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 58
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "fleet02"
+      ],
+      "pins": 627,
+      "plan": "4b4d0c7d81d5ea80528661652860bee9e3cb4d7ede53b782da8c268637074042",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "5a06f4f40712f61eb294d6a766c222a054c327b9",
+      "terminal": null
+    },
+    "fork02": {
+      "active": [],
+      "compute_owner": false,
+      "counts": {
+        "done": 81
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [],
+      "pins": 620,
+      "plan": "cbd4483ae0a27397c519fe0ad61b3a6fed292ecdb86b0819c9c772f44dd229e9",
+      "publication": "ledger:990405951",
+      "publishing_owner": false,
+      "source": "0002eb04f04eb48c9d7d617cb924a3f8e0b8f32b",
+      "terminal": "2027-01-02T23:29:29+08:00"
+    },
+    "forkb02": {
+      "active": [
+        "effect-g1-2739119-448",
+        "effect-g1-2739120-448",
+        "effect-g1-2739121-448",
+        "effect-panda-2739121-448",
+        "effect-g1-2739122-448",
+        "effect-panda-2739122-448"
+      ],
+      "compute_owner": true,
+      "counts": {
+        "done": 42,
+        "running": 6,
+        "waiting": 33
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [],
+      "pins": 620,
+      "plan": "6816897b4f93cdec464bcff9494aa25d591ae30f8d36b6c8011b7540ce5529c0",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "0002eb04f04eb48c9d7d617cb924a3f8e0b8f32b",
+      "terminal": null
+    },
+    "half02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 55
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "medium02",
+        "roster02",
+        "width02"
+      ],
+      "pins": 630,
+      "plan": "e83e808af80f403149473cc0a2f51047897f4e8fcc5b783fb947b931872a452c",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "ff17697568208d21cf5b9df7aa59c4b083ad230c",
+      "terminal": null
+    },
+    "hand02": {
+      "active": [
+        "learning02-hand-448-2693202-0-0-stable",
+        "learning02-hand-448-2693202-0-0-magnitude",
+        "learning02-hand-448-2693202-0-0-reverse",
+        "learning02-hand-448-2693202-0-0-signed",
+        "learning02-hand-448-2693202-0-0-mixed",
+        "learning02-hand-448-2693202-0-0-physical"
+      ],
+      "compute_owner": true,
+      "counts": {
+        "done": 227,
+        "running": 6,
+        "waiting": 180
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [],
+      "pins": 597,
+      "plan": "b4f719642ece4b7d95e5607f2fd6417ff89053ada1e01d577f598088848b4e6c",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "c197e70a8c4e67b649417803b3ce8cfa7a95be78",
+      "terminal": null
+    },
+    "isolate02": {
+      "active": [],
+      "compute_owner": false,
+      "counts": {
+        "done": 8
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [],
+      "pins": 594,
+      "plan": "60655e7cbc0cf1a8218be562555b6975c0bf55445351343232b3b3cf6007b3e2",
+      "publication": "ledger:989251476",
+      "publishing_owner": false,
+      "source": "5c9d5161731f249be666ebcce754c0817767a18c",
+      "terminal": "2027-01-02T19:20:08+08:00"
+    },
+    "lean02": {
+      "active": [],
+      "compute_owner": false,
+      "counts": {
+        "done": 41
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [],
+      "pins": 594,
+      "plan": "66292648a797debd222ec04e40d343813882a0a3e819c6c70e1db6637ca28850",
+      "publication": "ledger:990120023",
+      "publishing_owner": false,
+      "source": "5c9d5161731f249be666ebcce754c0817767a18c",
+      "terminal": "2027-01-02T22:29:36+08:00"
+    },
+    "medium02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 55
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "roster02",
+        "width02"
+      ],
+      "pins": 630,
+      "plan": "dbb08da791c372b121706938c4d98da59ff6e2d986e31c8d4136968899ecb18a",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "ff17697568208d21cf5b9df7aa59c4b083ad230c",
+      "terminal": null
+    },
+    "move02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 28
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "roster02",
+        "sign02"
+      ],
+      "pins": 599,
+      "plan": "c251da230aa957728217b129a465b9d962f31301bcf3d21e16210ba5e1d783df",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "987964a291ce7e262063735c6c39b12cd2e00649",
+      "terminal": null
+    },
+    "pipeline02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 5
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "repack02"
+      ],
+      "pins": 614,
+      "plan": "b0a467b07c3a4b0c9d8c5a8e2626e86fdb7b34665d42f34b5b34a35455e9ec13",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "b19aeb79492588712fdb6f9532acab2a9e216304",
+      "terminal": null
+    },
+    "price02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 70
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "twin02"
+      ],
+      "pins": 611,
+      "plan": "d5c9a029facbee9fdf008f38268d710591ef7642ac6fbc0c0e62a2d71c2a6842",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "a6b4fbd7171e060f1d314c71f6a5ade021cb10ff",
+      "terminal": null
+    },
+    "recount02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 13
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "arena02",
+        "compact02",
+        "fixed02",
+        "move02",
+        "price02",
+        "repack02",
+        "roster02",
+        "shared02",
+        "sign02",
+        "single02",
+        "tempo02",
+        "twin02"
+      ],
+      "pins": 618,
+      "plan": "876b2f9c02d54e2df0159a706bed3292e5c2d48706f364a0cf5b6eded640e76d",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "964f21293a41db292fca2b0184dd6d411f01deb3",
+      "terminal": null
+    },
+    "repack02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 29
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "price02"
+      ],
+      "pins": 611,
+      "plan": "f29bb8daa1056a687879ead4e4587b46cedeb1b11c80ff1316522e4a67056f83",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "a6b4fbd7171e060f1d314c71f6a5ade021cb10ff",
+      "terminal": null
+    },
+    "roster02": {
+      "active": [
+        "V24-u64"
+      ],
+      "compute_owner": true,
+      "counts": {
+        "done": 1,
+        "running": 1,
+        "waiting": 8
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [],
+      "pins": 594,
+      "plan": "bbe8f79b13fdf415e267ab397430781f7230b6264d0318fb9573f9809720b4da",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "5c9d5161731f249be666ebcce754c0817767a18c",
+      "terminal": null
+    },
+    "shadow02": {
+      "active": [],
+      "compute_owner": false,
+      "counts": {
+        "done": 295
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [],
+      "pins": 605,
+      "plan": "49f19135b39b6d0e7035ceb38a93c16de80edd3dad6552ed68f00cb6bc6032db",
+      "publication": "ledger:990429233",
+      "publishing_owner": false,
+      "source": "afd2a66070486350cdf75d6d8751c13eb39db53c",
+      "terminal": "2027-01-02T23:34:02+08:00"
+    },
+    "shared02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 10
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "arena02"
+      ],
+      "pins": 599,
+      "plan": "c33de429ff32f38c269468b57345b1a64273fa3cfbd9c86c8efc1cf769460592",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "987964a291ce7e262063735c6c39b12cd2e00649",
+      "terminal": null
+    },
+    "sign02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 28
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "roster02",
+        "tempo02"
+      ],
+      "pins": 599,
+      "plan": "eacb981e92dc4366a7c2375b8a8470f1d9f216eecfbd402b9a4cef3321cd5641",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "987964a291ce7e262063735c6c39b12cd2e00649",
+      "terminal": null
+    },
+    "single02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 10
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "fixed02"
+      ],
+      "pins": 603,
+      "plan": "00318d2ecee180202bf933997a0054d116b72afcf8df15e36e54bb723b5a2393",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "5150c7ff273916a56cf422d84c82c22aeb7fb5af",
+      "terminal": null
+    },
+    "span02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 268
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "supportb02"
+      ],
+      "pins": 632,
+      "plan": "041cab581aaa7d52b7a2dc276a764477d770438f57b822fb33a55a1172ea701f",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "d3e318b5adb06322102856c070a25314da9ea6c7",
+      "terminal": null
+    },
+    "support02": {
+      "active": [
+        "fit-2739102-signed",
+        "fit-2739102-fixed1"
+      ],
+      "compute_owner": true,
+      "counts": {
+        "done": 10,
+        "running": 2,
+        "waiting": 62
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [],
+      "pins": 623,
+      "plan": "d1cc3040b74f36e416a7ff908a7b8c36e22669495507976b7d69538422574566",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "69566ec74a7362a41fc40697ffc017ef656f3766",
+      "terminal": null
+    },
+    "supportb02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 74
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "forkb02"
+      ],
+      "pins": 623,
+      "plan": "47b37be44a4322b598bf3799d39dbc228e34d23d10247e8e15262c5ae9d12fc3",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "69566ec74a7362a41fc40697ffc017ef656f3766",
+      "terminal": null
+    },
+    "tempo02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 67
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "roster02",
+        "shared02"
+      ],
+      "pins": 599,
+      "plan": "00fdbcb98a09e242f795c415f20e6600bc18786d4831c261c03c4836bbb9ef35",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "987964a291ce7e262063735c6c39b12cd2e00649",
+      "terminal": null
+    },
+    "trade02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 4
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "half02",
+        "medium02",
+        "recount02"
+      ],
+      "pins": 630,
+      "plan": "c76fa9162852457af9cb23a5af41e1d38c3c5712e97a234905c73bd00af12379",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "ff17697568208d21cf5b9df7aa59c4b083ad230c",
+      "terminal": null
+    },
+    "twin02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "waiting": 67
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "roster02",
+        "single02"
+      ],
+      "pins": 607,
+      "plan": "cea40fe6ec41db0a021ea4eae0925d95a3ae3f7b4ee07855ee65ba3027d0b854",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "190feabdb69d9f529a327df8c2a11d618ac8c1d7",
+      "terminal": null
+    },
+    "width02": {
+      "active": [],
+      "compute_owner": true,
+      "counts": {
+        "done": 1,
+        "waiting": 20
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "pending_on": [
+        "fleetlong02",
+        "roster02"
+      ],
+      "pins": 630,
+      "plan": "30bf31f8e4353000f04d798985a2e9e34188b1881c291826f496ba32255288c5",
+      "publication": "pending",
+      "publishing_owner": true,
+      "source": "ff17697568208d21cf5b9df7aa59c4b083ad230c",
+      "terminal": null
+    }
+  },
+  "began": "2027-01-02T23:49:56+08:00",
+  "card_name_total_mib_used_mib_gpu_pct": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 51779, 100",
+  "compute_owners": 34,
+  "cpu_cores": 25.0,
+  "cpu_workers": 22,
+  "device_owners": [
+    [
+      "roster02",
+      "V24-u64"
+    ]
+  ],
+  "disk_free_bytes": 1039580454912,
+  "ended": "2027-01-02T23:49:58+08:00",
+  "note": "A read-only scan, not a simultaneous sample. Terminal, quality and publication are separate.",
+  "pinned_paths": 25082,
+  "plans": 41,
+  "publication_owners": 34,
+  "registered": 4377,
+  "retired_not_restarted": 7,
+  "statuses": {
+    "done": 1405,
+    "running": 23,
+    "waiting": 2949
+  }
+}

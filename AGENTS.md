@@ -1,6 +1,6 @@
 # RoboFidelity 接手约定
 
-**1 月 2 日晚重新接手**　[本轮交接](docs/round02.md) · [研究目标](RESEARCH.md) · [七阶段与反例](docs/review02.md) · [三种布局](docs/layouts02.md) · [六路合批](docs/fleet02.md) · [精算预算](docs/dose02.md) · [全部登记](docs/registry26.md) · [实测日志](logs/daily/README.md) · [恢复](docs/storage02.md)。D54 的有效计划看 execution_20270102 和 rf_status26.py . --round02。rf_eta02.py . --json 只估时，无日历截止。首组看 recount02，第二组由 bwide02 决定准入，验收看 beval02。Franka 连续精算看 span02。GPU 尾段按 fleet02 → fleetlong02 → width02 → medium02 → half02，trade02 复查。原七个零执行入口已撤下。三项创新与质量门均保留。
+**1 月 2 日晚重新接手**　[研究判断](docs/assessment02.md) · [工作目标](RESEARCH.md) · [接续图](docs/round02.md) · [登记](docs/registry26.md) · [逐日实测](logs/daily/README.md) · [新视频](docs/native-replays02.md) · [Go2 回放](docs/cases02.md) · [发布和恢复](docs/storage02.md)。D54 原版研究沿用三项创新。旧组直接 24 份同质量 5.795 倍，混合方案的十倍尚未通过。有效执行取 execution_20270102 与 rf_status26.py . --round02。首组决策查 recount02，独立复验查 beval02，新增预算查 trade02。旧七个未执行入口不重发，不设日历截止。
 
 **先保持研究问题。** 在相同任务、硬件、训练预算、独立性和质量要求下，让多种机器人的大规模强化学习更早交齐合格策略。逐世界判断学习价值，自主求解并回退，各策略独立决定后共享设备。G 盘主仓，D54 开发，D57 只查历史。封存机型和显卡不提前使用。第四层引擎、多动作和 NCS 仍是规划。
 

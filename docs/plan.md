@@ -1,6 +1,6 @@
 # 当前计划 · 用同一张卡更早交付合格策略
 
-**1 月 2 日晚重新接手**　[本轮交接](../docs/round02.md) · [研究目标](../RESEARCH.md) · [七阶段与反例](../docs/review02.md) · [三种布局](../docs/layouts02.md) · [六路合批](../docs/fleet02.md) · [精算预算](../docs/dose02.md) · [全部登记](../docs/registry26.md) · [实测日志](../logs/daily/README.md) · [恢复](../docs/storage02.md)。D54 的有效计划看 execution_20270102 和 rf_status26.py . --round02。rf_eta02.py . --json 只估时，无日历截止。首组看 recount02，第二组由 bwide02 决定准入，验收看 beval02。Franka 连续精算看 span02。GPU 尾段按 fleet02 → fleetlong02 → width02 → medium02 → half02，trade02 复查。原七个零执行入口已撤下。三项创新与质量门均保留。
+**1 月 2 日晚重新接手**　[研究判断](../docs/assessment02.md) · [工作目标](../RESEARCH.md) · [接续图](../docs/round02.md) · [登记](../docs/registry26.md) · [逐日实测](../logs/daily/README.md) · [新视频](../docs/native-replays02.md) · [Go2 回放](../docs/cases02.md) · [发布和恢复](../docs/storage02.md)。D54 原版研究沿用三项创新。旧组直接 24 份同质量 5.795 倍，混合方案的十倍尚未通过。有效执行取 execution_20270102 与 rf_status26.py . --round02。首组决策查 recount02，独立复验查 beval02，新增预算查 trade02。旧七个未执行入口不重发，不设日历截止。
 
 **有效接续。** isolate02 → lean02 → roster02 → arena02 → shared02 → tempo02 → sign02 → move02 → compact02 → fixed02 → single02 → twin02 → price02 → repack02 → pipeline02。第二组获准后按 bwide02 → bshare02 → bbench02 → btest02 → bsolo02 执行。CPU 三条主线 cross02 → shadow02，dog02 → dogpair02，hand02 → fingerpair02。训练、独立判分、整组质量和发布分别核对。
 
@@ -110,7 +110,7 @@ palm27 两组均同轨，第一组交一份，第二组交四份。动态补位�
 
 [handshare26](handshare26.md)　relay26 交卡后比较 1、2、3、6 路独立和 2、3、6 份共享及四槽补位。先验数值和真实工作量，过关再以两个新名单分别从头训练、独立外评，按四份交齐计时。
 
-## 现在需要三个答案
+## 原有测量要回答的三个问题
 
 | 要回答的问题 | 已经怎样做 | 看完结果决定什么 |
 |---|---|---|
@@ -165,6 +165,8 @@ palm27 两组均同轨，第一组交一份，第二组交四份。动态补位�
 4. 同一硬件、任务、预算、风险与控制质量下比较 B0–B3。不以跨动作平均分掩盖未交齐的任务。新动作没有自动接续、设备预订、部署或日历截止。
 
 ## 下一步决定
+
+按[现有证据的判断](assessment02.md)先核对新名单的基线、最强合格固定对手、学习分配与必要精算量、执行扩展和真实交付。第一开发组的复验选择已经冻结，新增量级只在 trade02 单独核查。
 
 当前用已结项的固定档做同栈开发对照，正式 B2 在开发集选定、独立名单确认。原 4.74 倍不累乘。按[交接](handoff.md)核对新批部署与自动接续。
 

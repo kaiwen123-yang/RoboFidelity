@@ -1,6 +1,6 @@
 # D54 RoboFidelity 作业入口
 
-**1 月 2 日晚重新接手**　[本轮交接](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/round02.md) · [研究目标](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/RESEARCH.md) · [七阶段与反例](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/review02.md) · [三种布局](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/layouts02.md) · [六路合批](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/fleet02.md) · [精算预算](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/dose02.md) · [全部登记](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/registry26.md) · [实测日志](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/logs/daily/README.md) · [恢复](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/storage02.md)。D54 的有效计划看 execution_20270102 和 rf_status26.py . --round02。rf_eta02.py . --json 只估时，无日历截止。首组看 recount02，第二组由 bwide02 决定准入，验收看 beval02。Franka 连续精算看 span02。GPU 尾段按 fleet02 → fleetlong02 → width02 → medium02 → half02，trade02 复查。原七个零执行入口已撤下。三项创新与质量门均保留。
+**1 月 2 日晚重新接手**　[研究判断](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/assessment02.md) · [工作目标](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/RESEARCH.md) · [接续图](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/round02.md) · [登记](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/registry26.md) · [逐日实测](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/logs/daily/README.md) · [新视频](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/native-replays02.md) · [Go2 回放](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/cases02.md) · [发布和恢复](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/storage02.md)。D54 原版研究沿用三项创新。旧组直接 24 份同质量 5.795 倍，混合方案的十倍尚未通过。有效执行取 execution_20270102 与 rf_status26.py . --round02。首组决策查 recount02，独立复验查 beval02，新增预算查 trade02。旧七个未执行入口不重发，不设日历截止。
 
 **有效接续。** isolate02 → lean02 → roster02 → arena02 → shared02 → tempo02 → sign02 → move02 → compact02 → fixed02 → single02 → twin02 → price02 → repack02 → pipeline02。第二组获准后按 bwide02 → bshare02 → bbench02 → btest02 → bsolo02 执行。CPU 三条主线 cross02 → shadow02，dog02 → dogpair02，hand02 → fingerpair02。训练、独立判分、整组质量和发布分别核对。
 
@@ -62,6 +62,7 @@ tmux list-panes -a -F '#{session_name} #{pane_pid} #{pane_current_command} #{pan
 ps -eo pid,ppid,stat,etime,comm
 nvidia-smi --query-gpu=name,memory.used,memory.total,utilization.gpu --format=csv
 /root/miniconda3/bin/python -B handoff26/tools/rf_status26.py . --round02
+/root/miniconda3/bin/python -B handoff26/tools/rf_roundaudit02.py .
 /root/miniconda3/bin/python -B handoff26/tools/rf_eta02.py . --json
 /root/miniconda3/bin/python -B handoff26/tools/rf_status26.py . --current
 /root/miniconda3/bin/python -B handoff26/tools/rf_status26.py . --json
