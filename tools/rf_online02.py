@@ -117,7 +117,7 @@ def arrange(pool,book,root,record,order,index,folder,transfer,slots):
         transfer.update(restore_s=pool.sync()-begin)
 
 
-def train(root,folder,j,optimize=None):
+def train(root,folder,j,optimize=None,*,quota=128):
     import torch as t
     t.set_num_threads(1)
     start=time.time()
@@ -129,7 +129,8 @@ def train(root,folder,j,optimize=None):
     check(ids==list(control.NEW[j["cohort"]]) and n in (12,512),"cohort and budget")
     tasks=b.schedule(ids,j["layout"],n)
     keep=STEPS if n==512 else (n,)
-    book=roll02.Book(ids,j["rule"],j["interval"])
+    check(quota==j.get("fixed_quota",128),"signed quota")
+    book=roll02.Book(ids,j["rule"],j["interval"],quota)
     factory=roll02.controller(book,optimize)
     path=folder/"workers"
     trace={str(s):[] for s in ids}
@@ -180,19 +181,20 @@ def train(root,folder,j,optimize=None):
     check(initial==src["initial"],"V3 schedule or initial conditions changed")
     work=n*24*32*512
     high=sum(r["high"] for r in costs)
-    check(high*4==work and sum(r["attempts"] for r in costs)==40*work,"fixed physics amount")
+    requested=100*high+20*(work-high)
+    check(high*512==quota*work and sum(r["attempts"] for r in costs)==requested,"fixed physics amount")
     audit=book.export(folder/"allocation.npz",trace)
     write(folder/"trace.json",dict(trajectory=trace,costs=costs))
     h=sha(folder/"trace.json")
     write(folder/"physics.json",dict(allocator=j["rule"],refresh_actions=j["interval"],
-          high_ms=.2,low_ms=1.,feedback_ms=2,layout=j["layout"],positions=128,route=j["route"],
+          high_ms=.2,low_ms=1.,feedback_ms=2,layout=j["layout"],positions=quota,route=j["route"],
           step_limit=30,tolerance=[1e-7,1e-7],assignments=h,selector=audit["digest"],
           snapshot_points=list(keep),external_model=False))
     r=dict(eligible=True,inside_s=inside,started_worker=start,work=work,decisions=work,route=j["route"],
            phases=phases,initialized_s=init,layout=j["layout"],rollout_intervals=windows,initial=initial,
            transfer=transfer,checkpoints={s:{u:v["sha256"] for u,v in row.items()}
                                           for s,row in snapshots.items()},snapshots=snapshots,
-           outputs=outputs,warnings=warn,high=high,requested_steps=40*work,trace=h,
+           outputs=outputs,warnings=warn,high=high,requested_steps=requested,trace=h,
            physics=sha(folder/"physics.json"),calibration={},allocator=audit,
            solver_fallbacks={tier:sum(r["tier"][tier]["requested"] for r in costs) for tier in ("2","10")},
            replays=sum(r["general"] for r in costs),selector_ms=sum(r["selector_ms"] for r in costs),

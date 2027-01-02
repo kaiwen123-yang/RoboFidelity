@@ -34,14 +34,16 @@ def fingerprint(a):
 
 class Book:
     """Decisions, history and audit records keyed only by permanent identity."""
-    def __init__(self,ids,arm,interval):
+    def __init__(self,ids,arm,interval,quota=128):
         import numpy as np
         check(interval in (1,4,8,16,32) and arm in credit02.ARMS,"registered rule")
         check(len(ids)==len(set(ids)), "duplicate policy")
         self.ids=tuple(ids)
         self.arm=arm
         self.interval=interval
-        self.state={s:credit02.Credit(512,128,12) for s in ids}
+        check(quota in (128,192,256),"supported per-policy budget")
+        self.quota=quota
+        self.state={s:credit02.Credit(512,quota,12) for s in ids}
         self.moments={s:[] for s in ids}
         self.requests={s:[] for s in ids}
         self.signals={s:[] for s in ids}
@@ -93,7 +95,7 @@ class Book:
         # Replay every request from the recorded independent draw, rank and strictly prior moments.
         per_id={}
         for i,s in enumerate(self.ids):
-            controller=credit02.Credit(512,128,12)
+            controller=credit02.Credit(512,self.quota,12)
             for u in range(n):
                 for l,packed in enumerate(arrays["requests"][i,u]):
                     source=arrays["signals"][i,u,l]
@@ -126,7 +128,7 @@ def controller(book,optimize=None):
             # This class validates each registered interval and every actual request below.
             self.rule="online02"
             self.tt=t
-            self.private_quota=t.full((pool.s,),128,dtype=t.long,device=pool.device)
+            self.private_quota=t.full((pool.s,),getattr(book,"quota",128),dtype=t.long,device=pool.device)
             self.solver.private_order=budget27.private_order
             if optimize is not None:
                 optimize(self)

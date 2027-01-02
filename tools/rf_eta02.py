@@ -36,6 +36,8 @@ def clocks(base):
 
 def family(name,j):
     k=j["kind"]
+    if "fixed_quota" in j:
+        return k,j["fixed_quota"],j.get("mapping","selected")
     if k=="fleet":
         return k,j["updates"],j["mode"]
     if k=="effect":
@@ -74,6 +76,14 @@ def pending_exit(base,registration,live):
 
 def rate(name,j,history,latest):
     k=j["kind"]
+    if "fixed_quota" in j:
+        # Extra requests go to the scalar tail unless the exact wider route wins both orders.
+        scale=(20.+80.*j["fixed_quota"]/512.)/40.
+        samples=latest["arena02"].get((k,"direct",None))
+        reference=median(samples) if samples else (44. if k=="pilot" else history["signal"]*1.10)
+        return reference*scale
+    if name=="width02" and k=="replay":
+        return 35.
     if k=="fleet":
         # Six separate workloads. Never assume that packing has already saved time.
         n=j["updates"]
