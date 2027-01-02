@@ -19,6 +19,7 @@ HISTORY={"B0":("single27","B0"),"B1":("anchor27","B1"),"V24":("dense27","V24"),
          "signal":("anchor30","signal"),"periodic":("full27","periodic"),
          "rowcone":("replay29","rowcone"),"official42":("stack28","stack42"),
          "dynamic":("layout28","constant-dynamic")}
+CONDITIONAL={"second02","repeat02","challengers02","system02","alone02","verifyb02"}
 
 
 def clocks(base):
@@ -78,11 +79,15 @@ def rate(name,j,history,latest):
         observed=latest["lean02"].get(("judge",))
         return (median(observed) if observed else history["judge"])+3.
     if k=="train":
+        if name=="challengers02" and j.get("config")=="fixed":
+            return history["rowcone"]+5.
         if name.startswith("fixed"):
             return history.get(j["config"],{"high":3100.,"low":1000.}.get(j["config"],1700.))+5.
         if j.get("layout") in ("waves","dynamic"):
             return history["dynamic"]*1.12
         base=history["signal"]
+        if name in ("challengers02","system02"):
+            return 1.30*base
         if name=="lean02":
             return base
         if name.startswith("twin") or name in ("price02","repack02"):
@@ -134,7 +139,8 @@ def estimate(base,now=None):
                 r=read(d/"receipts"/(key+".json"))
                 measured[name][family(name,reg["jobs"][key])].append(r["seconds"])
         raw[name]=(reg,states)
-    def simulation(factor,conditional):
+    second_started=raw.get("second02",({},{}))[1].get("admit",{}).get("state")
+    def simulation(factor,conditional,extended):
         finish={}
         for name in names:
             reg,states=raw[name]
@@ -145,6 +151,10 @@ def estimate(base,now=None):
                 width=reg["cpu_capacity"]
             if reports[name]["terminal"]:
                 finish[name]=0
+                continue
+            if name in CONDITIONAL and (second_started=="negative" or
+                                        (not extended and second_started!="done")):
+                finish[name]=finish.get(upstream,0.)
                 continue
             duration={}
             for key,j in reg["jobs"].items():
@@ -167,18 +177,21 @@ def estimate(base,now=None):
                         times[k]={"state":"waiting"}
             finish[name]=eta.simulate(reg["order"],reg["jobs"],times,duration,width,finish.get(upstream,0.),now)
         return finish
-    scenarios={"faster":simulation(.85,False),"no_conditional":simulation(1.,False),
-               "all_planned":simulation(1.,True),"slower":simulation(1.22,True)}
+    scenarios={"faster":simulation(.85,False,False),"no_conditional":simulation(1.,False,False),
+               "main":simulation(1.,True,False),"all_planned":simulation(1.,True,True),
+               "slower":simulation(1.22,True,True)}
     for k,r in reports.items():
         r["finish"]={q:r["terminal"] or eta.fmt(now+v[k]) for q,v in scenarios.items()}
         r["observed_seconds"]={"/".join(map(str,f)):dict(n=len(x),median=round(median(x),3))
                                for f,x in measured[k].items() if x}
     return dict(as_of=eta.fmt(now),historical_seconds=references,registrations=reports,
+                conditional_decision=second_started,conditional=sorted(set(names)&CONDITIONAL),
                 jobs=sum(r["tasks"] for r in reports.values()),forecast_end={
                     q:eta.fmt(now+max(v.values())) for q,v in scenarios.items()},
                 note="Beijing time. A scheduling scenario, not a confidence interval or a deadline. "
                      "Nominal compute assumes successful gates, no lost hosts or transfer stalls. "
-                     "The fast scenario omits optional guard full runs. Upload completion is separate.")
+                     "The fast scenario omits optional guard runs. Main excludes the second block unless admitted. "
+                     "All planned includes that conditional block unless declined. Upload completion is separate.")
 
 
 if __name__=="__main__":

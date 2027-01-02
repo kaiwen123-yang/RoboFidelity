@@ -56,7 +56,7 @@ def qualified(reference,x):
                 falls_over=max(0,actual["fall"]-q["fall"]),confirmed_gap=max(0,reference["n"]-x["n"]))
 
 
-def source_report(base,name,h):
+def source_report(base,name,h,block=1):
     d=base/name
     reg=read(d/"registration.json")
     end=read(d/"lanes-complete.json")
@@ -78,7 +78,7 @@ def source_report(base,name,h):
             out[full_key]=dict(available=False,reason=end["states"][terminal])
             continue
         tr,r=receipt(key),receipt(terminal)
-        check(tr["eligible"] and tr["work"]==WORK and j["seeds"]==list(v3.NEW[1]),"same workload")
+        check(tr["eligible"] and tr["work"]==WORK and j["seeds"]==list(v3.NEW[block]),"same workload")
         if j["kind"]=="v3":
             z=d/"runs"/key/"identities.json"
             check(sha(z)==tr["index"],"V3 index")
@@ -161,15 +161,15 @@ def ratio(ref,row,clock):
     return a/b if a is not None and b is not None and b>0 else None
 
 
-def totals(rows):
+def totals(rows,baseline=BASELINE,reference_methods=FIXED,simple_methods=SIMPLE,contrasts=PRIMARY):
     """Withhold all quality-matched ratios if any required V3 layout, workload or confirmation is absent."""
     values={k:v for k,v in rows.items() if v["available"]}
-    missing=[k for k in BASELINE if k not in values]
+    missing=[k for k in baseline if k not in values]
     report=dict(complete_baselines=False,missing=missing,formal_speedup=None,
                 scope="One fresh development cohort. Fastest observed fixed control is not a frozen B2.")
     if missing:
         return report
-    b0,b1,wide=[values[k] for k in BASELINE]
+    b0,b1,wide=[values[k] for k in baseline]
     matched=all(r["accepted"] and r["initial"]==b1["initial"] and r["work"]==WORK and
                 r["proof"]["aligned_rows"]==b1["proof"]["aligned_rows"] for r in (b0,b1,wide))
     report["matched_inputs_and_V3"]=matched
@@ -177,7 +177,7 @@ def totals(rows):
     report["quality"]=verdict
     report["unavailable"]=[k for k in rows if k not in values]
     report["comparisons"]={}
-    for a,c in PRIMARY:
+    for a,c in contrasts:
         if a not in values or c not in values:
             continue
         x,y=values[a],values[c]
@@ -190,7 +190,7 @@ def totals(rows):
                 return [[100*r["by_id"][s][i]/n for s in sorted(r["by_id"])]]
             out[name]=review.summary(scaled(y),scaled(x))
         report["comparisons"][a+"-vs-"+c]=out
-    if not matched or not all(verdict[k]["ok"] for k in BASELINE):
+    if not matched or not all(verdict[k]["ok"] for k in baseline):
         return report
     report["complete_baselines"]=True
     report["screens"]={}
@@ -198,8 +198,9 @@ def totals(rows):
         def best(methods):
             valid=[k for k in methods if k in values and verdict[k]["ok"] and values[k][clock] is not None]
             return min(valid,key=lambda k:values[k][clock]) if valid else None
-        fixed=best(FIXED)
-        simple=best((*FIXED,*SIMPLE))
+        fixed=best(reference_methods)
+        simple=best((*reference_methods,*simple_methods))
+        check(fixed is not None and simple is not None,"missing eligible benchmark")
         table={}
         for k,r in values.items():
             if not verdict[k]["ok"]:
