@@ -24,7 +24,7 @@
 - 按首组总表决定第二新组 2738201–2738224。bwide02 的 CPU 准入要等 recount02，GPU 还必须等 pipeline02。依次 bwide02 → bshare02 → bbench02 → btest02 → bsolo02。beval02 独立复查第二组，禁止合并第一组训练时间。未获准时读 admit 的原因，不能当作计算故障。
 - [六个任务共用设备](fleet02.md)单独要求 pipeline02 和 bsolo02 均已到终态，实际对照也要完整。fleet02 → fleetlong02。先验六种布局，两序均达到相同轨迹与费用条件后才有新的 64 轮和 512 轮，不把同一组种子重复计为独立起点。
 - [精算总量](dose02.md)按 fleetlong02 → width02 → medium02 → half02 接续。先核原求解分工与新范围，再测相同 24 个起点和四种规则的 192、256 名额。trade02 同步核对 recount02 与这两批各自的终态。它不改变第一组的选择与后续复验。
-- 原生 CPU 六路 cross02 → shadow02，八路 dog02 → dogpair02，六路 hand02 → fingerpair02。每条线在其上游完整结束后才接手。[一次真实更新的分配收益](fork02.md)以相同机型、独立身份分组。cross02 终态后另用两路低优先级 CPU 运行 fork02。shadow02 结束后由 forkb02 接它的六路。两组使用不同身份，三种年龄按身份分别统计。两路与六路结束后分别接 [G1 前馈验证](support02.md) support02、supportb02，不抢占其他主计算。film02 单独做原权重回放。它使用结项证据，不需要等待显卡。crossfilm02 另用低优先级 CPU 重演 cross02 原生任务的已签收场景。
+- 原生 CPU 六路 cross02 → shadow02，八路 dog02 → dogpair02，六路 hand02 → fingerpair02。每条线在其上游完整结束后才接手。[一次真实更新的分配收益](fork02.md)以相同机型、独立身份分组。cross02 终态后另用两路低优先级 CPU 运行 fork02。shadow02 结束后由 forkb02 接它的六路。两组使用不同身份，三种年龄按身份分别统计。两路与六路结束后分别接 [G1 前馈验证](support02.md) support02、supportb02，不抢占其他主计算。supportb02 的六路再接 [span02 连续精算](span02.md)。film02 单独做原权重回放。它使用结项证据，不需要等待显卡。crossfilm02 另用低优先级 CPU 重演 cross02 原生任务的已签收场景。
 - 旧 verdict02、second02、repeat02、challengers02、system02、alone02、verifyb02 **均已在首个节点执行前撤下**。旧总表在读取第一份已通过的结果时会缺少函数引用。[逐项替换证明](../data/review02/superseded.json)与[测试](../tests/test_registry02.py)核对新旧计划，允许变更目录名和相应指纹。保留原程序和计划，不启动旧入口，不把替换项重复计入执行数。
 
 ## D54 一次性只读检查
