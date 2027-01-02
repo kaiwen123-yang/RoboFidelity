@@ -1,5 +1,7 @@
 # RoboFidelity 接手约定
 
+**1 月 2 日结项复查**　[研究目标](RESEARCH.md) · [完整复核与后续建议](logs/daily/2027-01-02.md) · [末三批逐身份数据](data/review02/observed.json)。guard30、joint30、grade30 和 bridge30 查终态。两阶段和末段预警的首次成本分列，4.0 完整参照与混合求解分开。原批已结束，同质量十倍仍未通过。后续建议未派发。
+
 **1 月 1 日复查**　[研究目标](RESEARCH.md) · [当日核验](logs/daily/2027-01-01.md) · [逐身份证据](data/review01/observed.json)。区分 anchor30 全员末段精算和 guard30 按退化预警保护。前者比较 signal、full64 和 random64，后者另核对同人数随机子集和首次标定成本。固定名额的连续学习看 seatdog28 与 hand30 完整结果。保留原队列和质量门。
 
 **12 月 31 日下午复查**　[研究目标](RESEARCH.md) · [当日进展](logs/daily/2026-12-31.md) · [逐策略对照](data/review31/afternoon.json)。protect29 的 both 在动态分配上短时加算并换位。核对同一起点的 watch29/control。固定 128 候选的末段全精算仍以 anchor30 的 signal 与 full64 为准，另查 random64。原队列不变。
