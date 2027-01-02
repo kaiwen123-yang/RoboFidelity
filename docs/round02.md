@@ -1,6 +1,6 @@
 # 原版开发接手指南
 
-[核心结论与下一步](assessment02.md) · [研究目标](../RESEARCH.md) · [P1–P7 与证据范围](review02.md) · [原始问题和测量设计](online02.md) · [登记表](registry26.md) · [最新实测及时间](../logs/daily/README.md) · [存储与恢复](storage02.md)
+[核心结论与下一步](assessment02.md) · [研究目标](../RESEARCH.md) · [P1–P7 与证据范围](review02.md) · [原始问题和测量设计](online02.md) · [登记表](registry26.md) · [最新实测及时间](../logs/daily/README.md) · [1 月 3 日现场](../logs/daily/2027-01-03.md) · [存储与恢复](storage02.md)
 
 这轮先回答一个问题。相同任务、相同起点数和训练预算下，能否用更少的整卡时间，交齐至少同样多、同样可靠的策略。Go2 主试验用 24 份从头训练、连续两次通过、交六份和末轮整组质量。G1、Franka、LEAP Hand 分别检验机型差异，保留各自的任务、行为和风险定义。不允许合并四种任务的分数。
 

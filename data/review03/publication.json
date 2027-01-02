@@ -1,0 +1,74 @@
+{
+  "asset_columns": [
+    "id",
+    "bytes",
+    "sha256"
+  ],
+  "assets": {
+    "cross-policy02.mp4": [
+      990081875,
+      2382567,
+      "456802d6ed40034c9e8e0135799b7b5d956ce4050d2aef0c7fa73c8aeb962ee6"
+    ],
+    "cross02-6257538d7618.zip": [
+      990007150,
+      544427592,
+      "b04368bfdbffd627ab05b5a76d521838ee633406dcf25983aa00b7e4f832c221"
+    ],
+    "crossfilm02-5f96c9a16246.zip": [
+      990079423,
+      448111,
+      "2095249e76836696a311b4747cd26e4d70cc35893a6ac65b7f3d81b77052eefb"
+    ],
+    "film02-c2b0be3a43f6.zip": [
+      989562109,
+      2129631,
+      "57383bd64f2dc91fa5687320018665e9958c76b2c299e21a217be36c767931ba"
+    ],
+    "fork02-cbd4483ae0a2.zip": [
+      990405951,
+      78200507,
+      "73b04c400e7b966cc4471078698e1ded5057a308dcc65f8bd76f38867d084b95"
+    ],
+    "forkb02-6816897b4f93.zip": [
+      990572318,
+      78245317,
+      "8fcce2ad1d7cf11ede61938c8fef83a4618e14d093c32b8c017e85baf2424c68"
+    ],
+    "isolate02-60655e7cbc0c.zip": [
+      989251476,
+      114638813,
+      "2a5e0a6a01ebe995dea6c947a400a9b7a84f0b000263b34e8b5cd8d62c7b3726"
+    ],
+    "lean02-66292648a797.zip": [
+      990120023,
+      539519945,
+      "d29c931ccae31458c23f07443438b60804836edb7910ee9b3cb9a4754eda93c6"
+    ],
+    "policy-pairs02.mp4": [
+      989562940,
+      11647944,
+      "26bbec5246481a432b3bb99a6f82d9b092b8cb0fdc539b824276a76265e4e7d2"
+    ],
+    "preflight26-28-241d170bc9c6.zip": [
+      989202574,
+      6816366,
+      "1a7e65501b62cbbb8a712586385525f3813e412ab1ab8f857cfedee6f3406aa7"
+    ],
+    "shadow02-49f19135b39b.zip": [
+      990429233,
+      339219555,
+      "b57d81dbc8353ce850f0cbe435da26b57405bef0b9c83faefb6882f2c042fb3b"
+    ]
+  },
+  "at": "2027-01-03T00:05:29+08:00",
+  "body_sha256": "a0f123ebfd3b19275ffd9567c22353bf433169a1628689721b8aeca25af3ec85",
+  "bytes": 49318294696,
+  "earlier_releases_unchanged": 29,
+  "new_asset_bytes": 1717676348,
+  "release_id": 507523707,
+  "releases": 30,
+  "scope": "Compared release tags and every asset id, filename, size and digest. Archive recovery is audited separately.",
+  "tag": "rf-dev02-20270102",
+  "total_assets": 1618
+}

@@ -1,6 +1,6 @@
 # 已发布结果与原始路径的核验
 
-[起点账本](../data/review02/site.json) · [此前的发布与恢复](storage27.md) · [预检补发清单](../data/review02/supplement-plan.json) · [补发凭据](../data/review02/supplement.json) · [每日记录](../logs/daily/2027-01-02.md)
+[起点账本](../data/review02/site.json) · [跨日全仓发布核对](../data/review03/publication.json) · [当晚新增完整批次](../data/review02/confirmed-uploads.json) · [此前的发布与恢复](storage27.md) · [预检补发清单](../data/review02/supplement-plan.json) · [补发凭据](../data/review02/supplement.json) · [每日记录](../logs/daily/2027-01-02.md)
 
 本次的工作范围是本项目的原生仿真与学习材料。H 盘旧仓不动，D57 只读历史，D54 仅处理本项目中已有远端证明、已结束、不影响训练、评估及恢复的冗余字节。上传完成、训练通过与控制合格分开。
 
