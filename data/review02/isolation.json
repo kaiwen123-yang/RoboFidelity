@@ -1,0 +1,371 @@
+{
+  "actual": [
+    [
+      2,
+      1
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      12,
+      1
+    ],
+    [
+      18,
+      1
+    ],
+    [
+      20,
+      1
+    ],
+    [
+      21,
+      2
+    ],
+    [
+      23,
+      2
+    ],
+    [
+      24,
+      1
+    ],
+    [
+      25,
+      2
+    ],
+    [
+      29,
+      1
+    ],
+    [
+      30,
+      1
+    ],
+    [
+      31,
+      1
+    ]
+  ],
+  "first_update": null,
+  "publication": {
+    "bytes": 114638813,
+    "id": 989251476,
+    "members": "4bc44d11ea837a41cad4455a2cab04daabce90bffe3b1bf48c5da0a48c5a2b7e",
+    "name": "isolate02-60655e7cbc0c.zip",
+    "plan": "60655e7cbc0cf1a8218be562555b6975c0bf55445351343232b3b3cf6007b3e2",
+    "sha256": "2a5e0a6a01ebe995dea6c947a400a9b7a84f0b000263b34e8b5cd8d62c7b3726",
+    "tag": "rf-dev02-20270102",
+    "verification": {
+      "length": 8192,
+      "method": "github-sha256-and-byte-ranges",
+      "offsets": [
+        0,
+        57315310,
+        114630621
+      ]
+    },
+    "verified": "2027-01-02T19:20:46+08:00"
+  },
+  "result": {
+    "eligible": true,
+    "formal_speedup": null,
+    "note": "Rows in by_tier are replay requests and changed requests. Same input for each action, not a closed loop.",
+    "states": {
+      "compile": "done",
+      "plain42": "done",
+      "plain42repeat": "done",
+      "record": "done",
+      "rowcone40": "done",
+      "rowcone40repeat": "done",
+      "stock40": "done"
+    },
+    "tests": {
+      "plain42-plain42repeat": {
+        "accepted": true,
+        "by_tier": {
+          "coarse": [
+            21,
+            0
+          ],
+          "fine": [
+            0,
+            0
+          ]
+        },
+        "changed_seeds": [],
+        "common": 21,
+        "different": {},
+        "exact": true,
+        "first": null,
+        "inputs": "853e981fb918986b8d88439b06cd7e0bdd9a1b1eb4e253060cd3a312cbcacee1",
+        "iterations": true,
+        "mask": true,
+        "requests": true,
+        "total": 21
+      },
+      "plain42-rowcone40": {
+        "accepted": true,
+        "by_tier": {
+          "coarse": [
+            21,
+            21
+          ],
+          "fine": [
+            0,
+            0
+          ]
+        },
+        "changed_seeds": [
+          2319026,
+          2319027,
+          2319030,
+          2319032,
+          2319033,
+          2319034,
+          2319035,
+          2319037,
+          2319040,
+          2319041,
+          2319043,
+          2319044,
+          2319047
+        ],
+        "common": 21,
+        "different": {
+          "pos": {
+            "abs_max": 4.377216100692749e-08,
+            "rows": 21
+          },
+          "q": {
+            "abs_max": 1.6689300537109375e-06,
+            "rows": 21
+          },
+          "trace": {
+            "abs_max": 0.1110382080078125,
+            "rows": 21
+          },
+          "v": {
+            "abs_max": 0.0001786947250366211,
+            "rows": 21
+          },
+          "warm": {
+            "abs_max": 0.2224578857421875,
+            "rows": 21
+          },
+          "xy": {
+            "abs_max": 2.8274953365325928e-06,
+            "rows": 21
+          }
+        },
+        "exact": false,
+        "first": {
+          "action": 2,
+          "field": "q",
+          "seed": 2319030,
+          "world": 135
+        },
+        "inputs": "853e981fb918986b8d88439b06cd7e0bdd9a1b1eb4e253060cd3a312cbcacee1",
+        "iterations": true,
+        "mask": true,
+        "requests": true,
+        "total": 21
+      },
+      "plain42-stock40": {
+        "accepted": true,
+        "by_tier": {
+          "coarse": [
+            21,
+            21
+          ],
+          "fine": [
+            0,
+            0
+          ]
+        },
+        "changed_seeds": [
+          2319026,
+          2319027,
+          2319030,
+          2319032,
+          2319033,
+          2319034,
+          2319035,
+          2319037,
+          2319040,
+          2319041,
+          2319043,
+          2319044,
+          2319047
+        ],
+        "common": 21,
+        "different": {
+          "pos": {
+            "abs_max": 4.377216100692749e-08,
+            "rows": 21
+          },
+          "q": {
+            "abs_max": 1.6689300537109375e-06,
+            "rows": 21
+          },
+          "trace": {
+            "abs_max": 0.11102294921875,
+            "rows": 21
+          },
+          "v": {
+            "abs_max": 0.00017917156219482422,
+            "rows": 21
+          },
+          "warm": {
+            "abs_max": 0.28777313232421875,
+            "rows": 21
+          },
+          "xy": {
+            "abs_max": 2.8312206268310547e-06,
+            "rows": 21
+          }
+        },
+        "exact": false,
+        "first": {
+          "action": 2,
+          "field": "q",
+          "seed": 2319030,
+          "world": 135
+        },
+        "inputs": "853e981fb918986b8d88439b06cd7e0bdd9a1b1eb4e253060cd3a312cbcacee1",
+        "iterations": true,
+        "mask": true,
+        "requests": true,
+        "total": 21
+      },
+      "record-plain42": {
+        "accepted": true,
+        "by_tier": {
+          "coarse": [
+            21,
+            0
+          ],
+          "fine": [
+            0,
+            0
+          ]
+        },
+        "changed_seeds": [],
+        "common": 21,
+        "different": {},
+        "exact": true,
+        "first": null,
+        "inputs": "853e981fb918986b8d88439b06cd7e0bdd9a1b1eb4e253060cd3a312cbcacee1",
+        "iterations": true,
+        "mask": true,
+        "requests": true,
+        "total": 21
+      },
+      "rowcone40-rowcone40repeat": {
+        "accepted": true,
+        "by_tier": {
+          "coarse": [
+            21,
+            0
+          ],
+          "fine": [
+            0,
+            0
+          ]
+        },
+        "changed_seeds": [],
+        "common": 21,
+        "different": {},
+        "exact": true,
+        "first": null,
+        "inputs": "853e981fb918986b8d88439b06cd7e0bdd9a1b1eb4e253060cd3a312cbcacee1",
+        "iterations": true,
+        "mask": true,
+        "requests": true,
+        "total": 21
+      },
+      "stock40-rowcone40": {
+        "accepted": true,
+        "by_tier": {
+          "coarse": [
+            21,
+            21
+          ],
+          "fine": [
+            0,
+            0
+          ]
+        },
+        "changed_seeds": [
+          2319026,
+          2319027,
+          2319030,
+          2319032,
+          2319033,
+          2319034,
+          2319035,
+          2319037,
+          2319040,
+          2319041,
+          2319043,
+          2319044,
+          2319047
+        ],
+        "common": 21,
+        "different": {
+          "pos": {
+            "abs_max": 5.587935447692871e-09,
+            "rows": 12
+          },
+          "q": {
+            "abs_max": 1.7881393432617188e-07,
+            "rows": 21
+          },
+          "trace": {
+            "abs_max": 0.0194854736328125,
+            "rows": 21
+          },
+          "v": {
+            "abs_max": 5.4001808166503906e-05,
+            "rows": 21
+          },
+          "warm": {
+            "abs_max": 0.06531524658203125,
+            "rows": 21
+          },
+          "xy": {
+            "abs_max": 6.556510925292969e-07,
+            "rows": 21
+          }
+        },
+        "exact": false,
+        "first": {
+          "action": 2,
+          "field": "q",
+          "seed": 2319030,
+          "world": 135
+        },
+        "inputs": "853e981fb918986b8d88439b06cd7e0bdd9a1b1eb4e253060cd3a312cbcacee1",
+        "iterations": true,
+        "mask": true,
+        "requests": true,
+        "total": 21
+      }
+    }
+  },
+  "source": "5c9d5161731f249be666ebcce754c0817767a18c"
+}
