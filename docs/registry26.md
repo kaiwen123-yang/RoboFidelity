@@ -98,6 +98,7 @@
 | 84 [tempo02](online02.md) | 同一新区组每 8 拍重选，五种方案 | 67 | shared02 | 987964a | [00fdbcb98a09](../data/review02/tempo02.json) |
 | 85 [sign02](online02.md) | 反序方向与本档幅度消融 | 28 | tempo02 | 987964a | [eacb981e92dc](../data/review02/sign02.json) |
 | 86 [move02](online02.md) | 8 拍选择，固定波次与保存、移出、恢复 | 28 | sign02 | 987964a | [c251da230aa9](../data/review02/move02.json) |
+| 87 [compact02](online02.md) | 自研求解保护网格，三种规模核对与两序门控 | 40 | move02 | d128c7a | [ca24b05b5635](../data/review02/compact02.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 
