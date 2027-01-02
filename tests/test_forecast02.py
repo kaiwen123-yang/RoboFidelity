@@ -51,3 +51,18 @@ class ForecastSignal(unittest.TestCase):
                 self.assertEqual(sum(u[0] for u in v["strata"]),2304)
                 self.assertEqual(sum(u[1] for u in v["strata"]),v["success"])
                 self.assertEqual(sum(u[2] for u in v["strata"]),v["unsafe"])
+            q=f.read(root/"first-signal-1.json")[robot]["proxy"]
+            self.assertEqual(q["block"],1)
+            self.assertEqual(q["fit"],p["fit"])
+            self.assertEqual(q["source_plan"],p["source_plan"])
+            self.assertTrue(set(q["by_id"]).isdisjoint(p["by_id"]))
+            self.assertEqual(sorted(map(int,q["by_id"])),list(f.first.SEEDS[12:]))
+            self.assertEqual(q["results"]["all"]["unshrunk"]["identities_helped"],0)
+            for k in ("all","128","256","384","512"):
+                rows=[v[k] for v in q["by_id"].values()]
+                for arm,coef,within in (("unshrunk",1.,False),("within",1.,True),
+                                        ("scaled",p["fit"]["raw"],False),
+                                        ("scaled_within",p["fit"]["centered"],True)):
+                    delta=sum(f.improvement(row,coef,within) for row in rows)
+                    denom=sum(row["yc2" if within else "y2"] for row in rows)
+                    self.assertAlmostEqual(q["results"][k][arm]["ratio_to_zero_error"],1.-delta/denom)

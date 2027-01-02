@@ -1,0 +1,95 @@
+{
+  "cross02": {
+    "changed": [],
+    "ledger": {
+      "bytes": 544427592,
+      "id": 990007150,
+      "members": "85de93a48d1721e4df67134b2519a7d3fc1f8b3599ce7ab4b5c1eb58e7a89e00",
+      "name": "cross02-6257538d7618.zip",
+      "plan": "6257538d7618fe5fb2f3a59ab9d21b397fd8899e3451d6fb1c766a5ad82478f5",
+      "sha256": "b04368bfdbffd627ab05b5a76d521838ee633406dcf25983aa00b7e4f832c221",
+      "tag": "rf-dev02-20270102",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          272209700,
+          544419400
+        ]
+      },
+      "verified": "2027-01-02T22:07:31+08:00"
+    },
+    "missing": {},
+    "plan": "6257538d7618fe5fb2f3a59ab9d21b397fd8899e3451d6fb1c766a5ad82478f5",
+    "source": "389e023e480966b1e6b547cb02f3836361dfb80f",
+    "states": {
+      "done": 489
+    },
+    "terminal": "2027-01-02T22:05:46+08:00",
+    "verified_bytes": 617316285,
+    "verified_files": 4333
+  },
+  "film02": {
+    "changed": [],
+    "ledger": {
+      "bytes": 2129631,
+      "id": 989562109,
+      "members": "1d949455bc4cb1783869eb6ea3ab330523f4134451a0c77a5c820b551d3916eb",
+      "name": "film02-c2b0be3a43f6.zip",
+      "plan": "c2b0be3a43f61902b4db15acbe9d6ac5ea2d2d309a4e2e574d526cc7914bb1ec",
+      "sha256": "57383bd64f2dc91fa5687320018665e9958c76b2c299e21a217be36c767931ba",
+      "tag": "rf-dev02-20270102",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          1060719,
+          2121439
+        ]
+      },
+      "verified": "2027-01-02T20:29:26+08:00"
+    },
+    "missing": {},
+    "plan": "c2b0be3a43f61902b4db15acbe9d6ac5ea2d2d309a4e2e574d526cc7914bb1ec",
+    "source": "637b0784b3ac4d6ee1ddcc0ca12b5ef53687ed51",
+    "states": {
+      "done": 8
+    },
+    "terminal": "2027-01-02T20:28:58+08:00",
+    "verified_bytes": 2207559,
+    "verified_files": 41
+  },
+  "isolate02": {
+    "changed": [],
+    "ledger": {
+      "bytes": 114638813,
+      "id": 989251476,
+      "members": "4bc44d11ea837a41cad4455a2cab04daabce90bffe3b1bf48c5da0a48c5a2b7e",
+      "name": "isolate02-60655e7cbc0c.zip",
+      "plan": "60655e7cbc0cf1a8218be562555b6975c0bf55445351343232b3b3cf6007b3e2",
+      "sha256": "2a5e0a6a01ebe995dea6c947a400a9b7a84f0b000263b34e8b5cd8d62c7b3726",
+      "tag": "rf-dev02-20270102",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          57315310,
+          114630621
+        ]
+      },
+      "verified": "2027-01-02T19:20:46+08:00"
+    },
+    "missing": {},
+    "plan": "60655e7cbc0cf1a8218be562555b6975c0bf55445351343232b3b3cf6007b3e2",
+    "source": "5c9d5161731f249be666ebcce754c0817767a18c",
+    "states": {
+      "done": 8
+    },
+    "terminal": "2027-01-02T19:20:08+08:00",
+    "verified_bytes": 116031142,
+    "verified_files": 182
+  }
+}
