@@ -1,6 +1,6 @@
 # RoboFidelity 交接 · 接手时先查什么
 
-**1 月 2 日晚重新接手**　[研究目标](../RESEARCH.md) · [七阶段和反例](../docs/review02.md) · [实验设计](../docs/online02.md) · [登记](../docs/registry26.md) · [日志](../logs/daily/2027-01-02.md)。GPU 按 isolate02 → lean02 → roster02 → arena02 → shared02 → tempo02 → sign02 → move02 接续。CPU 同时跑 cross02、dog02、hand02。32 拍与 8 拍分别对同频随机，新旧身份分开。终态、实际交齐和发布分别核对。无日历截止。
+**1 月 2 日晚重新接手**　[研究目标](../RESEARCH.md) · [七阶段和反例](../docs/review02.md) · [实验设计](../docs/online02.md) · [登记](../docs/registry26.md) · [日志](../logs/daily/2027-01-02.md)。GPU 按 isolate02 → lean02 → roster02 → arena02 → shared02 → tempo02 → sign02 → move02 接续。CPU 同时跑 cross02、dog02、hand02。32 拍与 8 拍分别对同频随机，新旧身份分开。终态、实际交齐和发布分别核对。无日历截止。另核对自主求解保护网格的同输入检查与完整更新成本。
 
 **1 月 2 日结项复查**　[研究目标](../RESEARCH.md) · [完整复核与后续建议](../logs/daily/2027-01-02.md) · [末三批逐身份数据](../data/review02/observed.json)。guard30、joint30、grade30 和 bridge30 查终态。两阶段和末段预警的首次成本分列，4.0 完整参照与混合求解分开。原批已结束，同质量十倍仍未通过。后续建议未派发。
 
