@@ -7,6 +7,7 @@ import math
 from tools import rf_anchor02 as v3,rf_review27 as review, rf_wide_eval as evaluator
 from tools.rf_pool import read,check,write,sha
 from tools.rf_reconcile26 import STEPS,timeline,signature
+from tools.rf_drift29 import receipt as bound_receipt
 
 SOURCES=("roster02","arena02","shared02","tempo02","sign02","move02","compact02",
          "fixed02","single02","twin02","price02","repack02")
@@ -114,7 +115,10 @@ def source_report(base,name,h,block=1):
                 clocks[u,s]=value
             times.append(entry["returned"])
             raw.append(entry["raw"])
-            per_panel.extend([v3.fixed.normalized(v) for v in original["rows"]])
+            cases={(v["seed"],v["panel"]):v3.fixed.normalized(v) for v in original["rows"]}
+            check(set(cases)=={(s,q) for s in j["seeds"] for q in ("straight","lag30","now")},
+                  "unique raw cases")
+            per_panel.extend(cases[p] for p in sorted(cases))
         check(all(y>x for x,y in zip(times,times[1:])),"ordered exams")
         curve=timeline(records,clocks)
         hits=sorted(t for _,t in curve["confirmations"].values())
@@ -219,17 +223,29 @@ def measure(root,folder,j):
     if j["kind"]=="read":
         result=source_report(root.parent,j["batch"],j["fingerprint"])
     else:
-        check(j["kind"]=="summary","decision")
+        check(j["kind"]=="summary" and len(set(j["after"]))==len(SOURCES)
+              and set(j["after"])=={"read-"+s for s in SOURCES},"decision completeness")
+        plan=read(root/"plan.json")
+        check(plan["jobs"]["report"]==j,"final summary identity")
         states={k:read(root/f"state/{k}.json")["state"] for k in j["after"]}
+        check(all(v in ("done","negative","blocked","failed","skipped") for v in states.values()),
+              "unfinished inputs")
         rows={}
+        bound={}
         for key,v in states.items():
             if v!="done":
                 continue
-            report=receipt(root,key)
+            report=bound_receipt(root,key)
+            batch=key.removeprefix("read-")
+            source=plan["jobs"][key]
+            check(report["job"]==source and source["batch"]==batch and
+                  report["fp"]==source["fingerprint"] and all(
+                      k.startswith(batch+"/") for k in report["methods"]),"source binding")
             check(not rows.keys()&report["methods"].keys(),"duplicate")
             rows.update(report["methods"])
+            bound[batch]=sha(root/f"receipts/{key}.json")
         summary=totals(rows)
         result=dict(eligible=all(v=="done" for v in states.values()) and summary["complete_baselines"],
-                    states=states,summary=summary,all_methods=rows,formal_speedup=None)
+                    states=states,inputs=bound,summary=summary,all_methods=rows,formal_speedup=None)
     write(folder/"comparison.json",result)
     return result
