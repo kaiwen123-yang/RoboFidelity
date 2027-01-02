@@ -106,6 +106,8 @@
 | 92 [twin02](online02.md) | 同动作粗算探针，先通过不干扰长训的检查再驱动分配 | 67 | single02 | 190feab | [cea40fe6ec41](../data/review02/twin02.json) |
 | 93 [dogpair02](online02.md) | Go2 同状态 1 与 8 拍学习差，独立随机前缀核验 | 580 | dog02 | 7ba2df3 | [066257a354ca](../data/review02/dogpair02.json) |
 | 94 [fingerpair02](online02.md) | LEAP 手部配对 1 与 8 拍，单列代理与掉落 | 292 | hand02 | 7ba2df3 | [fd39c0911716](../data/review02/fingerpair02.json) |
+| 95 [price02](online02.md) | 等总量，三轮调配与同输入实测价格 | 70 | twin02 | a6b4fbd | [d5c9a029facb](../data/review02/price02.json) |
+| 96 [repack02](online02.md) | 实测价格同算法固定波次和动态恢复 | 29 | price02 | a6b4fbd | [f29bb8daa105](../data/review02/repack02.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 
