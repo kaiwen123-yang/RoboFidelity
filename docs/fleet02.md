@@ -2,6 +2,8 @@
 
 [研究目标](../RESEARCH.md) · [同名单三种布局](layouts02.md) · [私有状态与补位](../robofidelity/fleet02.py) · [筛选](../tools/rf_fleet02.py) · [有条件的完整实测](../tools/rf_fleetlong02.py) · [身份和图检查](../tests/test_fleet02.py)
 
+[筛选登记](../data/review02/fleet02.json) · [长期实测登记](../data/review02/fleetlong02.json) · [现场接手](round02.md)
+
 ## 为什么要测六路
 
 单个 24 份训练在显存上还有余量，而且在容量足够时，直接 24 份胜过动态 16 席。将不相干的训练进程同时塞进卡里会让单项计时难解释。这次用一个独占 GPU 的程序，直接比较六份工作按顺序做和一起做，所有布局都完成相同的计算。要看整体墙钟、各项完成时刻、换伙伴能否复现，以及共同评测会吃掉多少节时。

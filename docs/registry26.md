@@ -130,6 +130,8 @@
 | 114 [crossfilm02](online02.md) | G1 共同前馈和 Franka 同场景方向反转，原生重算与回放 | 2 | cross02 | 57333a6 | [5f96c9a16246](../data/review02/crossfilm02.json) |
 | 115 [support02](online02.md) | 原生 G1 学习与部署静力前馈交叉，第一组 | 74 | fork02 | 69566ec | [d1cc3040b74f](../data/review02/support02.json) |
 | 116 [supportb02](online02.md) | 原生 G1 训练与部署的第二组同条件重复 | 74 | forkb02 | 69566ec | [47b37be44a43](../data/review02/supportb02.json) |
+| 117 [fleet02](online02.md) | 六任务共享 24 至 144 席，同轨与 12、64 轮两序时间 | 23 | bsolo02 | 5a06f4f | [4cd0d28c22b5](../data/review02/fleet02.json) |
+| 118 [fleetlong02](online02.md) | 通过双序节时才做 144 份 512 轮和 48 次完整外评 | 58 | fleet02 | 5a06f4f | [4b4d0c7d81d5](../data/review02/fleetlong02.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 

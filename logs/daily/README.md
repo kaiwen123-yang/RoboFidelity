@@ -6,7 +6,7 @@
 
 | 工作日 | 主要工作 |
 |---|---|
-| [2027-01-02](2027-01-02.md) | [本轮接手与更正](../../docs/round02.md) · [交付与恢复](../../docs/storage02.md) · [原生预测和行为](../../docs/forecast02.md) · [三种布局](../../docs/layouts02.md) · [Go2](../../docs/cases02.md) · [G1 和 Franka 回放](../../docs/native-replays02.md) · [七阶段与历史](../../docs/review02.md) · [开发与新名单](../../docs/online02.md) · [末三批复算](../../data/review02/observed.json) · [干预交互](../../data/review02/paired.json) |
+| [2027-01-02](2027-01-02.md) | [本轮接手与更正](../../docs/round02.md) · [交付与恢复](../../docs/storage02.md) · [原生预测和行为](../../docs/forecast02.md) · [六任务共享](../../docs/fleet02.md) · [三种布局](../../docs/layouts02.md) · [Go2](../../docs/cases02.md) · [G1 和 Franka 回放](../../docs/native-replays02.md) · [七阶段与历史](../../docs/review02.md) · [开发与新名单](../../docs/online02.md) · [末三批复算](../../data/review02/observed.json) · [干预交互](../../data/review02/paired.json) |
 | [2027-01-01](2027-01-01.md) | [末段全精算、随机 128、四份低分策略和预警选择](../../data/review01/observed.json) · 手部与固定名额完整验证、容差及剩余估时 |
 | [2026-12-31](2026-12-31.md) | [下午动态保护与四份低分策略](../../data/review31/afternoon.json) · [4.0 完整复跑和等精算量随机对照](../../data/review31/observed.json) · 末段按收益选择、固定 128 的灵巧手与 D54 接续估时 |
 | [2026-12-30](2026-12-30.md) | [同人数随机比较](../../data/review30/pulses.json) · [发布读回](../../data/review30/calibration.json) · [旧末段保护上限与容差长训](../../data/review30/baseline.json) · [提前干预、分档求解和灵巧手](../../docs/guard30.md) |
