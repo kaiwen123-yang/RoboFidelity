@@ -36,6 +36,8 @@ def clocks(base):
 
 def family(name,j):
     k=j["kind"]
+    if k=="effect":
+        return k,j["robot"]
     if k=="matched":
         return k,j["mode"][-1]
     if name in ("cross02","shadow02"):
@@ -68,6 +70,9 @@ def pending_exit(base,registration,live):
 
 def rate(name,j,history,latest):
     k=j["kind"]
+    if k=="effect":
+        similar=latest["fork02"].get(family("fork02",j))
+        return median(similar) if similar else (220. if j["robot"]=="g1" else 75.)
     if k=="matched":
         prior=j["prior"]
         base=latest[prior].get(("branch",None))
@@ -184,7 +189,7 @@ def estimate(base,now=None):
                     h=key.split("-")[0][8:]
                     if states.get("gate-"+h,{}).get("state")!="done":
                         cost=0.
-                if j["kind"] in ("pilot","train","v3","judge","branch","matched","render","verify","measure","clock"):
+                if j["kind"] in ("pilot","train","v3","judge","branch","matched","render","verify","measure","clock","effect"):
                     cost*=factor
                 duration[key]=max(0.,cost)+(1.5 if cost>0. else 0.)
             times=states.copy()
