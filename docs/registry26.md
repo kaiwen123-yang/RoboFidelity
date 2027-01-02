@@ -91,6 +91,8 @@
 | 77 [lean02](online02.md) | 取消定价，直接 24、固定两波和动态 16 完整同轨检查 | 41 | isolate02 | 5c9d516 | [66292648a797](../data/review02/lean02.json) |
 | 78 [roster02](online02.md) | 新开发名单从头 V3 直接 24 份与八次 E12 | 10 | lean02 | 5c9d516 | [bbe8f79b13fd](../data/review02/roster02.json) |
 | 79 [cross02](online02.md) | G1 和 Franka 各两组新身份，分层随机观测及固定对照 | 489 | trigger27 | 389e023 | [6257538d7618](../data/review02/cross02.json) |
+| 80 [dog02](online02.md) | Go2 两起点固定 128，随机观测与有符号方向，独立原生判分 | 821 | seatdog28 | c197e70 | [da246e181c02](../data/review02/dog02.json) |
+| 81 [hand02](online02.md) | LEAP Hand 两年龄固定 128，验证掉落、转角和握持 | 413 | hand30 | c197e70 | [b4f719642ece](../data/review02/hand02.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 

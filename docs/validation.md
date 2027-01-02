@@ -1,6 +1,6 @@
 # 跨机器人与显卡验证设计
 
-**1 月 2 日晚重新接手**　[研究目标](../RESEARCH.md) · [七阶段和反例](../docs/review02.md) · [实验设计](../docs/online02.md) · [登记](../docs/registry26.md) · [日志](../logs/daily/2027-01-02.md)。GPU 按 isolate02 → lean02 → roster02 接续。回退首差见实测，去定价的全程同轨待核。CPU 的 cross02 已开始 G1 和 Franka 学习，Go2、LEAP 原生分支另行签发。每批读取自身终态和发布账。无日历截止，保留三项创新、同质量十倍探索和 B2 条件。
+**1 月 2 日晚重新接手**　[研究目标](../RESEARCH.md) · [七阶段和反例](../docs/review02.md) · [实验设计](../docs/online02.md) · [登记](../docs/registry26.md) · [日志](../logs/daily/2027-01-02.md)。GPU 按 isolate02 → lean02 → roster02 接续。相同输入的首轮差异落在粗算回退。CPU 的 cross02、dog02、hand02 分开验证四类机器人。按各自计划和终态接续，无日历截止。保留三项创新、同质量十倍探索和 B2 条件。
 
 **1 月 2 日结项复查**　[研究目标](../RESEARCH.md) · [完整复核与后续建议](../logs/daily/2027-01-02.md) · [末三批逐身份数据](../data/review02/observed.json)。guard30、joint30、grade30 和 bridge30 查终态。两阶段和末段预警的首次成本分列，4.0 完整参照与混合求解分开。原批已结束，同质量十倍仍未通过。后续建议未派发。
 
