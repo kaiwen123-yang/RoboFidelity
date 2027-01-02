@@ -170,7 +170,7 @@ def record(root, folder):
           scope="Post-hoc transitions. Exact native panels. Display geometry only. No delivery credit."))
 
 
-def scene(show, lib, robot, cam, opt, case, arrays):
+def scene(show, lib, robot, cam, opt, case, arrays, cases=CASES):
     """Only the display copy gets colors, visible joint connectors, and a force arrow."""
     import numpy as np
     show.vis.global_.offheight, show.vis.global_.offwidth = 462,736
@@ -203,7 +203,7 @@ def scene(show, lib, robot, cam, opt, case, arrays):
             color = (.38,.60,.73,1.)
         g.rgba[:] = color
     if robot == "g1":
-        failed = int(CASES[case][3])
+        failed = int(cases[case][3])
         end = arrays[f"c{case}_{failed}_q"][-1,:2] if case else arrays["c0_0_force"][22]
         axis = end/np.linalg.norm(end)
         center = .52 if case else .27
@@ -244,20 +244,24 @@ def overlays(mj, sc, m, d, robot, force):
             line(d.xpos[int(m.body_parentid[i])],d.xpos[i],.035)
 
 
-def render(folder, out, preview=False):
+def render(folder, out, preview=False, *, study=None):
     import mujoco as mj
     import numpy as np
     from PIL import Image, ImageDraw, ImageFont
     from robofidelity import cross22 as lib
     meta = read(folder/"cases.json")
     check(os.getenv("MUJOCO_GL") == "osmesa" and mj.__version__ == "4.2.0","CPU viewer")
-    check(meta["poses"] == sha(folder/"poses.npz") and meta["plan"] == PLAN and
-          meta["verified_cases"] == 384 and meta["fps"] == FPS and meta["freeze_frames"] == FREEZE,
+    cases=CASES if study is None else study["cases"]
+    source=PLAN if study is None else study["plan"]
+    verified=384 if study is None else study["verified"]
+    check(meta["poses"] == sha(folder/"poses.npz") and meta["plan"] == source and
+          len(cases)==len(meta["pairs"])==4 and meta["verified_cases"] == verified and
+          meta["fps"] == FPS and meta["freeze_frames"] == FREEZE,
           "published motion")
     out.mkdir(exist_ok=False,parents=True)
     with np.load(folder/"poses.npz",allow_pickle=False) as source:
         raw = {k:source[k] for k in source.files}
-    dest = out/"cross-control27.mp4"
+    dest = out/("cross-control27.mp4" if study is None else "cross-policy02.mp4")
     fonts = Path("/usr/share/fonts/truetype/dejavu")
     def style(name,size):
         return ImageFont.truetype(str(fonts/f"DejaVuSans{name}.ttf"),size)
@@ -268,7 +272,7 @@ def render(folder, out, preview=False):
     video = None
     if not preview:
         cmd=["ffmpeg","-nostdin","-loglevel","error","-f","rawvideo","-pix_fmt","rgb24","-s","1536x936",
-             "-r",str(FPS),"-i","pipe:0","-an","-c:v","libx264","-threads","2","-crf","17","-pix_fmt","yuv420p",
+             "-r",str(FPS),"-i","pipe:0","-an","-c:v","libx264","-threads","2" if study is None else "1","-crf","17","-pix_fmt","yuv420p",
              "-movflags","+faststart",str(dest)]
         video = subprocess.Popen(cmd,stdin=subprocess.PIPE)
     try:
@@ -276,11 +280,12 @@ def render(folder, out, preview=False):
             robot = g["robot"]
             g1 = robot == "g1"
             ticks = LENGTH[robot]
-            check((robot,g["panel"],g["index"],g["pair"][0]["passed"]) == CASES[case],"example")
+            check((robot,g["panel"],g["index"],g["pair"][0]["passed"]) == cases[case],"example")
+            check(g["seed"]==(SEED if study is None else study["seeds"][case]),"example seed")
             show = lib.model(robot,1)
             d = mj.MjData(show)
             cam,opt = mj.MjvCamera(),mj.MjvOption()
-            scene(show,lib,robot,cam,opt,case,raw)
+            scene(show,lib,robot,cam,opt,case,raw,cases)
             frames = sorted({24 if g1 else 4, ticks//2, ticks-1})
             with mj.Renderer(show,height=462,width=736) as renderer:
                 for i in (frames if preview else range(ticks)):
@@ -293,7 +298,7 @@ def render(folder, out, preview=False):
                     caption = (f"After a {g['strength']:.1f} N push" if g1 else
                                f"Grasp with a {g['strength']:.2f} mm axis offset")
                     text(24,43,caption,head)
-                    text(1036,17,f"SEED {SEED}   ·   NATIVE TEST 1 ms",mono,soft)
+                    text(1036,17,f"SEED {g['seed']}   ·   NATIVE TEST 1 ms",mono,soft)
                     text(1036,48,f"PANEL {g['panel']}    CASE {g['index']:02d}",mono)
                     for side,col in enumerate((left,right)):
                         x = 22+756*side
@@ -302,6 +307,8 @@ def render(folder, out, preview=False):
                         score = g["pair"][side]
                         failed = 0 <= score["first_failure"] <= i
                         title = ("Ankle feedback" if g1 else "Pickup script") if side==0 else "Exchange PPO  /  512"
+                        if study is not None:
+                            title=study["titles"][robot][side]
                         paint.rounded_rectangle((x,101,x+735,855),radius=12,fill="#132234")
                         paint.rectangle((x,106,x+6,163),fill=col)
                         text(x+20,117,title,body,col)
@@ -363,7 +370,7 @@ def render(folder, out, preview=False):
                     text(23,904,"Height is one condition. Passing requires a final streak of 10 good actions.",sub,soft)
                     text(1084,875,"CPU SIMULATION   ·   "+("END FRAME" if i==ticks-1 else "0.5x SPEED"),mono,soft)
                     text(1084,904,"Selected cases   /   display geometry",sub,soft)
-                    if i in frames:
+                    if i in frames and (preview or study is None):
                         page.save(out/f"case-{case}-{i}.png")
                     if video is not None:
                         pixels=page.tobytes()
