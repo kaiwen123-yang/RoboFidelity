@@ -87,6 +87,8 @@ def rate(name,j,history,latest):
             return 38.
         if k=="branch":
             return 695. if name=="dog02" else 505.
+    if name=="crossfilm02":
+        return 32. if k=="record" else 400.
     if name=="film02" and k=="render":
         return 1500.
     if k=="pilot":
