@@ -36,6 +36,8 @@ def clocks(base):
 
 def family(name,j):
     k=j["kind"]
+    if name=="span02" and k=="span":
+        return k,"measured" if j["meter"] is not None else "ordinary"
     if "fixed_quota" in j:
         return k,j["fixed_quota"],j.get("mapping","selected")
     if k=="fleet":
@@ -76,6 +78,14 @@ def pending_exit(base,registration,live):
 
 def rate(name,j,history,latest):
     k=j["kind"]
+    if name=="span02":
+        if k=="existing":
+            return 28.
+        if k=="check":
+            return 24.
+        if k=="span":
+            old=latest["cross02"].get(("train","panda","mixed"))
+            return (median(old) if old else 86.)+(16. if j["meter"] is not None else 6.)
     if "fixed_quota" in j:
         # Extra requests go to the scalar tail unless the exact wider route wins both orders.
         scale=(20.+80.*j["fixed_quota"]/512.)/40.
@@ -233,7 +243,7 @@ def estimate(base,now=None):
                         packed in ("negative","failed","blocked") or not measure_packed and packed!="done"):
                     cost=0.
                 if j["kind"] in ("pilot","train","v3","judge","branch","matched","render","verify",
-                                 "measure","clock","effect","g1","fleet"):
+                                 "measure","clock","effect","g1","fleet","span","existing"):
                     cost*=factor
                 duration[key]=max(0.,cost)+(1.5 if cost>0. else 0.)
             times=states.copy()
