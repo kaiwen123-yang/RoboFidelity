@@ -3,12 +3,27 @@ import json
 from pathlib import Path
 import io
 import tarfile
+import tempfile
 import unittest
 
-from tools import rf_recover02 as r
+from tools import rf_recover02 as r,rf_proof02 as ledger
 
 
 class TarEvidence(unittest.TestCase):
+    def test_every_affected_directory_is_reconstructed(self):
+        data=ledger.read(ledger.ROOT/"data/review02/p08-recovery.json")
+        observed=ledger.verify(data)
+        self.assertEqual(observed,data["counts"])
+        self.assertEqual(observed["assets"],157)
+        self.assertEqual((observed["recovered"],observed["kept"]),(1712,3965))
+        self.assertEqual(observed["archive_bytes"],10362275840)
+        self.assertEqual(observed["recovered_bytes"],10250836827)
+        self.assertEqual(observed["kept_bytes"],101691638)
+        self.assertEqual(len(observed["tags"]),5)
+        data["tasks"].pop(next(iter(data["tasks"])))
+        with self.assertRaises(ValueError):
+            ledger.verify(data)
+
     def test_prior_paths_and_nonoverlapping_scope(self):
         base=Path(__file__).resolve().parents[1]/"data"
         paths=json.loads((base/"review02/p08-paths.json").read_bytes())["tasks"]
@@ -71,3 +86,30 @@ class TarEvidence(unittest.TestCase):
         buf,name,spec,_=self.build("../unsafe")
         with self.assertRaises(ValueError):
             r.stream(name,spec,io.BytesIO(buf))
+
+    def test_directory_and_single_member_restore(self):
+        buf,key,record,rows=self.build()
+        now={"result.json":rows["result.json"]}
+        prior=[2,5,r.digest_index(rows),rows["result.json"][1]]
+        x=r.reconcile(key,record,r.stream(key,record,io.BytesIO(buf)),now,prior)
+        x.update(kept=now,retained_index_sha256=r.digest_index(now))
+        self.assertEqual(ledger.check_group(key,record,x,prior)["recovered_bytes"],3)
+        with self.assertRaises(ValueError):
+            ledger.check_group(key,record,{**x,"retained_index_sha256":"wrong"},prior)
+        with tempfile.TemporaryDirectory() as td:
+            parent=Path(td)
+            f=parent/"old.tar"
+            f.write_bytes(buf)
+            output=parent/"new.pt"
+            ledger.recover(key,"x.pt",record,x,f)
+            self.assertFalse(output.exists())
+            ledger.recover(key,"x.pt",record,x,f,output)
+            self.assertEqual(output.read_bytes(),b"abc")
+            with self.assertRaises(ValueError):
+                ledger.recover(key,"x.pt",record,x,f,output)
+            with self.assertRaises(ValueError):
+                ledger.recover(key,"../x.pt",record,x,f)
+            f.write_bytes(buf[:-1]+b"x")
+            with self.assertRaises(ValueError):
+                ledger.recover(key,"x.pt",record,x,f,parent/"bad.pt")
+            self.assertFalse((parent/"bad.pt").exists())

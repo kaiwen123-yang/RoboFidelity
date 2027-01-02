@@ -92,6 +92,37 @@
     "verified_bytes": 2207559,
     "verified_files": 41
   },
+  "fork02": {
+    "changed": [],
+    "ledger": {
+      "bytes": 78200507,
+      "id": 990405951,
+      "members": "dc51e9a133b3bd77b4a7655bff32ddfb16b18b7b60dd04c7536dbd0dd19762d8",
+      "name": "fork02-cbd4483ae0a2.zip",
+      "plan": "cbd4483ae0a27397c519fe0ad61b3a6fed292ecdb86b0819c9c772f44dd229e9",
+      "sha256": "73b04c400e7b966cc4471078698e1ded5057a308dcc65f8bd76f38867d084b95",
+      "tag": "rf-dev02-20270102",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          39096157,
+          78192315
+        ]
+      },
+      "verified": "2027-01-02T23:30:09+08:00"
+    },
+    "missing": {},
+    "plan": "cbd4483ae0a27397c519fe0ad61b3a6fed292ecdb86b0819c9c772f44dd229e9",
+    "source": "0002eb04f04eb48c9d7d617cb924a3f8e0b8f32b",
+    "states": {
+      "done": 81
+    },
+    "terminal": "2027-01-02T23:29:29+08:00",
+    "verified_bytes": 88332595,
+    "verified_files": 399
+  },
   "isolate02": {
     "changed": [],
     "ledger": {
@@ -153,5 +184,36 @@
     "terminal": "2027-01-02T22:29:36+08:00",
     "verified_bytes": 622759579,
     "verified_files": 1137
+  },
+  "shadow02": {
+    "changed": [],
+    "ledger": {
+      "bytes": 339219555,
+      "id": 990429233,
+      "members": "ec8f03466bdda8dca5858624df35fe39fae128de7f571022b95fd644ca4f9bd1",
+      "name": "shadow02-49f19135b39b.zip",
+      "plan": "49f19135b39b6d0e7035ceb38a93c16de80edd3dad6552ed68f00cb6bc6032db",
+      "sha256": "b57d81dbc8353ce850f0cbe435da26b57405bef0b9c83faefb6882f2c042fb3b",
+      "tag": "rf-dev02-20270102",
+      "verification": {
+        "length": 8192,
+        "method": "github-sha256-and-byte-ranges",
+        "offsets": [
+          0,
+          169605681,
+          339211363
+        ]
+      },
+      "verified": "2027-01-02T23:36:03+08:00"
+    },
+    "missing": {},
+    "plan": "49f19135b39b6d0e7035ceb38a93c16de80edd3dad6552ed68f00cb6bc6032db",
+    "source": "afd2a66070486350cdf75d6d8751c13eb39db53c",
+    "states": {
+      "done": 295
+    },
+    "terminal": "2027-01-02T23:34:02+08:00",
+    "verified_bytes": 389634105,
+    "verified_files": 2853
   }
 }

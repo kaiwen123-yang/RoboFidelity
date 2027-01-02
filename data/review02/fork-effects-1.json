@@ -1,0 +1,6756 @@
+{
+  "arms": {
+    "g1-256": {
+      "decisions": 48,
+      "equal_success_four": 29,
+      "groups": 1,
+      "identities": 12,
+      "metrics": {
+        "benefit/high/reward": {
+          "blocks": 1,
+          "candidate": 0.0021342664129209155,
+          "estimate": 0.0021342664129209155,
+          "identities": 12,
+          "interval95": [
+            -0.006040548471110966,
+            0.00942406287003015
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/high/risk": {
+          "blocks": 1,
+          "candidate": -0.02170138888888899,
+          "estimate": -0.02170138888888899,
+          "identities": 12,
+          "interval95": [
+            -0.08680555555555595,
+            0.04340277777777768
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/high/success": {
+          "blocks": 1,
+          "candidate": -0.0868055555555558,
+          "estimate": -0.0868055555555558,
+          "identities": 12,
+          "interval95": [
+            -0.19531250000000075,
+            0.02170138888888899
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/low/reward": {
+          "blocks": 1,
+          "candidate": 0.0012209113273353722,
+          "estimate": 0.0012209113273353722,
+          "identities": 12,
+          "interval95": [
+            -0.00480145003853738,
+            0.007213289104403183
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/low/risk": {
+          "blocks": 1,
+          "candidate": 0.04340277777777768,
+          "estimate": 0.04340277777777768,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.1085069444444442
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/low/success": {
+          "blocks": 1,
+          "candidate": -0.06510416666666667,
+          "estimate": -0.06510416666666667,
+          "identities": 12,
+          "interval95": [
+            -0.17361111111111116,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/opposite/reward": {
+          "blocks": 1,
+          "candidate": 0.0028542408512715056,
+          "estimate": 0.0028542408512715056,
+          "identities": 12,
+          "interval95": [
+            -0.0026042239326521835,
+            0.008660693673624232
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/opposite/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/opposite/success": {
+          "blocks": 1,
+          "candidate": 0.02170138888888899,
+          "estimate": 0.02170138888888899,
+          "identities": 12,
+          "interval95": [
+            -0.04340277777777798,
+            0.08680555555555595
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/physical/reward": {
+          "blocks": 1,
+          "candidate": 0.0013476457032896387,
+          "estimate": 0.0013476457032896387,
+          "identities": 12,
+          "interval95": [
+            -0.0064931007412538135,
+            0.010878236860862821
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/physical/risk": {
+          "blocks": 1,
+          "candidate": -1.4802973661668753e-16,
+          "estimate": -1.4802973661668753e-16,
+          "identities": 12,
+          "interval95": [
+            -0.06510416666666696,
+            0.06510416666666652
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/physical/success": {
+          "blocks": 1,
+          "candidate": -0.1736111111111113,
+          "estimate": -0.1736111111111113,
+          "identities": 12,
+          "interval95": [
+            -0.3038194444444448,
+            -0.06510416666666652
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/signed_bin/reward": {
+          "blocks": 1,
+          "candidate": 0.006318963236278563,
+          "estimate": 0.006318963236278563,
+          "identities": 12,
+          "interval95": [
+            -0.0011155427019653365,
+            0.015272463050978116
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/signed_bin/risk": {
+          "blocks": 1,
+          "candidate": -0.02170138888888899,
+          "estimate": -0.02170138888888899,
+          "identities": 12,
+          "interval95": [
+            -0.06510416666666696,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/signed_bin/success": {
+          "blocks": 1,
+          "candidate": -0.02170138888888869,
+          "estimate": -0.02170138888888869,
+          "identities": 12,
+          "interval95": [
+            -0.13020833333333348,
+            0.08680555555555595
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/action_noise": {
+          "blocks": 1,
+          "candidate": -0.00037917085615193826,
+          "estimate": -0.00037917085615193826,
+          "identities": 12,
+          "interval95": [
+            -0.0010940462928354026,
+            3.3233438418292134e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/interaction": {
+          "blocks": 1,
+          "candidate": 0.001026636452124674,
+          "estimate": 0.001026636452124674,
+          "identities": 12,
+          "interval95": [
+            0.00018188410264508543,
+            0.0024310494954702384
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/repeatable": {
+          "blocks": 1,
+          "candidate": 8.91369104771431e-05,
+          "estimate": 8.91369104771431e-05,
+          "identities": 12,
+          "interval95": [
+            -4.344871484729155e-05,
+            0.0002614285327071304
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/shuffle": {
+          "blocks": 1,
+          "candidate": -9.667131709886063e-05,
+          "estimate": -9.667131709886063e-05,
+          "identities": 12,
+          "interval95": [
+            -0.0004615242689732251,
+            0.00020764796982733916
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/total": {
+          "blocks": 1,
+          "candidate": 0.0006399311893510181,
+          "estimate": 0.0006399311893510181,
+          "identities": 12,
+          "interval95": [
+            0.00017818436980346244,
+            0.0012447227753353348
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/action_noise": {
+          "blocks": 1,
+          "candidate": -0.016954210069444368,
+          "estimate": -0.016954210069444368,
+          "identities": 12,
+          "interval95": [
+            -0.06781684027777747,
+            0.016954210069444368
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/interaction": {
+          "blocks": 1,
+          "candidate": 0.0692296911168979,
+          "estimate": 0.0692296911168979,
+          "identities": 12,
+          "interval95": [
+            0.00423855251736115,
+            0.16671639901620294
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/repeatable": {
+          "blocks": 1,
+          "candidate": 0.005651403356481456,
+          "estimate": 0.005651403356481456,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.016954210069444368
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/shuffle": {
+          "blocks": 1,
+          "candidate": -0.016954210069444368,
+          "estimate": -0.016954210069444368,
+          "identities": 12,
+          "interval95": [
+            -0.045211226851851645,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/total": {
+          "blocks": 1,
+          "candidate": 0.040972674334490616,
+          "estimate": 0.040972674334490616,
+          "identities": 12,
+          "interval95": [
+            0.0084771050347223,
+            0.08053249782986076
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/action_noise": {
+          "blocks": 1,
+          "candidate": -0.02543131510416684,
+          "estimate": -0.02543131510416684,
+          "identities": 12,
+          "interval95": [
+            -0.101725260416667,
+            0.025431315104166508
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/interaction": {
+          "blocks": 1,
+          "candidate": 0.10031240957754668,
+          "estimate": 0.10031240957754668,
+          "identities": 12,
+          "interval95": [
+            0.012715657552083447,
+            0.24724889684606577
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/repeatable": {
+          "blocks": 1,
+          "candidate": 0.005651403356481553,
+          "estimate": 0.005651403356481553,
+          "identities": 12,
+          "interval95": [
+            -0.014128508391203656,
+            0.02825701678240755
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/shuffle": {
+          "blocks": 1,
+          "candidate": 0.01412850839120377,
+          "estimate": 0.01412850839120377,
+          "identities": 12,
+          "interval95": [
+            -0.03673412181712981,
+            0.05933973524305585
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/total": {
+          "blocks": 1,
+          "candidate": 0.09466100622106516,
+          "estimate": 0.09466100622106516,
+          "identities": 12,
+          "interval95": [
+            0.039559823495370496,
+            0.1596521448206025
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/actor_error": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/reward": {
+          "blocks": 1,
+          "candidate": 105.00913538080123,
+          "estimate": 105.00913538080123,
+          "identities": 12,
+          "interval95": [
+            104.46586136529223,
+            105.42078593814124
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/risk": {
+          "blocks": 1,
+          "candidate": 39.34461805555556,
+          "estimate": 39.34461805555556,
+          "identities": 12,
+          "interval95": [
+            38.259548611111114,
+            40.73350694444444
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/success": {
+          "blocks": 1,
+          "candidate": 58.702256944444436,
+          "estimate": 58.702256944444436,
+          "identities": 12,
+          "interval95": [
+            56.98784722222222,
+            60.026041666666664
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/actor_error": {
+          "blocks": 1,
+          "candidate": 2.5535328277961003e-05,
+          "estimate": 2.5535328277961003e-05,
+          "identities": 12,
+          "interval95": [
+            1.198435609212611e-05,
+            4.195210981252919e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/reward": {
+          "blocks": 1,
+          "candidate": 105.00822202571563,
+          "estimate": 105.00822202571563,
+          "identities": 12,
+          "interval95": [
+            104.45988378754507,
+            105.4224980257555
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/risk": {
+          "blocks": 1,
+          "candidate": 39.40972222222222,
+          "estimate": 39.40972222222222,
+          "identities": 12,
+          "interval95": [
+            38.36805555555555,
+            40.79861111111111
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/success": {
+          "blocks": 1,
+          "candidate": 58.72395833333334,
+          "estimate": 58.72395833333334,
+          "identities": 12,
+          "interval95": [
+            57.03125,
+            60.04774305555555
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/actor_error": {
+          "blocks": 1,
+          "candidate": 1.8060417370948657e-05,
+          "estimate": 1.8060417370948657e-05,
+          "identities": 12,
+          "interval95": [
+            7.88440483501131e-06,
+            3.2279165556606775e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/reward": {
+          "blocks": 1,
+          "candidate": 105.00834876009158,
+          "estimate": 105.00834876009158,
+          "identities": 12,
+          "interval95": [
+            104.46891098436383,
+            105.41685152627115
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/risk": {
+          "blocks": 1,
+          "candidate": 39.36631944444445,
+          "estimate": 39.36631944444445,
+          "identities": 12,
+          "interval95": [
+            38.32465277777778,
+            40.73350694444445
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/success": {
+          "blocks": 1,
+          "candidate": 58.615451388888886,
+          "estimate": 58.615451388888886,
+          "identities": 12,
+          "interval95": [
+            56.85763888888889,
+            59.96093749999999
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/actor_error": {
+          "blocks": 1,
+          "candidate": 2.1074457749947137e-05,
+          "estimate": 2.1074457749947137e-05,
+          "identities": 12,
+          "interval95": [
+            6.789551356024177e-06,
+            3.876966511071414e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/reward": {
+          "blocks": 1,
+          "candidate": 105.01576430640286,
+          "estimate": 105.01576430640286,
+          "identities": 12,
+          "interval95": [
+            104.46287645526851,
+            105.43580301767214
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/risk": {
+          "blocks": 1,
+          "candidate": 39.322916666666664,
+          "estimate": 39.322916666666664,
+          "identities": 12,
+          "interval95": [
+            38.19444444444444,
+            40.755208333333336
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/success": {
+          "blocks": 1,
+          "candidate": 58.810763888888886,
+          "estimate": 58.810763888888886,
+          "identities": 12,
+          "interval95": [
+            57.096354166666664,
+            60.15625000000001
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/actor_error": {
+          "blocks": 1,
+          "candidate": 2.4518610509182865e-05,
+          "estimate": 2.4518610509182865e-05,
+          "identities": 12,
+          "interval95": [
+            1.109041749491013e-05,
+            4.064448958490035e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/reward": {
+          "blocks": 1,
+          "candidate": 105.0086612606214,
+          "estimate": 105.0086612606214,
+          "identities": 12,
+          "interval95": [
+            104.46199089570177,
+            105.42149293110188
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/risk": {
+          "blocks": 1,
+          "candidate": 39.388020833333336,
+          "estimate": 39.388020833333336,
+          "identities": 12,
+          "interval95": [
+            38.32465277777778,
+            40.79861111111111
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/success": {
+          "blocks": 1,
+          "candidate": 58.723958333333336,
+          "estimate": 58.723958333333336,
+          "identities": 12,
+          "interval95": [
+            57.03125000000001,
+            60.04774305555554
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/actor_error": {
+          "blocks": 1,
+          "candidate": 1.2996673718761271e-05,
+          "estimate": 1.2996673718761271e-05,
+          "identities": 12,
+          "interval95": [
+            3.8956591435048e-06,
+            2.5874943866146686e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/reward": {
+          "blocks": 1,
+          "candidate": 105.00985535523957,
+          "estimate": 105.00985535523957,
+          "identities": 12,
+          "interval95": [
+            104.45955721599363,
+            105.42535469172935
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/risk": {
+          "blocks": 1,
+          "candidate": 39.36631944444444,
+          "estimate": 39.36631944444444,
+          "identities": 12,
+          "interval95": [
+            38.28070746527777,
+            40.79861111111111
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/success": {
+          "blocks": 1,
+          "candidate": 58.810763888888886,
+          "estimate": 58.810763888888886,
+          "identities": 12,
+          "interval95": [
+            57.09635416666668,
+            60.15624999999999
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/actor_error": {
+          "blocks": 1,
+          "candidate": 2.034475756190171e-05,
+          "estimate": 2.034475756190171e-05,
+          "identities": 12,
+          "interval95": [
+            6.7874761954361245e-06,
+            3.748992179424829e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/reward": {
+          "blocks": 1,
+          "candidate": 105.00700111438833,
+          "estimate": 105.00700111438833,
+          "identities": 12,
+          "interval95": [
+            104.45879245589798,
+            105.42150563747727
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/risk": {
+          "blocks": 1,
+          "candidate": 39.36631944444444,
+          "estimate": 39.36631944444444,
+          "identities": 12,
+          "interval95": [
+            38.28070746527777,
+            40.79861111111111
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/success": {
+          "blocks": 1,
+          "candidate": 58.7890625,
+          "estimate": 58.7890625,
+          "identities": 12,
+          "interval95": [
+            57.096354166666664,
+            60.11284722222223
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/both_new": {
+          "blocks": 1,
+          "candidate": 0.027126736111111605,
+          "estimate": 0.027126736111111605,
+          "identities": 12,
+          "interval95": [
+            -0.10850694444444331,
+            0.15190972222222307
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/new_noise": {
+          "blocks": 1,
+          "candidate": 0.005425347222222617,
+          "estimate": 0.005425347222222617,
+          "identities": 12,
+          "interval95": [
+            -0.11949327256944452,
+            0.13020833333333393
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/new_order": {
+          "blocks": 1,
+          "candidate": 0.005425347222222321,
+          "estimate": 0.005425347222222321,
+          "identities": 12,
+          "interval95": [
+            -0.10308159722222232,
+            0.1085069444444442
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/same": {
+          "blocks": 1,
+          "candidate": 0.005425347222222321,
+          "estimate": 0.005425347222222321,
+          "identities": 12,
+          "interval95": [
+            -0.10308159722222232,
+            0.1085069444444442
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/tied": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/both_new": {
+          "blocks": 1,
+          "candidate": 0.007233796296296354,
+          "estimate": 0.007233796296296354,
+          "identities": 12,
+          "interval95": [
+            -2.9605947323337506e-16,
+            0.0217013888888893
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/new_noise": {
+          "blocks": 1,
+          "candidate": 0.01808449074074081,
+          "estimate": 0.01808449074074081,
+          "identities": 12,
+          "interval95": [
+            -1.850371707708594e-17,
+            0.04340277777777799
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/new_order": {
+          "blocks": 1,
+          "candidate": -0.003616898148148072,
+          "estimate": -0.003616898148148072,
+          "identities": 12,
+          "interval95": [
+            -0.010850694444444198,
+            1.4802973661668753e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/same": {
+          "blocks": 1,
+          "candidate": 7.401486830834377e-17,
+          "estimate": 7.401486830834377e-17,
+          "identities": 12,
+          "interval95": [
+            -3.1456319031046104e-16,
+            4.625929269271486e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/tied": {
+          "blocks": 1,
+          "candidate": 0.8958333333333334,
+          "estimate": 0.8958333333333334,
+          "identities": 12,
+          "interval95": [
+            0.8229166666666666,
+            0.9583333333333334
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/both_new": {
+          "blocks": 1,
+          "candidate": 0.002337756256259501,
+          "estimate": 0.002337756256259501,
+          "identities": 12,
+          "interval95": [
+            -0.0030172792315090215,
+            0.00875299051145198
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/new_noise": {
+          "blocks": 1,
+          "candidate": -0.0004973523318788272,
+          "estimate": -0.0004973523318788272,
+          "identities": 12,
+          "interval95": [
+            -0.006998605669168286,
+            0.007399946502925781
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/new_order": {
+          "blocks": 1,
+          "candidate": -0.006460390571092785,
+          "estimate": -0.006460390571092785,
+          "identities": 12,
+          "interval95": [
+            -0.02007189667784058,
+            0.003965964057067999
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/same": {
+          "blocks": 1,
+          "candidate": 0.02326250159078036,
+          "estimate": 0.02326250159078036,
+          "identities": 12,
+          "interval95": [
+            0.01269384597997291,
+            0.03567259882628477
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/tied": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/both_new": {
+          "blocks": 1,
+          "candidate": 0.005425347222222765,
+          "estimate": 0.005425347222222765,
+          "identities": 12,
+          "interval95": [
+            -0.05425347222222188,
+            0.0759548611111116
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/new_noise": {
+          "blocks": 1,
+          "candidate": 0.005425347222222617,
+          "estimate": 0.005425347222222617,
+          "identities": 12,
+          "interval95": [
+            -0.09765624999999971,
+            0.11935763888888884
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/new_order": {
+          "blocks": 1,
+          "candidate": -0.08138020833333333,
+          "estimate": -0.08138020833333333,
+          "identities": 12,
+          "interval95": [
+            -0.22243923611111086,
+            0.03255208333333363
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/same": {
+          "blocks": 1,
+          "candidate": 0.11393229166666725,
+          "estimate": 0.11393229166666725,
+          "identities": 12,
+          "interval95": [
+            -0.04340277777777798,
+            0.28211805555555697
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/tied": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/both_new": {
+          "blocks": 1,
+          "candidate": -0.039785879629629615,
+          "estimate": -0.039785879629629615,
+          "identities": 12,
+          "interval95": [
+            -0.0849971064814814,
+            -1.4802973661668753e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/new_noise": {
+          "blocks": 1,
+          "candidate": 0.005425347222222173,
+          "estimate": 0.005425347222222173,
+          "identities": 12,
+          "interval95": [
+            -0.06872106481481488,
+            0.06329571759259241
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/new_order": {
+          "blocks": 1,
+          "candidate": 0.05063657407407388,
+          "estimate": 0.05063657407407388,
+          "identities": 12,
+          "interval95": [
+            -0.010850694444444716,
+            0.14286747685185164
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/same": {
+          "blocks": 1,
+          "candidate": -0.07414641203703691,
+          "estimate": -0.07414641203703691,
+          "identities": 12,
+          "interval95": [
+            -0.17722800925925908,
+            0.005425347222222173
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/tied": {
+          "blocks": 1,
+          "candidate": 0.7916666666666666,
+          "estimate": 0.7916666666666666,
+          "identities": 12,
+          "interval95": [
+            0.6458333333333334,
+            0.9166666666666666
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/both_new": {
+          "blocks": 1,
+          "candidate": 0.014467592592592634,
+          "estimate": 0.014467592592592634,
+          "identities": 12,
+          "interval95": [
+            -2.220446049250313e-16,
+            0.043402777777777866
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/new_noise": {
+          "blocks": 1,
+          "candidate": -0.023509837962962837,
+          "estimate": -0.023509837962962837,
+          "identities": 12,
+          "interval95": [
+            -0.05787037037037002,
+            3.3306690738754696e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/new_order": {
+          "blocks": 1,
+          "candidate": -0.027126736111110977,
+          "estimate": -0.027126736111110977,
+          "identities": 12,
+          "interval95": [
+            -0.13020833333333307,
+            0.04882812500000011
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/same": {
+          "blocks": 1,
+          "candidate": 0.10308159722222217,
+          "estimate": 0.10308159722222217,
+          "identities": 12,
+          "interval95": [
+            0.016276041666666814,
+            0.20616319444444406
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/tied": {
+          "blocks": 1,
+          "candidate": 0.9166666666666666,
+          "estimate": 0.9166666666666666,
+          "identities": 12,
+          "interval95": [
+            0.8125,
+            1.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/both_new": {
+          "blocks": 1,
+          "candidate": 0.01085069444444485,
+          "estimate": 0.01085069444444485,
+          "identities": 12,
+          "interval95": [
+            -0.03797743055555508,
+            0.06510416666666692
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/new_noise": {
+          "blocks": 1,
+          "candidate": 0.057870370370370905,
+          "estimate": 0.057870370370370905,
+          "identities": 12,
+          "interval95": [
+            -0.027126736111111157,
+            0.17180266203703856
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/new_order": {
+          "blocks": 1,
+          "candidate": -0.05787037037037026,
+          "estimate": -0.05787037037037026,
+          "identities": 12,
+          "interval95": [
+            -0.19169560185185197,
+            0.028935185185186032
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/same": {
+          "blocks": 1,
+          "candidate": 0.2224392361111119,
+          "estimate": 0.2224392361111119,
+          "identities": 12,
+          "interval95": [
+            0.09765625000000029,
+            0.36349826388889106
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/tied": {
+          "blocks": 1,
+          "candidate": 0.7916666666666666,
+          "estimate": 0.7916666666666666,
+          "identities": 12,
+          "interval95": [
+            0.6458333333333334,
+            0.9166666666666666
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        }
+      },
+      "tied_first": 38
+    },
+    "g1-448": {
+      "decisions": 48,
+      "equal_success_four": 31,
+      "groups": 1,
+      "identities": 12,
+      "metrics": {
+        "benefit/high/reward": {
+          "blocks": 1,
+          "candidate": -0.0023992814951473798,
+          "estimate": -0.0023992814951473798,
+          "identities": 12,
+          "interval95": [
+            -0.0140435650737762,
+            0.007731829366337822
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/high/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            -0.06510416666666652,
+            0.06510416666666652
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/high/success": {
+          "blocks": 1,
+          "candidate": 0.02170138888888899,
+          "estimate": 0.02170138888888899,
+          "identities": 12,
+          "interval95": [
+            -0.06510416666666652,
+            0.10850694444444464
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/low/reward": {
+          "blocks": 1,
+          "candidate": -0.0044408573044686745,
+          "estimate": -0.0044408573044686745,
+          "identities": 12,
+          "interval95": [
+            -0.011619573759122067,
+            0.0028645877519400233
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/low/risk": {
+          "blocks": 1,
+          "candidate": 0.02170138888888884,
+          "estimate": 0.02170138888888884,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.06510416666666652
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/low/success": {
+          "blocks": 1,
+          "candidate": 0.021701388888889134,
+          "estimate": 0.021701388888889134,
+          "identities": 12,
+          "interval95": [
+            -0.1302083333333326,
+            0.15190972222222246
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/opposite/reward": {
+          "blocks": 1,
+          "candidate": -0.00613557464546588,
+          "estimate": -0.00613557464546588,
+          "identities": 12,
+          "interval95": [
+            -0.020097119775085666,
+            0.005669198609476213
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/opposite/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            -0.06510416666666652,
+            0.06510416666666652
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/opposite/success": {
+          "blocks": 1,
+          "candidate": -0.06510416666666637,
+          "estimate": -0.06510416666666637,
+          "identities": 12,
+          "interval95": [
+            -0.17361111111111072,
+            0.04340277777777798
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/physical/reward": {
+          "blocks": 1,
+          "candidate": -0.008975616345800871,
+          "estimate": -0.008975616345800871,
+          "identities": 12,
+          "interval95": [
+            -0.016233005188402726,
+            -0.0022825240157526715
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/physical/risk": {
+          "blocks": 1,
+          "candidate": 0.02170138888888884,
+          "estimate": 0.02170138888888884,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.06510416666666652
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/physical/success": {
+          "blocks": 1,
+          "candidate": -0.06510416666666652,
+          "estimate": -0.06510416666666652,
+          "identities": 12,
+          "interval95": [
+            -0.17361111111111072,
+            0.04340277777777768
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/signed_bin/reward": {
+          "blocks": 1,
+          "candidate": -0.0030820965766903776,
+          "estimate": -0.0030820965766903776,
+          "identities": 12,
+          "interval95": [
+            -0.014950994950618439,
+            0.007018378852971314
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/signed_bin/risk": {
+          "blocks": 1,
+          "candidate": 0.02170138888888884,
+          "estimate": 0.02170138888888884,
+          "identities": 12,
+          "interval95": [
+            -0.08680555555555536,
+            0.13020833333333304
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/signed_bin/success": {
+          "blocks": 1,
+          "candidate": -0.02170138888888869,
+          "estimate": -0.02170138888888869,
+          "identities": 12,
+          "interval95": [
+            -0.10850694444444405,
+            0.06510416666666667
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/action_noise": {
+          "blocks": 1,
+          "candidate": -0.00024952605496173896,
+          "estimate": -0.00024952605496173896,
+          "identities": 12,
+          "interval95": [
+            -0.0008776733905663467,
+            0.00019655365121335204
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/interaction": {
+          "blocks": 1,
+          "candidate": 0.0011709908225907238,
+          "estimate": 0.0011709908225907238,
+          "identities": 12,
+          "interval95": [
+            0.0004592495921977145,
+            0.002278410918199773
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/repeatable": {
+          "blocks": 1,
+          "candidate": 7.052859066049279e-05,
+          "estimate": 7.052859066049279e-05,
+          "identities": 12,
+          "interval95": [
+            -3.625996332849413e-05,
+            0.00019534606914598115
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/shuffle": {
+          "blocks": 1,
+          "candidate": -0.00011347269826431716,
+          "estimate": -0.00011347269826431716,
+          "identities": 12,
+          "interval95": [
+            -0.00022390099255121585,
+            -6.894489499807057e-06
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/total": {
+          "blocks": 1,
+          "candidate": 0.0008785206600251606,
+          "estimate": 0.0008785206600251606,
+          "identities": 12,
+          "interval95": [
+            0.00044092572542447705,
+            0.0014157360064819796
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/action_noise": {
+          "blocks": 1,
+          "candidate": -0.005651403356481457,
+          "estimate": -0.005651403356481457,
+          "identities": 12,
+          "interval95": [
+            -0.025431315104166557,
+            0.008477105034722182
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/interaction": {
+          "blocks": 1,
+          "candidate": 0.039559823495370246,
+          "estimate": 0.039559823495370246,
+          "identities": 12,
+          "interval95": [
+            0.012715657552083334,
+            0.07488109447337936
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/repeatable": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/shuffle": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/total": {
+          "blocks": 1,
+          "candidate": 0.03390842013888879,
+          "estimate": 0.03390842013888879,
+          "identities": 12,
+          "interval95": [
+            0.012715657552083334,
+            0.055101182725694316
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/action_noise": {
+          "blocks": 1,
+          "candidate": 0.05086263020833323,
+          "estimate": 0.05086263020833323,
+          "identities": 12,
+          "interval95": [
+            -0.002825701678240729,
+            0.12150517216435135
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/interaction": {
+          "blocks": 1,
+          "candidate": 0.05933973524305542,
+          "estimate": 0.05933973524305542,
+          "identities": 12,
+          "interval95": [
+            0.016954210069444368,
+            0.12009232132523108
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/repeatable": {
+          "blocks": 1,
+          "candidate": -0.03390842013888887,
+          "estimate": -0.03390842013888887,
+          "identities": 12,
+          "interval95": [
+            -0.0791196469907406,
+            0.0028257016782406324
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/shuffle": {
+          "blocks": 1,
+          "candidate": 0.014128508391203748,
+          "estimate": 0.014128508391203748,
+          "identities": 12,
+          "interval95": [
+            -0.022605613425925708,
+            0.04521122685185194
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/total": {
+          "blocks": 1,
+          "candidate": 0.09042245370370354,
+          "estimate": 0.09042245370370354,
+          "identities": 12,
+          "interval95": [
+            0.040972674334490665,
+            0.14269793475115713
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/actor_error": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/reward": {
+          "blocks": 1,
+          "candidate": 104.71973766759037,
+          "estimate": 104.71973766759037,
+          "identities": 12,
+          "interval95": [
+            103.99735793834553,
+            105.28140818054477
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/risk": {
+          "blocks": 1,
+          "candidate": 40.104166666666664,
+          "estimate": 40.104166666666664,
+          "identities": 12,
+          "interval95": [
+            38.49826388888889,
+            42.05729166666667
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/success": {
+          "blocks": 1,
+          "candidate": 58.203125,
+          "estimate": 58.203125,
+          "identities": 12,
+          "interval95": [
+            56.11979166666668,
+            60.04774305555555
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/actor_error": {
+          "blocks": 1,
+          "candidate": 1.3867686864210365e-05,
+          "estimate": 1.3867686864210365e-05,
+          "identities": 12,
+          "interval95": [
+            4.039859665664306e-06,
+            3.0485817144086513e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/reward": {
+          "blocks": 1,
+          "candidate": 104.71769609178108,
+          "estimate": 104.71769609178108,
+          "identities": 12,
+          "interval95": [
+            103.98931389243032,
+            105.28058910562348
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/risk": {
+          "blocks": 1,
+          "candidate": 40.12586805555556,
+          "estimate": 40.12586805555556,
+          "identities": 12,
+          "interval95": [
+            38.51996527777778,
+            42.10069444444445
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/success": {
+          "blocks": 1,
+          "candidate": 58.20312499999999,
+          "estimate": 58.20312499999999,
+          "identities": 12,
+          "interval95": [
+            56.09809027777778,
+            60.026041666666664
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/actor_error": {
+          "blocks": 1,
+          "candidate": 6.084785185888935e-06,
+          "estimate": 6.084785185888935e-06,
+          "identities": 12,
+          "interval95": [
+            3.2198306915350382e-06,
+            9.483163868775043e-06
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/reward": {
+          "blocks": 1,
+          "candidate": 104.71316133273973,
+          "estimate": 104.71316133273973,
+          "identities": 12,
+          "interval95": [
+            103.98698919513782,
+            105.27551070903945
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/risk": {
+          "blocks": 1,
+          "candidate": 40.12586805555556,
+          "estimate": 40.12586805555556,
+          "identities": 12,
+          "interval95": [
+            38.51996527777778,
+            42.10069444444445
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/success": {
+          "blocks": 1,
+          "candidate": 58.11631944444445,
+          "estimate": 58.11631944444445,
+          "identities": 12,
+          "interval95": [
+            56.05468750000001,
+            59.91753472222222
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/actor_error": {
+          "blocks": 1,
+          "candidate": 1.2638944808404261e-05,
+          "estimate": 1.2638944808404261e-05,
+          "identities": 12,
+          "interval95": [
+            3.3331737429667724e-06,
+            2.8050060695149123e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/reward": {
+          "blocks": 1,
+          "candidate": 104.72704989090562,
+          "estimate": 104.72704989090562,
+          "identities": 12,
+          "interval95": [
+            103.9969821057386,
+            105.2930899642925
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/risk": {
+          "blocks": 1,
+          "candidate": 40.06076388888889,
+          "estimate": 40.06076388888889,
+          "identities": 12,
+          "interval95": [
+            38.454861111111114,
+            42.03613281249995
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/success": {
+          "blocks": 1,
+          "candidate": 58.203125,
+          "estimate": 58.203125,
+          "identities": 12,
+          "interval95": [
+            56.076388888888886,
+            60.09114583333332
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/actor_error": {
+          "blocks": 1,
+          "candidate": 1.0855226689528987e-05,
+          "estimate": 1.0855226689528987e-05,
+          "identities": 12,
+          "interval95": [
+            1.9507942501381643e-06,
+            2.720671018055847e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/reward": {
+          "blocks": 1,
+          "candidate": 104.71024772938755,
+          "estimate": 104.71024772938755,
+          "identities": 12,
+          "interval95": [
+            103.98310561476067,
+            105.27115032850868
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/risk": {
+          "blocks": 1,
+          "candidate": 40.169270833333336,
+          "estimate": 40.169270833333336,
+          "identities": 12,
+          "interval95": [
+            38.60677083333333,
+            42.122395833333336
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/success": {
+          "blocks": 1,
+          "candidate": 58.11631944444445,
+          "estimate": 58.11631944444445,
+          "identities": 12,
+          "interval95": [
+            56.01128472222222,
+            59.982638888888886
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/actor_error": {
+          "blocks": 1,
+          "candidate": 1.2436925858664632e-05,
+          "estimate": 1.2436925858664632e-05,
+          "identities": 12,
+          "interval95": [
+            2.8852965255721137e-06,
+            2.8696094712426684e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/reward": {
+          "blocks": 1,
+          "candidate": 104.71600137444005,
+          "estimate": 104.71600137444005,
+          "identities": 12,
+          "interval95": [
+            103.98832833425455,
+            105.27612094223085
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/risk": {
+          "blocks": 1,
+          "candidate": 40.104166666666664,
+          "estimate": 40.104166666666664,
+          "identities": 12,
+          "interval95": [
+            38.51996527777778,
+            42.05729166666667
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/success": {
+          "blocks": 1,
+          "candidate": 58.11631944444445,
+          "estimate": 58.11631944444445,
+          "identities": 12,
+          "interval95": [
+            56.032986111111114,
+            59.93923611111111
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/actor_error": {
+          "blocks": 1,
+          "candidate": 1.1091780376553314e-05,
+          "estimate": 1.1091780376553314e-05,
+          "identities": 12,
+          "interval95": [
+            2.550334499673167e-06,
+            2.639637830656516e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/reward": {
+          "blocks": 1,
+          "candidate": 104.72213694908554,
+          "estimate": 104.72213694908554,
+          "identities": 12,
+          "interval95": [
+            103.99609128573081,
+            105.28773834687762
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/risk": {
+          "blocks": 1,
+          "candidate": 40.10416666666667,
+          "estimate": 40.10416666666667,
+          "identities": 12,
+          "interval95": [
+            38.49826388888889,
+            42.100694444444436
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/success": {
+          "blocks": 1,
+          "candidate": 58.18142361111111,
+          "estimate": 58.18142361111111,
+          "identities": 12,
+          "interval95": [
+            56.0546875,
+            60.06944444444443
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/both_new": {
+          "blocks": 1,
+          "candidate": -0.08680555555555551,
+          "estimate": -0.08680555555555551,
+          "identities": 12,
+          "interval95": [
+            -0.1953124999999991,
+            0.01085069444444405
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/new_noise": {
+          "blocks": 1,
+          "candidate": -0.08680555555555551,
+          "estimate": -0.08680555555555551,
+          "identities": 12,
+          "interval95": [
+            -0.1953124999999991,
+            0.01085069444444405
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/new_order": {
+          "blocks": 1,
+          "candidate": 0.02170138888888869,
+          "estimate": 0.02170138888888869,
+          "identities": 12,
+          "interval95": [
+            -0.0759548611111116,
+            0.14105902777777754
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/same": {
+          "blocks": 1,
+          "candidate": -1.4802973661668753e-16,
+          "estimate": -1.4802973661668753e-16,
+          "identities": 12,
+          "interval95": [
+            -0.08680555555555595,
+            0.11393229166666681
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/tied": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/both_new": {
+          "blocks": 1,
+          "candidate": -0.02531828703703699,
+          "estimate": -0.02531828703703699,
+          "identities": 12,
+          "interval95": [
+            -0.06510416666666591,
+            1.295260195396016e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/new_noise": {
+          "blocks": 1,
+          "candidate": -0.010850694444444383,
+          "estimate": -0.010850694444444383,
+          "identities": 12,
+          "interval95": [
+            -0.03255208333333307,
+            1.295260195396016e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/new_order": {
+          "blocks": 1,
+          "candidate": 7.401486830834377e-17,
+          "estimate": 7.401486830834377e-17,
+          "identities": 12,
+          "interval95": [
+            -3.7007434154171886e-16,
+            4.996003610813204e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/same": {
+          "blocks": 1,
+          "candidate": 0.009042245370370456,
+          "estimate": 0.009042245370370456,
+          "identities": 12,
+          "interval95": [
+            3.700743415417188e-17,
+            0.027126736111110994
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/tied": {
+          "blocks": 1,
+          "candidate": 0.9583333333333334,
+          "estimate": 0.9583333333333334,
+          "identities": 12,
+          "interval95": [
+            0.90625,
+            1.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/both_new": {
+          "blocks": 1,
+          "candidate": 0.0032607141054346775,
+          "estimate": 0.0032607141054346775,
+          "identities": 12,
+          "interval95": [
+            -0.0065329375780289675,
+            0.014923343489255654
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/new_noise": {
+          "blocks": 1,
+          "candidate": -0.005181595890057326,
+          "estimate": -0.005181595890057326,
+          "identities": 12,
+          "interval95": [
+            -0.01586629473604211,
+            0.004471548781216754
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/new_order": {
+          "blocks": 1,
+          "candidate": 0.0012764419532495335,
+          "estimate": 0.0012764419532495335,
+          "identities": 12,
+          "interval95": [
+            -0.010858363099397087,
+            0.012441302375455624
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/same": {
+          "blocks": 1,
+          "candidate": 0.02644817634589221,
+          "estimate": 0.02644817634589221,
+          "identities": 12,
+          "interval95": [
+            0.019648373965174923,
+            0.033509630094178205
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/tied": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/both_new": {
+          "blocks": 1,
+          "candidate": -0.06510416666666667,
+          "estimate": -0.06510416666666667,
+          "identities": 12,
+          "interval95": [
+            -0.18446180555555447,
+            0.04340277777777649
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/new_noise": {
+          "blocks": 1,
+          "candidate": -0.043402777777777825,
+          "estimate": -0.043402777777777825,
+          "identities": 12,
+          "interval95": [
+            -0.10850694444444346,
+            0.0054253472222217285
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/new_order": {
+          "blocks": 1,
+          "candidate": 0.1085069444444442,
+          "estimate": 0.1085069444444442,
+          "identities": 12,
+          "interval95": [
+            0.04340277777777738,
+            0.1736111111111122
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/same": {
+          "blocks": 1,
+          "candidate": 0.1302083333333329,
+          "estimate": 0.1302083333333329,
+          "identities": 12,
+          "interval95": [
+            0.04882812499999926,
+            0.22786458333333304
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/tied": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/both_new": {
+          "blocks": 1,
+          "candidate": 0.023509837962963326,
+          "estimate": 0.023509837962963326,
+          "identities": 12,
+          "interval95": [
+            3.3306690738754696e-16,
+            0.059678819444444864
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/new_noise": {
+          "blocks": 1,
+          "candidate": 0.016276041666667036,
+          "estimate": 0.016276041666667036,
+          "identities": 12,
+          "interval95": [
+            -0.010850694444444198,
+            0.05425347222222258
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/new_order": {
+          "blocks": 1,
+          "candidate": -0.014467592592592152,
+          "estimate": -0.014467592592592152,
+          "identities": 12,
+          "interval95": [
+            -0.03978587962962884,
+            0.0036168981481484353
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/same": {
+          "blocks": 1,
+          "candidate": -0.030743634259258818,
+          "estimate": -0.030743634259258818,
+          "identities": 12,
+          "interval95": [
+            -0.07780852141203617,
+            0.0018084490740741064
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/tied": {
+          "blocks": 1,
+          "candidate": 0.9166666666666666,
+          "estimate": 0.9166666666666666,
+          "identities": 12,
+          "interval95": [
+            0.8125,
+            1.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/both_new": {
+          "blocks": 1,
+          "candidate": -4.070817756958907e-16,
+          "estimate": -4.070817756958907e-16,
+          "identities": 12,
+          "interval95": [
+            -7.771561172376096e-16,
+            -1.1102230246251565e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/new_noise": {
+          "blocks": 1,
+          "candidate": -4.070817756958907e-16,
+          "estimate": -4.070817756958907e-16,
+          "identities": 12,
+          "interval95": [
+            -7.771561172376096e-16,
+            -1.1102230246251565e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/new_order": {
+          "blocks": 1,
+          "candidate": -0.014467592592592967,
+          "estimate": -0.014467592592592967,
+          "identities": 12,
+          "interval95": [
+            -0.06510416666666674,
+            0.0217013888888881
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/same": {
+          "blocks": 1,
+          "candidate": 0.07595486111111056,
+          "estimate": 0.07595486111111056,
+          "identities": 12,
+          "interval95": [
+            0.02170138888888884,
+            0.1356336805555546
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/tied": {
+          "blocks": 1,
+          "candidate": 0.9375,
+          "estimate": 0.9375,
+          "identities": 12,
+          "interval95": [
+            0.875,
+            1.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/both_new": {
+          "blocks": 1,
+          "candidate": -0.07052951388888891,
+          "estimate": -0.07052951388888891,
+          "identities": 12,
+          "interval95": [
+            -0.1663773148148139,
+            0.001808449074073552
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/new_noise": {
+          "blocks": 1,
+          "candidate": -0.04521122685185186,
+          "estimate": -0.04521122685185186,
+          "identities": 12,
+          "interval95": [
+            -0.10127314814814814,
+            -2.590520390792032e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/new_order": {
+          "blocks": 1,
+          "candidate": 0.04521122685185167,
+          "estimate": 0.04521122685185167,
+          "identities": 12,
+          "interval95": [
+            -0.003616898148148398,
+            0.10669849537037031
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/same": {
+          "blocks": 1,
+          "candidate": 0.17361111111111086,
+          "estimate": 0.17361111111111086,
+          "identities": 12,
+          "interval95": [
+            0.07595486111111072,
+            0.2821180555555558
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/tied": {
+          "blocks": 1,
+          "candidate": 0.9166666666666666,
+          "estimate": 0.9166666666666666,
+          "identities": 12,
+          "interval95": [
+            0.8125,
+            1.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        }
+      },
+      "tied_first": 44
+    },
+    "g1-64": {
+      "decisions": 48,
+      "equal_success_four": 42,
+      "groups": 1,
+      "identities": 12,
+      "metrics": {
+        "benefit/high/reward": {
+          "blocks": 1,
+          "candidate": -0.0004613726503330066,
+          "estimate": -0.0004613726503330066,
+          "identities": 12,
+          "interval95": [
+            -0.008222029813462501,
+            0.008245444380572946
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/high/risk": {
+          "blocks": 1,
+          "candidate": -0.02170138888888884,
+          "estimate": -0.02170138888888884,
+          "identities": 12,
+          "interval95": [
+            -0.06510416666666652,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/high/success": {
+          "blocks": 1,
+          "candidate": -0.13020833333333334,
+          "estimate": -0.13020833333333334,
+          "identities": 12,
+          "interval95": [
+            -0.26041666666666696,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/low/reward": {
+          "blocks": 1,
+          "candidate": -0.0017044954001909456,
+          "estimate": -0.0017044954001909456,
+          "identities": 12,
+          "interval95": [
+            -0.0081606879726892,
+            0.0036845865349004786
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/low/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/low/success": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            -0.06510416666666652,
+            0.06510416666666652
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/opposite/reward": {
+          "blocks": 1,
+          "candidate": -0.0023296814825819467,
+          "estimate": -0.0023296814825819467,
+          "identities": 12,
+          "interval95": [
+            -0.008162924668027512,
+            0.0030774840360702125
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/opposite/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/opposite/success": {
+          "blocks": 1,
+          "candidate": -0.08680555555555565,
+          "estimate": -0.08680555555555565,
+          "identities": 12,
+          "interval95": [
+            -0.21701388888888928,
+            0.02170138888888884
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/physical/reward": {
+          "blocks": 1,
+          "candidate": -0.0005169291463185862,
+          "estimate": -0.0005169291463185862,
+          "identities": 12,
+          "interval95": [
+            -0.003740454651417709,
+            0.002980143835558682
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/physical/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/physical/success": {
+          "blocks": 1,
+          "candidate": -0.02170138888888899,
+          "estimate": -0.02170138888888899,
+          "identities": 12,
+          "interval95": [
+            -0.08680555555555595,
+            0.04340277777777768
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/signed_bin/reward": {
+          "blocks": 1,
+          "candidate": -0.003110237005686282,
+          "estimate": -0.003110237005686282,
+          "identities": 12,
+          "interval95": [
+            -0.008545217062865809,
+            0.0013989329855450493
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/signed_bin/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/signed_bin/success": {
+          "blocks": 1,
+          "candidate": -0.043402777777777825,
+          "estimate": -0.043402777777777825,
+          "identities": 12,
+          "interval95": [
+            -0.13020833333333334,
+            0.04340277777777768
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/action_noise": {
+          "blocks": 1,
+          "candidate": -1.6374882218728388e-06,
+          "estimate": -1.6374882218728388e-06,
+          "identities": 12,
+          "interval95": [
+            -3.068278818785219e-05,
+            2.8157473006665145e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/interaction": {
+          "blocks": 1,
+          "candidate": 0.00014610568509712023,
+          "estimate": 0.00014610568509712023,
+          "identities": 12,
+          "interval95": [
+            4.778710749343554e-05,
+            0.0002722246088017105
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/repeatable": {
+          "blocks": 1,
+          "candidate": 3.480927668423925e-06,
+          "estimate": 3.480927668423925e-06,
+          "identities": 12,
+          "interval95": [
+            -3.997084109573882e-05,
+            5.410149564283461e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/shuffle": {
+          "blocks": 1,
+          "candidate": -5.5479954034056225e-06,
+          "estimate": -5.5479954034056225e-06,
+          "identities": 12,
+          "interval95": [
+            -5.485585736258515e-05,
+            3.876075740801164e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/total": {
+          "blocks": 1,
+          "candidate": 0.00014240112914026574,
+          "estimate": 0.00014240112914026574,
+          "identities": 12,
+          "interval95": [
+            4.3130445368724175e-05,
+            0.00027459175366145294
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/action_noise": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/interaction": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/repeatable": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/shuffle": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/total": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/action_noise": {
+          "blocks": 1,
+          "candidate": -7.748431526029738e-17,
+          "estimate": -7.748431526029738e-17,
+          "identities": 12,
+          "interval95": [
+            -0.0169542100694446,
+            0.016954210069444368
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/interaction": {
+          "blocks": 1,
+          "candidate": 0.029669867621527856,
+          "estimate": 0.029669867621527856,
+          "identities": 12,
+          "interval95": [
+            0.004238552517361092,
+            0.06357828776041702
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/repeatable": {
+          "blocks": 1,
+          "candidate": 7.748431526029738e-17,
+          "estimate": 7.748431526029738e-17,
+          "identities": 12,
+          "interval95": [
+            -0.016954210069444368,
+            0.0169542100694446
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/shuffle": {
+          "blocks": 1,
+          "candidate": -7.748431526029738e-17,
+          "estimate": -7.748431526029738e-17,
+          "identities": 12,
+          "interval95": [
+            -0.0169542100694446,
+            0.016954210069444368
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/total": {
+          "blocks": 1,
+          "candidate": 0.02966986762152778,
+          "estimate": 0.02966986762152778,
+          "identities": 12,
+          "interval95": [
+            0.005651403356481456,
+            0.057926884403935196
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/actor_error": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/reward": {
+          "blocks": 1,
+          "candidate": 105.25271864649324,
+          "estimate": 105.25271864649324,
+          "identities": 12,
+          "interval95": [
+            105.1489306467068,
+            105.34430560639335
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/risk": {
+          "blocks": 1,
+          "candidate": 38.95399305555555,
+          "estimate": 38.95399305555555,
+          "identities": 12,
+          "interval95": [
+            38.56336805555556,
+            39.38802083333333
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/success": {
+          "blocks": 1,
+          "candidate": 60.00434027777778,
+          "estimate": 60.00434027777778,
+          "identities": 12,
+          "interval95": [
+            59.52690972222222,
+            60.35156249999999
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/actor_error": {
+          "blocks": 1,
+          "candidate": 1.2285040017282704e-05,
+          "estimate": 1.2285040017282704e-05,
+          "identities": 12,
+          "interval95": [
+            8.296671111594926e-06,
+            1.6551572418954638e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/reward": {
+          "blocks": 1,
+          "candidate": 105.25147552374337,
+          "estimate": 105.25147552374337,
+          "identities": 12,
+          "interval95": [
+            105.14974322869546,
+            105.34100809859939
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/risk": {
+          "blocks": 1,
+          "candidate": 38.975694444444436,
+          "estimate": 38.975694444444436,
+          "identities": 12,
+          "interval95": [
+            38.606770833333336,
+            39.388020833333336
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/success": {
+          "blocks": 1,
+          "candidate": 60.13454861111111,
+          "estimate": 60.13454861111111,
+          "identities": 12,
+          "interval95": [
+            59.72222222222222,
+            60.41666666666666
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/actor_error": {
+          "blocks": 1,
+          "candidate": 9.323937413022296e-06,
+          "estimate": 9.323937413022296e-06,
+          "identities": 12,
+          "interval95": [
+            5.742323457429664e-06,
+            1.3249323642059495e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/reward": {
+          "blocks": 1,
+          "candidate": 105.25266308999726,
+          "estimate": 105.25266308999726,
+          "identities": 12,
+          "interval95": [
+            105.15135963129708,
+            105.34268406834451
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/risk": {
+          "blocks": 1,
+          "candidate": 38.975694444444436,
+          "estimate": 38.975694444444436,
+          "identities": 12,
+          "interval95": [
+            38.606770833333336,
+            39.388020833333336
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/success": {
+          "blocks": 1,
+          "candidate": 60.11284722222222,
+          "estimate": 60.11284722222222,
+          "identities": 12,
+          "interval95": [
+            59.65711805555555,
+            60.41666666666666
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/actor_error": {
+          "blocks": 1,
+          "candidate": 8.860902519471179e-06,
+          "estimate": 8.860902519471179e-06,
+          "identities": 12,
+          "interval95": [
+            6.035277778616311e-06,
+            1.194223826896097e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/reward": {
+          "blocks": 1,
+          "candidate": 105.25082862046031,
+          "estimate": 105.25082862046031,
+          "identities": 12,
+          "interval95": [
+            105.14909129279356,
+            105.3404004991986
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/risk": {
+          "blocks": 1,
+          "candidate": 38.975694444444436,
+          "estimate": 38.975694444444436,
+          "identities": 12,
+          "interval95": [
+            38.606770833333336,
+            39.388020833333336
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/success": {
+          "blocks": 1,
+          "candidate": 60.11284722222222,
+          "estimate": 60.11284722222222,
+          "identities": 12,
+          "interval95": [
+            59.72222222222222,
+            60.394965277777764
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/actor_error": {
+          "blocks": 1,
+          "candidate": 9.563627841230294e-06,
+          "estimate": 9.563627841230294e-06,
+          "identities": 12,
+          "interval95": [
+            5.708416221190207e-06,
+            1.3862407740653985e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/reward": {
+          "blocks": 1,
+          "candidate": 105.25213269599611,
+          "estimate": 105.25213269599611,
+          "identities": 12,
+          "interval95": [
+            105.14931959233557,
+            105.3418137436629
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/risk": {
+          "blocks": 1,
+          "candidate": 38.975694444444436,
+          "estimate": 38.975694444444436,
+          "identities": 12,
+          "interval95": [
+            38.606770833333336,
+            39.388020833333336
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/success": {
+          "blocks": 1,
+          "candidate": 60.11284722222222,
+          "estimate": 60.11284722222222,
+          "identities": 12,
+          "interval95": [
+            59.72222222222222,
+            60.394965277777764
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/actor_error": {
+          "blocks": 1,
+          "candidate": 8.767931085218917e-06,
+          "estimate": 8.767931085218917e-06,
+          "identities": 12,
+          "interval95": [
+            6.330605132865012e-06,
+            1.1525654809434366e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/reward": {
+          "blocks": 1,
+          "candidate": 105.25085033766096,
+          "estimate": 105.25085033766096,
+          "identities": 12,
+          "interval95": [
+            105.14942185965678,
+            105.33932931876431
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/risk": {
+          "blocks": 1,
+          "candidate": 38.975694444444436,
+          "estimate": 38.975694444444436,
+          "identities": 12,
+          "interval95": [
+            38.606770833333336,
+            39.388020833333336
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/success": {
+          "blocks": 1,
+          "candidate": 60.04774305555555,
+          "estimate": 60.04774305555555,
+          "identities": 12,
+          "interval95": [
+            59.57031249999999,
+            60.37326388888888
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/actor_error": {
+          "blocks": 1,
+          "candidate": 8.708535062381134e-06,
+          "estimate": 8.708535062381134e-06,
+          "identities": 12,
+          "interval95": [
+            6.294601785831614e-06,
+            1.1367534818482952e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/reward": {
+          "blocks": 1,
+          "candidate": 105.25318001914356,
+          "estimate": 105.25318001914356,
+          "identities": 12,
+          "interval95": [
+            105.1508126095455,
+            105.34281290703349
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/risk": {
+          "blocks": 1,
+          "candidate": 38.975694444444436,
+          "estimate": 38.975694444444436,
+          "identities": 12,
+          "interval95": [
+            38.606770833333336,
+            39.388020833333336
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/success": {
+          "blocks": 1,
+          "candidate": 60.13454861111111,
+          "estimate": 60.13454861111111,
+          "identities": 12,
+          "interval95": [
+            59.72222222222222,
+            60.41666666666666
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/both_new": {
+          "blocks": 1,
+          "candidate": -0.0054253472222217285,
+          "estimate": -0.0054253472222217285,
+          "identities": 12,
+          "interval95": [
+            -0.05425347222222173,
+            0.04340277777777857
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/new_noise": {
+          "blocks": 1,
+          "candidate": 0.016276041666667112,
+          "estimate": 0.016276041666667112,
+          "identities": 12,
+          "interval95": [
+            -0.02170138888888869,
+            0.059678819444445086
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/new_order": {
+          "blocks": 1,
+          "candidate": -0.005425347222221877,
+          "estimate": -0.005425347222221877,
+          "identities": 12,
+          "interval95": [
+            -0.03797743055555477,
+            0.021701388888889284
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/same": {
+          "blocks": 1,
+          "candidate": -0.005425347222221877,
+          "estimate": -0.005425347222221877,
+          "identities": 12,
+          "interval95": [
+            -0.03797743055555477,
+            0.021701388888889284
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/tied": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/both_new": {
+          "blocks": 1,
+          "candidate": 1.1102230246251565e-16,
+          "estimate": 1.1102230246251565e-16,
+          "identities": 12,
+          "interval95": [
+            -7.401486830834377e-17,
+            3.3306690738754696e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/new_noise": {
+          "blocks": 1,
+          "candidate": 1.1102230246251565e-16,
+          "estimate": 1.1102230246251565e-16,
+          "identities": 12,
+          "interval95": [
+            -7.401486830834377e-17,
+            3.3306690738754696e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/new_order": {
+          "blocks": 1,
+          "candidate": 1.1102230246251565e-16,
+          "estimate": 1.1102230246251565e-16,
+          "identities": 12,
+          "interval95": [
+            -7.401486830834377e-17,
+            3.3306690738754696e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/same": {
+          "blocks": 1,
+          "candidate": 1.1102230246251565e-16,
+          "estimate": 1.1102230246251565e-16,
+          "identities": 12,
+          "interval95": [
+            -7.401486830834377e-17,
+            3.3306690738754696e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/tied": {
+          "blocks": 1,
+          "candidate": 0.9895833333333334,
+          "estimate": 0.9895833333333334,
+          "identities": 12,
+          "interval95": [
+            0.96875,
+            1.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/both_new": {
+          "blocks": 1,
+          "candidate": 0.000883770278757782,
+          "estimate": 0.000883770278757782,
+          "identities": 12,
+          "interval95": [
+            -0.003001144655153613,
+            0.005029259309068764
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/new_noise": {
+          "blocks": 1,
+          "candidate": -0.0011612178964757192,
+          "estimate": -0.0011612178964757192,
+          "identities": 12,
+          "interval95": [
+            -0.004328733724028629,
+            0.00222796936157271
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/new_order": {
+          "blocks": 1,
+          "candidate": -0.002428338552515008,
+          "estimate": -0.002428338552515008,
+          "identities": 12,
+          "interval95": [
+            -0.004668291691792629,
+            -0.00027169008842895784
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/same": {
+          "blocks": 1,
+          "candidate": 0.010448966382279323,
+          "estimate": 0.010448966382279323,
+          "identities": 12,
+          "interval95": [
+            0.007096491885993943,
+            0.014332389647866853
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/tied": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/both_new": {
+          "blocks": 1,
+          "candidate": 0.016276041666667112,
+          "estimate": 0.016276041666667112,
+          "identities": 12,
+          "interval95": [
+            -0.02170138888888869,
+            0.059678819444445086
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/new_noise": {
+          "blocks": 1,
+          "candidate": -0.0488281249999997,
+          "estimate": -0.0488281249999997,
+          "identities": 12,
+          "interval95": [
+            -0.11393229166666652,
+            0.005425347222222321
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/new_order": {
+          "blocks": 1,
+          "candidate": -0.005425347222221877,
+          "estimate": -0.005425347222221877,
+          "identities": 12,
+          "interval95": [
+            -0.048828124999999556,
+            0.03255208333333363
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/same": {
+          "blocks": 1,
+          "candidate": -0.005425347222221877,
+          "estimate": -0.005425347222221877,
+          "identities": 12,
+          "interval95": [
+            -0.03797743055555477,
+            0.021701388888889284
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/tied": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/both_new": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/new_noise": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/new_order": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/same": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/tied": {
+          "blocks": 1,
+          "candidate": 0.9791666666666666,
+          "estimate": 0.9791666666666666,
+          "identities": 12,
+          "interval95": [
+            0.9375,
+            1.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/both_new": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/new_noise": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/new_order": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/same": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/tied": {
+          "blocks": 1,
+          "candidate": 1.0,
+          "estimate": 1.0,
+          "identities": 12,
+          "interval95": [
+            1.0,
+            1.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/both_new": {
+          "blocks": 1,
+          "candidate": -0.007233796296295849,
+          "estimate": -0.007233796296295849,
+          "identities": 12,
+          "interval95": [
+            -0.04882812499999937,
+            0.027126736111111566
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/new_noise": {
+          "blocks": 1,
+          "candidate": 3.7007434154171886e-16,
+          "estimate": 3.7007434154171886e-16,
+          "identities": 12,
+          "interval95": [
+            7.401486830834377e-17,
+            7.031412489292658e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/new_order": {
+          "blocks": 1,
+          "candidate": 3.7007434154171886e-16,
+          "estimate": 3.7007434154171886e-16,
+          "identities": 12,
+          "interval95": [
+            7.401486830834377e-17,
+            7.031412489292658e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/same": {
+          "blocks": 1,
+          "candidate": 0.05967881944444479,
+          "estimate": 0.05967881944444479,
+          "identities": 12,
+          "interval95": [
+            0.010850694444444494,
+            0.12478298611111145
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/tied": {
+          "blocks": 1,
+          "candidate": 0.9791666666666666,
+          "estimate": 0.9791666666666666,
+          "identities": 12,
+          "interval95": [
+            0.9375,
+            1.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        }
+      },
+      "tied_first": 47
+    },
+    "panda-256": {
+      "decisions": 48,
+      "equal_success_four": 36,
+      "groups": 1,
+      "identities": 12,
+      "metrics": {
+        "benefit/high/reward": {
+          "blocks": 1,
+          "candidate": -0.004691393425068228,
+          "estimate": -0.004691393425068228,
+          "identities": 12,
+          "interval95": [
+            -0.05076128988940816,
+            0.035023175407614196
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/high/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/high/success": {
+          "blocks": 1,
+          "candidate": -2.9605947323337506e-16,
+          "estimate": -2.9605947323337506e-16,
+          "identities": 12,
+          "interval95": [
+            -0.1519097222222229,
+            0.15190972222222218
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/low/reward": {
+          "blocks": 1,
+          "candidate": -0.0028525373588016065,
+          "estimate": -0.0028525373588016065,
+          "identities": 12,
+          "interval95": [
+            -0.007849280355085468,
+            0.001303482624804964
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/low/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/low/success": {
+          "blocks": 1,
+          "candidate": -0.08680555555555551,
+          "estimate": -0.08680555555555551,
+          "identities": 12,
+          "interval95": [
+            -0.2170138888888887,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/opposite/reward": {
+          "blocks": 1,
+          "candidate": -0.0026983716007726124,
+          "estimate": -0.0026983716007726124,
+          "identities": 12,
+          "interval95": [
+            -0.007545510291431997,
+            0.0013449552934639145
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/opposite/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/opposite/success": {
+          "blocks": 1,
+          "candidate": -0.08680555555555551,
+          "estimate": -0.08680555555555551,
+          "identities": 12,
+          "interval95": [
+            -0.2170138888888887,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/physical/reward": {
+          "blocks": 1,
+          "candidate": -0.002640847737590916,
+          "estimate": -0.002640847737590916,
+          "identities": 12,
+          "interval95": [
+            -0.045079234723623955,
+            0.03418952111258344
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/physical/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/physical/success": {
+          "blocks": 1,
+          "candidate": -0.043402777777777825,
+          "estimate": -0.043402777777777825,
+          "identities": 12,
+          "interval95": [
+            -0.15190972222222246,
+            0.043402777777777825
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/signed_bin/reward": {
+          "blocks": 1,
+          "candidate": 0.014422804324163726,
+          "estimate": 0.014422804324163726,
+          "identities": 12,
+          "interval95": [
+            -0.0017108432534659618,
+            0.03545872952478643
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/signed_bin/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/signed_bin/success": {
+          "blocks": 1,
+          "candidate": -0.06510416666666667,
+          "estimate": -0.06510416666666667,
+          "identities": 12,
+          "interval95": [
+            -0.19531249999999986,
+            0.04340277777777768
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/action_noise": {
+          "blocks": 1,
+          "candidate": 0.0021306458079376495,
+          "estimate": 0.0021306458079376495,
+          "identities": 12,
+          "interval95": [
+            -0.00016237706180152728,
+            0.005015177756963461
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/interaction": {
+          "blocks": 1,
+          "candidate": 0.0028321820607986356,
+          "estimate": 0.0028321820607986356,
+          "identities": 12,
+          "interval95": [
+            0.000861414523770825,
+            0.005361454206616872
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/repeatable": {
+          "blocks": 1,
+          "candidate": -0.0004922647847892223,
+          "estimate": -0.0004922647847892223,
+          "identities": 12,
+          "interval95": [
+            -0.0020384149992795234,
+            0.00044491576307232006
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/shuffle": {
+          "blocks": 1,
+          "candidate": 0.0010148411453046462,
+          "estimate": 0.0010148411453046462,
+          "identities": 12,
+          "interval95": [
+            -0.00038423068389894187,
+            0.0034856109768533583
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/total": {
+          "blocks": 1,
+          "candidate": 0.00548540422925171,
+          "estimate": 0.00548540422925171,
+          "identities": 12,
+          "interval95": [
+            0.001521778535100527,
+            0.010044715645176555
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/action_noise": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/interaction": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/repeatable": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/shuffle": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/total": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/action_noise": {
+          "blocks": 1,
+          "candidate": 0.03390842013888908,
+          "estimate": 0.03390842013888908,
+          "identities": 12,
+          "interval95": [
+            0.0028257016782407087,
+            0.0734682436342597
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/interaction": {
+          "blocks": 1,
+          "candidate": 0.04379837601273148,
+          "estimate": 0.04379837601273148,
+          "identities": 12,
+          "interval95": [
+            0.012715657552083334,
+            0.08900960286458336
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/repeatable": {
+          "blocks": 1,
+          "candidate": 0.002825701678240747,
+          "estimate": 0.002825701678240747,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.008477105034722241
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/shuffle": {
+          "blocks": 1,
+          "candidate": -0.002825701678240747,
+          "estimate": -0.002825701678240747,
+          "identities": 12,
+          "interval95": [
+            -0.008477105034722241,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/total": {
+          "blocks": 1,
+          "candidate": 0.07770679615162057,
+          "estimate": 0.07770679615162057,
+          "identities": 12,
+          "interval95": [
+            0.031082718460648376,
+            0.1285694263599541
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/actor_error": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/reward": {
+          "blocks": 1,
+          "candidate": 39.17307627325257,
+          "estimate": 39.17307627325257,
+          "identities": 12,
+          "interval95": [
+            37.31564938892196,
+            40.73020763438608
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/success": {
+          "blocks": 1,
+          "candidate": 54.361979166666664,
+          "estimate": 54.361979166666664,
+          "identities": 12,
+          "interval95": [
+            49.869791666666664,
+            58.0078125
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/actor_error": {
+          "blocks": 1,
+          "candidate": 3.85564421379606e-05,
+          "estimate": 3.85564421379606e-05,
+          "identities": 12,
+          "interval95": [
+            1.33046340282107e-05,
+            7.850272257222485e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/reward": {
+          "blocks": 1,
+          "candidate": 39.17491512931883,
+          "estimate": 39.17491512931883,
+          "identities": 12,
+          "interval95": [
+            37.311107344604615,
+            40.744959234373844
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/success": {
+          "blocks": 1,
+          "candidate": 54.275173611111114,
+          "estimate": 54.275173611111114,
+          "identities": 12,
+          "interval95": [
+            49.587673611111114,
+            58.00781250000001
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/actor_error": {
+          "blocks": 1,
+          "candidate": 8.04727297823703e-06,
+          "estimate": 8.04727297823703e-06,
+          "identities": 12,
+          "interval95": [
+            2.714239029126734e-06,
+            1.4560035308063596e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/reward": {
+          "blocks": 1,
+          "candidate": 39.17512681894004,
+          "estimate": 39.17512681894004,
+          "identities": 12,
+          "interval95": [
+            37.30610124810805,
+            40.73648713549289
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/success": {
+          "blocks": 1,
+          "candidate": 54.318576388888886,
+          "estimate": 54.318576388888886,
+          "identities": 12,
+          "interval95": [
+            49.739583333333336,
+            57.98611111111112
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/actor_error": {
+          "blocks": 1,
+          "candidate": 3.049447731657848e-05,
+          "estimate": 3.049447731657848e-05,
+          "identities": 12,
+          "interval95": [
+            5.102555825666001e-06,
+            7.178398997205858e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/reward": {
+          "blocks": 1,
+          "candidate": 39.170162729712,
+          "estimate": 39.170162729712,
+          "identities": 12,
+          "interval95": [
+            37.30659555750382,
+            40.7420366636374
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/success": {
+          "blocks": 1,
+          "candidate": 54.318576388888886,
+          "estimate": 54.318576388888886,
+          "identities": 12,
+          "interval95": [
+            49.739040798611114,
+            58.05121527777778
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/actor_error": {
+          "blocks": 1,
+          "candidate": 3.851071806428321e-05,
+          "estimate": 3.851071806428321e-05,
+          "identities": 12,
+          "interval95": [
+            1.333711582540264e-05,
+            7.833767829222152e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/reward": {
+          "blocks": 1,
+          "candidate": 39.184064522178645,
+          "estimate": 39.184064522178645,
+          "identities": 12,
+          "interval95": [
+            37.32018375129749,
+            40.75153982999941
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/success": {
+          "blocks": 1,
+          "candidate": 54.25347222222222,
+          "estimate": 54.25347222222222,
+          "identities": 12,
+          "interval95": [
+            49.56597222222222,
+            58.00781250000001
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/actor_error": {
+          "blocks": 1,
+          "candidate": 3.855073141723081e-05,
+          "estimate": 3.855073141723081e-05,
+          "identities": 12,
+          "interval95": [
+            1.331118680299585e-05,
+            7.848601861432077e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/reward": {
+          "blocks": 1,
+          "candidate": 39.17506929507686,
+          "estimate": 39.17506929507686,
+          "identities": 12,
+          "interval95": [
+            37.311253556014144,
+            40.74544181825283
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/success": {
+          "blocks": 1,
+          "candidate": 54.275173611111114,
+          "estimate": 54.275173611111114,
+          "identities": 12,
+          "interval95": [
+            49.587673611111114,
+            58.00781250000001
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/actor_error": {
+          "blocks": 1,
+          "candidate": 3.131187265001711e-05,
+          "estimate": 3.131187265001711e-05,
+          "identities": 12,
+          "interval95": [
+            6.7763923948395166e-06,
+            7.208638982488238e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/reward": {
+          "blocks": 1,
+          "candidate": 39.17776766667764,
+          "estimate": 39.17776766667764,
+          "identities": 12,
+          "interval95": [
+            37.30982672769265,
+            40.748809348093346
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/success": {
+          "blocks": 1,
+          "candidate": 54.361979166666664,
+          "estimate": 54.361979166666664,
+          "identities": 12,
+          "interval95": [
+            49.76128472222223,
+            58.05121527777778
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/both_new": {
+          "blocks": 1,
+          "candidate": 0.027126736111110716,
+          "estimate": 0.027126736111110716,
+          "identities": 12,
+          "interval95": [
+            -0.048828125000000895,
+            0.10308159722222203
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/new_noise": {
+          "blocks": 1,
+          "candidate": 0.0054253472222217285,
+          "estimate": 0.0054253472222217285,
+          "identities": 12,
+          "interval95": [
+            -0.06510416666666712,
+            0.0813802083333326
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/new_order": {
+          "blocks": 1,
+          "candidate": 0.005425347222221877,
+          "estimate": 0.005425347222221877,
+          "identities": 12,
+          "interval95": [
+            -0.1247829861111119,
+            0.14648437500000014
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/same": {
+          "blocks": 1,
+          "candidate": 0.005425347222221877,
+          "estimate": 0.005425347222221877,
+          "identities": 12,
+          "interval95": [
+            -0.13020833333333437,
+            0.15190972222222246
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/tied": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/both_new": {
+          "blocks": 1,
+          "candidate": 0.02712673611111116,
+          "estimate": 0.02712673611111116,
+          "identities": 12,
+          "interval95": [
+            -1.295260195396016e-16,
+            0.08138020833333326
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/new_noise": {
+          "blocks": 1,
+          "candidate": 5.551115123125783e-17,
+          "estimate": 5.551115123125783e-17,
+          "identities": 12,
+          "interval95": [
+            -4.255854927729767e-16,
+            5.551115123125783e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/new_order": {
+          "blocks": 1,
+          "candidate": 0.032552083333333426,
+          "estimate": 0.032552083333333426,
+          "identities": 12,
+          "interval95": [
+            -4.070817756958907e-16,
+            0.09765625000000065
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/same": {
+          "blocks": 1,
+          "candidate": 0.02350983796296305,
+          "estimate": 0.02350983796296305,
+          "identities": 12,
+          "interval95": [
+            -0.027126736111111382,
+            0.09765625000000062
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/tied": {
+          "blocks": 1,
+          "candidate": 0.9479166666666666,
+          "estimate": 0.9479166666666666,
+          "identities": 12,
+          "interval95": [
+            0.875,
+            1.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/both_new": {
+          "blocks": 1,
+          "candidate": -0.004417348756558563,
+          "estimate": -0.004417348756558563,
+          "identities": 12,
+          "interval95": [
+            -0.026306858065072703,
+            0.015228970495000535
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/new_noise": {
+          "blocks": 1,
+          "candidate": 0.006972380706833518,
+          "estimate": 0.006972380706833518,
+          "identities": 12,
+          "interval95": [
+            -0.008058339863136229,
+            0.02521259053610227
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/new_order": {
+          "blocks": 1,
+          "candidate": 0.012710669284893209,
+          "estimate": 0.012710669284893209,
+          "identities": 12,
+          "interval95": [
+            -0.015456804285188286,
+            0.037164004532516524
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/same": {
+          "blocks": 1,
+          "candidate": 0.04659447974214951,
+          "estimate": 0.04659447974214951,
+          "identities": 12,
+          "interval95": [
+            0.0251660564823797,
+            0.0721495876282755
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/tied": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/both_new": {
+          "blocks": 1,
+          "candidate": 0.005425347222221877,
+          "estimate": 0.005425347222221877,
+          "identities": 12,
+          "interval95": [
+            -0.04882812499999971,
+            0.05967881944444361
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/new_noise": {
+          "blocks": 1,
+          "candidate": 0.027126736111110866,
+          "estimate": 0.027126736111110866,
+          "identities": 12,
+          "interval95": [
+            -0.037977430555555504,
+            0.09223090277777753
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/new_order": {
+          "blocks": 1,
+          "candidate": 0.027126736111110866,
+          "estimate": 0.027126736111110866,
+          "identities": 12,
+          "interval95": [
+            -0.059678819444445086,
+            0.1193576388888884
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/same": {
+          "blocks": 1,
+          "candidate": 0.09223090277777753,
+          "estimate": 0.09223090277777753,
+          "identities": 12,
+          "interval95": [
+            0.0054253472222217285,
+            0.19531249999999942
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/tied": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/both_new": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/new_noise": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/new_order": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/same": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/tied": {
+          "blocks": 1,
+          "candidate": 0.8958333333333334,
+          "estimate": 0.8958333333333334,
+          "identities": 12,
+          "interval95": [
+            0.7916666666666666,
+            1.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/both_new": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/new_noise": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/new_order": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/same": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/tied": {
+          "blocks": 1,
+          "candidate": 1.0,
+          "estimate": 1.0,
+          "identities": 12,
+          "interval95": [
+            1.0,
+            1.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/both_new": {
+          "blocks": 1,
+          "candidate": -3.3306690738754696e-16,
+          "estimate": -3.3306690738754696e-16,
+          "identities": 12,
+          "interval95": [
+            -8.511709855459534e-16,
+            2.590520390792032e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/new_noise": {
+          "blocks": 1,
+          "candidate": -2.9605947323337506e-16,
+          "estimate": -2.9605947323337506e-16,
+          "identities": 12,
+          "interval95": [
+            -8.511709855459534e-16,
+            2.9605947323337506e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/new_order": {
+          "blocks": 1,
+          "candidate": 0.07776331018518508,
+          "estimate": 0.07776331018518508,
+          "identities": 12,
+          "interval95": [
+            0.009042245370370188,
+            0.18265335648148207
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/same": {
+          "blocks": 1,
+          "candidate": 0.15733506944444434,
+          "estimate": 0.15733506944444434,
+          "identities": 12,
+          "interval95": [
+            0.0596788194444439,
+            0.2712673611111119
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/tied": {
+          "blocks": 1,
+          "candidate": 0.8958333333333334,
+          "estimate": 0.8958333333333334,
+          "identities": 12,
+          "interval95": [
+            0.7916666666666666,
+            1.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        }
+      },
+      "tied_first": 43
+    },
+    "panda-448": {
+      "decisions": 48,
+      "equal_success_four": 36,
+      "groups": 1,
+      "identities": 12,
+      "metrics": {
+        "benefit/high/reward": {
+          "blocks": 1,
+          "candidate": 0.016060959961680183,
+          "estimate": 0.016060959961680183,
+          "identities": 12,
+          "interval95": [
+            -0.03991204417414074,
+            0.07141509323070563
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/high/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/high/success": {
+          "blocks": 1,
+          "candidate": 0.08680555555555565,
+          "estimate": 0.08680555555555565,
+          "identities": 12,
+          "interval95": [
+            -0.06510416666666623,
+            0.23871527777777798
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/low/reward": {
+          "blocks": 1,
+          "candidate": 0.010678571131494211,
+          "estimate": 0.010678571131494211,
+          "identities": 12,
+          "interval95": [
+            -0.01251477672097591,
+            0.03466952776846754
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/low/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/low/success": {
+          "blocks": 1,
+          "candidate": 0.04340277777777798,
+          "estimate": 0.04340277777777798,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.10850694444444493
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/opposite/reward": {
+          "blocks": 1,
+          "candidate": 0.0118391122668986,
+          "estimate": 0.0118391122668986,
+          "identities": 12,
+          "interval95": [
+            -0.011281601706933533,
+            0.03540571498581087
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/opposite/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/opposite/success": {
+          "blocks": 1,
+          "candidate": 0.04340277777777798,
+          "estimate": 0.04340277777777798,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.10850694444444493
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/physical/reward": {
+          "blocks": 1,
+          "candidate": 0.004191425318519719,
+          "estimate": 0.004191425318519719,
+          "identities": 12,
+          "interval95": [
+            -0.03742484110924884,
+            0.044907886969546056
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/physical/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/physical/success": {
+          "blocks": 1,
+          "candidate": 0.04340277777777798,
+          "estimate": 0.04340277777777798,
+          "identities": 12,
+          "interval95": [
+            -0.04340277777777768,
+            0.15190972222222263
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/signed_bin/reward": {
+          "blocks": 1,
+          "candidate": -0.0035507683124806158,
+          "estimate": -0.0035507683124806158,
+          "identities": 12,
+          "interval95": [
+            -0.03455447431446575,
+            0.019646693512589977
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/signed_bin/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/signed_bin/success": {
+          "blocks": 1,
+          "candidate": 0.04340277777777798,
+          "estimate": 0.04340277777777798,
+          "identities": 12,
+          "interval95": [
+            -0.04340277777777753,
+            0.13020833333333348
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/action_noise": {
+          "blocks": 1,
+          "candidate": 0.0033004463791032994,
+          "estimate": 0.0033004463791032994,
+          "identities": 12,
+          "interval95": [
+            0.0008923977569748535,
+            0.006176000851609456
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/interaction": {
+          "blocks": 1,
+          "candidate": 0.0031505249782515336,
+          "estimate": 0.0031505249782515336,
+          "identities": 12,
+          "interval95": [
+            0.0011720282305100773,
+            0.005409117944735182
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/repeatable": {
+          "blocks": 1,
+          "candidate": -0.0010253922180027727,
+          "estimate": -0.0010253922180027727,
+          "identities": 12,
+          "interval95": [
+            -0.002426841204961335,
+            0.00013894814896478266
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/shuffle": {
+          "blocks": 1,
+          "candidate": 0.0012864069219969932,
+          "estimate": 0.0012864069219969932,
+          "identities": 12,
+          "interval95": [
+            -6.96977716775878e-05,
+            0.003290135386061214
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/total": {
+          "blocks": 1,
+          "candidate": 0.006711986061349054,
+          "estimate": 0.006711986061349054,
+          "identities": 12,
+          "interval95": [
+            0.0031347576779771668,
+            0.010507588138392806
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/action_noise": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/interaction": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/repeatable": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/shuffle": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/total": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/action_noise": {
+          "blocks": 1,
+          "candidate": 0.02543131510416684,
+          "estimate": 0.02543131510416684,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.06781684027777816
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/interaction": {
+          "blocks": 1,
+          "candidate": 0.035321270978009266,
+          "estimate": 0.035321270978009266,
+          "identities": 12,
+          "interval95": [
+            0.009889955873842605,
+            0.06922969111689803
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/repeatable": {
+          "blocks": 1,
+          "candidate": -0.011302806712963048,
+          "estimate": -0.011302806712963048,
+          "identities": 12,
+          "interval95": [
+            -0.03108271846064839,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/shuffle": {
+          "blocks": 1,
+          "candidate": 0.0056514033564814955,
+          "estimate": 0.0056514033564814955,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.016954210069444486
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/total": {
+          "blocks": 1,
+          "candidate": 0.055101182725694565,
+          "estimate": 0.055101182725694565,
+          "identities": 12,
+          "interval95": [
+            0.01836706090856498,
+            0.0960738570601856
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/actor_error": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/reward": {
+          "blocks": 1,
+          "candidate": 41.7310874056485,
+          "estimate": 41.7310874056485,
+          "identities": 12,
+          "interval95": [
+            40.037604761211604,
+            43.52959837578237
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/success": {
+          "blocks": 1,
+          "candidate": 59.331597222222236,
+          "estimate": 59.331597222222236,
+          "identities": 12,
+          "interval95": [
+            55.77256944444446,
+            63.12934027777778
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/actor_error": {
+          "blocks": 1,
+          "candidate": 0.0001965761722410113,
+          "estimate": 0.0001965761722410113,
+          "identities": 12,
+          "interval95": [
+            1.5195247549422676e-05,
+            0.0005072694820049638
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/reward": {
+          "blocks": 1,
+          "candidate": 41.7257050168183,
+          "estimate": 41.7257050168183,
+          "identities": 12,
+          "interval95": [
+            40.0152548028001,
+            43.53189595903579
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/success": {
+          "blocks": 1,
+          "candidate": 59.28819444444445,
+          "estimate": 59.28819444444445,
+          "identities": 12,
+          "interval95": [
+            55.685763888888886,
+            63.12934027777778
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/actor_error": {
+          "blocks": 1,
+          "candidate": 4.3709995700663e-05,
+          "estimate": 4.3709995700663e-05,
+          "identities": 12,
+          "interval95": [
+            6.695738920132079e-06,
+            9.779731942491261e-05
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/reward": {
+          "blocks": 1,
+          "candidate": 41.719217871005334,
+          "estimate": 41.719217871005334,
+          "identities": 12,
+          "interval95": [
+            40.014105345660624,
+            43.52561225817125
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/success": {
+          "blocks": 1,
+          "candidate": 59.28819444444446,
+          "estimate": 59.28819444444446,
+          "identities": 12,
+          "interval95": [
+            55.729166666666664,
+            63.12934027777777
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/actor_error": {
+          "blocks": 1,
+          "candidate": 0.0001530569718751993,
+          "estimate": 0.0001530569718751993,
+          "identities": 12,
+          "interval95": [
+            1.2486084694543346e-06,
+            0.00045504164963499954
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/reward": {
+          "blocks": 1,
+          "candidate": 41.717501171140206,
+          "estimate": 41.717501171140206,
+          "identities": 12,
+          "interval95": [
+            40.0195474564667,
+            43.513200171529824
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/success": {
+          "blocks": 1,
+          "candidate": 59.33159722222223,
+          "estimate": 59.33159722222223,
+          "identities": 12,
+          "interval95": [
+            55.772569444444436,
+            63.15104166666666
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/actor_error": {
+          "blocks": 1,
+          "candidate": 0.00019587121397444688,
+          "estimate": 0.00019587121397444688,
+          "identities": 12,
+          "interval95": [
+            1.448343887250709e-05,
+            0.0005066814574216497
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/reward": {
+          "blocks": 1,
+          "candidate": 41.722814812221465,
+          "estimate": 41.722814812221465,
+          "identities": 12,
+          "interval95": [
+            40.01479820528895,
+            43.52797189931799
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/success": {
+          "blocks": 1,
+          "candidate": 59.266493055555564,
+          "estimate": 59.266493055555564,
+          "identities": 12,
+          "interval95": [
+            55.6640625,
+            63.107638888888886
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/actor_error": {
+          "blocks": 1,
+          "candidate": 0.0001964939701020774,
+          "estimate": 0.0001964939701020774,
+          "identities": 12,
+          "interval95": [
+            1.5045918187023259e-05,
+            0.0005073409293860168
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/reward": {
+          "blocks": 1,
+          "candidate": 41.72686555795372,
+          "estimate": 41.72686555795372,
+          "identities": 12,
+          "interval95": [
+            40.01649570704645,
+            43.53246666323911
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/success": {
+          "blocks": 1,
+          "candidate": 59.28819444444445,
+          "estimate": 59.28819444444445,
+          "identities": 12,
+          "interval95": [
+            55.685763888888886,
+            63.12934027777778
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/actor_error": {
+          "blocks": 1,
+          "candidate": 0.00019358450143793928,
+          "estimate": 0.00019358450143793928,
+          "identities": 12,
+          "interval95": [
+            1.0285867767841827e-05,
+            0.0005049869013843349
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/reward": {
+          "blocks": 1,
+          "candidate": 41.715026445686824,
+          "estimate": 41.715026445686824,
+          "identities": 12,
+          "interval95": [
+            40.01377195222821,
+            43.50850474544697
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/success": {
+          "blocks": 1,
+          "candidate": 59.24479166666668,
+          "estimate": 59.24479166666668,
+          "identities": 12,
+          "interval95": [
+            55.642361111111114,
+            63.08593750000001
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/both_new": {
+          "blocks": 1,
+          "candidate": 0.05967881944444464,
+          "estimate": 0.05967881944444464,
+          "identities": 12,
+          "interval95": [
+            -0.02712673611111131,
+            0.15204535590276688
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/new_noise": {
+          "blocks": 1,
+          "candidate": 0.05967881944444464,
+          "estimate": 0.05967881944444464,
+          "identities": 12,
+          "interval95": [
+            -0.02712673611111131,
+            0.15204535590276688
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/new_order": {
+          "blocks": 1,
+          "candidate": 0.03797743055555566,
+          "estimate": 0.03797743055555566,
+          "identities": 12,
+          "interval95": [
+            -0.05425347222222174,
+            0.13563368055555625
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/same": {
+          "blocks": 1,
+          "candidate": 0.03797743055555566,
+          "estimate": 0.03797743055555566,
+          "identities": 12,
+          "interval95": [
+            -0.05425347222222174,
+            0.13563368055555625
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/tied": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/both_new": {
+          "blocks": 1,
+          "candidate": -0.009042245370370417,
+          "estimate": -0.009042245370370417,
+          "identities": 12,
+          "interval95": [
+            -0.027126736111111344,
+            2.220446049250313e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/new_noise": {
+          "blocks": 1,
+          "candidate": 0.01627604166666656,
+          "estimate": 0.01627604166666656,
+          "identities": 12,
+          "interval95": [
+            -2.4054832200211723e-16,
+            0.0488281249999998
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/new_order": {
+          "blocks": 1,
+          "candidate": 0.023509837962962927,
+          "estimate": 0.023509837962962927,
+          "identities": 12,
+          "interval95": [
+            -0.02712673611111127,
+            0.09765625000000022
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/same": {
+          "blocks": 1,
+          "candidate": -0.019892939814814863,
+          "estimate": -0.019892939814814863,
+          "identities": 12,
+          "interval95": [
+            -0.059678819444444677,
+            2.220446049250313e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/tied": {
+          "blocks": 1,
+          "candidate": 0.9270833333333334,
+          "estimate": 0.9270833333333334,
+          "identities": 12,
+          "interval95": [
+            0.8541666666666666,
+            0.9895833333333334
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/both_new": {
+          "blocks": 1,
+          "candidate": -0.01594278588891059,
+          "estimate": -0.01594278588891059,
+          "identities": 12,
+          "interval95": [
+            -0.04975059764175163,
+            0.014205783414136872
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/new_noise": {
+          "blocks": 1,
+          "candidate": 0.007547951199941376,
+          "estimate": 0.007547951199941376,
+          "identities": 12,
+          "interval95": [
+            -0.03263811235988726,
+            0.047041336801419587
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/new_order": {
+          "blocks": 1,
+          "candidate": 0.02205016174250189,
+          "estimate": 0.02205016174250189,
+          "identities": 12,
+          "interval95": [
+            -0.004380274535570667,
+            0.04796403789660004
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/same": {
+          "blocks": 1,
+          "candidate": 0.05826483791073237,
+          "estimate": 0.05826483791073237,
+          "identities": 12,
+          "interval95": [
+            0.033300478640013835,
+            0.08339926274493331
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/tied": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/both_new": {
+          "blocks": 1,
+          "candidate": -0.02712673611111101,
+          "estimate": -0.02712673611111101,
+          "identities": 12,
+          "interval95": [
+            -0.12478298611111145,
+            0.048828125000000444
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/new_noise": {
+          "blocks": 1,
+          "candidate": -0.005425347222222321,
+          "estimate": -0.005425347222222321,
+          "identities": 12,
+          "interval95": [
+            -0.10850694444444509,
+            0.0868055555555558
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/new_order": {
+          "blocks": 1,
+          "candidate": 0.05967881944444464,
+          "estimate": 0.05967881944444464,
+          "identities": 12,
+          "interval95": [
+            -0.02712673611111101,
+            0.15733506944444464
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/same": {
+          "blocks": 1,
+          "candidate": 0.12478298611111131,
+          "estimate": 0.12478298611111131,
+          "identities": 12,
+          "interval95": [
+            0.048828125000000146,
+            0.21158854166666682
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/tied": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/both_new": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/new_noise": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/new_order": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/same": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/tied": {
+          "blocks": 1,
+          "candidate": 0.875,
+          "estimate": 0.875,
+          "identities": 12,
+          "interval95": [
+            0.7708333333333334,
+            0.9791666666666666
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/both_new": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/new_noise": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/new_order": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/same": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/tied": {
+          "blocks": 1,
+          "candidate": 1.0,
+          "estimate": 1.0,
+          "identities": 12,
+          "interval95": [
+            1.0,
+            1.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/both_new": {
+          "blocks": 1,
+          "candidate": -0.030743634259259116,
+          "estimate": -0.030743634259259116,
+          "identities": 12,
+          "interval95": [
+            -0.0831886574074074,
+            2.9605947323337506e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/new_noise": {
+          "blocks": 1,
+          "candidate": 0.001808449074074218,
+          "estimate": 0.001808449074074218,
+          "identities": 12,
+          "interval95": [
+            -0.06510416666666696,
+            0.07052951388888944
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/new_order": {
+          "blocks": 1,
+          "candidate": 0.03436053240740767,
+          "estimate": 0.03436053240740767,
+          "identities": 12,
+          "interval95": [
+            -0.018084490740740308,
+            0.1085069444444446
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/same": {
+          "blocks": 1,
+          "candidate": 0.1464843750000003,
+          "estimate": 0.1464843750000003,
+          "identities": 12,
+          "interval95": [
+            0.048828125000000146,
+            0.2549913194444451
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/tied": {
+          "blocks": 1,
+          "candidate": 0.875,
+          "estimate": 0.875,
+          "identities": 12,
+          "interval95": [
+            0.7708333333333334,
+            0.9791666666666666
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        }
+      },
+      "tied_first": 42
+    },
+    "panda-64": {
+      "decisions": 48,
+      "equal_success_four": 33,
+      "groups": 1,
+      "identities": 12,
+      "metrics": {
+        "benefit/high/reward": {
+          "blocks": 1,
+          "candidate": -0.002953176697094939,
+          "estimate": -0.002953176697094939,
+          "identities": 12,
+          "interval95": [
+            -0.027963631522531215,
+            0.028043253357626106
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/high/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/high/success": {
+          "blocks": 1,
+          "candidate": -0.06510416666666637,
+          "estimate": -0.06510416666666637,
+          "identities": 12,
+          "interval95": [
+            -0.17361111111111102,
+            0.04340277777777798
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/low/reward": {
+          "blocks": 1,
+          "candidate": -0.01649028932054808,
+          "estimate": -0.01649028932054808,
+          "identities": 12,
+          "interval95": [
+            -0.03689403156232478,
+            -0.0005282964402193255
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/low/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/low/success": {
+          "blocks": 1,
+          "candidate": -0.08680555555555565,
+          "estimate": -0.08680555555555565,
+          "identities": 12,
+          "interval95": [
+            -0.1736111111111113,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/opposite/reward": {
+          "blocks": 1,
+          "candidate": -0.016283983157739712,
+          "estimate": -0.016283983157739712,
+          "identities": 12,
+          "interval95": [
+            -0.0362237985815021,
+            -0.0006657253743861007
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/opposite/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/opposite/success": {
+          "blocks": 1,
+          "candidate": -0.08680555555555565,
+          "estimate": -0.08680555555555565,
+          "identities": 12,
+          "interval95": [
+            -0.1736111111111113,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/physical/reward": {
+          "blocks": 1,
+          "candidate": -0.02755589017437628,
+          "estimate": -0.02755589017437628,
+          "identities": 12,
+          "interval95": [
+            -0.04845007193378297,
+            -0.007533155417897423
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/physical/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/physical/success": {
+          "blocks": 1,
+          "candidate": -0.15190972222222202,
+          "estimate": -0.15190972222222202,
+          "identities": 12,
+          "interval95": [
+            -0.26041666666666563,
+            -0.06510416666666652
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/signed_bin/reward": {
+          "blocks": 1,
+          "candidate": 0.001319419799579613,
+          "estimate": 0.001319419799579613,
+          "identities": 12,
+          "interval95": [
+            -0.005436030599391635,
+            0.00858687896074592
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/signed_bin/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "benefit/signed_bin/success": {
+          "blocks": 1,
+          "candidate": -0.02170138888888869,
+          "estimate": -0.02170138888888869,
+          "identities": 12,
+          "interval95": [
+            -0.1085069444444442,
+            0.06510416666666696
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/action_noise": {
+          "blocks": 1,
+          "candidate": -0.0012793905357445364,
+          "estimate": -0.0012793905357445364,
+          "identities": 12,
+          "interval95": [
+            -0.0031527135272055805,
+            0.00019177572701399782
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/interaction": {
+          "blocks": 1,
+          "candidate": 0.0057205510164968,
+          "estimate": 0.0057205510164968,
+          "identities": 12,
+          "interval95": [
+            0.001586006891105532,
+            0.010302691857120324
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/repeatable": {
+          "blocks": 1,
+          "candidate": 0.00019695777138557295,
+          "estimate": 0.00019695777138557295,
+          "identities": 12,
+          "interval95": [
+            -0.00020443302821030008,
+            0.000772111109872667
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/shuffle": {
+          "blocks": 1,
+          "candidate": -0.00046235981749837674,
+          "estimate": -0.00046235981749837674,
+          "identities": 12,
+          "interval95": [
+            -0.0018417351558190531,
+            0.0004931521388302909
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/reward/total": {
+          "blocks": 1,
+          "candidate": 0.004175758434639461,
+          "estimate": 0.004175758434639461,
+          "identities": 12,
+          "interval95": [
+            0.001684536273040731,
+            0.006862801647000242
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/action_noise": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/interaction": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/repeatable": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/shuffle": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/risk/total": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/action_noise": {
+          "blocks": 1,
+          "candidate": -0.028257016782407277,
+          "estimate": -0.028257016782407277,
+          "identities": 12,
+          "interval95": [
+            -0.10455096209490711,
+            0.02260561342592594
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/interaction": {
+          "blocks": 1,
+          "candidate": 0.15823929398148132,
+          "estimate": 0.15823929398148132,
+          "identities": 12,
+          "interval95": [
+            0.026808844672308946,
+            0.3772311740451384
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/repeatable": {
+          "blocks": 1,
+          "candidate": 0.01695421006944431,
+          "estimate": 0.01695421006944431,
+          "identities": 12,
+          "interval95": [
+            -0.016954210069444482,
+            0.059339735243055226
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/shuffle": {
+          "blocks": 1,
+          "candidate": -0.0452112268518517,
+          "estimate": -0.0452112268518517,
+          "identities": 12,
+          "interval95": [
+            -0.15541359230324037,
+            0.022605613425925996
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "components/success/total": {
+          "blocks": 1,
+          "candidate": 0.10172526041666664,
+          "estimate": 0.10172526041666664,
+          "identities": 12,
+          "interval95": [
+            0.039559823495370426,
+            0.18225775824652757
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/actor_error": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/reward": {
+          "blocks": 1,
+          "candidate": 36.228874760369465,
+          "estimate": 36.228874760369465,
+          "identities": 12,
+          "interval95": [
+            35.157367817638445,
+            37.25880111768427
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_high/success": {
+          "blocks": 1,
+          "candidate": 49.392361111111114,
+          "estimate": 49.392361111111114,
+          "identities": 12,
+          "interval95": [
+            46.35416666666668,
+            52.14843750000001
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/actor_error": {
+          "blocks": 1,
+          "candidate": 0.00020750848901642592,
+          "estimate": 0.00020750848901642592,
+          "identities": 12,
+          "interval95": [
+            0.00010291993134113156,
+            0.0003325693594122121
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/reward": {
+          "blocks": 1,
+          "candidate": 36.21533764774601,
+          "estimate": 36.21533764774601,
+          "identities": 12,
+          "interval95": [
+            35.15950858509686,
+            37.22550013093795
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/all_low/success": {
+          "blocks": 1,
+          "candidate": 49.37065972222222,
+          "estimate": 49.37065972222222,
+          "identities": 12,
+          "interval95": [
+            46.37586805555555,
+            52.10503472222222
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/actor_error": {
+          "blocks": 1,
+          "candidate": 0.00010058003726636135,
+          "estimate": 0.00010058003726636135,
+          "identities": 12,
+          "interval95": [
+            3.5926670511382577e-05,
+            0.00017793058734415692
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/reward": {
+          "blocks": 1,
+          "candidate": 36.20427204689218,
+          "estimate": 36.20427204689218,
+          "identities": 12,
+          "interval95": [
+            35.1378342909635,
+            37.22073181087357
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin0/success": {
+          "blocks": 1,
+          "candidate": 49.30555555555555,
+          "estimate": 49.30555555555555,
+          "identities": 12,
+          "interval95": [
+            46.20225694444445,
+            52.10503472222222
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/actor_error": {
+          "blocks": 1,
+          "candidate": 0.000131396292697737,
+          "estimate": 0.000131396292697737,
+          "identities": 12,
+          "interval95": [
+            4.175591648410524e-05,
+            0.00025854777627363075
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/reward": {
+          "blocks": 1,
+          "candidate": 36.2314767487761,
+          "estimate": 36.2314767487761,
+          "identities": 12,
+          "interval95": [
+            35.17354842280038,
+            37.24125362452016
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin1/success": {
+          "blocks": 1,
+          "candidate": 49.392361111111114,
+          "estimate": 49.392361111111114,
+          "identities": 12,
+          "interval95": [
+            46.353624131944436,
+            52.1484375
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/actor_error": {
+          "blocks": 1,
+          "candidate": 0.00019250073019038406,
+          "estimate": 0.00019250073019038406,
+          "identities": 12,
+          "interval95": [
+            9.036090310433685e-05,
+            0.0003177904813592316
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/reward": {
+          "blocks": 1,
+          "candidate": 36.2368063196126,
+          "estimate": 36.2368063196126,
+          "identities": 12,
+          "interval95": [
+            35.17495757960197,
+            37.25542370683203
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin2/success": {
+          "blocks": 1,
+          "candidate": 49.4140625,
+          "estimate": 49.4140625,
+          "identities": 12,
+          "interval95": [
+            46.419270833333336,
+            52.1484375
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/actor_error": {
+          "blocks": 1,
+          "candidate": 0.00020678387229701247,
+          "estimate": 0.00020678387229701247,
+          "identities": 12,
+          "interval95": [
+            0.00010209205195986374,
+            0.00033183947352337264
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/reward": {
+          "blocks": 1,
+          "candidate": 36.21554395390881,
+          "estimate": 36.21554395390881,
+          "identities": 12,
+          "interval95": [
+            35.159404518087904,
+            37.22621206956812
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/bin3/success": {
+          "blocks": 1,
+          "candidate": 49.37065972222222,
+          "estimate": 49.37065972222222,
+          "identities": 12,
+          "interval95": [
+            46.37586805555555,
+            52.10503472222222
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/actor_error": {
+          "blocks": 1,
+          "candidate": 0.00015281328360915611,
+          "estimate": 0.00015281328360915611,
+          "identities": 12,
+          "interval95": [
+            5.651717090782632e-05,
+            0.0002793069669773995
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/reward": {
+          "blocks": 1,
+          "candidate": 36.231827937066555,
+          "estimate": 36.231827937066555,
+          "identities": 12,
+          "interval95": [
+            35.17582377048934,
+            37.241451488290394
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/risk": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "means/random/success": {
+          "blocks": 1,
+          "candidate": 49.45746527777778,
+          "estimate": 49.45746527777778,
+          "identities": 12,
+          "interval95": [
+            46.419270833333336,
+            52.213541666666664
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/both_new": {
+          "blocks": 1,
+          "candidate": 0.021701388888889433,
+          "estimate": 0.021701388888889433,
+          "identities": 12,
+          "interval95": [
+            -0.08680555555555536,
+            0.13034396701387924
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/new_noise": {
+          "blocks": 1,
+          "candidate": 0.021701388888889433,
+          "estimate": 0.021701388888889433,
+          "identities": 12,
+          "interval95": [
+            -0.08680555555555536,
+            0.13034396701387924
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/new_order": {
+          "blocks": 1,
+          "candidate": 0.021701388888889433,
+          "estimate": 0.021701388888889433,
+          "identities": 12,
+          "interval95": [
+            -0.08680555555555476,
+            0.13020833333333348
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/same": {
+          "blocks": 1,
+          "candidate": 0.021701388888889433,
+          "estimate": 0.021701388888889433,
+          "identities": 12,
+          "interval95": [
+            -0.08680555555555476,
+            0.13020833333333348
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/actor_to_success/tied": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/both_new": {
+          "blocks": 1,
+          "candidate": 0.007233796296296027,
+          "estimate": 0.007233796296296027,
+          "identities": 12,
+          "interval95": [
+            -6.476300976980079e-16,
+            0.021701388888888968
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/new_noise": {
+          "blocks": 1,
+          "candidate": -0.010850694444444734,
+          "estimate": -0.010850694444444734,
+          "identities": 12,
+          "interval95": [
+            -0.03255208333333354,
+            -1.4802973661668753e-16
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/new_order": {
+          "blocks": 1,
+          "candidate": 0.0018084490740738167,
+          "estimate": 0.0018084490740738167,
+          "identities": 12,
+          "interval95": [
+            -0.027126736111111233,
+            0.032552083333333204
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/same": {
+          "blocks": 1,
+          "candidate": -0.005425347222222525,
+          "estimate": -0.005425347222222525,
+          "identities": 12,
+          "interval95": [
+            -0.06510416666666681,
+            0.04882812499999969
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/cross_panel_success/tied": {
+          "blocks": 1,
+          "candidate": 0.9166666666666666,
+          "estimate": 0.9166666666666666,
+          "identities": 12,
+          "interval95": [
+            0.875,
+            0.9583333333333334
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/both_new": {
+          "blocks": 1,
+          "candidate": -0.017413254154639013,
+          "estimate": -0.017413254154639013,
+          "identities": 12,
+          "interval95": [
+            -0.03403999559555423,
+            -0.0028488778677355137
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/new_noise": {
+          "blocks": 1,
+          "candidate": -0.006050655359608618,
+          "estimate": -0.006050655359608618,
+          "identities": 12,
+          "interval95": [
+            -0.025426609238556813,
+            0.013694925458791744
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/new_order": {
+          "blocks": 1,
+          "candidate": -0.005215576487696882,
+          "estimate": -0.005215576487696882,
+          "identities": 12,
+          "interval95": [
+            -0.028830722722017678,
+            0.019086987936559257
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/same": {
+          "blocks": 1,
+          "candidate": 0.04452181322914065,
+          "estimate": 0.04452181322914065,
+          "identities": 12,
+          "interval95": [
+            0.025094462255947143,
+            0.06539408645411682
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward/tied": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/both_new": {
+          "blocks": 1,
+          "candidate": 1.4802973661668753e-16,
+          "estimate": 1.4802973661668753e-16,
+          "identities": 12,
+          "interval95": [
+            -0.04340277777777812,
+            0.05967881944444494
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/new_noise": {
+          "blocks": 1,
+          "candidate": -0.02170138888888869,
+          "estimate": -0.02170138888888869,
+          "identities": 12,
+          "interval95": [
+            -0.11935763888888899,
+            0.06510416666666725
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/new_order": {
+          "blocks": 1,
+          "candidate": -0.06510416666666637,
+          "estimate": -0.06510416666666637,
+          "identities": 12,
+          "interval95": [
+            -0.13563368055555522,
+            0.005425347222222617
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/same": {
+          "blocks": 1,
+          "candidate": 0.13020833333333362,
+          "estimate": 0.13020833333333362,
+          "identities": 12,
+          "interval95": [
+            0.010850694444444938,
+            0.2549913194444445
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/reward_to_success/tied": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/both_new": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/new_noise": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/new_order": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/same": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/risk_at_success/tied": {
+          "blocks": 1,
+          "candidate": 0.8541666666666666,
+          "estimate": 0.8541666666666666,
+          "identities": 12,
+          "interval95": [
+            0.7916666666666666,
+            0.9166666666666666
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/both_new": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/new_noise": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/new_order": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/same": {
+          "blocks": 1,
+          "candidate": 0.0,
+          "estimate": 0.0,
+          "identities": 12,
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/security/tied": {
+          "blocks": 1,
+          "candidate": 1.0,
+          "estimate": 1.0,
+          "identities": 12,
+          "interval95": [
+            1.0,
+            1.0
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/both_new": {
+          "blocks": 1,
+          "candidate": 0.01085069444444453,
+          "estimate": 0.01085069444444453,
+          "identities": 12,
+          "interval95": [
+            -0.04882812499999974,
+            0.0651041666666667
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/new_noise": {
+          "blocks": 1,
+          "candidate": -0.03436053240740722,
+          "estimate": -0.03436053240740722,
+          "identities": 12,
+          "interval95": [
+            -0.1302083333333326,
+            0.027126736111110567
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/new_order": {
+          "blocks": 1,
+          "candidate": -0.012659143518518328,
+          "estimate": -0.012659143518518328,
+          "identities": 12,
+          "interval95": [
+            -0.07776331018518469,
+            0.032552083333333225
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/same": {
+          "blocks": 1,
+          "candidate": 0.1953125000000003,
+          "estimate": 0.1953125000000003,
+          "identities": 12,
+          "interval95": [
+            0.10308159722222247,
+            0.2983940972222219
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        },
+        "repeat/success/tied": {
+          "blocks": 1,
+          "candidate": 0.8541666666666666,
+          "estimate": 0.8541666666666666,
+          "identities": 12,
+          "interval95": [
+            0.7916666666666666,
+            0.9166666666666666
+          ],
+          "measure": "difference",
+          "reference": 0.0
+        }
+      },
+      "tied_first": 41
+    }
+  },
+  "formal_speedup": null,
+  "scope": "One policy update after a fresh physical start. Original four-bin decisions only; extra dose arms outside the oracle comparison."
+}

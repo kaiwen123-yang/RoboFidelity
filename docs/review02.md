@@ -68,7 +68,7 @@ $$
 - [Grasp2Use，12 月 22 日](https://arxiv.org/pdf/2612.36388)区分抓取接触与预期用途。[DexTrust，12 月 24 日](https://arxiv.org/abs/2612.40788)和[软手在线学习，12 月 29 日](https://arxiv.org/abs/2612.47051)按接触阶段组织信号。借鉴分段诊断，保持本项目手部奖励与独立握持门。后两篇本次只核到摘要，实机成绩不外推给 LEAP 仿真。
 - [12 月 31 日的模拟器演化研究](https://arxiv.org/abs/2612.51061)按下一帧预测误差改进模型。只核摘要。它提示要检查短窗物理拟合与长程控制目标的差距，不能把画面相似度作为训练收益。
 
-恢复与保留文件的核对见[存储说明](storage02.md)。审计入口为 [GitHub Release](https://github.com/kaiwen123-yang/RoboFidelity/releases)、[历史成员内容摘要](../data/review27/release-readback.json)、[本次网站和两台机器核验](../data/review02/site.json)。压缩包文件摘要、内部成员清单摘要和解压后原件分别核对。没有重复下载全部旧包。
+恢复与保留文件的核对见[存储说明](storage02.md)。审计入口为 [GitHub Release](https://github.com/kaiwen123-yang/RoboFidelity/releases)、[历史成员内容摘要](../data/review27/release-readback.json)、[本次网站和两台机器核验](../data/review02/site.json)。压缩包文件摘要、内部成员清单摘要和解压后原件分别核对。没有重复下载全部旧包。对早前清理造成目录差异的 [157 个原始发布包](../data/review02/p08-recovery.json)另做完整读回，均重建出原始目录签名。
 
 ## 当晚的首项完整结果
 
