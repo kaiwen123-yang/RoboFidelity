@@ -1,6 +1,6 @@
 # 为什么选择这三项研究
 
-**1 月 2 日晚重新接手**　[研究目标](../RESEARCH.md) · [七阶段和反例](../docs/review02.md) · [实验设计](../docs/online02.md) · [登记](../docs/registry26.md) · [日志](../logs/daily/2027-01-02.md)。原 75 批已终态。现有 D54 继续原版加速开发。先核同输入回退，再看新开发名单与取消定价标定的 32 拍固定名单。上游按计划指纹接续，实际启动看登记和回执。三项创新、十倍探索和 B2 条件不变。
+**1 月 2 日晚重新接手**　[研究目标](../RESEARCH.md) · [七阶段和反例](../docs/review02.md) · [实验设计](../docs/online02.md) · [登记](../docs/registry26.md) · [日志](../logs/daily/2027-01-02.md)。现有 D54 原版 GPU 按 isolate02 → lean02 → roster02 接续。先查同输入回退，再看去定价后的逐身份复现，最后建立新名单直接 24 份的参照。按签收和发布凭据核实，无日历截止。原 75 批已终态，三项创新、同质量十倍探索和 B2 条件不变。
 
 **12 月 30 日接续**　[研究目标](../RESEARCH.md) · [提前保护与分档容差](../docs/guard30.md) · [当日复算](../logs/daily/2026-12-30.md)。GPU 按 protect29 → anchor30 → window30 → guard30 → tier30 → joint30 → grade30 → bridge30 自动接续。scan30 只读旧回执，CPU 按 turnalarm29 → hand30 接手原五路。无日历截止。先核对 anchor30 的同前缀与末段收益上限。4.0 须看 replay29 同配置全程核验。预警、实际收益、整组质量与交付用时分开判断。
 

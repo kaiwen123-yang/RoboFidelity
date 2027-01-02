@@ -1,5 +1,7 @@
 # D54 原版研发登记与证据入口
 
+[1 月 2 日开发](online02.md) · [七阶段复查](review02.md) · [新增发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev02-20270102)
+
 [提前保护与分档容差](guard30.md) · [30 日发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev30-20261230) · [执行边界](plan.md) · [现场及故障恢复](handoff.md) · [每日进展](../logs/daily/README.md) · [新论文](literature27.md) · [27 日发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227) · [26 日发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev26-20261226) · [前身和建仓后历史](history/origins26.md)
 
 [12 月 28 日按登记核对的结果](review28.md) · [签收与发布件对应表](../data/review28/sources.json)　本次只追加复算证据，未改变登记、指纹或依赖。[dense27 的独立终态](dense27.md)另列。后续 28 日新增登记见表尾。
@@ -85,6 +87,9 @@
 | 73 [grade30](guard30.md) | 混合容差与原动态定价的分档对照 | 72 | joint30 | 3a95516 | [1a5d4bc2e68d](../data/review30/grade30.json) |
 | 74 [bridge30](guard30.md) | 4.0 独立长训通过后的混合求解 | 44 | grade30 | 3a95516 | [2fa3de648d40](../data/review30/bridge30.json) |
 | 75 [hand30](guard30.md) | 灵巧手保留 128 个名额，按预警换位 | 462 | turnalarm29 | 3a95516 | [e43b2f0973d3](../data/review30/hand30.json) |
+| 76 [isolate02](online02.md) | 同请求同回退掩码逐拍复算 4.2 和 4.0 | 8 | bridge30 | 5c9d516 | [60655e7cbc0c](../data/review02/isolate02.json) |
+| 77 [lean02](online02.md) | 取消定价，直接 24、固定两波和动态 16 完整同轨检查 | 41 | isolate02 | 5c9d516 | [66292648a797](../data/review02/lean02.json) |
+| 78 [roster02](online02.md) | 新开发名单从头 V3 直接 24 份与八次 E12 | 10 | lean02 | 5c9d516 | [bbe8f79b13fd](../data/review02/roster02.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 
