@@ -121,10 +121,11 @@ def main():
     p.add_argument("--json",action="store_true")
     p.add_argument("--current",action="store_true",help="show current device, CPU and report plans in handoff order")
     a=p.parse_args()
-    registries = [a.registry] if a.registry else [DEFAULT, DEFAULT.with_name("review27"), DEFAULT.with_name("review28"), DEFAULT.with_name("review29"), DEFAULT.with_name("review30")]
+    suffixes=("26","27","28","29","30","02")
+    registries = [a.registry] if a.registry else [DEFAULT.with_name("review"+k) for k in suffixes]
     known = {}
     for registry in registries:
-        for f in sorted(f for f in registry.glob("*.json") if f.stem.endswith(("26","27","28","29","30"))):
+        for f in sorted(f for f in registry.glob("*.json") if f.stem.endswith(suffixes)):
             reg = read(f)
             if "task_count" in reg:
                 require(f.stem not in known, "duplicate batch name")
@@ -140,6 +141,7 @@ def main():
         require(all(k in known and v in known and k!=v for k,v in replacements.items()),"unknown replacement")
         names=[*config["gpu_order"], *config["cpu_main_order"], *config["cpu_parallel"], config["reporter"]]
         names.extend(k for k in known if k.endswith(("28","29","30")))
+        names.extend(k for k in current["keep_queues"] if k.endswith("02"))
         require(len(set(names))==len(names) and set(names)<=known.keys(), "incomplete handoff map")
     require(bool(names),"no deployed registrations found")
     report={}

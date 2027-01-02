@@ -1,0 +1,18 @@
+{
+  "bytes": 6816366,
+  "id": 989202574,
+  "name": "preflight26-28-241d170bc9c6.zip",
+  "plan": "241d170bc9c6d5233a380e226f3154c25470348d8c398cdfc16c88c91da0a41f",
+  "sha256": "1a7e65501b62cbbb8a712586385525f3813e412ab1ab8f857cfedee6f3406aa7",
+  "tag": "rf-dev02-20270102",
+  "verification": {
+    "length": 8192,
+    "method": "github-sha256-and-byte-ranges",
+    "offsets": [
+      0,
+      3404087,
+      6808174
+    ]
+  },
+  "verified": "2027-01-02T19:09:20+08:00"
+}
