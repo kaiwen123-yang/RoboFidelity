@@ -18,10 +18,11 @@ def read(path):
     return json.loads(path.read_bytes())
 
 
-def verify(base):
+def verify(base,*,layout=False):
     base=base.resolve()
-    ledger=read(base/"audit02/cow02-inputs.json")
-    result=read(base/"audit02/cow02.json")
+    report="cowlean02" if layout else "cow02"
+    ledger=read(base/f"audit02/{report}-inputs.json")
+    result=read(base/f"audit02/{report}.json")
     groups=ledger["inputs"]
     stamp=hashlib.sha256(json.dumps(groups,sort_keys=True,separators=(",",":")).encode()).hexdigest()
     check(stamp==ledger["group_sha256"]==result["group_sha256"] and len(groups)==result["groups"],
@@ -32,9 +33,11 @@ def verify(base):
     for h,n,members in groups:
         check(len(members)>1 and re.fullmatch("[0-9a-f]{64}",h) and n>0,"nontrivial equal length")
         for k in members:
-            match=re.fullmatch(r"([a-z]+(?:28|29|30))/runs/[a-z0-9-]+/workers/(23190[234][0-9])/"
-                               r"update-(000064|000128|000192|000256|000320|000384|000448|000512)\.pt",k)
+            match=re.fullmatch(r"(lean02|[a-z]+(?:28|29|30))/runs/[a-z0-9-]+/workers/(23190[234][0-9])/"
+                               r"update-(000012|000064|000128|000192|000256|000320|000384|000448|000512)\.pt",k)
             check(match and k not in checked and match.group(1) in result["records"],"retained path")
+            check((match.group(1)=="lean02")==layout and (layout or int(match.group(3))!=12),
+                  "deployment scope")
             checked.add(k)
             by_batch[match.group(1)]+=1
             f=base/k
@@ -49,4 +52,9 @@ def verify(base):
 
 
 if __name__=="__main__":
-    print(json.dumps(verify(Path(sys.argv[1])),sort_keys=True))
+    import argparse
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("root",type=Path)
+    parser.add_argument("--layout",action="store_true")
+    args=parser.parse_args()
+    print(json.dumps(verify(args.root,layout=args.layout),sort_keys=True))

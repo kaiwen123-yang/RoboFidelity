@@ -28,6 +28,8 @@ D54 的 XFS 支持[内核逐字节比较后共享相同数据块](https://man7.o
 python -B handoff26/tools/rf_extent02.py .
 ~~~
 
+[三种布局的单独核验](../data/review02/lean-extents.json)在其[发布完整](../data/review02/confirmed-uploads.json)后进行，包含同批 12 轮与 512 轮权重。采用同样规则，短测和长期各自分组。D54 路径为 audit02/cowlean02-inputs.json 与 audit02/cowlean02.json。对应的只读复核命令增加 --layout。两个视频均独立核对资产后仅移除了 D54 上的成片中转，姿态和重建证据保留。
+
 ## D57 前身的变化
 
 对照 [P08 原始记录](../data/review26/p08.json)、[12 月 27 日任务目录签名](../data/review27/predecessor-files.json)与本次工作起点。D57 原始任务结果仍与旧清单匹配，部分历史权重和数组已在早前的存储整理中移出。[逐件缺失路径](../data/review02/p08-paths.json)依据四份原索引和 157 个任务的清理回执。按原任务和原 GitHub 资产恢复，不能用同名文件或缺少正式上传摘要的占位件代替。

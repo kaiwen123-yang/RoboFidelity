@@ -30,3 +30,27 @@ class CurrentReplay(unittest.TestCase):
         for z in [(.09,30,10,-1),(.11,9,10,-1),(.11,12,10,40)]:
             with self.assertRaises(ValueError):
                 study.status(*z)
+
+    def test_signed_scene_results(self):
+        base=study.ROOT/"data/review02"
+        d=study.read(base/"native-replays.json")
+        self.assertEqual(d["archive"]["plan"],study.read(base/"crossfilm02.json")["plan"])
+        self.assertEqual(d["receipt"]["sha256"],d["movie"]["sha256"])
+        self.assertEqual(d["receipt"]["plan"],d["movie"]["plan"])
+        self.assertEqual(d["receipt"]["frames"],510)
+        x=d["results"]["motion"]
+        self.assertEqual(x["verified_cases"],288)
+        self.assertEqual(x["poses"],d["receipt"]["poses"])
+        self.assertEqual(x["plan"],study.PLAN)
+        for case,v in zip(study.CASES,x["pairs"],strict=True):
+            self.assertEqual(case,(v["robot"],v["panel"],v["index"],v["pair"][0]["passed"]))
+            self.assertNotEqual(v["pair"][0]["passed"],v["pair"][1]["passed"])
+        self.assertEqual(x["pairs"][2]["strength"],x["pairs"][3]["strength"])
+        self.assertEqual([p["both"] for v in x["pairs"][2:] for p in v["pair"]],[77,0,0,76])
+        table=d["results"]["grasp"]["total"]
+        summary=study.read(base/"cross-cases-summary.json")["panda"]["contrasts"]["signed-vs-random"]["success"]
+        self.assertEqual(sum(table.values()),4608)
+        self.assertEqual(sum(v for k,v in table.items() if k.endswith("-passed") and k!="passed-passed"),
+                         summary["additional"])
+        self.assertEqual(sum(v for k,v in table.items() if k.startswith("passed-") and k!="passed-passed"),
+                         summary["removed"])

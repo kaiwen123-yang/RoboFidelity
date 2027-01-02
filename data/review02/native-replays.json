@@ -1,0 +1,524 @@
+{
+  "archive": {
+    "bytes": 448111,
+    "id": 990079423,
+    "members": "a70c5aa179cd1c3b902342c4bbc6abee98d76bc3ae6720de0663a47c64caeb18",
+    "name": "crossfilm02-5f96c9a16246.zip",
+    "plan": "5f96c9a16246bb66ecef9041cadced1384fec0b557bf26645b7aec46c210d1db",
+    "sha256": "2095249e76836696a311b4747cd26e4d70cc35893a6ac65b7f3d81b77052eefb",
+    "tag": "rf-dev02-20270102",
+    "verification": {
+      "length": 8192,
+      "method": "github-sha256-and-byte-ranges",
+      "offsets": [
+        0,
+        219959,
+        439919
+      ]
+    },
+    "verified": "2027-01-02T22:22:01+08:00"
+  },
+  "movie": {
+    "bytes": 2382567,
+    "id": 990081875,
+    "name": "cross-policy02.mp4",
+    "plan": "5f96c9a16246bb66ecef9041cadced1384fec0b557bf26645b7aec46c210d1db",
+    "sha256": "456802d6ed40034c9e8e0135799b7b5d956ce4050d2aef0c7fa73c8aeb962ee6",
+    "tag": "rf-dev02-20270102",
+    "verification": {
+      "length": 8192,
+      "method": "github-sha256-and-byte-ranges",
+      "offsets": [
+        0,
+        1187187,
+        2374375
+      ]
+    },
+    "verified": "2027-01-02T22:22:41+08:00"
+  },
+  "receipt": {
+    "bytes": 2382567,
+    "duration_s": 20.4,
+    "eligible": true,
+    "ended": 1798899708.1638799,
+    "frames": 510,
+    "id": "render",
+    "job": {
+      "cpu": true,
+      "kind": "render",
+      "needs": [
+        "report"
+      ],
+      "python": "py42"
+    },
+    "name": "cross-policy02.mp4",
+    "plan": "5f96c9a16246bb66ecef9041cadced1384fec0b557bf26645b7aec46c210d1db",
+    "poses": "31295f554a8c11efadf76143659a6de2779ab7ffe7cbd44ed23ee934952b1a57",
+    "seconds": 179.08296990394592,
+    "sha256": "456802d6ed40034c9e8e0135799b7b5d956ce4050d2aef0c7fa73c8aeb962ee6",
+    "started": 1798899529.0809107,
+    "stream": {
+      "codec_type": "video",
+      "duration": "20.400000",
+      "height": 936,
+      "nb_read_frames": "510",
+      "r_frame_rate": "25/1",
+      "width": 1536
+    }
+  },
+  "results": {
+    "formal_speedup": null,
+    "grasp": {
+      "each": {
+        "2739101": {
+          "low-low": 3,
+          "low-low_short": 5,
+          "low-passed": 8,
+          "low_short-low_short": 40,
+          "low_short-passed": 28,
+          "passed-low": 1,
+          "passed-low_short": 16,
+          "passed-passed": 91
+        },
+        "2739102": {
+          "low-low_short": 11,
+          "low_short-low_short": 71,
+          "passed-low": 16,
+          "passed-low_short": 50,
+          "passed-passed": 44
+        },
+        "2739103": {
+          "low-low": 1,
+          "low-low_short": 2,
+          "low-passed": 2,
+          "low_short-low": 2,
+          "low_short-low_short": 71,
+          "low_short-passed": 6,
+          "passed-low": 5,
+          "passed-low_short": 5,
+          "passed-passed": 98
+        },
+        "2739104": {
+          "low-low": 1,
+          "low-low_short": 1,
+          "low-passed": 2,
+          "low_short-low": 1,
+          "low_short-low_short": 65,
+          "low_short-passed": 8,
+          "passed-low_short": 2,
+          "passed-passed": 112
+        },
+        "2739105": {
+          "low-low": 8,
+          "low-passed": 3,
+          "low_short-low": 6,
+          "low_short-low_short": 39,
+          "low_short-passed": 12,
+          "passed-low": 2,
+          "passed-low_short": 1,
+          "passed-passed": 121
+        },
+        "2739106": {
+          "low-low": 2,
+          "low-low_short": 3,
+          "low-passed": 6,
+          "low_short-low": 1,
+          "low_short-low_short": 69,
+          "low_short-passed": 3,
+          "passed-low": 2,
+          "passed-passed": 106
+        },
+        "2739107": {
+          "low-low": 2,
+          "low-low_short": 1,
+          "low-passed": 4,
+          "low_short-low": 7,
+          "low_short-low_short": 61,
+          "low_short-passed": 2,
+          "passed-low": 9,
+          "passed-low_short": 11,
+          "passed-passed": 95
+        },
+        "2739108": {
+          "low-low": 3,
+          "low-low_short": 4,
+          "low-passed": 15,
+          "low_short-low": 6,
+          "low_short-low_short": 37,
+          "low_short-passed": 5,
+          "passed-low": 2,
+          "passed-low_short": 1,
+          "passed-passed": 119
+        },
+        "2739109": {
+          "low-low": 4,
+          "low-low_short": 12,
+          "low-passed": 1,
+          "low_short-low": 1,
+          "low_short-low_short": 61,
+          "low_short-passed": 4,
+          "other-low_short": 1,
+          "passed-low": 8,
+          "passed-low_short": 3,
+          "passed-passed": 97
+        },
+        "2739110": {
+          "low-low_short": 6,
+          "low-passed": 1,
+          "low_short-low": 2,
+          "low_short-low_short": 62,
+          "low_short-passed": 13,
+          "passed-low": 7,
+          "passed-low_short": 16,
+          "passed-passed": 85
+        },
+        "2739111": {
+          "low-low": 1,
+          "low-low_short": 15,
+          "low-passed": 5,
+          "low_short-low": 1,
+          "low_short-low_short": 62,
+          "low_short-passed": 15,
+          "passed-low": 9,
+          "passed-low_short": 20,
+          "passed-passed": 64
+        },
+        "2739112": {
+          "low-low": 3,
+          "low-low_short": 2,
+          "low-passed": 7,
+          "low_short-low": 1,
+          "low_short-low_short": 63,
+          "low_short-passed": 7,
+          "passed-low": 1,
+          "passed-low_short": 16,
+          "passed-passed": 92
+        },
+        "2739113": {
+          "low-low_short": 1,
+          "low-passed": 1,
+          "low_short-low": 5,
+          "low_short-low_short": 43,
+          "low_short-passed": 30,
+          "passed-low": 6,
+          "passed-passed": 106
+        },
+        "2739114": {
+          "low-low_short": 1,
+          "low-passed": 4,
+          "low_short-low": 4,
+          "low_short-low_short": 38,
+          "low_short-passed": 29,
+          "passed-low": 3,
+          "passed-low_short": 7,
+          "passed-passed": 106
+        },
+        "2739115": {
+          "low-passed": 3,
+          "low_short-low": 4,
+          "low_short-low_short": 44,
+          "low_short-passed": 25,
+          "other-passed": 1,
+          "passed-low": 1,
+          "passed-low_short": 3,
+          "passed-passed": 111
+        },
+        "2739116": {
+          "low-low": 2,
+          "low-low_short": 2,
+          "low-passed": 4,
+          "low_short-low": 2,
+          "low_short-low_short": 38,
+          "low_short-passed": 9,
+          "passed-low_short": 14,
+          "passed-passed": 121
+        },
+        "2739117": {
+          "low-low_short": 1,
+          "low-passed": 7,
+          "low_short-low": 1,
+          "low_short-low_short": 38,
+          "low_short-passed": 9,
+          "passed-low": 1,
+          "passed-low_short": 22,
+          "passed-passed": 113
+        },
+        "2739118": {
+          "low-low": 3,
+          "low-low_short": 1,
+          "low-passed": 8,
+          "low_short-low": 2,
+          "low_short-low_short": 69,
+          "low_short-passed": 2,
+          "passed-low": 1,
+          "passed-low_short": 5,
+          "passed-other": 1,
+          "passed-passed": 100
+        },
+        "2739119": {
+          "low-low": 1,
+          "low-low_short": 3,
+          "low-passed": 7,
+          "low_short-low": 6,
+          "low_short-low_short": 31,
+          "low_short-passed": 30,
+          "passed-low": 2,
+          "passed-low_short": 12,
+          "passed-passed": 100
+        },
+        "2739120": {
+          "low-low": 1,
+          "low-low_short": 2,
+          "low-passed": 2,
+          "low_short-low": 10,
+          "low_short-low_short": 41,
+          "low_short-passed": 19,
+          "passed-low": 5,
+          "passed-low_short": 7,
+          "passed-passed": 105
+        },
+        "2739121": {
+          "low-low": 2,
+          "low-low_short": 3,
+          "low-passed": 3,
+          "low_short-low": 2,
+          "low_short-low_short": 58,
+          "low_short-passed": 25,
+          "passed-low": 6,
+          "passed-low_short": 6,
+          "passed-passed": 87
+        },
+        "2739122": {
+          "low-low": 4,
+          "low-low_short": 9,
+          "low-passed": 3,
+          "low_short-low": 1,
+          "low_short-low_short": 48,
+          "low_short-passed": 15,
+          "passed-low": 2,
+          "passed-low_short": 25,
+          "passed-other": 2,
+          "passed-passed": 83
+        },
+        "2739123": {
+          "low-low_short": 5,
+          "low-passed": 4,
+          "low_short-low_short": 46,
+          "low_short-passed": 3,
+          "passed-low": 11,
+          "passed-low_short": 19,
+          "passed-passed": 104
+        },
+        "2739124": {
+          "low-low": 1,
+          "low-passed": 1,
+          "low_short-low": 2,
+          "low_short-low_short": 61,
+          "low_short-passed": 10,
+          "passed-low": 3,
+          "passed-low_short": 6,
+          "passed-passed": 108
+        }
+      },
+      "order": [
+        "random",
+        "signed"
+      ],
+      "total": {
+        "low-low": 42,
+        "low-low_short": 90,
+        "low-passed": 101,
+        "low_short-low": 67,
+        "low_short-low_short": 1256,
+        "low_short-passed": 309,
+        "other-low_short": 1,
+        "other-passed": 1,
+        "passed-low": 103,
+        "passed-low_short": 267,
+        "passed-other": 3,
+        "passed-passed": 2368
+      }
+    },
+    "motion": {
+      "action_ms": 20,
+      "fps": 25,
+      "freeze_frames": 25,
+      "native_ms": 1,
+      "pairs": [
+        {
+          "index": 24,
+          "pair": [
+            {
+              "checkpoint": null,
+              "drift20cm": null,
+              "drift60cm": null,
+              "drift_end_m": 0.045692705356414544,
+              "first_failure": -1,
+              "hold": 125,
+              "last10_min_height_m": 0.7821584939956665,
+              "low55cm": null,
+              "max_drift_m": 0.06988181918859482,
+              "method": "zero",
+              "min_up": 0.9918004870414734,
+              "panel_digest": "eec2400d0eb2cd664f2bbaeacfa95320d31c0c7295f3b00042e16cf0842bfdc5",
+              "panel_success": 27,
+              "passed": true,
+              "up70": null
+            },
+            {
+              "checkpoint": "63f9280e87d130150af70260708fd2aa024368bf5c6c38e955cf0e8503f8d98f",
+              "drift20cm": 99,
+              "drift60cm": 121,
+              "drift_end_m": 0.685475003462973,
+              "first_failure": 118,
+              "hold": 0,
+              "last10_min_height_m": 0.37508314847946167,
+              "low55cm": 120,
+              "max_drift_m": 0.6854749917984009,
+              "method": "fixed1",
+              "min_up": 0.4113459587097168,
+              "panel_digest": "20099f3bb6235e4ce890b33fdb6599409cc363f9e1a9a9d320ed80e50cdac961",
+              "panel_success": 24,
+              "passed": false,
+              "up70": 118
+            }
+          ],
+          "panel": 2739601,
+          "robot": "g1",
+          "seed": 2739101,
+          "strength": 96.5951919555664
+        },
+        {
+          "index": 16,
+          "pair": [
+            {
+              "checkpoint": null,
+              "drift20cm": 93,
+              "drift60cm": 118,
+              "drift_end_m": 0.7883259238817896,
+              "first_failure": 117,
+              "hold": 0,
+              "last10_min_height_m": 0.3732188045978546,
+              "low55cm": 120,
+              "max_drift_m": 0.7883259057998657,
+              "method": "zero",
+              "min_up": 0.3585297465324402,
+              "panel_digest": "eec2400d0eb2cd664f2bbaeacfa95320d31c0c7295f3b00042e16cf0842bfdc5",
+              "panel_success": 27,
+              "passed": false,
+              "up70": 117
+            },
+            {
+              "checkpoint": "63f9280e87d130150af70260708fd2aa024368bf5c6c38e955cf0e8503f8d98f",
+              "drift20cm": null,
+              "drift60cm": null,
+              "drift_end_m": 0.023297665933221582,
+              "first_failure": -1,
+              "hold": 125,
+              "last10_min_height_m": 0.7830498218536377,
+              "low55cm": null,
+              "max_drift_m": 0.055348750203847885,
+              "method": "fixed1",
+              "min_up": 0.9951959848403931,
+              "panel_digest": "20099f3bb6235e4ce890b33fdb6599409cc363f9e1a9a9d320ed80e50cdac961",
+              "panel_success": 24,
+              "passed": true,
+              "up70": null
+            }
+          ],
+          "panel": 2739601,
+          "robot": "g1",
+          "seed": 2739101,
+          "strength": 107.25025177001953
+        },
+        {
+          "index": 10,
+          "pair": [
+            {
+              "both": 77,
+              "checkpoint": "ca7c77d29a5cdf3866a4612f13cd96f9a90103b1b7193fc29c5c84e642c0fc8e",
+              "first_both": 3,
+              "first_failure": -1,
+              "height10cm": 40,
+              "hold": 40,
+              "last10_min_height_m": 0.1286313384771347,
+              "last10_pad_ticks": 10,
+              "longest_pad_streak": 77,
+              "max_height_m": 0.13045066595077515,
+              "method": "random",
+              "panel_digest": "56708c90fa91da5063955757f9ca9ea67d22cc27529ecc6a315ee876cb7c45cc",
+              "panel_success": 28,
+              "passed": true
+            },
+            {
+              "both": 0,
+              "checkpoint": "9b5c3c604a0084bcca1e5e2a642fab783b597774ca7532e14acb288ec00b116c",
+              "first_both": null,
+              "first_failure": -1,
+              "height10cm": null,
+              "hold": 0,
+              "last10_min_height_m": 0.019938798621296883,
+              "last10_pad_ticks": 0,
+              "longest_pad_streak": 0,
+              "max_height_m": 0.03719859570264816,
+              "method": "signed",
+              "panel_digest": "f710812052eaec6b1dd22b5df29ae57d9f24643d0d53b6d02159982c27b6e252",
+              "panel_success": 9,
+              "passed": false
+            }
+          ],
+          "panel": 2739601,
+          "robot": "panda",
+          "seed": 2739102,
+          "strength": 26.174604415893555
+        },
+        {
+          "index": 10,
+          "pair": [
+            {
+              "both": 0,
+              "checkpoint": "714ad1b25eeb0959c4719b9210256a70aac32ef8ff2d5878711863f6c084ed50",
+              "first_both": null,
+              "first_failure": -1,
+              "height10cm": null,
+              "hold": 0,
+              "last10_min_height_m": 0.019938798621296883,
+              "last10_pad_ticks": 0,
+              "longest_pad_streak": 0,
+              "max_height_m": 0.03599266707897186,
+              "method": "random",
+              "panel_digest": "101bbfc72d28bdd179e967c556ef633fc477067a85e6ba7aeab7c2a4d34f99a4",
+              "panel_success": 23,
+              "passed": false
+            },
+            {
+              "both": 76,
+              "checkpoint": "5fe61e006e9b5d59a13baf96c631319744154090923b70b420b260212177f4b5",
+              "first_both": 4,
+              "first_failure": -1,
+              "height10cm": 40,
+              "hold": 40,
+              "last10_min_height_m": 0.12518593668937683,
+              "last10_pad_ticks": 10,
+              "longest_pad_streak": 76,
+              "max_height_m": 0.12884190678596497,
+              "method": "signed",
+              "panel_digest": "a25115b6c4f880dcbd84f8ce8415c099ca71abba5b9ca9f94424af846bb772e9",
+              "panel_success": 29,
+              "passed": true
+            }
+          ],
+          "panel": 2739601,
+          "robot": "panda",
+          "seed": 2739113,
+          "strength": 26.174604415893555
+        }
+      ],
+      "plan": "6257538d7618fe5fb2f3a59ab9d21b397fd8899e3451d6fb1c766a5ad82478f5",
+      "poses": "31295f554a8c11efadf76143659a6de2779ab7ffe7cbd44ed23ee934952b1a57",
+      "scope": "Selected after inspecting these development results. All control and model inputs are signed.",
+      "simulation": true,
+      "verified_cases": 288
+    }
+  }
+}

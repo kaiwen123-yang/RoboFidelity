@@ -1,6 +1,6 @@
 # 让同一张卡更早交齐合格策略
 
-[研究目标](../RESEARCH.md) · [当天工作与设备记录](../logs/daily/2027-01-02.md) · [原四十组逐项复算](../data/review02/paired.json) · [逐身份分支](../data/review02/observed.json) · [历史和发布](../data/review02/site.json) · [研究登记](registry26.md)
+[研究目标](../RESEARCH.md) · [当天工作与设备记录](../logs/daily/2027-01-02.md) · [三种布局](layouts02.md) · [跨机型新回放](native-replays02.md) · [原四十组逐项复算](../data/review02/paired.json) · [逐身份分支](../data/review02/observed.json) · [历史和发布](../data/review02/site.json) · [研究登记](registry26.md)
 
 ## 先判断什么值得继续算
 

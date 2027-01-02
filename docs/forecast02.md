@@ -1,6 +1,6 @@
 # 为什么分清精算有没有用仍然很难
 
-[两区组逐场景](../data/review02/cross-cases.json) · [分层汇总](../data/review02/cross-cases-summary.json) · [第二组预测核验](../data/review02/first-signal-1.json) · [第一组实测与冻结系数](../data/review02/first-signal-0.json) · [逐轮复算](../tools/rf_forecast02.py) · [检验](../tests/test_forecast02.py) · [试验设计](online02.md) · [行为录像](cases02.md)
+[同一位置的正反回放](native-replays02.md) · [两区组逐场景](../data/review02/cross-cases.json) · [分层汇总](../data/review02/cross-cases-summary.json) · [第二组预测核验](../data/review02/first-signal-1.json) · [第一组实测与冻结系数](../data/review02/first-signal-0.json) · [逐轮复算](../tools/rf_forecast02.py) · [检验](../tests/test_forecast02.py) · [试验设计](online02.md) · [行为录像](cases02.md)
 
 ## 两组完整训练改变了哪个判断
 

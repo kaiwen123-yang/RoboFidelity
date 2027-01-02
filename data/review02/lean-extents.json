@@ -1,0 +1,25 @@
+{
+  "after_extent_bytes": 161906688,
+  "all_hashes_equal": true,
+  "all_paths_inodes_links_and_mtimes_equal": true,
+  "before_extent_bytes": 539688960,
+  "by_batch": {
+    "lean02": 720
+  },
+  "created": "2027-01-02T22:33:34.048661+08:00",
+  "duplicate_files": 504,
+  "files": 720,
+  "finished": "2027-01-02T22:33:35.347055+08:00",
+  "group_sha256": "e56bfb5f010d98226be803955780dc7f5b9a732fc16107cc5a7dc19723f7292d",
+  "groups": 216,
+  "os_result": {
+    "eligible_bytes": 376728912,
+    "files": 504
+  },
+  "possible_bytes": 376728912,
+  "prior_shared_extents": 0,
+  "records": {
+    "lean02": 990120023
+  },
+  "saved_extent_bytes": 377782272
+}
