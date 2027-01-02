@@ -36,6 +36,8 @@ def clocks(base):
 
 def family(name,j):
     k=j["kind"]
+    if k=="fleet":
+        return k,j["updates"],j["mode"]
     if k=="effect":
         return k,j["robot"]
     if name in ("support02","supportb02") and k=="g1":
@@ -72,6 +74,14 @@ def pending_exit(base,registration,live):
 
 def rate(name,j,history,latest):
     k=j["kind"]
+    if k=="fleet":
+        # Six separate workloads. Never assume that packing has already saved time.
+        n=j["updates"]
+        old=latest["arena02"].get(("train","direct",None))
+        ref=median(old) if old else history["signal"]*1.14
+        short=latest["arena02"].get(("pilot","direct",None))
+        estimate=(median(short) if n==12 and short else ref*n/512. + 9.)
+        return 6.*estimate
     if k=="effect":
         similar=latest["fork02"].get(family("fork02",j))
         return median(similar) if similar else (220. if j["robot"]=="g1" else 75.)
@@ -177,7 +187,10 @@ def estimate(base,now=None):
                 measured[name][family(name,reg["jobs"][key])].append(r["seconds"])
         raw[name]=(reg,states)
     second_started=raw.get("bwide02",({},{}))[1].get("admit",{}).get("state")
-    def simulation(factor,conditional,extended):
+    screen=raw.get("fleet02",({},{}))[1]
+    packed=screen.get("selection",{}).get("state")
+    lengthy=screen.get("report",{}).get("state")
+    def simulation(factor,conditional,extended,measure_packed=False):
         finish={}
         for name in names:
             reg,states=raw[name]
@@ -193,6 +206,11 @@ def estimate(base,now=None):
                                         (not extended and second_started!="done")):
                 finish[name]=finish.get(upstream,0.)
                 continue
+            if name=="fleetlong02" and (packed in ("negative","blocked","failed") or
+                                       lengthy in ("negative","blocked","failed") or
+                                       not measure_packed and lengthy!="done"):
+                finish[name]=finish.get(upstream,0.)
+                continue
             duration={}
             for key,j in reg["jobs"].items():
                 samples=measured[name].get(family(name,j))
@@ -201,7 +219,11 @@ def estimate(base,now=None):
                     h=key.split("-")[0][8:]
                     if states.get("gate-"+h,{}).get("state")!="done":
                         cost=0.
-                if j["kind"] in ("pilot","train","v3","judge","branch","matched","render","verify","measure","clock","effect","g1"):
+                if name=="fleet02" and key.startswith("confirm-") and (
+                        packed in ("negative","failed","blocked") or not measure_packed and packed!="done"):
+                    cost=0.
+                if j["kind"] in ("pilot","train","v3","judge","branch","matched","render","verify",
+                                 "measure","clock","effect","g1","fleet"):
                     cost*=factor
                 duration[key]=max(0.,cost)+(1.5 if cost>0. else 0.)
             times=states.copy()
@@ -212,23 +234,31 @@ def estimate(base,now=None):
                     if state["state"]=="running" and reg["jobs"][k].get("cpu"):
                         duration[k]=max(2.,duration[k]-max(0.,now-eta.seconds(state["began"])))
                         times[k]={"state":"waiting"}
-            finish[name]=eta.simulate(reg["order"],reg["jobs"],times,duration,width,finish.get(upstream,0.),now)
+            available=finish.get(upstream,0.)
+            if name=="fleet02":
+                # The second block might be declined before the preceding evaluator actually releases the card.
+                available=max(available,finish.get("pipeline02",0.))
+            finish[name]=eta.simulate(reg["order"],reg["jobs"],times,duration,width,available,now)
         return finish
     scenarios={"faster":simulation(.85,False,False),"no_conditional":simulation(1.,False,False),
-               "main":simulation(1.,True,False),"all_planned":simulation(1.,True,True),
-               "slower":simulation(1.22,True,True)}
+               "main":simulation(1.,True,False),"second_only":simulation(1.,True,True),
+               "packing_only":simulation(1.,True,False,True),"all_planned":simulation(1.,True,True,True),
+               "slower":simulation(1.22,True,True,True)}
     for k,r in reports.items():
         r["finish"]={q:r["terminal"] or eta.fmt(now+v[k]) for q,v in scenarios.items()}
         r["observed_seconds"]={"/".join(map(str,f)):dict(n=len(x),median=round(median(x),3))
                                for f,x in measured[k].items() if x}
     return dict(as_of=eta.fmt(now),historical_seconds=references,registrations=reports,
                 conditional_decision=second_started,conditional=sorted(set(names)&CONDITIONAL),
+                pack_selection=packed,pack_confirmation=lengthy,
                 jobs=sum(r["tasks"] for r in reports.values()),forecast_end={
                     q:eta.fmt(now+max(v.values())) for q,v in scenarios.items()},
                 note="Beijing time. A scheduling scenario, not a confidence interval or a deadline. "
                      "Nominal compute assumes successful gates, no lost hosts or transfer stalls. "
                      "The fast scenario omits optional guard runs. Main excludes the second block unless admitted. "
-                     "All planned includes that conditional block unless declined. Upload completion is separate.")
+                     "Packing only includes the six-job 64-update and full tests, second only the replication. "
+                     "The main clock includes the packing screen. All planned includes both unless declined. "
+                     "Upload completion is separate.")
 
 
 if __name__=="__main__":
