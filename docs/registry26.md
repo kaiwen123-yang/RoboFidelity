@@ -102,6 +102,7 @@
 | 88 [film02](online02.md) | Go2 五组 CPU 同场景回放，原始 E12 判分分列 | 8 | isolate02 | 637b078 | [c2b0be3a43f6](../data/review02/film02.json) |
 | 89 [fixed02](online02.md) | 新名单两个全精通用路径、自研全精、全粗和周期 | 67 | compact02 | 5150c7f | [7c59dbf85203](../data/review02/fixed02.json) |
 | 90 [single02](online02.md) | 新名单独立 4×1 六波及八次 E12 | 10 | fixed02 | 5150c7f | [00318d2ecee1](../data/review02/single02.json) |
+| 91 [shadow02](online02.md) | G1 与 Franka 同动作配对探针、精确条件方差和真实学习 | 295 | cross02 | afd2a66 | [49f19135b39b](../data/review02/shadow02.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 
