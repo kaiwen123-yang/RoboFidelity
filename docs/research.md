@@ -1,5 +1,7 @@
 # 为什么选择这三项研究
 
+**1 月 2 日晚重新接手**　[研究目标](../RESEARCH.md) · [七阶段复核](../docs/review02.md) · [新旧登记](../docs/registry26.md) · [工作日志](../logs/daily/2027-01-02.md)。原 75 批已终态。先看按身份重算的干预历史和首次成本。负责人已授权在现有 D54 继续原版开发，优先检验不另做长训标定的逐世界分配，另配独立新开发名单、求解和共享检查。新批以登记和实测回执为准。三项创新、同质量十倍探索、B2 节时门及最终留出保持不变。
+
 **12 月 30 日接续**　[研究目标](../RESEARCH.md) · [提前保护与分档容差](../docs/guard30.md) · [当日复算](../logs/daily/2026-12-30.md)。GPU 按 protect29 → anchor30 → window30 → guard30 → tier30 → joint30 → grade30 → bridge30 自动接续。scan30 只读旧回执，CPU 按 turnalarm29 → hand30 接手原五路。无日历截止。先核对 anchor30 的同前缀与末段收益上限。4.0 须看 replay29 同配置全程核验。预警、实际收益、整组质量与交付用时分开判断。
 
 **12 月 29 日晚接续**　[研究目标](../RESEARCH.md) · [训练预警与按需精算](../docs/alert29.md)。GPU 在原链末端按 confirm29 → watch29 → pulse29 → replay29 → triage29 → protect29 自动接续。CPU 按 finger29 → turnalarm29 接手原五路。无日期截止。预警、加算后的真实收益、同质量时间分开判断。4.0 完整重复只看 replay29 的 check-方法，首轮及 12 轮通过不替代 512 轮第二次独立复跑。

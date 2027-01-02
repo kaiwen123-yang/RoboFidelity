@@ -28,7 +28,8 @@ def resolve(key):
     check(key == p.as_posix() and not p.is_absolute() and not set(p.parts) & {".", ".."} and
           ":" not in key and "\\" not in key and p.suffix == ".pt", "use an indexed relative .pt path")
     # Additional signed batches each have their own map. The media staging copies are not checkpoints.
-    for path in sorted(HERE.glob("*-clean.json")):
+    for path in sorted([*HERE.glob("*-clean.json"),
+                        *HERE.with_name("review02").glob("pilots-clean.json")]):
         bank=read(path)
         if key not in bank["files"]:
             continue

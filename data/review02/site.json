@@ -1,0 +1,2728 @@
+{
+  "D57": {
+    "p04-dev-0a2ca64c33fc": {
+      "byte_reduction": {},
+      "changed_tasks_and_source_assets": {},
+      "net_reduction": {},
+      "retained_bytes": 1463688,
+      "retained_files": 20,
+      "tasks": 1
+    },
+    "p04-dev-101c92a4f024": {
+      "byte_reduction": {},
+      "changed_tasks_and_source_assets": {},
+      "net_reduction": {},
+      "retained_bytes": 37037,
+      "retained_files": 6,
+      "tasks": 1
+    },
+    "p04-dev-2aaa54f9ab4d": {
+      "byte_reduction": {
+        ".npz": 254739420,
+        ".pt": 3569392356
+      },
+      "changed_tasks_and_source_assets": {
+        "P04-dev-P8-contrast-delta-7661": 885728194,
+        "P04-dev-P8-contrast-delta-7662": 887207735,
+        "P04-dev-P8-contrast-delta-7663": 888003491,
+        "P04-dev-P8-contrast-joint-7661": 886180614,
+        "P04-dev-P8-contrast-joint-7662": 887417971,
+        "P04-dev-P8-contrast-joint-7663": 888196624,
+        "P04-dev-P8-contrast-null-7661": 885220803,
+        "P04-dev-P8-contrast-null-7662": 886983250,
+        "P04-dev-P8-contrast-null-7663": 887812467,
+        "P04-dev-P8-contrast-ref-7661": 884892488,
+        "P04-dev-P8-contrast-ref-7662": 886560459,
+        "P04-dev-P8-contrast-ref-7663": 887621926
+      },
+      "net_reduction": {
+        ".npz": 36,
+        ".pt": 12
+      },
+      "retained_bytes": 1443466,
+      "retained_files": 72,
+      "tasks": 12
+    },
+    "p04-dev-3ae68421af29": {
+      "byte_reduction": {
+        ".pt": 869012176
+      },
+      "changed_tasks_and_source_assets": {
+        "P04-dev-P8-speed-check-03": 889599733,
+        "P04-dev-P8-v3-eight": 889619858,
+        "P04-dev-P8-v3-long-A": 891042701,
+        "P04-dev-P8-v3-long-F": 890898946,
+        "P04-dev-P8-v3-rate-A": 889827821,
+        "P04-dev-P8-v3-rate-B": 889859294,
+        "P04-dev-P8-v3-rate-C": 889908139,
+        "P04-dev-P8-v3-rate-D": 889938970,
+        "P04-dev-P8-v3-rate-E": 889877233,
+        "P04-dev-P8-v3-rate-F": 889959185,
+        "P04-dev-P8-v3-rate-fixed": 889795375,
+        "P04-dev-P8-v3-rate-native": 889702098,
+        "P04-dev-P8-v3-reference": 890359183
+      },
+      "net_reduction": {
+        ".pt": 1136
+      },
+      "retained_bytes": 82618900,
+      "retained_files": 3333,
+      "tasks": 26
+    },
+    "p04-dev-569d3f8ca149": {
+      "byte_reduction": {
+        ".npz": 768573397
+      },
+      "changed_tasks_and_source_assets": {
+        "P04-dev-P8-r-10": 884573182,
+        "P04-dev-P8-r-15": 884641374
+      },
+      "net_reduction": {
+        ".npz": 2
+      },
+      "retained_bytes": 36625718,
+      "retained_files": 450,
+      "tasks": 90
+    },
+    "p04-dev-5ff77da41988": {
+      "byte_reduction": {},
+      "changed_tasks_and_source_assets": {},
+      "net_reduction": {},
+      "retained_bytes": 430616,
+      "retained_files": 10,
+      "tasks": 1
+    },
+    "p04-dev-759f54b8b45e": {
+      "byte_reduction": {},
+      "changed_tasks_and_source_assets": {},
+      "net_reduction": {},
+      "retained_bytes": 630037676,
+      "retained_files": 36,
+      "tasks": 3
+    },
+    "p04-dev-b0d509a99f07": {
+      "byte_reduction": {},
+      "changed_tasks_and_source_assets": {},
+      "net_reduction": {},
+      "retained_bytes": 5316678246,
+      "retained_files": 62070,
+      "tasks": 192
+    },
+    "p04-dev-ba9bb6b53a8a": {
+      "byte_reduction": {},
+      "changed_tasks_and_source_assets": {},
+      "net_reduction": {},
+      "retained_bytes": 21145704,
+      "retained_files": 270,
+      "tasks": 90
+    },
+    "p04-dev-c6c4089bb73d": {
+      "byte_reduction": {
+        ".npz": 277585788,
+        ".pt": 4141334190
+      },
+      "changed_tasks_and_source_assets": {
+        "P04-dev-P8-rank-gain-7662": 885835820,
+        "P04-dev-P8-rank-gain-7663": 887040195,
+        "P04-dev-P8-rank-match-7662": 885731217,
+        "P04-dev-P8-rank-match-7663": 887020037,
+        "P04-dev-P8-rank-order-7661": 884724564,
+        "P04-dev-P8-rank-order-7662": 885316392,
+        "P04-dev-P8-rank-order-7663": 886690903,
+        "P04-dev-P8-wide-actionmix-7661": 884798471,
+        "P04-dev-P8-wide-actionmix-7662": 885030246,
+        "P04-dev-P8-wide-actionmix-7663": 886317534,
+        "P04-dev-P8-wide-plainmix-7662": 885124278,
+        "P04-dev-P8-wide-plainmix-7663": 886507710,
+        "P04-dev-P8-wide-rolemix-7662": 885463474,
+        "P04-dev-P8-wide-rolemix-7663": 886823163
+      },
+      "net_reduction": {
+        ".npz": 28,
+        ".pt": 14
+      },
+      "retained_bytes": 1180402,
+      "retained_files": 84,
+      "tasks": 14
+    },
+    "p04-dev-cb4921852235": {
+      "byte_reduction": {
+        ".pt": 370199500
+      },
+      "changed_tasks_and_source_assets": {
+        "P04-dev-P8-fit-band-8011": 885161828,
+        "P04-dev-P8-fit-band-8012": 887427034,
+        "P04-dev-P8-fit-band-8013": 888162748,
+        "P04-dev-P8-fit-band-8014": 888749007,
+        "P04-dev-P8-fit-band-8015": 889317094,
+        "P04-dev-P8-fit-band-8016": 889518564,
+        "P04-dev-P8-fit-coupled-8011": 885143060,
+        "P04-dev-P8-fit-coupled-8012": 886530987,
+        "P04-dev-P8-fit-coupled-8013": 888128965,
+        "P04-dev-P8-fit-coupled-8014": 888718373,
+        "P04-dev-P8-fit-coupled-8015": 889221491,
+        "P04-dev-P8-fit-coupled-8016": 889274330,
+        "P04-dev-P8-fit-holdband-7914": 886537292,
+        "P04-dev-P8-fit-holdband-7915": 887482499,
+        "P04-dev-P8-fit-holdband-7916": 888646040,
+        "P04-dev-P8-fit-holdonly-7914": 886569659,
+        "P04-dev-P8-fit-holdonly-7915": 887476450,
+        "P04-dev-P8-fit-holdonly-7916": 888185563,
+        "P04-dev-P8-fit-peak-8011": 885155434,
+        "P04-dev-P8-fit-peak-8012": 886537703,
+        "P04-dev-P8-fit-peak-8013": 888132556,
+        "P04-dev-P8-fit-peak-8014": 888728655,
+        "P04-dev-P8-fit-peak-8015": 889218740,
+        "P04-dev-P8-fit-peak-8016": 889274592,
+        "P04-dev-P8-fit-swap-8011": 885138023,
+        "P04-dev-P8-fit-swap-8012": 887381303,
+        "P04-dev-P8-fit-swap-8013": 888140177,
+        "P04-dev-P8-fit-swap-8014": 888737668,
+        "P04-dev-P8-fit-swap-8015": 889296228,
+        "P04-dev-P8-fit-swap-8016": 889491684,
+        "P04-dev-P8-fit-swapband-7914": 886507003,
+        "P04-dev-P8-fit-swapband-7915": 887438194,
+        "P04-dev-P8-fit-swapband-7916": 888680509,
+        "P04-dev-P8-fit-swaponly-7914": 886527120,
+        "P04-dev-P8-fit-swaponly-7915": 887456340,
+        "P04-dev-P8-fit-swaponly-7916": 888128076,
+        "P04-dev-P8-g4-00": 884381381,
+        "P04-dev-P8-g4-01": 884382667,
+        "P04-dev-P8-g4-02": 884387514,
+        "P04-dev-P8-g4-03": 884388604,
+        "P04-dev-P8-g4-04": 884433749,
+        "P04-dev-P8-g4-05": 884441634,
+        "P04-dev-P8-g4-06": 884460210,
+        "P04-dev-P8-g4-07": 884460395,
+        "P04-dev-P8-g4-08": 884463274,
+        "P04-dev-P8-g4-09": 884465816,
+        "P04-dev-P8-g4-10": 884482975,
+        "P04-dev-P8-g4-11": 884490221,
+        "P04-dev-P8-g4-12": 884504761,
+        "P04-dev-P8-g4-13": 884509513,
+        "P04-dev-P8-g4-14": 884561402,
+        "P04-dev-P8-g4-15": 884561549,
+        "P04-dev-P8-g4-16": 884561724,
+        "P04-dev-P8-g4-17": 884561894,
+        "P04-dev-P8-g4-18": 884562090,
+        "P04-dev-P8-g4-19": 884562276,
+        "P04-dev-P8-g4-20": 884562463,
+        "P04-dev-P8-g4-21": 884562606,
+        "P04-dev-P8-g4-22": 884562813,
+        "P04-dev-P8-g4-23": 884573019,
+        "P04-dev-P8-g6-00": 884593318,
+        "P04-dev-P8-g6-01": 884593496,
+        "P04-dev-P8-g6-02": 884594620,
+        "P04-dev-P8-g6-03": 884598172,
+        "P04-dev-P8-g6-04": 884599276,
+        "P04-dev-P8-g6-05": 884599493,
+        "P04-dev-P8-g6-06": 884620839,
+        "P04-dev-P8-g6-07": 884621081,
+        "P04-dev-P8-g6-08": 884622260,
+        "P04-dev-P8-g6-09": 884625313,
+        "P04-dev-P8-g6-10": 884626439,
+        "P04-dev-P8-g6-11": 884626698,
+        "P04-dev-P8-g6-12": 884659234,
+        "P04-dev-P8-g6-13": 884659410,
+        "P04-dev-P8-g6-14": 884659598,
+        "P04-dev-P8-g6-15": 884659824,
+        "P04-dev-P8-g6-16": 884660059,
+        "P04-dev-P8-g6-17": 884660204,
+        "P04-dev-P8-g6-18": 884675001,
+        "P04-dev-P8-g6-19": 884675225,
+        "P04-dev-P8-g6-20": 884679953,
+        "P04-dev-P8-g6-21": 884680139,
+        "P04-dev-P8-g6-22": 884681080,
+        "P04-dev-P8-g6-23": 884681385,
+        "P04-dev-P8-g8-00": 885226337,
+        "P04-dev-P8-g8-01": 885233504,
+        "P04-dev-P8-g8-02": 885245719,
+        "P04-dev-P8-g8-03": 885246387,
+        "P04-dev-P8-g8-04": 885247132,
+        "P04-dev-P8-g8-05": 885247352,
+        "P04-dev-P8-g8-06": 885247522,
+        "P04-dev-P8-g8-07": 885247762,
+        "P04-dev-P8-g8-08": 885258609,
+        "P04-dev-P8-g8-09": 885279872,
+        "P04-dev-P8-g8-10": 885280040,
+        "P04-dev-P8-g8-11": 885280261,
+        "P04-dev-P8-g8-12": 885280453,
+        "P04-dev-P8-g8-13": 885281213,
+        "P04-dev-P8-g8-14": 885281515,
+        "P04-dev-P8-g8-15": 885281713,
+        "P04-dev-P8-g8-16": 885291093,
+        "P04-dev-P8-g8-17": 885296173,
+        "P04-dev-P8-g8-18": 885337983,
+        "P04-dev-P8-g8-19": 885338276,
+        "P04-dev-P8-g8-20": 885338501,
+        "P04-dev-P8-g8-21": 885338701,
+        "P04-dev-P8-g8-22": 885338959,
+        "P04-dev-P8-g8-23": 885339206,
+        "P04-dev-P8-w14-00": 888402847,
+        "P04-dev-P8-w14-01": 888403031,
+        "P04-dev-P8-w14-02": 888403188,
+        "P04-dev-P8-w14-03": 888404151,
+        "P04-dev-P8-w14-04": 888404412,
+        "P04-dev-P8-w14-05": 888404668,
+        "P04-dev-P8-w14-06": 888404864,
+        "P04-dev-P8-w14-07": 888405172
+      },
+      "net_reduction": {
+        ".pt": 484
+      },
+      "retained_bytes": 4010413212,
+      "retained_files": 26890,
+      "tasks": 272
+    }
+  },
+  "as_of": "2027-01-02",
+  "development": {
+    "anchor27": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 155631348,
+        "id": 953257457,
+        "members": "0577ca6fe0771481bef1351f45fcecd03834337ea66a5dd6802d2f6cbd06a448",
+        "name": "anchor27-2c5dad90ad98.zip",
+        "plan": "2c5dad90ad98bf47c9272401721a12a2ec1da9645355d8aea4cf62df2fe25851",
+        "sha256": "06138d2b0bdf7ec1e978ded6d898c5cd14caeda9e0a0700f18132be59f029a56",
+        "tag": "rf-dev27-20261227",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            77811578,
+            155623156
+          ]
+        },
+        "verified": "2026-12-28T00:35:01+08:00"
+      },
+      "plan": "2c5dad90ad98bf47c9272401721a12a2ec1da9645355d8aea4cf62df2fe25851",
+      "source": "a38edbaeb685eae37336595697ee00d4f5dfcc20",
+      "terminal": {
+        "done": 10
+      },
+      "verified_present_bytes": 192256155,
+      "verified_present_files": 378
+    },
+    "anchor30": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 1032813987,
+        "id": 978855012,
+        "members": "f270ed845915e91241f335887c376f31500f2fda9dd276a41b263a6c008ddcc2",
+        "name": "anchor30-9bea76007f5d.zip",
+        "plan": "9bea76007f5dbc7f28c91dbdcb2222765039e25ca35d76e086de962b8eceb475",
+        "sha256": "310290d56582c51c87782b1ed6a4b0294ef95a9e30ac0e5a6ec4109038e4024f",
+        "tag": "rf-dev30-20261230",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            516402897,
+            1032805795
+          ]
+        },
+        "verified": "2026-12-31T23:46:40+08:00"
+      },
+      "plan": "9bea76007f5dbc7f28c91dbdcb2222765039e25ca35d76e086de962b8eceb475",
+      "source": "3a9551677ceea76c79b98e7195942fe8e52c439a",
+      "terminal": {
+        "done": 87
+      },
+      "verified_present_bytes": 1196869913,
+      "verified_present_files": 2297
+    },
+    "bridge26": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 4922362,
+        "id": 945212375,
+        "members": "4c51a3fd48b9eb4d440ae5b4ef570b1fb7b062c6e9873147e3d572f72016c393",
+        "name": "bridge26-d79ff7fef2a8.zip",
+        "plan": "d79ff7fef2a8ec2ec118b25517232253b96b09fd69a7564a1192872aa4f6198e",
+        "sha256": "1b0481eb425b66b012bdb7a8fa2c25cff4d8e1b8df4b0b5e0d67ab1886e6d387",
+        "tag": "rf-dev26-20261226",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            2457085,
+            4914170
+          ]
+        },
+        "verified": "2026-12-26T15:58:14+08:00"
+      },
+      "plan": "d79ff7fef2a8ec2ec118b25517232253b96b09fd69a7564a1192872aa4f6198e",
+      "source": "980942819d7af81acc7c9e84f50acbc4d1e8ecc0",
+      "terminal": {
+        "done": 45
+      },
+      "verified_present_bytes": 10148990,
+      "verified_present_files": 1037
+    },
+    "bridge30": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 516671104,
+        "id": 987489746,
+        "members": "3708be122cebe43e6251ce874319db44b0584d4587c82a91f645f7ee029ecd05",
+        "name": "bridge30-2fa3de648d40.zip",
+        "plan": "2fa3de648d4037e53bd50752d1307468fe40a5504b705afd1359ad852170bd06",
+        "sha256": "5f1f7fcd0250d00f06bfdbd151b0077f0f573ebd013163114bfac8b1909a1b0a",
+        "tag": "rf-dev30-20261230",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            258331456,
+            516662912
+          ]
+        },
+        "verified": "2027-01-02T11:54:20+08:00"
+      },
+      "plan": "2fa3de648d4037e53bd50752d1307468fe40a5504b705afd1359ad852170bd06",
+      "source": "3a9551677ceea76c79b98e7195942fe8e52c439a",
+      "terminal": {
+        "done": 44
+      },
+      "verified_present_bytes": 598624389,
+      "verified_present_files": 1152
+    },
+    "budget27": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 507867708,
+        "id": 953355362,
+        "members": "70542a7f12ccfe9db86072705f97d4f930871d9a31ace4ded20740c6c3491248",
+        "name": "budget27-f2a1b71b382b.zip",
+        "plan": "f2a1b71b382bc1c7a88c71eba138096a74c5699a380ae7f4ae8c80055dd94852",
+        "sha256": "1462d828bedb7982e44995529acface0ff37c8f671dfa925df2ae0ebc635f8fa",
+        "tag": "rf-dev27-20261227",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            253929758,
+            507859516
+          ]
+        },
+        "verified": "2026-12-28T00:56:26+08:00"
+      },
+      "plan": "f2a1b71b382bc1c7a88c71eba138096a74c5699a380ae7f4ae8c80055dd94852",
+      "source": "06e3e92fdda4a8a1ceac82bf2facb1df309df9e9",
+      "terminal": {
+        "done": 27
+      },
+      "verified_present_bytes": 600620967,
+      "verified_present_files": 1302
+    },
+    "cadence27": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 29808640,
+        "id": 954897343,
+        "members": "01e73f35272f3be594d8f0b55ab22468384a0ac5a39badd22a3929cc27cdc75b",
+        "name": "cadence27-3852ed340eab.zip",
+        "plan": "3852ed340eabb63b741cb1ad8ea031067cb9197510d5c13f721d7a8db258242e",
+        "sha256": "3a787b24f8f4c38f0a06d7c9bbdfb01041e37ea051e676bd8785dfebe8c7d3e2",
+        "tag": "rf-dev27-20261227",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            14900224,
+            29800448
+          ]
+        },
+        "verified": "2026-12-28T06:57:26+08:00"
+      },
+      "plan": "3852ed340eabb63b741cb1ad8ea031067cb9197510d5c13f721d7a8db258242e",
+      "source": "611de5b84c527bd09bffb55eb993f90976966c78",
+      "terminal": {
+        "done": 628
+      },
+      "verified_present_bytes": 45999323,
+      "verified_present_files": 2466
+    },
+    "cause28": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 304872934,
+        "id": 970085348,
+        "members": "b475abbb5cc20a7b628340b3c39c5aa5dab2e2e02168a4106401d03a1bfa1499",
+        "name": "cause28-12d9416ed0f2.zip",
+        "plan": "12d9416ed0f24f8b7c990c4d8348fbcc0b292b77525f6a03f0c4597fa22f97d6",
+        "sha256": "53548138992659f85ec791b9fd3f0eeacc6353a776f17085587aa5e7161739d1",
+        "tag": "rf-dev28-20261228",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            152432371,
+            304864742
+          ]
+        },
+        "verified": "2026-12-30T15:15:22+08:00"
+      },
+      "plan": "12d9416ed0f24f8b7c990c4d8348fbcc0b292b77525f6a03f0c4597fa22f97d6",
+      "source": "03da11230f2fd352f25fa61387c46775b6d41a15",
+      "terminal": {
+        "done": 1735
+      },
+      "verified_present_bytes": 369284163,
+      "verified_present_files": 11359
+    },
+    "confirm29": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 509336838,
+        "id": 969577012,
+        "members": "a86c3a998099f717804e6fe7ff45939c802726b90205ab6ba1908516afc3274b",
+        "name": "confirm29-319e52981f36.zip",
+        "plan": "319e52981f363789a9500d2b96bac7de2cd074796934ecce9e893bda5d996113",
+        "sha256": "5330bf14bd30d4958dd698aeacbe32e0d8bbd646588cc568a613a771a1738013",
+        "tag": "rf-dev29-20261229",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            254664323,
+            509328646
+          ]
+        },
+        "verified": "2026-12-30T13:16:42+08:00"
+      },
+      "plan": "319e52981f363789a9500d2b96bac7de2cd074796934ecce9e893bda5d996113",
+      "source": "9712dde454b6898c426cb3b5d256c3d55cec857c",
+      "terminal": {
+        "blocked": 26,
+        "done": 43,
+        "negative": 3
+      },
+      "verified_present_bytes": 577291433,
+      "verified_present_files": 1175
+    },
+    "dense27": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 155566196,
+        "id": 957388482,
+        "members": "3f18f53ebb6e967d20a9c461a6b3d8df1b437306d1b704ca43ed95c9858bd326",
+        "name": "dense27-2cd4580aafcf.zip",
+        "plan": "2cd4580aafcfb2c63eda57df9337bdc0bc09f81d91e989742ccdff949516cad8",
+        "sha256": "7c08dcce0ba8a099f2e3653e99e90446e498ee77aa4f650dedff8815d812053f",
+        "tag": "rf-dev27-20261227",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            77779002,
+            155558004
+          ]
+        },
+        "verified": "2026-12-28T17:11:27+08:00"
+      },
+      "plan": "2cd4580aafcfb2c63eda57df9337bdc0bc09f81d91e989742ccdff949516cad8",
+      "source": "b496da98295bbd3c3e5d4994e8e1d57ee5966b48",
+      "terminal": {
+        "done": 11
+      },
+      "verified_present_bytes": 191840960,
+      "verified_present_files": 373
+    },
+    "detail29": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 56081441,
+        "id": 963889882,
+        "members": "33c9389a2434f6276edceeb8c5ed4cf9185636c410e07b4b4a96d9f9f947547c",
+        "name": "detail29-3668cc527d98.zip",
+        "plan": "3668cc527d9849c724c935eb05a1643e478f993d346e0d263a5877666c8d46a7",
+        "sha256": "5bac29cde5ad71ab21cce3ed177f906041d85b8e65f5648fa539b80c48a99064",
+        "tag": "rf-dev29-20261229",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            28036624,
+            56073249
+          ]
+        },
+        "verified": "2026-12-29T16:41:05+08:00"
+      },
+      "plan": "3668cc527d9849c724c935eb05a1643e478f993d346e0d263a5877666c8d46a7",
+      "source": "a3280fd8d05f35e9cc8b3409dc1a392df6e598c7",
+      "terminal": {
+        "done": 25
+      },
+      "verified_present_bytes": 56302644,
+      "verified_present_files": 481
+    },
+    "dex26": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 180870286,
+        "id": 945172236,
+        "members": "48b94fd93350165d8e7acfbb365a101d5d8bd2ecff5fdf9477d6d8281502cc19",
+        "name": "dex26-fc1134616900.zip",
+        "plan": "fc1134616900ce567c45191e21b24ecca3644fa3800044fb0328b15ebead89d1",
+        "sha256": "224a2115ce2cd05938a79ae0cdcfeecc18fb342916dd24035b8f6b955c0108fc",
+        "tag": "rf-dev26-20261226",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            90431047,
+            180862094
+          ]
+        },
+        "verified": "2026-12-26T15:47:47+08:00"
+      },
+      "plan": "fc1134616900ce567c45191e21b24ecca3644fa3800044fb0328b15ebead89d1",
+      "source": "cd787c2981a326617bb8917afc4f03914541b09e",
+      "terminal": {
+        "done": 51
+      },
+      "verified_present_bytes": 198451810,
+      "verified_present_files": 494
+    },
+    "drift29": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 130948549,
+        "id": 963811938,
+        "members": "be80a4d7f579b24c426bf2be48e8dc602d88532a034316f8a9536f408b100bbb",
+        "name": "drift29-ec722a8d1a64.zip",
+        "plan": "ec722a8d1a64edd68c171c8c80a30284539d05e489b992f27800341515d2c5f3",
+        "sha256": "c93f847d5cf32d05fbfb9c36e69f8b7cb89bf9b38c41104359f0a01a1965738b",
+        "tag": "rf-dev29-20261229",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            65470178,
+            130940357
+          ]
+        },
+        "verified": "2026-12-29T16:25:04+08:00"
+      },
+      "plan": "ec722a8d1a64edd68c171c8c80a30284539d05e489b992f27800341515d2c5f3",
+      "source": "02816d7034dbf424ed9513a8012ba58a1c67586c",
+      "terminal": {
+        "blocked": 4,
+        "done": 25,
+        "failed": 10,
+        "negative": 1
+      },
+      "verified_present_bytes": 141058507,
+      "verified_present_files": 636
+    },
+    "e26": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 425770,
+        "id": 945925683,
+        "members": "7b8c53752c0800ba3aba9468fcd86092f4ea407821d3c7046ff3a580f1535a0f",
+        "name": "e26-a110133161da.zip",
+        "plan": "a110133161dab8f80a8105098a082bd13ff089e235c9e08430419509906b9e1e",
+        "sha256": "18eddca39bbfad7f8f06484f09f0d3c9bcc11843ae29128de40de23d08edd0fc",
+        "tag": "rf-dev26-20261226",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            208789,
+            417578
+          ]
+        },
+        "verified": "2026-12-26T18:52:47+08:00"
+      },
+      "plan": "a110133161dab8f80a8105098a082bd13ff089e235c9e08430419509906b9e1e",
+      "source": "65ba65fe4fb684c6763e4aa36e99bc4120b49e93",
+      "terminal": {
+        "done": 7
+      },
+      "verified_present_bytes": 2699252,
+      "verified_present_files": 38
+    },
+    "engine26": {
+      "formerly_removed": {
+        ".pt": 8
+      },
+      "ledger": {
+        "bytes": 146332205,
+        "id": 945071796,
+        "members": "a62eb330f516d13e490f972b2f5eaffab17bb2e9baec20917796f3e305477a7a",
+        "name": "engine26-4049f1d94ef6.zip",
+        "plan": "4049f1d94ef6e1fb4c1f6b4f951468a2af582b48416e487ff4aa84d4f5ee5758",
+        "sha256": "157221508f4276056171105a9dca0414fb973833e5af047c7312cb001811d3c1",
+        "tag": "rf-dev26-20261226",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            73162006,
+            146324013
+          ]
+        },
+        "verified": "2026-12-26T15:21:34+08:00"
+      },
+      "plan": "4049f1d94ef6e1fb4c1f6b4f951468a2af582b48416e487ff4aa84d4f5ee5758",
+      "source": "90cfd0b62dafe6151c937c55820de0c89c81fed1",
+      "terminal": {
+        "done": 73,
+        "failed": 4
+      },
+      "verified_present_bytes": 104805480,
+      "verified_present_files": 1057
+    },
+    "exam28": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 3337806,
+        "id": 958328767,
+        "members": "6b319e2d6b2dc7bb8a3465ab28d888bcb69b6ba2419886573d5be4239e61df00",
+        "name": "exam28-9a84060fe963.zip",
+        "plan": "9a84060fe963b01933edb9e36e85a482dde66946001a1428e2b15afe49570178",
+        "sha256": "0a8d5f158a26bcec4a896c7516eb334e7d0613d87a04c8a327e6c364bb80fc4f",
+        "tag": "rf-dev28-20261228",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            1664807,
+            3329614
+          ]
+        },
+        "verified": "2026-12-28T20:23:31+08:00"
+      },
+      "plan": "9a84060fe963b01933edb9e36e85a482dde66946001a1428e2b15afe49570178",
+      "source": "03da11230f2fd352f25fa61387c46775b6d41a15",
+      "terminal": {
+        "done": 52
+      },
+      "verified_present_bytes": 22062642,
+      "verified_present_files": 262
+    },
+    "exchange26": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 123701407,
+        "id": 946277625,
+        "members": "bc008e23d0802346a93fe59511146e0f30f709dd50ff6d2a771ad1e897667303",
+        "name": "exchange26-71fc94e9d8f7.zip",
+        "plan": "71fc94e9d8f716c1175e19bb04e2e36876779033e78fabc6ff79b5441bfc68b0",
+        "sha256": "b181f5a79d6153c0997ec45793e18198068d835e8cf9611cad26ac56dbdc81fe",
+        "tag": "rf-dev26-20261226",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            61846607,
+            123693215
+          ]
+        },
+        "verified": "2026-12-26T20:14:45+08:00"
+      },
+      "plan": "71fc94e9d8f716c1175e19bb04e2e36876779033e78fabc6ff79b5441bfc68b0",
+      "source": "877dc4b7ca8db4c480aa75fdd206429c606a5c58",
+      "terminal": {
+        "done": 342
+      },
+      "verified_present_bytes": 134420399,
+      "verified_present_files": 1295
+    },
+    "finger29": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 183855539,
+        "id": 976828183,
+        "members": "2ef0551d4a3a024c43e38b59adf1831fcd1c36b37d6a8252c16a9381d2c96305",
+        "name": "finger29-d625a4bd5c83.zip",
+        "plan": "d625a4bd5c8394669025b7812301ec5a4ab7866495958fea35d0dfc3717ed689",
+        "sha256": "80de9f977100f2f752ac81f53042e1147bf6d6989b3e575d9801e39ad20bbf6e",
+        "tag": "rf-dev29-20261229",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            91923673,
+            183847347
+          ]
+        },
+        "verified": "2026-12-31T16:18:30+08:00"
+      },
+      "plan": "d625a4bd5c8394669025b7812301ec5a4ab7866495958fea35d0dfc3717ed689",
+      "source": "081e417f47b70ae5662d057925872e5e0f2ac585",
+      "terminal": {
+        "done": 364
+      },
+      "verified_present_bytes": 266152931,
+      "verified_present_files": 2564
+    },
+    "fleet26": {
+      "formerly_removed": {
+        ".pt": 192
+      },
+      "ledger": {
+        "bytes": 10254439,
+        "id": 945264072,
+        "members": "3a06426d9adeea19edf529fd063fc1d2cb420a3be0303336b2842eb15df1de99",
+        "name": "fleet26-260d06a45d33.zip",
+        "plan": "260d06a45d33f8b12ca20325de7c8e2c616dd131671e58406b107298c109300d",
+        "sha256": "abe697cee71ce27d5fde04d5bafdac28bb3472a33ad0260dbf80c3c263e42100",
+        "tag": "rf-dev26-20261226",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            5123123,
+            10246247
+          ]
+        },
+        "verified": "2026-12-26T16:11:51+08:00"
+      },
+      "plan": "260d06a45d33f8b12ca20325de7c8e2c616dd131671e58406b107298c109300d",
+      "source": "8a164c0696e1ae6f7d9a4a983f3badcc00a87165",
+      "terminal": {
+        "done": 52
+      },
+      "verified_present_bytes": 4484186,
+      "verified_present_files": 209
+    },
+    "full27": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 284294188,
+        "id": 953892283,
+        "members": "8bef8d854c52e7de91ada76fba0fa3a14db0766106480a01bf4ed1eed3d548a4",
+        "name": "full27-02e1c7d986cd.zip",
+        "plan": "02e1c7d986cddf7ad217fb503a722b66b1ab9daddb9dbd60525b844a853d96db",
+        "sha256": "09d0e203a34bf9019a2a086b24ceff871dbed202c063b36fb54b5d1eaef32dc8",
+        "tag": "rf-dev27-20261227",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            142142998,
+            284285996
+          ]
+        },
+        "verified": "2026-12-28T02:59:06+08:00"
+      },
+      "plan": "02e1c7d986cddf7ad217fb503a722b66b1ab9daddb9dbd60525b844a853d96db",
+      "source": "a39c783464d23a03566b890995270fffa98a72bf",
+      "terminal": {
+        "done": 24
+      },
+      "verified_present_bytes": 330190361,
+      "verified_present_files": 546
+    },
+    "grade30": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 861450436,
+        "id": 986758785,
+        "members": "011aad5e36c220644317891d57f85f657156c9f01e176a3741d54c105d3cf5ee",
+        "name": "grade30-1a5d4bc2e68d.zip",
+        "plan": "1a5d4bc2e68d3d4e416cf16b7e72a87a16496819937d38b3c5d89c1ea0b05235",
+        "sha256": "7d690d47af1df008990a6d8f385204e7fbccb616ed9e545487dc34c76600f7e1",
+        "tag": "rf-dev30-20261230",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            430721122,
+            861442244
+          ]
+        },
+        "verified": "2027-01-02T08:43:34+08:00"
+      },
+      "plan": "1a5d4bc2e68d3d4e416cf16b7e72a87a16496819937d38b3c5d89c1ea0b05235",
+      "source": "3a9551677ceea76c79b98e7195942fe8e52c439a",
+      "terminal": {
+        "done": 72
+      },
+      "verified_present_bytes": 997540462,
+      "verified_present_files": 1912
+    },
+    "grip27": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 34908969,
+        "id": 954152796,
+        "members": "dac6eee1d0accc073e563f7e6e85e38e359044635155897cc17acb6707d96696",
+        "name": "grip27-c27ba25ebe03.zip",
+        "plan": "c27ba25ebe037784891326288f1a53a74089cd7e9461bbf0767fde7db5caf9bd",
+        "sha256": "a2ab115668a15a3ffb1d3757e4cd5f54cc47364c7c9652463ae674b7e395e35b",
+        "tag": "rf-dev27-20261227",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            17450388,
+            34900777
+          ]
+        },
+        "verified": "2026-12-28T03:58:32+08:00"
+      },
+      "plan": "c27ba25ebe037784891326288f1a53a74089cd7e9461bbf0767fde7db5caf9bd",
+      "source": "46a0a4fd2f51abc3d5a8e52e597d2b1295797284",
+      "terminal": {
+        "done": 536
+      },
+      "verified_present_bytes": 40421141,
+      "verified_present_files": 1865
+    },
+    "guard30": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 1205360108,
+        "id": 982380503,
+        "members": "3b017b9125c7e8a67c76a8e8fb617b5ff1eef6cff55278c5ed998e07ce9c9f26",
+        "name": "guard30-e344db29286e.zip",
+        "plan": "e344db29286e262cb17e28db4e620a1a8a5e3f8594031d6aec978682b29a4c71",
+        "sha256": "94b5524735d8ba6f264fc0614bb3cc11c18df8ea573a7f7b3556c3303ae31168",
+        "tag": "rf-dev30-20261230",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            602675958,
+            1205351916
+          ]
+        },
+        "verified": "2027-01-01T15:12:30+08:00"
+      },
+      "plan": "e344db29286e262cb17e28db4e620a1a8a5e3f8594031d6aec978682b29a4c71",
+      "source": "3a9551677ceea76c79b98e7195942fe8e52c439a",
+      "terminal": {
+        "done": 100
+      },
+      "verified_present_bytes": 1396779004,
+      "verified_present_files": 2672
+    },
+    "hand30": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 233688041,
+        "id": 982567444,
+        "members": "62fe1b8aa93422372bcf604748b28c40290dc30130b5bee434fd6d0d8fc9b372",
+        "name": "hand30-e43b2f0973d3.zip",
+        "plan": "e43b2f0973d3b970c972aa452d0b9289ed50da25a33c6669c98b34f1a5e37137",
+        "sha256": "cbf72925498eb5888f2e89dfdb73a207ddb2fdcd2fc4841e9522761dbcdbe221",
+        "tag": "rf-dev30-20261230",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            116839924,
+            233679849
+          ]
+        },
+        "verified": "2027-01-01T16:01:28+08:00"
+      },
+      "plan": "e43b2f0973d3b970c972aa452d0b9289ed50da25a33c6669c98b34f1a5e37137",
+      "source": "3a9551677ceea76c79b98e7195942fe8e52c439a",
+      "terminal": {
+        "done": 462
+      },
+      "verified_present_bytes": 332332324,
+      "verified_present_files": 3340
+    },
+    "handgpu26": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 90543952,
+        "id": 945725733,
+        "members": "47fbe341c260761a4051cfdd627987e09ef449bbdfd85154d4dc3cc3a9084c9a",
+        "name": "handgpu26-c17e130118c1.zip",
+        "plan": "c17e130118c13c50a5aab440ce02dbae853a84883a60a043ee3df379c46bd278",
+        "sha256": "d2b919500e5bb3e0b63e9c236c795c537ab3bc4278442c4c10c83f9a0760e8e7",
+        "tag": "rf-dev26-20261226",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            45267880,
+            90535760
+          ]
+        },
+        "verified": "2026-12-26T18:05:17+08:00"
+      },
+      "plan": "c17e130118c13c50a5aab440ce02dbae853a84883a60a043ee3df379c46bd278",
+      "source": "d9e2b3da966f4c377a844af71ed744e8e02ebacb",
+      "terminal": {
+        "done": 42
+      },
+      "verified_present_bytes": 98194208,
+      "verified_present_files": 291
+    },
+    "handshare26": {
+      "formerly_removed": {
+        ".pt": 204
+      },
+      "ledger": {
+        "bytes": 179393615,
+        "id": 948026982,
+        "members": "5fae108514e5dad7824abcd67a3c886942cbf8dc189ae1f5a38404b3337d5c4f",
+        "name": "handshare26-e5158921af9a.zip",
+        "plan": "e5158921af9ac99d19de7ecb422dd802c3545321c72513616293834af4cb84be",
+        "sha256": "399e8697def4579221efa0b6e94b6131791ba9a091c59601073cccb10c0e3af7",
+        "tag": "rf-dev26-20261226",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            89692711,
+            179385423
+          ]
+        },
+        "verified": "2026-12-27T02:41:47+08:00"
+      },
+      "plan": "e5158921af9ac99d19de7ecb422dd802c3545321c72513616293834af4cb84be",
+      "source": "52822e24bf38b6996cdb686f2a889c96b609736b",
+      "terminal": {
+        "done": 30
+      },
+      "verified_present_bytes": 76739476,
+      "verified_present_files": 579
+    },
+    "history27": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 96390687,
+        "id": 952470077,
+        "members": "20383f6648c58e11aad6db78b493e9bf7ac656acde66bbe54672f23c7639e512",
+        "name": "history27-8a27e37ea8bf.zip",
+        "plan": "8a27e37ea8bfb1d364848f3d299b423d2e822a2aa33edd92e4baa3600aa49f41",
+        "sha256": "beac5e2e295b08497fa0042767c5848fdb6ec8723a0142885e5fc72715775642",
+        "tag": "rf-dev27-20261227",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            48191247,
+            96382495
+          ]
+        },
+        "verified": "2026-12-27T21:45:19+08:00"
+      },
+      "plan": "8a27e37ea8bfb1d364848f3d299b423d2e822a2aa33edd92e4baa3600aa49f41",
+      "source": "024c1f603000ed30925187348a88dd5f746507d8",
+      "terminal": {
+        "done": 1083
+      },
+      "verified_present_bytes": 105857963,
+      "verified_present_files": 3806
+    },
+    "horizon27": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 11650900,
+        "id": 954168296,
+        "members": "47a7b4aff9cf33b9b6f7088cf4c2d0216292712af42d233da3444ed3fe8e78d8",
+        "name": "horizon27-f5030d5bf477.zip",
+        "plan": "f5030d5bf477bd71d7533095e2aab32cea8f0c9b64cdb4b1279b62310ec78001",
+        "sha256": "e3b39c60db582276a3940f091a6ebbe345820158ae4d0ec0ad48e354e6c86ab6",
+        "tag": "rf-dev27-20261227",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            5821354,
+            11642708
+          ]
+        },
+        "verified": "2026-12-28T04:02:26+08:00"
+      },
+      "plan": "f5030d5bf477bd71d7533095e2aab32cea8f0c9b64cdb4b1279b62310ec78001",
+      "source": "1b12130347874b8edfdad0066a5d66248d08b861",
+      "terminal": {
+        "done": 27
+      },
+      "verified_present_bytes": 14910735,
+      "verified_present_files": 111
+    },
+    "joint30": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 1033230334,
+        "id": 985375623,
+        "members": "e1f3c0e00db305a68a9efbc228ec0c3f8af3ae9a625317fd4a1fb3092f8b8218",
+        "name": "joint30-b60ef659b948.zip",
+        "plan": "b60ef659b948d28df3df092c8e05d856ce83c4bb795121053236136b85eae6b0",
+        "sha256": "6aeedeb838a1545fcdb84f2ce6c57da632f8dcd89f7e602152c0bead1789cbad",
+        "tag": "rf-dev30-20261230",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            516611071,
+            1033222142
+          ]
+        },
+        "verified": "2027-01-02T03:05:21+08:00"
+      },
+      "plan": "b60ef659b948d28df3df092c8e05d856ce83c4bb795121053236136b85eae6b0",
+      "source": "3a9551677ceea76c79b98e7195942fe8e52c439a",
+      "terminal": {
+        "done": 86
+      },
+      "verified_present_bytes": 1197960135,
+      "verified_present_files": 2292
+    },
+    "layout28": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 910082608,
+        "id": 961596460,
+        "members": "9b1be9c1d4aa4609e6740ecea78ef0d14bd83246ee95f58c408ed660b6fc9a52",
+        "name": "layout28-099e691a34ba.zip",
+        "plan": "099e691a34baa2cc9154e226e0542bfd17d6af12b09c982fd8a10493f4dbe320",
+        "sha256": "a4766762786df14743450dd5c6220672a8105bd491b20483b407a95b5cce3c64",
+        "tag": "rf-dev28-20261228",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            455037208,
+            910074416
+          ]
+        },
+        "verified": "2026-12-29T07:51:56+08:00"
+      },
+      "plan": "099e691a34baa2cc9154e226e0542bfd17d6af12b09c982fd8a10493f4dbe320",
+      "source": "7f7ed0da0c89f631c9120465fa9c0032d31458e7",
+      "terminal": {
+        "done": 66,
+        "failed": 1
+      },
+      "verified_present_bytes": 1054278620,
+      "verified_present_files": 1881
+    },
+    "long26": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 532729526,
+        "id": 947175987,
+        "members": "9bf9cb1b0b8aae8e78e355883001bfefc02404ed58f856c9047ad12c94ba96df",
+        "name": "long26-c0a9dc4e498a.zip",
+        "plan": "c0a9dc4e498ac60b1445889c2df868c49744eb0eec7eac787f5e13489182aacd",
+        "sha256": "5b69de999059eb628ed85255b9ffd923f811fd7df0f7016dc0d7dcf248ba2d19",
+        "tag": "rf-dev26-20261226",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            266360667,
+            532721334
+          ]
+        },
+        "verified": "2026-12-26T23:33:43+08:00"
+      },
+      "plan": "c0a9dc4e498ac60b1445889c2df868c49744eb0eec7eac787f5e13489182aacd",
+      "source": "65f7daeb80e0b51b2fe950f1c1d2705d3288cb8e",
+      "terminal": {
+        "done": 40
+      },
+      "verified_present_bytes": 605055195,
+      "verified_present_files": 1069
+    },
+    "mechanism26": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 198018,
+        "id": 945292157,
+        "members": "d5229937319ea5cb7b8bd2141b70e351362e96a2524d8e95036625661c9d071f",
+        "name": "mechanism26-89de1c87eb8f.zip",
+        "plan": "89de1c87eb8feb0063b595adf0a4e8a96957907bbaa412fd552ce753b51b2896",
+        "sha256": "0e7be4eb0160ec905dcee4b3819d947857eb6a82ef73a8dbf5bbb887bd52d44c",
+        "tag": "rf-dev26-20261226",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            94913,
+            189826
+          ]
+        },
+        "verified": "2026-12-26T16:19:18+08:00"
+      },
+      "plan": "89de1c87eb8feb0063b595adf0a4e8a96957907bbaa412fd552ce753b51b2896",
+      "source": "6ee16ae2425415320aa9e844bfa50255f49f29d6",
+      "terminal": {
+        "done": 48
+      },
+      "verified_present_bytes": 434520,
+      "verified_present_files": 149
+    },
+    "multi28": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 89360345,
+        "id": 960714307,
+        "members": "b78c1aab8c9e64055c08bcc7a30193c50269fbad55fb532904d0a28b9fc5a890",
+        "name": "multi28-d5d1ff870872.zip",
+        "plan": "d5d1ff87087234294f856d4fc522614fe5c67582b6a2ffe12de46779f53175d0",
+        "sha256": "6f71bfbdd825f51727e9a37177ecd0e413270d53f4419a814d0e9090c8a4bccc",
+        "tag": "rf-dev28-20261228",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            44676076,
+            89352153
+          ]
+        },
+        "verified": "2026-12-29T04:27:27+08:00"
+      },
+      "plan": "d5d1ff87087234294f856d4fc522614fe5c67582b6a2ffe12de46779f53175d0",
+      "source": "03da11230f2fd352f25fa61387c46775b6d41a15",
+      "terminal": {
+        "done": 868
+      },
+      "verified_present_bytes": 110131111,
+      "verified_present_files": 3285
+    },
+    "opportunity26": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 32290697,
+        "id": 945080731,
+        "members": "4b948e729266628b2e718f8e5d589612c6d5d6f13ae0e49740aa576550a1cbe1",
+        "name": "opportunity26-4070d8fbba0d.zip",
+        "plan": "4070d8fbba0d43a95eede715d7a0f84d555016110490f9d2b20d49e527acc905",
+        "sha256": "ee5cfd5041777db6f387306182a735328851f68bffdff4e3efae6afd7c534915",
+        "tag": "rf-dev26-20261226",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            16141252,
+            32282505
+          ]
+        },
+        "verified": "2026-12-26T15:23:56+08:00"
+      },
+      "plan": "4070d8fbba0d43a95eede715d7a0f84d555016110490f9d2b20d49e527acc905",
+      "source": "a20cfac599df3f555f1b6594fdca81d9ea57f8d4",
+      "terminal": {
+        "done": 40
+      },
+      "verified_present_bytes": 35230328,
+      "verified_present_files": 149
+    },
+    "origin29": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 54199,
+        "id": 963850675,
+        "members": "7c42ec4545cb80450c9aa7d5a3a4cc516401911f7aa3922e37b135f320d79b53",
+        "name": "origin29-c050b6ebfaf3.zip",
+        "plan": "c050b6ebfaf3da7c2de53996bc85b4d4b9525a47d3bde841864f006e8e6627a7",
+        "sha256": "d2bfedb2e110c1079ec8b7e5ef03058cc6927c291c9f9172007d3938e77b319a",
+        "tag": "rf-dev29-20261229",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            23003,
+            46007
+          ]
+        },
+        "verified": "2026-12-29T16:32:48+08:00"
+      },
+      "plan": "c050b6ebfaf3da7c2de53996bc85b4d4b9525a47d3bde841864f006e8e6627a7",
+      "source": "c17fd0270f275daaf3183b7d375f47b9ed08fbef",
+      "terminal": {
+        "blocked": 8,
+        "failed": 16,
+        "negative": 1
+      },
+      "verified_present_bytes": 114647,
+      "verified_present_files": 49
+    },
+    "outcome27": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 135276,
+        "id": 956557839,
+        "members": "828ace01b99256778c719bcf5533d53a9b166b3e833e355927b5b0402d1e84f0",
+        "name": "outcome27-24406d83fd27.zip",
+        "plan": "24406d83fd27f8a55c553d630f32f857b3d9415662419a6e9b12884a9e3b53c1",
+        "sha256": "a95665624720cf3dfd76c700dc2b741ce4062c8a276c4d5bb87642dfb2cd88c5",
+        "tag": "rf-dev27-20261227",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            63542,
+            127084
+          ]
+        },
+        "verified": "2026-12-28T14:01:42+08:00"
+      },
+      "plan": "24406d83fd27f8a55c553d630f32f857b3d9415662419a6e9b12884a9e3b53c1",
+      "source": "18e7089e9ca26ec9b616c5ec168a1857a85716e1",
+      "terminal": {
+        "done": 10
+      },
+      "verified_present_bytes": 503030,
+      "verified_present_files": 37
+    },
+    "palm27": {
+      "formerly_removed": {
+        ".pt": 384
+      },
+      "ledger": {
+        "bytes": 294206515,
+        "id": 952419192,
+        "members": "1073a2a351e56d41770cb8c2315818aeec3ff605d2c2536fccc910e70821b40f",
+        "name": "palm27-df63a0edb4aa.zip",
+        "plan": "df63a0edb4aa07d6b4aef7e512be25108997efefa3a06ad1d0d9254a3d0d2b82",
+        "sha256": "2187a992e764da06b75fc9a0538ca3ac32469bb090198193c1798c8e62b60cdc",
+        "tag": "rf-dev27-20261227",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            147099161,
+            294198323
+          ]
+        },
+        "verified": "2026-12-27T21:33:52+08:00"
+      },
+      "plan": "df63a0edb4aa07d6b4aef7e512be25108997efefa3a06ad1d0d9254a3d0d2b82",
+      "source": "a50cc399d85c8b017af3f1561e381ccca805dbb5",
+      "terminal": {
+        "done": 59
+      },
+      "verified_present_bytes": 92033369,
+      "verified_present_files": 900
+    },
+    "platform26": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 50804832,
+        "id": 945038091,
+        "members": "a41f51c7dfe497e743cf16a87478a2a8d285f764abda80bc2f0b60f361385c00",
+        "name": "platform26-cdcc480314ba.zip",
+        "plan": "cdcc480314badba5de7ca4bad28430c864de0cddbfd75f13bb8f6d0d13f33bb6",
+        "sha256": "2c33d519e410ee299a66cfd796bfa0ccc21addf3c2ebd0dcee86a6e279511124",
+        "tag": "rf-dev26-20261226",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            25398320,
+            50796640
+          ]
+        },
+        "verified": "2026-12-26T15:12:16+08:00"
+      },
+      "plan": "cdcc480314badba5de7ca4bad28430c864de0cddbfd75f13bb8f6d0d13f33bb6",
+      "source": "5738e0b3d542891302ec5eb9455ccf8185c71c08",
+      "terminal": {
+        "done": 82
+      },
+      "verified_present_bytes": 58352835,
+      "verified_present_files": 509
+    },
+    "prefix27": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 443500,
+        "id": 956663399,
+        "members": "7a17098c9733b247fe4e4279fac37e231411d83595f2940e3edfa9a5480024ce",
+        "name": "prefix27-c8d7c53cede3.zip",
+        "plan": "c8d7c53cede313f605f162dab18df4131fdbceaebe69020d29b08a48c6daf533",
+        "sha256": "2714bb3852e1a403c959e4ad2809279e84dce1389796404b7e3fc748e16d4494",
+        "tag": "rf-dev27-20261227",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            217654,
+            435308
+          ]
+        },
+        "verified": "2026-12-28T14:26:41+08:00"
+      },
+      "plan": "c8d7c53cede313f605f162dab18df4131fdbceaebe69020d29b08a48c6daf533",
+      "source": "c1b858e6d1922ba8789aa548bdb4d9914780075b",
+      "terminal": {
+        "done": 8
+      },
+      "verified_present_bytes": 2765484,
+      "verified_present_files": 42
+    },
+    "protect29": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 1033201154,
+        "id": 977185358,
+        "members": "e5aebca012fd98aa7feb86b84068b283fcca7cb31a15f1f8f361db4d24a27e51",
+        "name": "protect29-c102ac64c468.zip",
+        "plan": "c102ac64c4681ace5e5b93f44b7a326eb5f97d0dfe436c14dad76953bf980051",
+        "sha256": "7c9b8300d2bb42ba136e56610be49a921057d73b49bce092ce4900ea5834d157",
+        "tag": "rf-dev29-20261229",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            516596481,
+            1033192962
+          ]
+        },
+        "verified": "2026-12-31T17:48:01+08:00"
+      },
+      "plan": "c102ac64c4681ace5e5b93f44b7a326eb5f97d0dfe436c14dad76953bf980051",
+      "source": "fc7a750776fad0741964879c45bf015ca745130f",
+      "terminal": {
+        "done": 86
+      },
+      "verified_present_bytes": 1196862061,
+      "verified_present_files": 2292
+    },
+    "pulse26": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 30688277,
+        "id": 945228393,
+        "members": "4094f20f05edf35fad23e58fe351217ff3e975ab26d445ad70b9671ffbb7ec52",
+        "name": "pulse26-c0b8e98d4c36.zip",
+        "plan": "c0b8e98d4c36e64f7b53be7ac90c87f1f4ef36c135cb5d0427c68c793f659495",
+        "sha256": "7f0a5e0695e730c79cf97ab9a5b71284bccdcf550019b52792560be9fa8e7f03",
+        "tag": "rf-dev26-20261226",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            15340042,
+            30680085
+          ]
+        },
+        "verified": "2026-12-26T16:02:28+08:00"
+      },
+      "plan": "c0b8e98d4c36e64f7b53be7ac90c87f1f4ef36c135cb5d0427c68c793f659495",
+      "source": "979d5af5897783098809f67dffd7b0e975664823",
+      "terminal": {
+        "done": 44
+      },
+      "verified_present_bytes": 30976002,
+      "verified_present_files": 153
+    },
+    "pulse29": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 1205459531,
+        "id": 972194535,
+        "members": "4d879e33de1bf6e0c03d2d9cae95d798dfefad2b4d2453378e82ebb24175a64c",
+        "name": "pulse29-29c505881004.zip",
+        "plan": "29c5058810048595b21de3272f4537d361f3fd7f5a0bb014b44cb16acc80ace7",
+        "sha256": "08fcef1da727362c1a90f06105e15deb7d98e29616a5033be57aa664619ed200",
+        "tag": "rf-dev29-20261229",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            602725669,
+            1205451339
+          ]
+        },
+        "verified": "2026-12-30T22:38:49+08:00"
+      },
+      "plan": "29c5058810048595b21de3272f4537d361f3fd7f5a0bb014b44cb16acc80ace7",
+      "source": "fc7a750776fad0741964879c45bf015ca745130f",
+      "terminal": {
+        "done": 100
+      },
+      "verified_present_bytes": 1396233421,
+      "verified_present_files": 2672
+    },
+    "rank29": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 1027400470,
+        "id": 968255988,
+        "members": "5717ca5d98da8af8cb81c8fa78d49f2fc762d83bc3175b9991a007036b296eb1",
+        "name": "rank29-56f29001466a.zip",
+        "plan": "56f29001466a464c9fb7f5fa755cf2f77b6538cc83e3d276fec825da44866389",
+        "sha256": "340d0ecbca082a745fbfff525b1a63bd6c863e94a6a2efbc6daa9a24299d122a",
+        "tag": "rf-dev29-20261229",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            513696139,
+            1027392278
+          ]
+        },
+        "verified": "2026-12-30T08:01:37+08:00"
+      },
+      "plan": "56f29001466a464c9fb7f5fa755cf2f77b6538cc83e3d276fec825da44866389",
+      "source": "d2657efa0351567d86894ded0b5270fcb67659dc",
+      "terminal": {
+        "done": 80
+      },
+      "verified_present_bytes": 1174849859,
+      "verified_present_files": 2256
+    },
+    "readout27": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 23986890,
+        "id": 953680988,
+        "members": "66be0d1e648efbffdc8cae1f834da4c9067188c5410f6d2f822685f83487664b",
+        "name": "readout27-a374b0f0ad26.zip",
+        "plan": "a374b0f0ad265d0c3820e0013dc0e8ad1eb2b0e8e2243594e074f4070287874f",
+        "sha256": "41ecc3c91a855626f9ae4f4eed41576db80dab98393718707c6f24b5a2c069f1",
+        "tag": "rf-dev27-20261227",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            11989349,
+            23978698
+          ]
+        },
+        "verified": "2026-12-28T02:09:07+08:00"
+      },
+      "plan": "a374b0f0ad265d0c3820e0013dc0e8ad1eb2b0e8e2243594e074f4070287874f",
+      "source": "2a37206d0ecc93d91062f5b0e4517d67c0144e2d",
+      "terminal": {
+        "done": 604
+      },
+      "verified_present_bytes": 28991717,
+      "verified_present_files": 2057
+    },
+    "recovery28": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 113961860,
+        "id": 975030141,
+        "members": "72c666b196df8dbb7d5d6c6f8a7bcb1a7bd371e6275e69a4e298efb97f8e6ab6",
+        "name": "recovery28-d41dded1bfa1.zip",
+        "plan": "d41dded1bfa1ad4fb469288dc0a14ac20287015b3a2e29359f8b79f993e50bd5",
+        "sha256": "4b30170c8a9a7610c535c6f1d3dea088f5a6e737c16fcda74d6f27ee835b4f2d",
+        "tag": "rf-dev28-20261228",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            56976834,
+            113953668
+          ]
+        },
+        "verified": "2026-12-31T08:44:21+08:00"
+      },
+      "plan": "d41dded1bfa1ad4fb469288dc0a14ac20287015b3a2e29359f8b79f993e50bd5",
+      "source": "7f7ed0da0c89f631c9120465fa9c0032d31458e7",
+      "terminal": {
+        "done": 578
+      },
+      "verified_present_bytes": 137840320,
+      "verified_present_files": 4044
+    },
+    "relay26": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 431975984,
+        "id": 947630865,
+        "members": "445891c4ceffa47f859968deb53f267359898b2748eee061fae83e6400a88421",
+        "name": "relay26-d01fa2e85417.zip",
+        "plan": "d01fa2e854179747a9b9e9a2a47d09e9da628eab87e05d290e6f4d1cda319f3a",
+        "sha256": "49feb89047de4864710c0e012576fe978f7a2a50b4a98569112f658b8cbb06dc",
+        "tag": "rf-dev26-20261226",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            215983896,
+            431967792
+          ]
+        },
+        "verified": "2026-12-27T01:12:44+08:00"
+      },
+      "plan": "d01fa2e854179747a9b9e9a2a47d09e9da628eab87e05d290e6f4d1cda319f3a",
+      "source": "ef117fd3d730dab587dbab5bfd963665a0c1bd50",
+      "terminal": {
+        "blocked": 29,
+        "done": 39,
+        "failed": 6
+      },
+      "verified_present_bytes": 517653612,
+      "verified_present_files": 2156
+    },
+    "replay29": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 509338921,
+        "id": 973760880,
+        "members": "90e2939f7c2a6af251fbdca1fbc0125544dc39a870c54446a90e83a3042b282c",
+        "name": "replay29-1a755274f105.zip",
+        "plan": "1a755274f1052ee6a4237608477bf5074ea6a685e6bdcc70ac11f50e17fa1571",
+        "sha256": "758585368051238d0dc8815afa9f156c5bbd98f302b74a9712934434a8723a77",
+        "tag": "rf-dev29-20261229",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            254665364,
+            509330729
+          ]
+        },
+        "verified": "2026-12-31T03:56:02+08:00"
+      },
+      "plan": "1a755274f1052ee6a4237608477bf5074ea6a685e6bdcc70ac11f50e17fa1571",
+      "source": "fc7a750776fad0741964879c45bf015ca745130f",
+      "terminal": {
+        "done": 47
+      },
+      "verified_present_bytes": 577291979,
+      "verified_present_files": 1155
+    },
+    "rescue29": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 889296030,
+        "id": 965414460,
+        "members": "ba3056f88358bb219cf1a0fb71b999bdf8eb6f2151acb65bfd5406cda5ebda41",
+        "name": "rescue29-5e70975d4b74.zip",
+        "plan": "5e70975d4b74afcf4e0d4cad34ff05ada658ea46d0b1d121ac5749066522f3d7",
+        "sha256": "e1ba9a2aadff8ab43e860442098a3cf22d8962827e6386115bb31b9f257883aa",
+        "tag": "rf-dev29-20261229",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            444643919,
+            889287838
+          ]
+        },
+        "verified": "2026-12-29T22:00:27+08:00"
+      },
+      "plan": "5e70975d4b74afcf4e0d4cad34ff05ada658ea46d0b1d121ac5749066522f3d7",
+      "source": "d2657efa0351567d86894ded0b5270fcb67659dc",
+      "terminal": {
+        "done": 70
+      },
+      "verified_present_bytes": 1015537213,
+      "verified_present_files": 1991
+    },
+    "residual26": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 2650611,
+        "id": 945800314,
+        "members": "33de2afe916acf7b2a1138f2489df5d47087bf28fd6914f32f16e8f95e91285d",
+        "name": "residual26-866457180df4.zip",
+        "plan": "866457180df498a721885b16cbed5b38917fd07e63a79b003e6c38f75f666cd0",
+        "sha256": "b8d000306dd0e2466d1fd8ffdc3c1b0f23c1c71db9b41d6459909bc98ec3eb47",
+        "tag": "rf-dev26-20261226",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            1321209,
+            2642419
+          ]
+        },
+        "verified": "2026-12-26T18:22:50+08:00"
+      },
+      "plan": "866457180df498a721885b16cbed5b38917fd07e63a79b003e6c38f75f666cd0",
+      "source": "7f267698310173aad508be29f56825a7786619df",
+      "terminal": {
+        "done": 35
+      },
+      "verified_present_bytes": 5308656,
+      "verified_present_files": 895
+    },
+    "resume27": {
+      "formerly_removed": {
+        ".pt": 149
+      },
+      "ledger": {
+        "bytes": 349125453,
+        "id": 951667577,
+        "members": "08fed9e13cf83060d9403761f90ccc831f4d5b56ba63eea6563ed109962f15ec",
+        "name": "resume27-bb5a03a9b312.zip",
+        "plan": "bb5a03a9b312cb7b38a1d2eef716d4bf13ca5ced6149a6c2b5684afb754a651c",
+        "sha256": "e50e32448f2f931059d479599f0db5156545f89c75321218662a21bbf5a9a73b",
+        "tag": "rf-dev27-20261227",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            174558630,
+            349117261
+          ]
+        },
+        "verified": "2026-12-27T18:37:40+08:00"
+      },
+      "plan": "bb5a03a9b312cb7b38a1d2eef716d4bf13ca5ced6149a6c2b5684afb754a651c",
+      "source": "109983c510b249e4e09c1e54b1413433c0bb189a",
+      "terminal": {
+        "done": 40
+      },
+      "verified_present_bytes": 252876932,
+      "verified_present_files": 1026
+    },
+    "route27": {
+      "formerly_removed": {
+        ".pt": 48
+      },
+      "ledger": {
+        "bytes": 86637474,
+        "id": 952462524,
+        "members": "6d93905e3bf9bcbab630ac11e0e4a1e7a960f05987ecc2deab14617a4cceb4d4",
+        "name": "route27-3b7f9a5b7571.zip",
+        "plan": "3b7f9a5b7571ae1a57a3caa7465225c572c93d6620762ed2a0474aa4b19b7574",
+        "sha256": "ca72545e1ecd27fb6282bb0c4dd53b9fb48f2480ea2b6c7d733895b6a40e3904",
+        "tag": "rf-dev27-20261227",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            43314641,
+            86629282
+          ]
+        },
+        "verified": "2026-12-27T21:43:38+08:00"
+      },
+      "plan": "3b7f9a5b7571ae1a57a3caa7465225c572c93d6620762ed2a0474aa4b19b7574",
+      "source": "acc22ebadb16e3fcd053bca932e811fadb82db55",
+      "terminal": {
+        "done": 21
+      },
+      "verified_present_bytes": 65125406,
+      "verified_present_files": 872
+    },
+    "route28": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 898190422,
+        "id": 960139805,
+        "members": "a9969db5b98ab4cba9378171d8224f9cae8df1232cf20a1c5ebc166299914f54",
+        "name": "route28-652957168c56.zip",
+        "plan": "652957168c561722ef6cf5e83d97f1a2ce9f11f6fda54cef00e793cf8d9ba5f7",
+        "sha256": "ce42c34176513bfba01dc270c51d4efcd73adcf470f33d1319b316cbea07cd0d",
+        "tag": "rf-dev28-20261228",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            449091115,
+            898182230
+          ]
+        },
+        "verified": "2026-12-29T02:27:04+08:00"
+      },
+      "plan": "652957168c561722ef6cf5e83d97f1a2ce9f11f6fda54cef00e793cf8d9ba5f7",
+      "source": "7f7ed0da0c89f631c9120465fa9c0032d31458e7",
+      "terminal": {
+        "done": 63,
+        "failed": 1
+      },
+      "verified_present_bytes": 1041394829,
+      "verified_present_files": 2101
+    },
+    "scan30": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 59324,
+        "id": 971696408,
+        "members": "fe047ee7d82269235967a30cc6d9848edf6c6743b0ad8a393bab82ff36eb5d37",
+        "name": "scan30-6b84e14e58b4.zip",
+        "plan": "6b84e14e58b4c5d5f75cf7a35ff27e59681618140dc40300ff3733ad31774a84",
+        "sha256": "05837366a6c14fc720d6a9682be50e25aaebd7157f6db22224b7d05e91b15e49",
+        "tag": "rf-dev30-20261230",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            25566,
+            51132
+          ]
+        },
+        "verified": "2026-12-30T20:55:13+08:00"
+      },
+      "plan": "6b84e14e58b4c5d5f75cf7a35ff27e59681618140dc40300ff3733ad31774a84",
+      "source": "3a9551677ceea76c79b98e7195942fe8e52c439a",
+      "terminal": {
+        "done": 3
+      },
+      "verified_present_bytes": 127734,
+      "verified_present_files": 18
+    },
+    "seatcheck28": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 2247214,
+        "id": 958157378,
+        "members": "6b40d14cfbfaa101f8f34eed7eac19525bd10f391163deb6a1706cea377f074a",
+        "name": "seatcheck28-6ced98276a2b.zip",
+        "plan": "6ced98276a2b3de88292762f56d88bbcf0dd593c7554ea222f7008e8265b3e51",
+        "sha256": "900bc8d8b5f91711cb90d1c310d007229659f82141e40270b0dc2a1158972703",
+        "tag": "rf-dev28-20261228",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            1119511,
+            2239022
+          ]
+        },
+        "verified": "2026-12-28T19:49:26+08:00"
+      },
+      "plan": "6ced98276a2b3de88292762f56d88bbcf0dd593c7554ea222f7008e8265b3e51",
+      "source": "72a5b03423831bbf2e49614194ec6310620b7818",
+      "terminal": {
+        "done": 7,
+        "failed": 1,
+        "negative": 1
+      },
+      "verified_present_bytes": 3825486,
+      "verified_present_files": 53
+    },
+    "seatdog28": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 376130429,
+        "id": 980444275,
+        "members": "493124960ec017cce7b3146ad3ad347ff2b594039fc7f8f426ff834ea3c57015",
+        "name": "seatdog28-d3fa0cbdd8d6.zip",
+        "plan": "d3fa0cbdd8d6a925322fac576ffc649b4db3d8eefbace5d968e5a9570be6fd9f",
+        "sha256": "9b63c74e555d5c9345704c4afd9a56ffefe6b5a1dd225131cc8b2c2e06b998f2",
+        "tag": "rf-dev28-20261228",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            188061118,
+            376122237
+          ]
+        },
+        "verified": "2027-01-01T06:05:59+08:00"
+      },
+      "plan": "d3fa0cbdd8d6a925322fac576ffc649b4db3d8eefbace5d968e5a9570be6fd9f",
+      "source": "86f0b133536eb6cef8e920e86c7983d8d1d93a8e",
+      "terminal": {
+        "done": 1640
+      },
+      "verified_present_bytes": 577126694,
+      "verified_present_files": 12008
+    },
+    "seatgo28": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 619700,
+        "id": 970083726,
+        "members": "9bb7a3a4d31895c67a7d3513e399853304f2dadfecde543885c4dcaa88845269",
+        "name": "seatgo28-f158657b6bb1.zip",
+        "plan": "f158657b6bb1b48c69df399f714470328e1c3a48f19ee9014684547abfd86ea9",
+        "sha256": "b08891edf3a6e5301f4478cd60ec738905a3e4102ed89d407eb3aa8353ee2140",
+        "tag": "rf-dev28-20261228",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            305754,
+            611508
+          ]
+        },
+        "verified": "2026-12-30T15:14:22+08:00"
+      },
+      "plan": "f158657b6bb1b48c69df399f714470328e1c3a48f19ee9014684547abfd86ea9",
+      "source": "b7c44e84e22c752607749678e01c909fd06684df",
+      "terminal": {
+        "blocked": 1635,
+        "done": 1,
+        "negative": 4
+      },
+      "verified_present_bytes": 2861952,
+      "verified_present_files": 1658
+    },
+    "seathand28": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 356492,
+        "id": 970083770,
+        "members": "8fd9d88b9cf7ea959394b41e9fac561a36d298dcd83c62b591ac119b89b7844a",
+        "name": "seathand28-4f21117ceee9.zip",
+        "plan": "4f21117ceee9cb5b65f63486449b38730a8e1782ef3d8a3d98bbd6f6592dadef",
+        "sha256": "92e3a5bd9322d3863cfde30f8053ec1f2ba3e5ca609411c568d34ae381abe708",
+        "tag": "rf-dev28-20261228",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            174150,
+            348300
+          ]
+        },
+        "verified": "2026-12-30T15:14:22+08:00"
+      },
+      "plan": "4f21117ceee9cb5b65f63486449b38730a8e1782ef3d8a3d98bbd6f6592dadef",
+      "source": "b7c44e84e22c752607749678e01c909fd06684df",
+      "terminal": {
+        "blocked": 819,
+        "done": 1,
+        "negative": 4
+      },
+      "verified_present_bytes": 1579233,
+      "verified_present_files": 842
+    },
+    "seatleap28": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 262247008,
+        "id": 974943506,
+        "members": "f93e415a262651ff39d05b6ea8ab6c3f7e6612d1a75ab579d899267239ec5b13",
+        "name": "seatleap28-f047e34145a3.zip",
+        "plan": "f047e34145a3dc6f4905ecb73ad4d8a21845de3cfbd8b586cddb451f9bcf48f8",
+        "sha256": "ac72efbc0909a701c6cb34d233aea03a4b8f2684aed8703c90f094ea557dfee7",
+        "tag": "rf-dev28-20261228",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            131119408,
+            262238816
+          ]
+        },
+        "verified": "2026-12-31T08:24:33+08:00"
+      },
+      "plan": "f047e34145a3dc6f4905ecb73ad4d8a21845de3cfbd8b586cddb451f9bcf48f8",
+      "source": "86f0b133536eb6cef8e920e86c7983d8d1d93a8e",
+      "terminal": {
+        "done": 824
+      },
+      "verified_present_bytes": 423589698,
+      "verified_present_files": 6020
+    },
+    "seatpair28": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 37059,
+        "id": 958178036,
+        "members": "c66ec5d3b8625bddc9086e414bb5c11a891f9c9a0fa4349af6ca9df9063a301d",
+        "name": "seatpair28-c3c9604a0e98.zip",
+        "plan": "c3c9604a0e984bd4ee335105909015c1cdca1b27b1ecbf8c0566ec0fa0d017ef",
+        "sha256": "d6ad4eb2e4f6191c57e7831ba296978c90066127b3c23c793d97c0028e78d0c8",
+        "tag": "rf-dev28-20261228",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            14433,
+            28867
+          ]
+        },
+        "verified": "2026-12-28T19:53:59+08:00"
+      },
+      "plan": "c3c9604a0e984bd4ee335105909015c1cdca1b27b1ecbf8c0566ec0fa0d017ef",
+      "source": "86f0b133536eb6cef8e920e86c7983d8d1d93a8e",
+      "terminal": {
+        "done": 3
+      },
+      "verified_present_bytes": 68031,
+      "verified_present_files": 15
+    },
+    "seatpilot28": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 3236990,
+        "id": 958177135,
+        "members": "d4f7607d0d3499c14ad31770ad113f3177c4a30c4c14555e617312fb0eae15d9",
+        "name": "seatpilot28-cf876b7dc6da.zip",
+        "plan": "cf876b7dc6da1f1881c0b51deb0fd8d85ce9cacbd857f8e3c31f72e0a10e0c1a",
+        "sha256": "7bd49c569a0c28a98e2aa5f7e41c1443c87659a36e1d22a7e18de22cfc20e660",
+        "tag": "rf-dev28-20261228",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            1614399,
+            3228798
+          ]
+        },
+        "verified": "2026-12-28T19:53:48+08:00"
+      },
+      "plan": "cf876b7dc6da1f1881c0b51deb0fd8d85ce9cacbd857f8e3c31f72e0a10e0c1a",
+      "source": "b7c44e84e22c752607749678e01c909fd06684df",
+      "terminal": {
+        "blocked": 1,
+        "done": 9,
+        "failed": 6,
+        "negative": 1
+      },
+      "verified_present_bytes": 5484940,
+      "verified_present_files": 81
+    },
+    "seatspin28": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 356604,
+        "id": 970083051,
+        "members": "56ba3a9b3e4f2fe0aa7f4ce4ccf87bc2a09f05a7b3bcda09111636d3461af3ce",
+        "name": "seatspin28-64dcd8e1cb22.zip",
+        "plan": "64dcd8e1cb22b0c915a5c6cfc4faf2c0273bda3f37f04ede1ff53ddd1a559902",
+        "sha256": "5a522a72f151d18e5592a10f10ff58a770e1f7f8da75bf73c599bc44f2724b8d",
+        "tag": "rf-dev28-20261228",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            174206,
+            348412
+          ]
+        },
+        "verified": "2026-12-30T15:14:13+08:00"
+      },
+      "plan": "64dcd8e1cb22b0c915a5c6cfc4faf2c0273bda3f37f04ede1ff53ddd1a559902",
+      "source": "72a5b03423831bbf2e49614194ec6310620b7818",
+      "terminal": {
+        "blocked": 819,
+        "done": 1,
+        "negative": 4
+      },
+      "verified_present_bytes": 1578912,
+      "verified_present_files": 842
+    },
+    "single27": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 156294612,
+        "id": 956557596,
+        "members": "7be20f182d14c462bd06496f93db809b2d57ec0704a902986901ac6b7eca1519",
+        "name": "single27-ceb20997541c.zip",
+        "plan": "ceb20997541cc4f1bf2ed223369f0a4151517c6e87d32aa15dfe665c2ffb57a9",
+        "sha256": "4de299c2887ef68f063695a53be05ecb16b710d7d80736e66c9d88b17daa5962",
+        "tag": "rf-dev27-20261227",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            78143210,
+            156286420
+          ]
+        },
+        "verified": "2026-12-28T14:01:55+08:00"
+      },
+      "plan": "ceb20997541cc4f1bf2ed223369f0a4151517c6e87d32aa15dfe665c2ffb57a9",
+      "source": "a1ed125db67a39268018500d7d834af5784ffc44",
+      "terminal": {
+        "done": 10
+      },
+      "verified_present_bytes": 197525055,
+      "verified_present_files": 483
+    },
+    "stack28": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 295265692,
+        "id": 958759790,
+        "members": "6c6168a90f4fab05af9cc1a41391650b73db51bd8f187c56d690e5fe9e58e819",
+        "name": "stack28-03bac522b521.zip",
+        "plan": "03bac522b52105374c71e0bbe615b3eaa78bf68591b6cec105cbc0bb40c795cb",
+        "sha256": "4bc8df9e7272cd9b5325489f0c62297a0ccd75d4f5b1470e35d4740df8ca0657",
+        "tag": "rf-dev28-20261228",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            147628750,
+            295257500
+          ]
+        },
+        "verified": "2026-12-28T21:53:46+08:00"
+      },
+      "plan": "03bac522b52105374c71e0bbe615b3eaa78bf68591b6cec105cbc0bb40c795cb",
+      "source": "7f7ed0da0c89f631c9120465fa9c0032d31458e7",
+      "terminal": {
+        "blocked": 10,
+        "done": 19,
+        "failed": 1,
+        "negative": 1
+      },
+      "verified_present_bytes": 340208966,
+      "verified_present_files": 584
+    },
+    "substep29": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 964458,
+        "id": 963832423,
+        "members": "d62ce420b0c8486acd6c87d6087e12e8f6d704eb7189dfa9fd40ff45482b8aaa",
+        "name": "substep29-3f7803b41da2.zip",
+        "plan": "3f7803b41da2e9cf9c1d8e1079dea3808cbd8e7a09c85729f76b5364c0974f30",
+        "sha256": "6642fed8385ce4c67f0c2dc1ce3d334c20ed81d17112100d28ae78523fd19285",
+        "tag": "rf-dev29-20261229",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            478133,
+            956266
+          ]
+        },
+        "verified": "2026-12-29T16:29:05+08:00"
+      },
+      "plan": "3f7803b41da2e9cf9c1d8e1079dea3808cbd8e7a09c85729f76b5364c0974f30",
+      "source": "e807748836da58ce56952b7f6b5410edae0c9414",
+      "terminal": {
+        "done": 28
+      },
+      "verified_present_bytes": 1898396,
+      "verified_present_files": 412
+    },
+    "tenure26": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 156411835,
+        "id": 945850295,
+        "members": "b2e8b6d5e9b595b7a5c3fcc78f91da79f9342206f5190f49b6faad2e91be5c5c",
+        "name": "tenure26-592dc452ca89.zip",
+        "plan": "592dc452ca89e8b92e6620de32961341212ba6a2d872946fcf7827e066a60f28",
+        "sha256": "d923b91adfd45e8ad8b9186fd2a5199ba9c655c41413c88eea31cd19ceec1d6c",
+        "tag": "rf-dev26-20261226",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            78201821,
+            156403643
+          ]
+        },
+        "verified": "2026-12-26T18:35:02+08:00"
+      },
+      "plan": "592dc452ca89e8b92e6620de32961341212ba6a2d872946fcf7827e066a60f28",
+      "source": "d001f797ab8e4ea124e3974dfea59bace684ff03",
+      "terminal": {
+        "done": 198
+      },
+      "verified_present_bytes": 170203075,
+      "verified_present_files": 719
+    },
+    "tier30": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 861092121,
+        "id": 983726129,
+        "members": "95fdc994092885e8ffa3221323d675a8ceb3957d6fe77e21e4613cd836c52474",
+        "name": "tier30-d6fd7136bc01.zip",
+        "plan": "d6fd7136bc011286eb67b543d6c2f86ed0a9db93f66d5bc053883d7a0cb933a6",
+        "sha256": "3e51208a119d425784d113074db2f848f018379b079cc8556999e328bdd63409",
+        "tag": "rf-dev30-20261230",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            430541964,
+            861083929
+          ]
+        },
+        "verified": "2027-01-01T20:51:56+08:00"
+      },
+      "plan": "d6fd7136bc011286eb67b543d6c2f86ed0a9db93f66d5bc053883d7a0cb933a6",
+      "source": "3a9551677ceea76c79b98e7195942fe8e52c439a",
+      "terminal": {
+        "done": 72
+      },
+      "verified_present_bytes": 997493781,
+      "verified_present_files": 1912
+    },
+    "timing29": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 684942046,
+        "id": 966636582,
+        "members": "8c94f572ce4ac65f60a0139f62650f465750c4a811f70ecdb7b6bd62f2087923",
+        "name": "timing29-9259bfde1a28.zip",
+        "plan": "9259bfde1a2891636ce77d6889d7d4143d25a4dca287e1789e22be8dee6a43fe",
+        "sha256": "669c6ed84e8b772c677e09a72f92f89e35cd2eebe237873a2bc06ed1c998c302",
+        "tag": "rf-dev29-20261229",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            342466927,
+            684933854
+          ]
+        },
+        "verified": "2026-12-30T02:03:58+08:00"
+      },
+      "plan": "9259bfde1a2891636ce77d6889d7d4143d25a4dca287e1789e22be8dee6a43fe",
+      "source": "d2657efa0351567d86894ded0b5270fcb67659dc",
+      "terminal": {
+        "done": 54
+      },
+      "verified_present_bytes": 783257120,
+      "verified_present_files": 1508
+    },
+    "transfer27": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 158317340,
+        "id": 952963014,
+        "members": "a9f02b29218c33dbd1a0a13939bbf6783419f2301cb88fca9a00df9859982135",
+        "name": "transfer27-1b32babeb343.zip",
+        "plan": "1b32babeb34387f8f8682bdb87dc4fdfc6c87763db467eb5c20f478c5d526d7d",
+        "sha256": "0e46e83f1d608bbc69dd89b023e429c47575dc918f0e28d3441757e6c95b68aa",
+        "tag": "rf-dev27-20261227",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            79154574,
+            158309148
+          ]
+        },
+        "verified": "2026-12-27T23:31:05+08:00"
+      },
+      "plan": "1b32babeb34387f8f8682bdb87dc4fdfc6c87763db467eb5c20f478c5d526d7d",
+      "source": "c95a96349a6f6cf230d3759d32b466ecffddb250",
+      "terminal": {
+        "done": 309
+      },
+      "verified_present_bytes": 190845602,
+      "verified_present_files": 2025
+    },
+    "triage29": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 1205297047,
+        "id": 975661218,
+        "members": "025cddc72d1fcda4ba42c625772d442980f2065fc250df6383e495430cbd7744",
+        "name": "triage29-2f1b27c6c3c8.zip",
+        "plan": "2f1b27c6c3c8fff2fc2273fce7235bff5a5ebf5da3fc74a7023fe9d8717f1fea",
+        "sha256": "1bc7658cde6fc44c8ce5a32e1e50aaff098cac0abc87c2f457088837a7b4a2e0",
+        "tag": "rf-dev29-20261229",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            602644427,
+            1205288855
+          ]
+        },
+        "verified": "2026-12-31T11:22:55+08:00"
+      },
+      "plan": "2f1b27c6c3c8fff2fc2273fce7235bff5a5ebf5da3fc74a7023fe9d8717f1fea",
+      "source": "fc7a750776fad0741964879c45bf015ca745130f",
+      "terminal": {
+        "done": 100
+      },
+      "verified_present_bytes": 1396240376,
+      "verified_present_files": 2672
+    },
+    "trigger27": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 153706933,
+        "id": 953913990,
+        "members": "989e4cf77b24906b229f013bff535e59fbd4200d74b7d50f6712798b5ffe354d",
+        "name": "trigger27-dc4a1c751690.zip",
+        "plan": "dc4a1c75169043295f6492e0328290b8bde4fa4adf62bee323cbe13887c00493",
+        "sha256": "83a9862fdc63b9f982de805af21dc13d651f34dc2f7fb6512b6c358778d4c47b",
+        "tag": "rf-dev27-20261227",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            76849370,
+            153698741
+          ]
+        },
+        "verified": "2026-12-28T03:03:36+08:00"
+      },
+      "plan": "dc4a1c75169043295f6492e0328290b8bde4fa4adf62bee323cbe13887c00493",
+      "source": "b651201025d4aead1b82c408366e652756286006",
+      "terminal": {
+        "done": 450
+      },
+      "verified_present_bytes": 183244075,
+      "verified_present_files": 2304
+    },
+    "turnalarm29": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 317998714,
+        "id": 980326763,
+        "members": "4029343fa3a4b93d728b15df289ecfd00da02250b4a751d151f7e0f1b4e09907",
+        "name": "turnalarm29-0e949fb9d5e0.zip",
+        "plan": "0e949fb9d5e0d6ab927f0bd1b6e0870afb92375ae53c8d6b4beb0d6dbc00dd0b",
+        "sha256": "cae6609a2a3ac22c1fcf5aa6bab5019f583b3c6f79b447de4e5b88af6c22abc8",
+        "tag": "rf-dev29-20261229",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            158995261,
+            317990522
+          ]
+        },
+        "verified": "2027-01-01T05:33:52+08:00"
+      },
+      "plan": "0e949fb9d5e0d6ab927f0bd1b6e0870afb92375ae53c8d6b4beb0d6dbc00dd0b",
+      "source": "fc7a750776fad0741964879c45bf015ca745130f",
+      "terminal": {
+        "done": 630
+      },
+      "verified_present_bytes": 466693290,
+      "verified_present_files": 4348
+    },
+    "twin27": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 1427376,
+        "id": 956880504,
+        "members": "7e49f2199cff85221904cdebb8782aa92744482663605b570b27d10123e8b549",
+        "name": "twin27-b68ea08ac403.zip",
+        "plan": "b68ea08ac403b38c267bf7d14534e7acf7c339eed540e7f73c942bb35523db7f",
+        "sha256": "44bde2d0e80d9fab38cf8b26ca652343ac9b726bd6dc55de333e0d628e1424c7",
+        "tag": "rf-dev27-20261227",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            709592,
+            1419184
+          ]
+        },
+        "verified": "2026-12-28T15:16:33+08:00"
+      },
+      "plan": "b68ea08ac403b38c267bf7d14534e7acf7c339eed540e7f73c942bb35523db7f",
+      "source": "f7331e0246e4bbf04a45959f2076e74cdd412bbe",
+      "terminal": {
+        "done": 18,
+        "negative": 1
+      },
+      "verified_present_bytes": 6778046,
+      "verified_present_files": 1163
+    },
+    "value26": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 41898112,
+        "id": 944949790,
+        "members": "50efa7e5ade03803da16bc302c9fd1c6cd5e77ebec5d9034d6b4b3c45da0a7da",
+        "name": "value26-bcc7b2f74a44.zip",
+        "plan": "bcc7b2f74a4494fdbb0538641581472194ad793a4a058579747e6fa2c3e4d3b2",
+        "sha256": "b4e885f35d20e84d7653a3786105a370807240cfcbd896e84577f0a5fd25fad7",
+        "tag": "rf-dev26-20261226",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            20944960,
+            41889920
+          ]
+        },
+        "verified": "2026-12-26T14:46:46+08:00"
+      },
+      "plan": "bcc7b2f74a4494fdbb0538641581472194ad793a4a058579747e6fa2c3e4d3b2",
+      "source": "d56b62d3ca036fa81c343db02e2db3242d12faae",
+      "terminal": {
+        "done": 150
+      },
+      "verified_present_bytes": 42664099,
+      "verified_present_files": 503
+    },
+    "verify26": {
+      "formerly_removed": {
+        ".pt": 160
+      },
+      "ledger": {
+        "bytes": 110891600,
+        "id": 944954339,
+        "members": "4a3d793aa39b6ed880082fc3b011eb362e50362a0f0e28d56d3c7e90f9ec1c5e",
+        "name": "verify26-a2db92d6cccc.zip",
+        "plan": "a2db92d6ccccc4f8c3e60a11d5bd0c81f9664f4f6710e0023a8a5a9321d29402",
+        "sha256": "233e8a8e3777f848e9479452e9f11132911f20b9b696d92a7c59dd701e75c888",
+        "tag": "rf-dev26-20261226",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            55441704,
+            110883408
+          ]
+        },
+        "verified": "2026-12-26T14:47:56+08:00"
+      },
+      "plan": "a2db92d6ccccc4f8c3e60a11d5bd0c81f9664f4f6710e0023a8a5a9321d29402",
+      "source": "39a64b4b7484c3899dc06ae5d0af81c3e3bff142",
+      "terminal": {
+        "done": 64
+      },
+      "verified_present_bytes": 4872038,
+      "verified_present_files": 481
+    },
+    "watch29": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 344499513,
+        "id": 970095193,
+        "members": "b9711be3e90d61f5900fee5107ae91dc67fffd0987df8d6ce2841637329fb372",
+        "name": "watch29-d983103caf9c.zip",
+        "plan": "d983103caf9cd8af796b9a75e0e784b5d4e254e35c7a250a88727224065c654b",
+        "sha256": "20dc00787db7ea1192427149707a3352341bb06a0a188bb9bc66894ea39b4483",
+        "tag": "rf-dev29-20261229",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            172245660,
+            344491321
+          ]
+        },
+        "verified": "2026-12-30T15:17:32+08:00"
+      },
+      "plan": "d983103caf9cd8af796b9a75e0e784b5d4e254e35c7a250a88727224065c654b",
+      "source": "fc7a750776fad0741964879c45bf015ca745130f",
+      "terminal": {
+        "done": 32
+      },
+      "verified_present_bytes": 399111682,
+      "verified_present_files": 782
+    },
+    "window30": {
+      "formerly_removed": {},
+      "ledger": {
+        "bytes": 1377239993,
+        "id": 980879030,
+        "members": "669e88b3f89aba38b24c99d03d2eae7ec3a2e1f12a697dbacc45d45ef3b1961b",
+        "name": "window30-53d7472efcf0.zip",
+        "plan": "53d7472efcf09dd7e76c7aeace1b10f566070b2dfb891d63d8894f0ea41666f9",
+        "sha256": "3aeb08f9425015276284242d7d57212e6e9192cba9c2049df340fa97ee346ea6",
+        "tag": "rf-dev30-20261230",
+        "verification": {
+          "length": 8192,
+          "method": "github-sha256-and-byte-ranges",
+          "offsets": [
+            0,
+            688615900,
+            1377231801
+          ]
+        },
+        "verified": "2027-01-01T08:09:33+08:00"
+      },
+      "plan": "53d7472efcf09dd7e76c7aeace1b10f566070b2dfb891d63d8894f0ea41666f9",
+      "source": "3a9551677ceea76c79b98e7195942fe8e52c439a",
+      "terminal": {
+        "done": 114
+      },
+      "verified_present_bytes": 1597090932,
+      "verified_present_files": 3052
+    }
+  },
+  "git": {
+    "bytes": {
+      "blob": 96860178,
+      "commit": 96378,
+      "tree": 4417148
+    },
+    "files": {
+      ".github": {
+        "bytes": 567,
+        "files": 1,
+        "lines": 22
+      },
+      "<root>": {
+        "bytes": 68540,
+        "files": 7,
+        "lines": 477
+      },
+      "config": {
+        "bytes": 33942,
+        "files": 2,
+        "lines": 1119
+      },
+      "data": {
+        "binary": 1,
+        "bytes": 64681776,
+        "files": 1065,
+        "lines": 331433
+      },
+      "docs": {
+        "bytes": 2158614,
+        "files": 182,
+        "lines": 13829
+      },
+      "experiments": {
+        "bytes": 20022,
+        "files": 6,
+        "lines": 507
+      },
+      "logs": {
+        "bytes": 559215,
+        "files": 18,
+        "lines": 2852
+      },
+      "results": {
+        "bytes": 2572250,
+        "files": 96,
+        "lines": 95653
+      },
+      "robofidelity": {
+        "bytes": 437290,
+        "files": 80,
+        "lines": 9900
+      },
+      "scripts": {
+        "bytes": 719529,
+        "files": 97,
+        "lines": 14277
+      },
+      "studies": {
+        "bytes": 1062775,
+        "files": 55,
+        "lines": 44739
+      },
+      "tests": {
+        "bytes": 556200,
+        "files": 136,
+        "lines": 11257
+      },
+      "tools": {
+        "bytes": 3037079,
+        "files": 403,
+        "lines": 63400
+      }
+    },
+    "objects": {
+      "blob": 3556,
+      "commit": 320,
+      "tree": 2166
+    }
+  },
+  "previous_asset_set_identical": 25,
+  "previous_assets": 1539,
+  "releases": {
+    "rf-8015-20261217": {
+      "assets": 1,
+      "bytes": 149234323,
+      "index_sha256": "ff46737816d918803919d1a7517a9039d0acc16ca96b8306bd3fe9aaeead03d1"
+    },
+    "rf-accel-20261220": {
+      "assets": 31,
+      "bytes": 288027863,
+      "index_sha256": "d03cd2c45dc8b21e8a8e50015783d68007c53cca9aebb23c4d034e69f7d2338e"
+    },
+    "rf-basis-20261216": {
+      "assets": 2,
+      "bytes": 42037859,
+      "index_sha256": "44ca92bee2540ce3dd09e1f3a69128473ffae9c6bfc90210194e405356cffd97"
+    },
+    "rf-behavior-20261218": {
+      "assets": 361,
+      "bytes": 7804315486,
+      "index_sha256": "219fa12ad2fb15e443f29940a61228951e6af32486872affa218785e12cef1b2"
+    },
+    "rf-blend-20261221": {
+      "assets": 34,
+      "bytes": 694799339,
+      "index_sha256": "faea3d1c359d4cbcb9f4475f8fda25f65f6ab853f8732662166e6d171fb8cfbe"
+    },
+    "rf-cost-20261221": {
+      "assets": 74,
+      "bytes": 802411096,
+      "index_sha256": "82dd638be755421ccab314874009e62b1509eaa1b698b0f4c0754f68eeae1868"
+    },
+    "rf-cross-20261222": {
+      "assets": 35,
+      "bytes": 34356050,
+      "index_sha256": "8dbd4430fcb5fde247482bb179bcff31115426e77624eb993784f21316311e1c"
+    },
+    "rf-dev26-20261226": {
+      "assets": 29,
+      "bytes": 2136946459,
+      "index_sha256": "900a58c6009a79d194432415153b68da86ad56f4e63422ef6ca7888c35a4bd83"
+    },
+    "rf-dev27-20261227": {
+      "assets": 29,
+      "bytes": 3115943117,
+      "index_sha256": "d11bfb94f1d697f374be42306fec4be60eadbed78fc20223338247a2751d5dd8"
+    },
+    "rf-dev28-20261228": {
+      "assets": 15,
+      "bytes": 3260303163,
+      "index_sha256": "e9362bdc4f04a550c492e7b089e9ae6f7f7e17fd62613f245d288640dbe9e30b"
+    },
+    "rf-dev29-20261229": {
+      "assets": 15,
+      "bytes": 8098674450,
+      "index_sha256": "3571725bb991293656e199e655ac8793e00dbca1f4cf7207c035305c5c04f5fa"
+    },
+    "rf-dev30-20261230": {
+      "assets": 9,
+      "bytes": 7121605448,
+      "index_sha256": "38f228873400ee08aa0693cb404ac761c94dda4bc0851fb785b8887e6b51b974"
+    },
+    "rf-fuse-20261220": {
+      "assets": 47,
+      "bytes": 492805029,
+      "index_sha256": "38f9f55498d9dd455ed06e2b220cb016c6c7b0b5d4538e5cd734d0ce85041930"
+    },
+    "rf-gain-20261218": {
+      "assets": 8,
+      "bytes": 216356673,
+      "index_sha256": "60fc0c0437bd5a47c04796cc4d89c069a1cb910fa2e3141ce1fcfd568b5cee12"
+    },
+    "rf-go2-20261217": {
+      "assets": 3,
+      "bytes": 567620768,
+      "index_sha256": "47c5c60aa6f679c811270dac4eab4fc8b3287ee139f7d626d2f82f18a267716d"
+    },
+    "rf-go2-20261220": {
+      "assets": 29,
+      "bytes": 7639918,
+      "index_sha256": "c38f42e42e60844b203d6602d3fcdd132fff8902777badcc9d2de3b36d8fd56b"
+    },
+    "rf-go2-balance-20261220": {
+      "assets": 238,
+      "bytes": 3258720091,
+      "index_sha256": "7ef9f63566d893bc99e955412471da7a4a05b03566f2eb5fad66f05b97f51bb7"
+    },
+    "rf-impact-20261221": {
+      "assets": 43,
+      "bytes": 246032900,
+      "index_sha256": "e94fd56fada6418ccd402b86ffc7b44dc87fe48014f456c12b0349cb10f1856c"
+    },
+    "rf-joint-20261220": {
+      "assets": 45,
+      "bytes": 857588792,
+      "index_sha256": "9cd2e670a6328685cd9466f255ac82fa674ee00383b56fec99bbc83a1f44cfb6"
+    },
+    "rf-long23-20261223": {
+      "assets": 231,
+      "bytes": 3030823396,
+      "index_sha256": "7af44d983b4e4e848f715f44dea5df3fd69b95857a3770026951f879ca8306f0"
+    },
+    "rf-next22-20261222": {
+      "assets": 132,
+      "bytes": 1587894776,
+      "index_sha256": "01fb375335af0de7b118ad31afd1893f439f6a0509e47fda238441c70c590c19"
+    },
+    "rf-quality-20261218": {
+      "assets": 28,
+      "bytes": 1915078548,
+      "index_sha256": "bc1b3bc72f2edca612dccefd4d8a7bc55b77b98b25389421962468ed178ced82"
+    },
+    "rf-route-20261222": {
+      "assets": 77,
+      "bytes": 734868,
+      "index_sha256": "1e80b274e1b7fa563a923b78d342a59972e14bf95e37c89b15a9cdda718e5b69"
+    },
+    "rf-six-20261217": {
+      "assets": 6,
+      "bytes": 309006592,
+      "index_sha256": "a0e35633d29f419782d70b75aa93f36c8ec95abd5cf456ec0b4fe56a6b90833b"
+    },
+    "rf-speed-20261220": {
+      "assets": 38,
+      "bytes": 326223793,
+      "index_sha256": "634bb82c29bb8cb9ada28190a3aa4700e2306b33c930b8261e0bd35e3f469204"
+    },
+    "rf-stages-20261218": {
+      "assets": 27,
+      "bytes": 413838551,
+      "index_sha256": "47155d4ebabcf505571c9da7bfc51351446d1384ba2b6265ce880a24e8c8ca92"
+    },
+    "rf-study-20261222": {
+      "assets": 9,
+      "bytes": 173133324,
+      "index_sha256": "4d92587f09de89f4e4a50d3cea5fa71095347ba61e6f4a3acadd378ac3b63ee7"
+    },
+    "rf-temporal-20261217": {
+      "assets": 1,
+      "bytes": 194107953,
+      "index_sha256": "4c61dac0887a8563c7549f496cb0ccce2001cb9be1e0816d9c341c020974fa71"
+    },
+    "rf-worlds-20261218": {
+      "assets": 10,
+      "bytes": 454357723,
+      "index_sha256": "05f3f8d7a3dbe3134b09f14f4c9da76db09c17a75276ea067582846ca5840d70"
+    }
+  },
+  "schema": "rf.source02.v1",
+  "snapshot": "430e631c3bab071c1c0e4a8b017f91907e794df2"
+}

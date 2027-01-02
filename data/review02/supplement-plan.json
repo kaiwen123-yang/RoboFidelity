@@ -1,0 +1,260 @@
+{
+  "note": "Early simulation smoke checks and scoring examples only. No additional training credit.",
+  "objects": {
+    "0281665b1dfd3f64e8f323991f1bc15496308a1eacc1f27d0845f832bc252d5f": {
+      "paths": [
+        "preflight28/short-priced/actor-1.pt"
+      ],
+      "size": 97321
+    },
+    "0579d70a6655814a62a0aaba64b991ec99de2c9f37c38ac006745d853292374a": {
+      "paths": [
+        "audit26/handshare2/evidence/2693001/exam.json"
+      ],
+      "size": 1274
+    },
+    "086d5b4671169934f1598116a14bf1ae0fdaada2884fe49a08240c458d212fc0": {
+      "paths": [
+        "audit26/pre/pairs.npz"
+      ],
+      "size": 854607
+    },
+    "08b7cd2138708c12a654f4aba86a48cac444505629cc422ba5166eb58005799c": {
+      "paths": [
+        "audit26/pre/pposmoke-g1/progress.jsonl"
+      ],
+      "size": 200
+    },
+    "153d1ad58540477d259d216830656d57a4ff0d2ccf305a9a88974e6d7c6eafe7": {
+      "paths": [
+        "audit26/probe-tenure/labels.npz"
+      ],
+      "size": 160353
+    },
+    "1ca8a6eea832b49a349b436a1199c4bbff289eacb4dcb29fe4ede29f2a4b90f7": {
+      "paths": [
+        "preflight28/short-priced/judged.json"
+      ],
+      "size": 1068
+    },
+    "2223a20a6de0beb199eb5bd56622155dce71c403fd8cba0099db8130482c6c02": {
+      "paths": [
+        "audit26/pre/hand-smoke-spin/u2.pt"
+      ],
+      "size": 644605
+    },
+    "226ecb9efb019f6c576478917a79149a7b4bfba4cb4497d094dc1628becb84ba": {
+      "paths": [
+        "audit26/pre/hand-smoke-reorient/progress.jsonl"
+      ],
+      "size": 412
+    },
+    "231ddcbd63545e46937c43841b4b99d7d9776e630cfb1ac7d48e99e5873466b6": {
+      "paths": [
+        "preseat28/go-actor.pt"
+      ],
+      "size": 98785
+    },
+    "29048986a98e12298016239d28c9133511b2c671b2735e294631eee65ac15d08": {
+      "paths": [
+        "preflight28/short-v42/actor-1.pt",
+        "preflight28/short-high/actor-1.pt"
+      ],
+      "size": 97321
+    },
+    "2ef65a75535d664f5205334bacbbea064715237930becf8782a6cfe37f1cabf0": {
+      "paths": [
+        "preflight28/short-margin/judged.json"
+      ],
+      "size": 1068
+    },
+    "36bdc315d8d8b6814fa9ef0af7490231b94ff199bab61de81c50d70cc3c04a0f": {
+      "paths": [
+        "preseat28/go-seed.pt"
+      ],
+      "size": 1098483
+    },
+    "3b40e599df03813f086c88175fa5afa08ca19a5ee5d93b14c89ac22d34b840fc": {
+      "paths": [
+        "audit26/pre/hand-smoke-reorient/u2.pt"
+      ],
+      "size": 644605
+    },
+    "4de0dc388f0fa2b546aeb3d18b664ff5bb705dca683a771c8146d2d7b7b88013": {
+      "paths": [
+        "audit26/handshare2/evidence/2693001/evaluation-384.json"
+      ],
+      "size": 10198
+    },
+    "5253f174d81a9414af651d12a6fd0e9cbb5d0d86597a557e52bf97cc922580cf": {
+      "paths": [
+        "preflight28/short-margin/actor-1.pt"
+      ],
+      "size": 97321
+    },
+    "5539b1c87ea36e7b6622e739922a8f219fdc7d7fc9e6d02748d75ebecdf2a1b1": {
+      "paths": [
+        "preseat28/hand-actor.pt"
+      ],
+      "size": 111673
+    },
+    "5cad963f1973e438389474a5c9a091f95511ba324cbd2287152a79e371e6ce3f": {
+      "paths": [
+        "audit27/grip1/test/labels.npz"
+      ],
+      "size": 9299
+    },
+    "63f49c350c784e1ecca9f108dc5da5ba50585e714b83a072bb246879b2f6d259": {
+      "paths": [
+        "audit26/handshare2/evidence/2693001/evaluation-512.json"
+      ],
+      "size": 10148
+    },
+    "71e5c2a5e5bb3c9a309a893d94be38944f63b415cd63f9d935426af0f391d603": {
+      "paths": [
+        "audit26/handshare2/evidence/2693001/evaluation-128.json"
+      ],
+      "size": 10309
+    },
+    "746be1826c8249739661f1aa217437f9945ecc5fee3c1e4873b25f91286d31a0": {
+      "paths": [
+        "audit26/handshare2/evidence/done.json"
+      ],
+      "size": 2368
+    },
+    "83019dfc8c80618576f67eb6300d38332154c4bda9cbd03e62fda500cdaf6b8f": {
+      "paths": [
+        "preflight28/short-v42/progress.json"
+      ],
+      "size": 1749
+    },
+    "895b4838ab387f6211526ba412be45df3b2971f12d53ef3ff5531f97ef7496dc": {
+      "paths": [
+        "audit26/pre/hand-smoke-hold/u2.pt"
+      ],
+      "size": 644605
+    },
+    "8ab5a0b98d366dbfa227db660a21676844d0b8508a1e91a67476a1ea358b4427": {
+      "paths": [
+        "audit27/grip2/trial/actor.pt"
+      ],
+      "size": 111229
+    },
+    "99683a3abc8e270cbf5c7119b90bb88fcbfae173946449ff8c4718a39343528f": {
+      "paths": [
+        "preflight28/short-margin/progress.json"
+      ],
+      "size": 1747
+    },
+    "9ead304a0268f3aeb86b8aff2fba2700a9623ed26773d3a524de264654ace573": {
+      "paths": [
+        "audit26/pre/hand-smoke-spin/trace.npz"
+      ],
+      "size": 191693
+    },
+    "9f0d40c2c34fb76e6a0ddff40370a4ec58565dc3163fe8b2a45fbeb50cb1bde7": {
+      "paths": [
+        "preflight28/short-priced/progress.json"
+      ],
+      "size": 1747
+    },
+    "a39bdbf418b8b05f6fdb831e2369c06b00d75bd5535ccb48c5b680dae03c07e2": {
+      "paths": [
+        "audit26/pre/pposmoke-g1/u2.pt"
+      ],
+      "size": 299197
+    },
+    "a4ff9e1f364a215a7a9b3a04ed747f81ab2cc86440831bd75361d0c39e278b67": {
+      "paths": [
+        "audit26/pre/hand-smoke-spin/progress.jsonl"
+      ],
+      "size": 418
+    },
+    "a59acd4a74acae0fc4196ce1ec855305a796caf7dcece875fd4b802f19b840d1": {
+      "paths": [
+        "audit26/pre/hand-smoke-reorient/trace.npz"
+      ],
+      "size": 192330
+    },
+    "aa290b7c3deac2d97848207bda652bebe4ddd208e3c0a041dc09df3b2e36ac74": {
+      "paths": [
+        "audit26/handshare2/evidence/2693001/evaluation-256.json"
+      ],
+      "size": 10197
+    },
+    "b212dc28a4b10559b36558798ecaf30002049750163a41d2db00cec22ee72155": {
+      "paths": [
+        "preseat28/hand-seed.pt"
+      ],
+      "size": 2864802
+    },
+    "ba7644b127d8efd13e5d7d11025d385dc30e81cbd6d812023fb352465a0e2373": {
+      "paths": [
+        "audit27/route1/fixture/reference.npz"
+      ],
+      "size": 280790
+    },
+    "bad033bb18a4c6faec9bb23fd847f89352d12b98d0b230a75e7b9cce61d91830": {
+      "paths": [
+        "audit26/pre/hand-smoke-hold/trace.npz"
+      ],
+      "size": 192096
+    },
+    "bf36f327204e7bc153db499892d72863d2179c25c678a593b0b4b6ec9681e024": {
+      "paths": [
+        "audit27/grip1/test/actor.pt"
+      ],
+      "size": 111229
+    },
+    "c70c9992f28a9619c63b6397501fc19fd64c710408e45488e2aa5e4f4b9be8b6": {
+      "paths": [
+        "preflight28/short-high/progress.json"
+      ],
+      "size": 1749
+    },
+    "cdd299c2eed59801f576de8a7781b583bd68684e5c3bf8a8868c807e06bbe98e": {
+      "paths": [
+        "audit26/excheck1/labels.npz"
+      ],
+      "size": 69762
+    },
+    "eac0efa5b96f98a7cba4b0a628cd7c844d7603edf9a4e612fb9cef17b5cfe822": {
+      "paths": [
+        "preflight28/hand_probe/actor.pt"
+      ],
+      "size": 111229
+    },
+    "ec9411e36696bfbef50b23156ab135411258e0b4d5f914c2fd9b4686f2db1090": {
+      "paths": [
+        "audit26/pre/pposmoke-panda/progress.jsonl"
+      ],
+      "size": 201
+    },
+    "ede0769310734f6064749fc356383e38e28ef6132a5492a8fae0bcb2bb3a2247": {
+      "paths": [
+        "audit26/pre/hand-smoke-hold/progress.jsonl"
+      ],
+      "size": 410
+    },
+    "fa0f1bf3a74a91741747b50bb438213c8b914c3a5a2565c8491c8a03ca445407": {
+      "paths": [
+        "preflight28/short-v42/judged.json",
+        "preflight28/short-high/judged.json"
+      ],
+      "size": 1068
+    },
+    "fd51f050a89bad4bc0e760f776151bfb05bc78df74066862e67edf69af23225e": {
+      "paths": [
+        "audit26/handshare2/evidence/2693001/evaluation-448.json"
+      ],
+      "size": 10161
+    },
+    "ffebb113b2b305818ae4e95aa63006bda629fc2eb5fbe3c1e318e95756b6f957": {
+      "paths": [
+        "audit26/pre/pposmoke-panda/u2.pt"
+      ],
+      "size": 189181
+    }
+  },
+  "schema": "rf.preflight.v1"
+}
