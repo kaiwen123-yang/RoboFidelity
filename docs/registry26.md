@@ -125,6 +125,8 @@
 | 109 [btest02](online02.md) | 同一候选直接、分波和动态恢复 | 42 | bbench02 | 512746d | [57ad5f847834](../data/review02/btest02.json) |
 | 110 [bsolo02](online02.md) | 第二开发组实际独立训练 B0 | 11 | btest02 | 512746d | [0bb20e0ccb18](../data/review02/bsolo02.json) |
 | 111 [beval02](online02.md) | 第二开发组复查费用与确认，未获准时保留原因 | 6 | bsolo02 | 512746d | [7071b28a239e](../data/review02/beval02.json) |
+| 112 [fork02](online02.md) | 第一组交叉动作噪声和置乱，按独立行为检验选档收益 | 81 | cross02 | 0002eb0 | [cbd4483ae0a2](../data/review02/fork02.json) |
+| 113 [forkb02](online02.md) | 第二组相同检验，接手配对测量释放的六路 | 81 | shadow02 | 0002eb0 | [6816897b4f93](../data/review02/forkb02.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 

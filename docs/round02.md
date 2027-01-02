@@ -22,7 +22,7 @@
 - 同一张 GPU 的计时依序为 isolate02 → lean02 → roster02 → arena02 → shared02 → tempo02 → sign02 → move02 → compact02 → fixed02 → single02 → twin02 → price02 → repack02 → pipeline02。收齐完整终态后交卡。CPU 的编译、验收和发布可在其他批次占卡时完成。
 - 第一新组 2738101–2738124。recount02 的十二个读取节点各自等目标批次的终态。它不等待流水评测试验，不参与训练。全部结束再合并。读取目录为各批的 runs、state、receipts。总表在 recount02/runs/report/comparison.json。
 - 按首组总表决定第二新组 2738201–2738224。bwide02 的 CPU 准入要等 recount02，GPU 还必须等 pipeline02。依次 bwide02 → bshare02 → bbench02 → btest02 → bsolo02。beval02 独立复查第二组，禁止合并第一组训练时间。未获准时读 admit 的原因，不能当作计算故障。
-- 原生 CPU 六路 cross02 → shadow02，八路 dog02 → dogpair02，六路 hand02 → fingerpair02。每条线在其上游完整结束后才接手。film02 单独做原权重回放。它使用结项证据，不需要等待显卡。
+- 原生 CPU 六路 cross02 → shadow02，八路 dog02 → dogpair02，六路 hand02 → fingerpair02。每条线在其上游完整结束后才接手。[一次真实更新的分配收益](fork02.md)以相同机型、独立身份分组。cross02 终态后另用两路低优先级 CPU 运行 fork02。shadow02 结束后由 forkb02 接它的六路。两组使用不同身份，三种年龄按身份分别统计。film02 单独做原权重回放。它使用结项证据，不需要等待显卡。
 - 旧 verdict02、second02、repeat02、challengers02、system02、alone02、verifyb02 **均已在首个节点执行前撤下**。旧总表在读取第一份已通过的结果时会缺少函数引用。[逐项替换证明](../data/review02/superseded.json)与[测试](../tests/test_registry02.py)核对新旧计划，允许变更目录名和相应指纹。保留原程序和计划，不启动旧入口，不把替换项重复计入执行数。
 
 ## D54 一次性只读检查
