@@ -1,12 +1,17 @@
 # 为什么选择这三项研究
 
-**1 月 2 日晚重新接手**　[研究目标](../RESEARCH.md) · [七阶段和反例](../docs/review02.md) · [预测误差](../docs/forecast02.md) · [五组回放](../docs/cases02.md) · [实验设计](../docs/online02.md) · [登记](../docs/registry26.md) · [日志](../logs/daily/2027-01-02.md) · [单次估时](../tools/rf_eta02.py) · [存储和恢复](../docs/storage02.md)。GPU 按 isolate02 → lean02 → roster02 → arena02 → shared02 → tempo02 → sign02 → move02 → compact02 → fixed02 → single02 → twin02 → price02 → repack02 → pipeline02 接续。CPU 由 cross02 → shadow02 的六路和 dog02 → dogpair02、hand02 → fingerpair02 的八、六路并行。32 拍与 8 拍分别对同频随机，新旧身份分开。终态、实际交齐和发布分别核对。无日历截止。回放用 film02。verdict02 只读各上游的终态和实际判分。第二开发组须先过同质量及成本门，second02 → repeat02 → challengers02 → system02 → alone02，verifyb02 读结果。去定价直接 24 份及固定分波同轨，整组质量未过。
+**1 月 2 日晚重新接手**　[本轮交接](../docs/round02.md) · [研究目标](../RESEARCH.md) · [七阶段与反例](../docs/review02.md) · [预测核对](../docs/forecast02.md) · [五组回放](../docs/cases02.md) · [登记](../docs/registry26.md) · [逐日实测](../logs/daily/README.md) · [存储和恢复](../docs/storage02.md)。D54 现行原版开发以配置 execution_20270102 和现场指纹为准。先用 rf_status26.py . --round02 看有效计划，用 rf_eta02.py . --json 单次估时。首组看 recount02，第二开发组由 bwide02 根据质量与实际成本决定，最终看 beval02。旧 verdict02 等七个空等待入口已撤下，不重发。无日历截止。
+
+<details>
+<summary>早期接续与当时判断，仅查历史证据</summary>
 
 **12 月 30 日接续**　[研究目标](../RESEARCH.md) · [提前保护与分档容差](../docs/guard30.md) · [当日复算](../logs/daily/2026-12-30.md)。GPU 按 protect29 → anchor30 → window30 → guard30 → tier30 → joint30 → grade30 → bridge30 自动接续。scan30 只读旧回执，CPU 按 turnalarm29 → hand30 接手原五路。无日历截止。先核对 anchor30 的同前缀与末段收益上限。4.0 须看 replay29 同配置全程核验。预警、实际收益、整组质量与交付用时分开判断。
 
 **12 月 29 日晚接续**　[研究目标](../RESEARCH.md) · [训练预警与按需精算](../docs/alert29.md)。GPU 在原链末端按 confirm29 → watch29 → pulse29 → replay29 → triage29 → protect29 自动接续。CPU 按 finger29 → turnalarm29 接手原五路。无日期截止。预警、加算后的真实收益、同质量时间分开判断。4.0 完整重复只看 replay29 的 check-方法，首轮及 12 轮通过不替代 512 轮第二次独立复跑。
 
 **12 月 29 日 GPU 接续**　[质量恢复与复现](restore29.md)。layout28 → drift29 → substep29 → rescue29 → timing29 → rank29 → confirm29。原开关探针 origin29 读路径失败，补测看 detail29。两次各在 rescue29 的短先导之间独占、结束自动归还。在单独的 runs/repair-原批名/comparison.json 查重建报告，原失败保留。查看各方法 gate 的 stable 及原始差异。原 14 + 6 路和待接手的 9 + 5 路 CPU 不变。seatleap28 完全结束后再由 finger29 接手其五路，不设日历截止。
+
+</details>
 
 [RESEARCH.md](../RESEARCH.md) 定义科学问题、数学模型和验收口径，[验证设计](validation.md)区分开发与最终确认，[当前计划](plan.md)列出获准任务，[接续说明](handoff.md)用于查回执。本页保留判断依据和反例，不派发实验。
 

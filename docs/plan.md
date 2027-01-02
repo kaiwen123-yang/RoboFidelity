@@ -1,6 +1,13 @@
 # 当前计划 · 用同一张卡更早交付合格策略
 
-**1 月 2 日晚重新接手**　[研究目标](../RESEARCH.md) · [七阶段和反例](../docs/review02.md) · [预测误差](../docs/forecast02.md) · [五组回放](../docs/cases02.md) · [实验设计](../docs/online02.md) · [登记](../docs/registry26.md) · [日志](../logs/daily/2027-01-02.md) · [单次估时](../tools/rf_eta02.py) · [存储和恢复](../docs/storage02.md)。GPU 按 isolate02 → lean02 → roster02 → arena02 → shared02 → tempo02 → sign02 → move02 → compact02 → fixed02 → single02 → twin02 → price02 → repack02 → pipeline02 接续。CPU 由 cross02 → shadow02 的六路和 dog02 → dogpair02、hand02 → fingerpair02 的八、六路并行。32 拍与 8 拍分别对同频随机，新旧身份分开。终态、实际交齐和发布分别核对。无日历截止。回放用 film02。verdict02 只读各上游的终态和实际判分。第二开发组须先过同质量及成本门，second02 → repeat02 → challengers02 → system02 → alone02，verifyb02 读结果。去定价直接 24 份及固定分波同轨，整组质量未过。
+**1 月 2 日晚重新接手**　[本轮交接](../docs/round02.md) · [研究目标](../RESEARCH.md) · [七阶段与反例](../docs/review02.md) · [预测核对](../docs/forecast02.md) · [五组回放](../docs/cases02.md) · [登记](../docs/registry26.md) · [逐日实测](../logs/daily/README.md) · [存储和恢复](../docs/storage02.md)。D54 现行原版开发以配置 execution_20270102 和现场指纹为准。先用 rf_status26.py . --round02 看有效计划，用 rf_eta02.py . --json 单次估时。首组看 recount02，第二开发组由 bwide02 根据质量与实际成本决定，最终看 beval02。旧 verdict02 等七个空等待入口已撤下，不重发。无日历截止。
+
+**有效接续。** isolate02 → lean02 → roster02 → arena02 → shared02 → tempo02 → sign02 → move02 → compact02 → fixed02 → single02 → twin02 → price02 → repack02 → pipeline02。第二组获准后按 bwide02 → bshare02 → bbench02 → btest02 → bsolo02 执行。CPU 三条主线 cross02 → shadow02，dog02 → dogpair02，hand02 → fingerpair02。训练、独立判分、整组质量和发布分别核对。
+
+[本组实验与判据](online02.md)分别检查 32 拍与 8 拍、探针、等总额变动预算、回退与共享。开发名单与旧 24 份分开，十倍和相对最快合格固定档节时至少 15% 分开。多动作、第四层引擎与 NCS 未进入执行。以下旧决策都以其签发当日为准。
+
+<details>
+<summary>早期接续与当时判断，仅查历史证据</summary>
 
 **1 月 2 日结项复查**　[研究目标](../RESEARCH.md) · [完整复核与后续建议](../logs/daily/2027-01-02.md) · [末三批逐身份数据](../data/review02/observed.json)。guard30、joint30、grade30 和 bridge30 查终态。两阶段和末段预警的首次成本分列，4.0 完整参照与混合求解分开。原批已结束，同质量十倍仍未通过。后续建议未派发。
 
@@ -69,6 +76,8 @@ palm27 两组均同轨，第一组交一份，第二组交四份。动态补位�
 [第二批 value26](value26.md) 在 verify26 的 48 份 CPU 作业交接后使用 16 个 CPU 槽，48 份标注 → 分层拟合 6 项 → 96 份配对检验。每个模型只依赖对应八个父身份。与设备批并行，全程不可见 GPU，不把 CPU 时间记为整卡收益。保留未拟合过的检验父身份，不进入最终留出集。
 
 [最近论文和实验选择](literature26.md)说明为什么分开计仿真、学习和评测，也说明什么时候应放弃某个精算选择器。
+
+</details>
 
 ## 原科学自审后的研发决定
 

@@ -19,7 +19,7 @@ HISTORY={"B0":("single27","B0"),"B1":("anchor27","B1"),"V24":("dense27","V24"),
          "signal":("anchor30","signal"),"periodic":("full27","periodic"),
          "rowcone":("replay29","rowcone"),"official42":("stack28","stack42"),
          "dynamic":("layout28","constant-dynamic")}
-CONDITIONAL={"second02","repeat02","challengers02","system02","alone02","verifyb02"}
+CONDITIONAL={"bwide02","bshare02","bbench02","btest02","bsolo02","beval02"}
 
 
 def clocks(base):
@@ -98,14 +98,14 @@ def rate(name,j,history,latest):
         observed=latest["lean02"].get(("judge",))
         return (median(observed) if observed else history["judge"])+3.
     if k=="train":
-        if name=="challengers02" and j.get("config")=="fixed":
+        if name=="bbench02" and j.get("config")=="fixed":
             return history["rowcone"]+5.
         if name.startswith("fixed"):
             return history.get(j["config"],{"high":3100.,"low":1000.}.get(j["config"],1700.))+5.
         if j.get("layout") in ("waves","dynamic"):
             return history["dynamic"]*1.12
         base=history["signal"]
-        if name in ("challengers02","system02"):
+        if name in ("bbench02","btest02"):
             return 1.30*base
         if name=="lean02":
             return base
@@ -159,7 +159,7 @@ def estimate(base,now=None):
                 r=read(d/"receipts"/(key+".json"))
                 measured[name][family(name,reg["jobs"][key])].append(r["seconds"])
         raw[name]=(reg,states)
-    second_started=raw.get("second02",({},{}))[1].get("admit",{}).get("state")
+    second_started=raw.get("bwide02",({},{}))[1].get("admit",{}).get("state")
     def simulation(factor,conditional,extended):
         finish={}
         for name in names:

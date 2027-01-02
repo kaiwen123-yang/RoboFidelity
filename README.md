@@ -1,6 +1,9 @@
 # RoboFidelity
 
-**1 月 2 日晚重新接手**　[研究目标](RESEARCH.md) · [七阶段和反例](docs/review02.md) · [预测误差](docs/forecast02.md) · [五组回放](docs/cases02.md) · [实验设计](docs/online02.md) · [登记](docs/registry26.md) · [日志](logs/daily/2027-01-02.md) · [单次估时](tools/rf_eta02.py) · [存储和恢复](docs/storage02.md)。GPU 按 isolate02 → lean02 → roster02 → arena02 → shared02 → tempo02 → sign02 → move02 → compact02 → fixed02 → single02 → twin02 → price02 → repack02 → pipeline02 接续。CPU 由 cross02 → shadow02 的六路和 dog02 → dogpair02、hand02 → fingerpair02 的八、六路并行。32 拍与 8 拍分别对同频随机，新旧身份分开。终态、实际交齐和发布分别核对。无日历截止。回放用 film02。verdict02 只读各上游的终态和实际判分。第二开发组须先过同质量及成本门，second02 → repeat02 → challengers02 → system02 → alone02，verifyb02 读结果。去定价直接 24 份及固定分波同轨，整组质量未过。
+**1 月 2 日晚重新接手**　[本轮交接](docs/round02.md) · [研究目标](RESEARCH.md) · [七阶段与反例](docs/review02.md) · [预测核对](docs/forecast02.md) · [五组回放](docs/cases02.md) · [登记](docs/registry26.md) · [逐日实测](logs/daily/README.md) · [存储和恢复](docs/storage02.md)。D54 现行原版开发以配置 execution_20270102 和现场指纹为准。先用 rf_status26.py . --round02 看有效计划，用 rf_eta02.py . --json 单次估时。首组看 recount02，第二开发组由 bwide02 根据质量与实际成本决定，最终看 beval02。旧 verdict02 等七个空等待入口已撤下，不重发。无日历截止。
+
+<details>
+<summary>早期接续与当时判断，仅查历史证据</summary>
 
 **1 月 2 日结项复查**　[研究目标](RESEARCH.md) · [完整复核与后续建议](logs/daily/2027-01-02.md) · [末三批逐身份数据](data/review02/observed.json)。guard30、joint30、grade30 和 bridge30 查终态。两阶段和末段预警的首次成本分列，4.0 完整参照与混合求解分开。原批已结束，同质量十倍仍未通过。后续建议未派发。
 
@@ -13,6 +16,8 @@
 **12 月 28 日后续执行决定**　按[研究目标](RESEARCH.md)，负责人已授权现有 D54 上的[六方向原版验证](docs/wave28.md)。重点核对换栈与精算的真实学习价值。灵巧手、G1 和 Franka 并行，[原 V3 直接 24 份](docs/dense27.md)已交六份，同名单相对独立快 5.795 倍。GPU 已自动交接。实际批次以[登记](docs/registry26.md)为准。无日历截止，不调整三项创新、十倍探索与正式质量门。
 
 **第一项创新 · [固定 128 个名额的学习收益对照](docs/seat28.md)。** 负责人已授权原版 Go2 和 LEAP Hand 每拍各精算 128 个世界。先做单换、十六换位与独立随机，再按未参与拟合的身份持续验证。手部为 128/1,024，与旧 256 名额区分。仅限 CPU 开发证据。原七批、显卡顺序、三项创新和同质量十倍目标不变。
+
+</details>
 
 **让同一张显卡用更短的时间，训练出同样多、同样可靠的机器人控制策略。** 一份策略就是一个根据机器人当前状态决定下一步动作的程序。核心开发范围包括 Go2 四足停走、G1 人形平衡、Franka 抓取和 LEAP Hand 多指操作。它们分别学习、独立考试，可以共用显卡。
 

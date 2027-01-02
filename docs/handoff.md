@@ -1,6 +1,11 @@
 # RoboFidelity 交接 · 接手时先查什么
 
-**1 月 2 日晚重新接手**　[研究目标](../RESEARCH.md) · [七阶段和反例](../docs/review02.md) · [预测误差](../docs/forecast02.md) · [五组回放](../docs/cases02.md) · [实验设计](../docs/online02.md) · [登记](../docs/registry26.md) · [日志](../logs/daily/2027-01-02.md) · [单次估时](../tools/rf_eta02.py) · [存储和恢复](../docs/storage02.md)。GPU 按 isolate02 → lean02 → roster02 → arena02 → shared02 → tempo02 → sign02 → move02 → compact02 → fixed02 → single02 → twin02 → price02 → repack02 → pipeline02 接续。CPU 由 cross02 → shadow02 的六路和 dog02 → dogpair02、hand02 → fingerpair02 的八、六路并行。32 拍与 8 拍分别对同频随机，新旧身份分开。终态、实际交齐和发布分别核对。无日历截止。回放用 film02。verdict02 只读各上游的终态和实际判分。第二开发组须先过同质量及成本门，second02 → repeat02 → challengers02 → system02 → alone02，verifyb02 读结果。去定价直接 24 份及固定分波同轨，整组质量未过。
+**1 月 2 日晚重新接手**　[本轮交接](../docs/round02.md) · [研究目标](../RESEARCH.md) · [七阶段与反例](../docs/review02.md) · [预测核对](../docs/forecast02.md) · [五组回放](../docs/cases02.md) · [登记](../docs/registry26.md) · [逐日实测](../logs/daily/README.md) · [存储和恢复](../docs/storage02.md)。D54 现行原版开发以配置 execution_20270102 和现场指纹为准。先用 rf_status26.py . --round02 看有效计划，用 rf_eta02.py . --json 单次估时。首组看 recount02，第二开发组由 bwide02 根据质量与实际成本决定，最终看 beval02。旧 verdict02 等七个空等待入口已撤下，不重发。无日历截止。
+
+**有效接续。** isolate02 → lean02 → roster02 → arena02 → shared02 → tempo02 → sign02 → move02 → compact02 → fixed02 → single02 → twin02 → price02 → repack02 → pipeline02。第二组获准后按 bwide02 → bshare02 → bbench02 → btest02 → bsolo02 执行。CPU 三条主线 cross02 → shadow02，dog02 → dogpair02，hand02 → fingerpair02。训练、独立判分、整组质量和发布分别核对。
+
+<details>
+<summary>早期接续与当时判断，仅查历史证据</summary>
 
 **1 月 2 日结项复查**　[研究目标](../RESEARCH.md) · [完整复核与后续建议](../logs/daily/2027-01-02.md) · [末三批逐身份数据](../data/review02/observed.json)。guard30、joint30、grade30 和 bridge30 查终态。两阶段和末段预警的首次成本分列，4.0 完整参照与混合求解分开。原批已结束，同质量十倍仍未通过。后续建议未派发。
 
@@ -77,12 +82,16 @@ palm27 两组均同轨，第一组交一份，第二组交四份。动态补位�
 
 [handshare26](handshare26.md) 读取 handgpu26 原签收，在 relay26 交卡后执行。短测若分叉或不节时，保留否定与阻塞。六份策略各 1,024 世界，运动奖励和 1 ms 原生裁判固定。
 
+</details>
+
 ## 当前接手流程
 
 以[登记表](registry26.md)为清单。各批都有同名目录，程序位于其 repo 下。tmux 的 rf_批名 持有计算，rf_ship_批名 持有发布。先核对下节机器和现场，再从 G 盘主仓部署的交接目录运行以下只读检查。它按签收核查身份、原始成败、否定结果及上传账，不写日志、不重试、不改计划。
 
 ~~~sh
 cd /root/autodl-tmp/robofidelity-20261217
+/root/miniconda3/bin/python -B handoff26/tools/rf_status26.py . --round02
+/root/miniconda3/bin/python -B handoff26/tools/rf_eta02.py . --json
 /root/miniconda3/bin/python -B handoff26/tools/rf_status26.py .
 /root/miniconda3/bin/python -B handoff26/tools/rf_status26.py . dex26 handgpu26 --json
 ~~~

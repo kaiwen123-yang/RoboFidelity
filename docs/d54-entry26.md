@@ -1,6 +1,11 @@
 # D54 RoboFidelity 作业入口
 
-**1 月 2 日晚重新接手**　[研究目标](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/RESEARCH.md) · [七阶段和反例](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/review02.md) · [预测误差](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/forecast02.md) · [五组回放](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/cases02.md) · [实验设计](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/online02.md) · [登记](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/registry26.md) · [日志](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/logs/daily/2027-01-02.md) · [单次估时](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/tools/rf_eta02.py) · [存储和恢复](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/storage02.md)。GPU 按 isolate02 → lean02 → roster02 → arena02 → shared02 → tempo02 → sign02 → move02 → compact02 → fixed02 → single02 → twin02 → price02 → repack02 → pipeline02 接续。CPU 由 cross02 → shadow02 的六路和 dog02 → dogpair02、hand02 → fingerpair02 的八、六路并行。32 拍与 8 拍分别对同频随机，新旧身份分开。终态、实际交齐和发布分别核对。无日历截止。回放用 film02。verdict02 只读各上游的终态和实际判分。第二开发组须先过同质量及成本门，second02 → repeat02 → challengers02 → system02 → alone02，verifyb02 读结果。去定价直接 24 份及固定分波同轨，整组质量未过。
+**1 月 2 日晚重新接手**　[本轮交接](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/round02.md) · [研究目标](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/RESEARCH.md) · [七阶段与反例](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/review02.md) · [预测核对](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/forecast02.md) · [五组回放](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/cases02.md) · [登记](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/registry26.md) · [逐日实测](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/logs/daily/README.md) · [存储和恢复](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/storage02.md)。D54 现行原版开发以配置 execution_20270102 和现场指纹为准。先用 rf_status26.py . --round02 看有效计划，用 rf_eta02.py . --json 单次估时。首组看 recount02，第二开发组由 bwide02 根据质量与实际成本决定，最终看 beval02。旧 verdict02 等七个空等待入口已撤下，不重发。无日历截止。
+
+**有效接续。** isolate02 → lean02 → roster02 → arena02 → shared02 → tempo02 → sign02 → move02 → compact02 → fixed02 → single02 → twin02 → price02 → repack02 → pipeline02。第二组获准后按 bwide02 → bshare02 → bbench02 → btest02 → bsolo02 执行。CPU 三条主线 cross02 → shadow02，dog02 → dogpair02，hand02 → fingerpair02。训练、独立判分、整组质量和发布分别核对。
+
+<details>
+<summary>早期接续与当时判断，仅查历史证据</summary>
 
 **12 月 30 日接续**　[研究目标](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/RESEARCH.md) · [提前保护与分档容差](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/guard30.md) · [当日复算](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/logs/daily/2026-12-30.md)。GPU 按 protect29 → anchor30 → window30 → guard30 → tier30 → joint30 → grade30 → bridge30 自动接续。scan30 只读旧回执，CPU 按 turnalarm29 → hand30 接手原五路。无日历截止。先核对 anchor30 的同前缀与末段收益上限。4.0 须看 replay29 同配置全程核验。预警、实际收益、整组质量与交付用时分开判断。
 
@@ -44,6 +49,8 @@ palm27 两组均同轨，第一组交一份，第二组交四份。动态补位�
 
 outcome27 的 runs/joined/delivery.txt 和 runs/delivery/delivery.txt 分开给出独立组前后的交付账。保留 handshare26 共享权重和原始 native 结果、long23 及 next22 的原输入、编译物、启动器和暂停约束。复算只读，不唤醒旧进程。
 
+</details>
+
 目标是大规模、多种机器人强化学习的同质量加速。先研究逐世界的学习损害和计算分配，再检验自主 CUDA 物理与回退，最后验证私有状态下的 CPU–GPU 动态共享。分开报告相对于独立运行、原 V3 和最快合格固定档的结果。10 倍是探索目标，完整验收仍要比最快合格固定档节时至少 15% 并通过质量和复现要求。保护各类机器人自己的独立裁判。LEAP Hand 包含持物、绕轴旋转与三维重定向训练。
 
 主仓的[第四层自主引擎规划](https://github.com/kaiwen123-yang/RoboFidelity/blob/main/docs/engine/README.md)待单独评审，不是本机的运行计划。没有对应部署、作业或自动接续关系。
@@ -54,6 +61,8 @@ outcome27 的 runs/joined/delivery.txt 和 runs/delivery/delivery.txt 分开给�
 tmux list-panes -a -F '#{session_name} #{pane_pid} #{pane_current_command} #{pane_dead}'
 ps -eo pid,ppid,stat,etime,comm
 nvidia-smi --query-gpu=name,memory.used,memory.total,utilization.gpu --format=csv
+/root/miniconda3/bin/python -B handoff26/tools/rf_status26.py . --round02
+/root/miniconda3/bin/python -B handoff26/tools/rf_eta02.py . --json
 /root/miniconda3/bin/python -B handoff26/tools/rf_status26.py . --current
 /root/miniconda3/bin/python -B handoff26/tools/rf_status26.py . --json
 ~~~

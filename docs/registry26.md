@@ -2,6 +2,8 @@
 
 [1 月 2 日开发](online02.md) · [七阶段复查](review02.md) · [新增发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev02-20270102)
 
+有效名单以 [1 月 2 日交接](round02.md) 与配置的 execution_20270102 为准。因终态总表缺少导入，97、99–104 在任何节点开始前撤下。原编号、指纹和[新旧对应](../data/review02/superseded.json)保留。
+
 [提前保护与分档容差](guard30.md) · [30 日发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev30-20261230) · [执行边界](plan.md) · [现场及故障恢复](handoff.md) · [每日进展](../logs/daily/README.md) · [新论文](literature27.md) · [27 日发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev27-20261227) · [26 日发布](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev26-20261226) · [前身和建仓后历史](history/origins26.md)
 
 [12 月 28 日按登记核对的结果](review28.md) · [签收与发布件对应表](../data/review28/sources.json)　本次只追加复算证据，未改变登记、指纹或依赖。[dense27 的独立终态](dense27.md)另列。后续 28 日新增登记见表尾。
@@ -108,14 +110,21 @@
 | 94 [fingerpair02](online02.md) | LEAP 手部配对 1 与 8 拍，单列代理与掉落 | 292 | hand02 | 7ba2df3 | [fd39c0911716](../data/review02/fingerpair02.json) |
 | 95 [price02](online02.md) | 等总量，三轮调配与同输入实测价格 | 70 | twin02 | a6b4fbd | [d5c9a029facb](../data/review02/price02.json) |
 | 96 [repack02](online02.md) | 实测价格同算法固定波次和动态恢复 | 29 | price02 | a6b4fbd | [f29bb8daa105](../data/review02/repack02.json) |
-| 97 [verdict02](online02.md) | 逐项验收同名单 GPU 证据、费用与质量，不启动训练 | 13 | repack02 | 2bdfec0 | [4bad73287110](../data/review02/verdict02.json) |
+| 97 [verdict02](online02.md) | **未执行，改用 recount02。** 逐项验收同名单 GPU 证据、费用与质量，不启动训练 | 13 | repack02 | 2bdfec0 | [4bad73287110](../data/review02/verdict02.json) |
 | 98 [pipeline02](online02.md) | V3 和混合训练两快照，CPU 判分与 GPU 计算交叠 | 5 | repack02 | b19aeb7 | [b0a467b07c3a](../data/review02/pipeline02.json) |
-| 99 [second02](online02.md) | 有条件启用的新区组 V3 直接 24 份 | 11 | pipeline02 | d308531 | [2078f11059a2](../data/review02/second02.json) |
-| 100 [repeat02](online02.md) | 第二开发组 B1 及同轨检查 | 11 | second02 | d308531 | [edf38ca30b04](../data/review02/repeat02.json) |
-| 101 [challengers02](online02.md) | 首组锁定的固定、简单与同频随机对手 | 42 | repeat02 | d308531 | [c0972330ee02](../data/review02/challengers02.json) |
-| 102 [system02](online02.md) | 同一候选直接、分波和动态恢复 | 42 | challengers02 | d308531 | [cab668bda41a](../data/review02/system02.json) |
-| 103 [alone02](online02.md) | 第二开发组实际独立训练 B0 | 11 | system02 | d308531 | [0e5e44939922](../data/review02/alone02.json) |
-| 104 [verifyb02](online02.md) | 第二开发组独立费用与确认表 | 6 | alone02 | d308531 | [c9e359b3788d](../data/review02/verifyb02.json) |
+| 99 [second02](online02.md) | **未执行，改用 bwide02。** 有条件启用的新区组 V3 直接 24 份 | 11 | pipeline02 | d308531 | [2078f11059a2](../data/review02/second02.json) |
+| 100 [repeat02](online02.md) | **未执行，改用 bshare02。** 第二开发组 B1 及同轨检查 | 11 | second02 | d308531 | [edf38ca30b04](../data/review02/repeat02.json) |
+| 101 [challengers02](online02.md) | **未执行，改用 bbench02。** 首组锁定的固定、简单与同频随机对手 | 42 | repeat02 | d308531 | [c0972330ee02](../data/review02/challengers02.json) |
+| 102 [system02](online02.md) | **未执行，改用 btest02。** 同一候选直接、分波和动态恢复 | 42 | challengers02 | d308531 | [cab668bda41a](../data/review02/system02.json) |
+| 103 [alone02](online02.md) | **未执行，改用 bsolo02。** 第二开发组实际独立训练 B0 | 11 | system02 | d308531 | [0e5e44939922](../data/review02/alone02.json) |
+| 104 [verifyb02](online02.md) | **未执行，改用 beval02。** 第二开发组独立费用与确认表 | 6 | alone02 | d308531 | [c9e359b3788d](../data/review02/verifyb02.json) |
+| 105 [recount02](online02.md) | 首组按完整身份复查交付、控制与费用，修正总表读取 | 13 | repack02 | 964f212 | [876b2f9c02d5](../data/review02/recount02.json) |
+| 106 [bwide02](online02.md) | 按首组总表准入，第二开发组 V3 直接 24 份 | 11 | pipeline02 | 512746d | [4040df6ce424](../data/review02/bwide02.json) |
+| 107 [bshare02](online02.md) | 第二开发组 B1 与同轨检查 | 11 | bwide02 | 512746d | [a70d8432e99c](../data/review02/bshare02.json) |
+| 108 [bbench02](online02.md) | 锁定固定、简单及同频随机对手 | 42 | bshare02 | 512746d | [eff89afdaa3f](../data/review02/bbench02.json) |
+| 109 [btest02](online02.md) | 同一候选直接、分波和动态恢复 | 42 | bbench02 | 512746d | [57ad5f847834](../data/review02/btest02.json) |
+| 110 [bsolo02](online02.md) | 第二开发组实际独立训练 B0 | 11 | btest02 | 512746d | [0bb20e0ccb18](../data/review02/bsolo02.json) |
+| 111 [beval02](online02.md) | 第二开发组复查费用与确认，未获准时保留原因 | 6 | bsolo02 | 512746d | [7071b28a239e](../data/review02/beval02.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 

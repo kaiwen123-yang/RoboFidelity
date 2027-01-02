@@ -1,0 +1,70 @@
+{
+  "at": "2027-01-02T21:43:37+08:00",
+  "registrations": {
+    "alone02": {
+      "compute_children": 0,
+      "earlier": "0e5e4493992297760bf0231343387a00658be41d9934a1aea170ba2c899383b7",
+      "entries": 0,
+      "jobs": 11,
+      "later": "0bb20e0ccb1819b6b29e5ed43621380a59cc6ccb67ea3d7263bf0d298961e253",
+      "receipts": 0,
+      "replacement": "bsolo02"
+    },
+    "challengers02": {
+      "compute_children": 0,
+      "earlier": "c0972330ee02c8262f1cdeef86be2c6620704f01c816fc5d883ce201e26a6b12",
+      "entries": 0,
+      "jobs": 42,
+      "later": "eff89afdaa3f03ecd0a0be1f081c163decdb0f4b082dc1ae81da8d8865f13c2c",
+      "receipts": 0,
+      "replacement": "bbench02"
+    },
+    "repeat02": {
+      "compute_children": 0,
+      "earlier": "edf38ca30b0401c1a9754e90e990fff876e55cad04b1a4d19f0ab25403a57326",
+      "entries": 0,
+      "jobs": 11,
+      "later": "a70d8432e99c3119344afac404fa440081c3241bd5d1fa33aef3a0a9a9b4b6d6",
+      "receipts": 0,
+      "replacement": "bshare02"
+    },
+    "second02": {
+      "compute_children": 0,
+      "earlier": "2078f11059a2072206567df66cf11f89edf1e80826939efedfeaf4ce2a0476bd",
+      "entries": 0,
+      "jobs": 11,
+      "later": "4040df6ce4248c02dedab8bd20f677cb6571782754ad596d3f20b88c0d839335",
+      "receipts": 0,
+      "replacement": "bwide02"
+    },
+    "system02": {
+      "compute_children": 0,
+      "earlier": "cab668bda41a714fc5c2fc7f071530d8afecb239a70a1a6f54bf533348e94cb9",
+      "entries": 0,
+      "jobs": 42,
+      "later": "57ad5f847834aed1141ce7d7f43db0944c8d83f58ab4ad024eb596ec6ae5f3ce",
+      "receipts": 0,
+      "replacement": "btest02"
+    },
+    "verdict02": {
+      "compute_children": 0,
+      "earlier": "4bad732871107a49b95e8ed9bb3c1c72ce583cca71d35f038aeab777852c1cdc",
+      "entries": 0,
+      "jobs": 13,
+      "later": "876b2f9c02d54e2df0159a706bed3292e5c2d48706f364a0cf5b6eded640e76d",
+      "receipts": 0,
+      "replacement": "recount02"
+    },
+    "verifyb02": {
+      "compute_children": 0,
+      "earlier": "c9e359b3788d2ea6c687d09d2048fb340cb04295de8ba0573e529b464c5dd9ec",
+      "entries": 0,
+      "jobs": 6,
+      "later": "7071b28a239e1b907123f0e13ad5fc522c8990fe93fd22fdd7044a0e16e06c60",
+      "receipts": 0,
+      "replacement": "beval02"
+    }
+  },
+  "scope": "No task had started. No deployment contents, task states, receipts or results were replaced.",
+  "withdrawn": true
+}

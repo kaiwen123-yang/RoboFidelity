@@ -1,0 +1,41 @@
+# 原版开发接手指南
+
+[研究目标](../RESEARCH.md) · [P1–P7 与证据范围](review02.md) · [原始问题和测量设计](online02.md) · [登记表](registry26.md) · [最新实测及时间](../logs/daily/README.md) · [存储与恢复](storage02.md)
+
+这轮先回答一个问题。相同任务、相同起点数和训练预算下，能否用更少的整卡时间，交齐至少同样多、同样可靠的策略。Go2 主试验用 24 份从头训练、连续两次通过、交六份和末轮整组质量。G1、Franka、LEAP Hand 分别检验机型差异，保留各自的任务、行为和风险定义。不允许合并四种任务的分数。
+
+## 按结果决定下一步
+
+| 要作的判断 | 先读什么 | 什么会改变结论 |
+|---|---|---|
+| 同一批训练到底能省多少 | [历史交付](review02.md)、[去定价对照](../data/review02/lean-direct.json)、本组 recount02 | 分清开始训练、首次交六、完整八次评测、标定、验证与上传。B0、B1 和直接 24 份任一缺失、异轨或未交齐，都不报本组同质量倍数 |
+| ① 哪些计算可以省 | arena02 与 tempo02 各自的随机、物理、半随机物理和有符号估计，另看 sign02、twin02、price02 | 相同窗口、名额和测量开销，分别看预测、真实行为、摔倒与时间。不能拿最差对照、局部一致或避开了难例支持收益 |
+| ② 必需计算能否更便宜 | [isolate02 首差](../data/review02/isolation.json)、compact02 的 verify 和 gate、fixed02 | 先核完整掩码、未回退输出、回退和各档实际工作量，再比较两序与长期轨迹。未过门时保留原因。4.0 全精参照与混合求解分开 |
+| ③ 多份训练能否共用一张卡 | lean02、move02、repack02 和 pipeline02 | 动态 16 席先比固定 16 加 8，再比直接 24。要复现逐身份动作、优化器、采样流、状态与独立考试。重叠区间不能直接记作净节时 |
+| 新区组是否值得再验 | recount02 总表、bwide02 的 admit | 使用实际冷启动时间，须满足质量、快过最强简单对照、快过 B1 并比最快合格固定档省时至少 15%。可变预算须真的移动过名额。未获准时结束依赖项，不换名单 |
+| 信号能否跨机器人 | [跨机型核对](forecast02.md)、[场景和视频](cases02.md) | 原生 CPU 成功、风险、预测误差、方差、用时分开。研究的是模拟内的学习价值，整卡交付仍要在设备上单独验证 |
+
+同质量十倍用本名单实际 B0 除以候选实际交六时间。小于六份用 NA。开发中途选择出的最快固定档仍需冻结和另组确认。既往 4.74 倍、物理子步数、训练段、裁判段和实际交齐不能相乘。
+
+## 实际顺序和接手条件
+
+- 同一张 GPU 的计时依序为 isolate02 → lean02 → roster02 → arena02 → shared02 → tempo02 → sign02 → move02 → compact02 → fixed02 → single02 → twin02 → price02 → repack02 → pipeline02。收齐完整终态后交卡。CPU 的编译、验收和发布可在其他批次占卡时完成。
+- 第一新组 2738101–2738124。recount02 的十二个读取节点各自等目标批次的终态。它不等待流水评测试验，不参与训练。全部结束再合并。读取目录为各批的 runs、state、receipts。总表在 recount02/runs/report/comparison.json。
+- 按首组总表决定第二新组 2738201–2738224。bwide02 的 CPU 准入要等 recount02，GPU 还必须等 pipeline02。依次 bwide02 → bshare02 → bbench02 → btest02 → bsolo02。beval02 独立复查第二组，禁止合并第一组训练时间。未获准时读 admit 的原因，不能当作计算故障。
+- 原生 CPU 六路 cross02 → shadow02，八路 dog02 → dogpair02，六路 hand02 → fingerpair02。每条线在其上游完整结束后才接手。film02 单独做原权重回放。它使用结项证据，不需要等待显卡。
+- 旧 verdict02、second02、repeat02、challengers02、system02、alone02、verifyb02 **均已在首个节点执行前撤下**。旧总表在读取第一份已通过的结果时会缺少函数引用。[逐项替换证明](../data/review02/superseded.json)与[测试](../tests/test_registry02.py)核对新旧计划，允许变更目录名和相应指纹。保留原程序和计划，不启动旧入口，不把替换项重复计入执行数。
+
+## D54 一次性只读检查
+
+在项目根目录执行。输出只是调用时点的现场。无需对话在线，不依据日期推进或停机。
+
+~~~sh
+tmux list-panes -a -F '#{session_name} #{pane_pid} #{pane_current_command} #{pane_dead}'
+nvidia-smi --query-gpu=name,memory.used,memory.total,utilization.gpu --format=csv
+/root/miniconda3/bin/python -B handoff26/tools/rf_status26.py . --round02
+/root/miniconda3/bin/python -B handoff26/tools/rf_eta02.py . --json
+~~~
+
+[现场工具](../tools/rf_status26.py)默认覆盖历史，--current 还保留 12 月接续。--round02 只显示本次有效登记。--json 可与任一范围合用。若状态文件刚落后于子进程退出，先核其回执的 id、plan、job 以及原始返回值。暂停、指纹不符、训练失败、有效阴性、依赖阻塞、未交齐和发布失败要区分。
+
+各批的 rf_批名 执行计算和条件判断，rf_ship_批名 另管发布。核对 [Release](https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-dev02-20270102) 的资产编号、字节、摘要和本批 upload/verified.json。只移除验明完整且再无依赖的中转件与重复件。各自的 repo 和 plan.json 是冻结记录，更新 handoff26 不会替换运行程序。D57 只读历史，保留原复现、恢复、原生控制和后续任务所需资料。

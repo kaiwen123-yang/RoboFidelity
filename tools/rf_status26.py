@@ -113,13 +113,56 @@ def inspect(root,expected):
                 device_upstream=read(upstream)[field]==gate[2] if upstream.is_file() else None)
 
 
+def round_names(current,known):
+    """Check the active handoff graph against immutable plans, including CPU-only readers."""
+    plan=current["execution_20270102"]
+    device=plan["gpu_order"]
+    cpu=plan["cpu_after"]
+    names=device+list(cpu)
+    retired=current.get("withdrawn_20270102",{})
+    require(plan["deadline"] is None and plan["formal"] is False,"development scope")
+    require(len(set(names))==len(names) and set(names)=={k for k in current["keep_queues"] if k.endswith("02")}
+            and set(names)<=known.keys() and not set(names)&retired.keys(),"active coverage")
+    require(set(retired.values())<=set(names) and set(retired)<=known.keys(),"withdrawal reference")
+    prior=plan["gpu_after"]
+    for name in names:
+        reg=known[name]
+        row=current["registered"][name]
+        parent=prior if name in device else cpu[name]
+        required=[f"../{parent}/lanes-complete.json#plan","==",known[parent]["plan"]]
+        require(reg["gpu_after"]==required and reg["deadline"] is None and row["after"]==parent
+                and reg["cpu_capacity"]==row["max_workers"] and row["formal"] is False,
+                "upstream or capacity "+name)
+        jobs=reg["jobs"]
+        all_cpu=all(j.get("cpu") for j in jobs.values())
+        require(all_cpu==(name in cpu)==(row["device"]=="CPU"),"hardware "+name)
+        if all_cpu and name=="film02":
+            # The CPU renderer uses only previously completed 512-update checkpoints.
+            # Its registration stamp points at isolate02 but no task waited for its terminal.
+            require("render" in jobs and not any("hold" in j for j in jobs.values()),"film input scope")
+        elif all_cpu:
+            require(required in [j.get("hold") for j in jobs.values()],"missing CPU handoff "+name)
+        else:
+            prior=name
+        for j in jobs.values():
+            if "hold" in j:
+                path,op,h=j["hold"]
+                source=path.split("/")[1]
+                require(source in known and source not in retired and
+                        path==f"../{source}/lanes-complete.json#plan" and op=="==" and
+                        h==known[source]["plan"],"unbound input "+name)
+    return names
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("root",type=Path)
     p.add_argument("names",nargs="*")
     p.add_argument("--registry",type=Path)
     p.add_argument("--json",action="store_true")
-    p.add_argument("--current",action="store_true",help="show current device, CPU and report plans in handoff order")
+    scope=p.add_mutually_exclusive_group()
+    scope.add_argument("--current",action="store_true",help="show current device, CPU and report plans in handoff order")
+    scope.add_argument("--round02",action="store_true",help="only the effective January 2 registrations, in handoff order")
     a=p.parse_args()
     suffixes=("26","27","28","29","30","02")
     registries = [a.registry] if a.registry else [DEFAULT.with_name("review"+k) for k in suffixes]
@@ -132,22 +175,30 @@ def main():
                 known[f.stem] = reg
     names=a.names or list(known)
     replacements={}
+    current=read(DEFAULT.parents[1]/"config/acceleration.json")["current"] if not a.registry else {}
+    retired=current.get("withdrawn_20270102",{})
+    if a.round02:
+        require(not a.names and not a.registry,"use round02 with the worktree ledger only")
+        names=round_names(current,known)
     if a.current:
         require(not a.names and not a.registry, "current uses the main worktree registration index")
-        current=read(DEFAULT.parents[1]/"config/acceleration.json")["current"]
         config=current["execution_20261227"]
         replacements={k:row["superseded_by"] for k,row in current["registered"].items()
                       if row.get("superseded_by")}
         require(all(k in known and v in known and k!=v for k,v in replacements.items()),"unknown replacement")
         names=[*config["gpu_order"], *config["cpu_main_order"], *config["cpu_parallel"], config["reporter"]]
         names.extend(k for k in known if k.endswith(("28","29","30")))
-        names.extend(k for k in current["keep_queues"] if k.endswith("02"))
+        names.extend(round_names(current,known))
         require(len(set(names))==len(names) and set(names)<=known.keys(), "incomplete handoff map")
     require(bool(names),"no deployed registrations found")
     report={}
     for name in names:
         try:
             report[name]=inspect(a.root/name,known[name])
+            if name in retired:
+                require(report[name]["counts"]=={"waiting":report[name]["total"]} and
+                        report[name]["publish"]=="pending","withdrawn batch has work")
+                report[name]["withdrawn_before_start"]=retired[name]
             if name in replacements:
                 report[name]["superseded_by"]=replacements[name]
         except (KeyError,ValueError,OSError) as exc:
@@ -159,6 +210,9 @@ def main():
         for name,r in report.items():
             if "error" in r:
                 print(name,"ERROR",r["error"])
+                continue
+            if "withdrawn_before_start" in r:
+                print(name,"withdrawn before start, use",r["withdrawn_before_start"])
                 continue
             fields=[r["counts"].get(k,0) for k in (*TERMINAL,"running","waiting")]
             print(f"{name:<17} {r['plan'][:12]} {r['total']:5d}"," ".join(f"{v:4d}" for v in fields),r["publish"])
@@ -174,13 +228,13 @@ def main():
                 print("   ",blocked,"blocked dependencies detailed in --json")
             for k in r["negative"]:
                 print("   ",k,"negative")
-            if a.current and r["live"]:
+            if (a.current or a.round02) and r["live"]:
                 keys=[x["id"] for x in r["live"]]
                 print("    active",", ".join(keys[:3]),"... " if len(keys)>3 else "")
                 for proc in r["live"]:
                     if proc["same_process"] is False:
                         print("    CHECK PID",proc["id"],proc["pid"])
-            if a.current:
+            if a.current or a.round02:
                 for status,meaning in (("pending","awaiting signed terminal record"), ("mismatch","CHECK PLAN")):
                     names=[k for k,x in r["external"].items() if x["status"] == status]
                     if names:
