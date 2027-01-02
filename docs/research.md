@@ -1,6 +1,6 @@
 # 为什么选择这三项研究
 
-**1 月 2 日晚重新接手**　[本轮交接](../docs/round02.md) · [研究目标](../RESEARCH.md) · [七阶段与反例](../docs/review02.md) · [可重复的分配收益](../docs/fork02.md) · [预测核对](../docs/forecast02.md) · [五组回放](../docs/cases02.md) · [登记](../docs/registry26.md) · [逐日实测](../logs/daily/README.md) · [存储和恢复](../docs/storage02.md)。D54 现行原版开发以配置 execution_20270102 和现场指纹为准。先用 rf_status26.py . --round02 看有效计划，用 rf_eta02.py . --json 单次估时。首组看 recount02，第二开发组由 bwide02 根据质量与实际成本决定，最终看 beval02。旧 verdict02 等七个空等待入口已撤下，不重发。无日历截止。跨机型另看 fork02、forkb02 的前八拍真实干预，后续动作和置乱交叉检验。同场景动作看 film02 和 crossfilm02。
+**1 月 2 日晚重新接手**　[本轮交接](../docs/round02.md) · [研究目标](../RESEARCH.md) · [七阶段与反例](../docs/review02.md) · [可重复的分配收益](../docs/fork02.md) · [预测核对](../docs/forecast02.md) · [五组回放](../docs/cases02.md) · [登记](../docs/registry26.md) · [逐日实测](../logs/daily/README.md) · [存储和恢复](../docs/storage02.md)。D54 现行原版开发以配置 execution_20270102 和现场指纹为准。先用 rf_status26.py . --round02 看有效计划，用 rf_eta02.py . --json 单次估时。首组看 recount02，第二开发组由 bwide02 根据质量与实际成本决定，最终看 beval02。旧 verdict02 等七个空等待入口已撤下，不重发。无日历截止。跨机型另看 fork02、forkb02 的前八拍真实干预，后续动作和置乱交叉检验。同场景动作看 film02 和 crossfilm02。G1 前馈与学习分开看 support02、supportb02。
 
 <details>
 <summary>早期接续与当时判断，仅查历史证据</summary>
