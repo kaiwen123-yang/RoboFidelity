@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from contextlib import nullcontext
 from pathlib import Path
+from unittest.mock import patch
 
 from tools import rf_delivery02 as decision, rf_anchor02 as old, rf_online02 as online
 from tools import rf_fixed02 as fixed
@@ -11,17 +12,22 @@ from tools.rf_drift29 import receipt
 from robofidelity import price02,twin02
 
 ROOT=Path(__file__).resolve().parents[1]
-CHAIN=("second02","repeat02","challengers02","system02","alone02")
-TRIALS={"challengers02":("fixed","simple","random"),"system02":("direct","waves","dynamic")}
-V3={"second02":"V24","repeat02":"B1","alone02":"B0"}
+CHAIN=("bwide02","bshare02","bbench02","btest02","bsolo02")
+TRIALS={"bbench02":("fixed","simple","random"),"btest02":("direct","waves","dynamic")}
+V3={"bwide02":"V24","bshare02":"B1","bsolo02":"B0"}
 SUBJECTS=old.NEW[2]
-VERDICT="4bad732871107a49b95e8ed9bb3c1c72ce583cca71d35f038aeab777852c1cdc"
-BASE=("alone02/B0","repeat02/B1","second02/V24")
-FIXED=(*BASE[1:],"challengers02/fixed")
-SIMPLE=("challengers02/simple","challengers02/random")
-CONTRASTS=(("system02/direct","challengers02/random"),("system02/direct","challengers02/fixed"),
-           ("system02/direct","challengers02/simple"),("system02/dynamic","system02/waves"),
-           ("system02/dynamic","system02/direct"))
+VERDICT="876b2f9c02d54e2df0159a706bed3292e5c2d48706f364a0cf5b6eded640e76d"
+BASE=("bsolo02/B0","bshare02/B1","bwide02/V24")
+FIXED=(*BASE[1:],"bbench02/fixed")
+SIMPLE=("bbench02/simple","bbench02/random")
+CONTRASTS=(("btest02/direct","bbench02/random"),("btest02/direct","bbench02/fixed"),
+           ("btest02/direct","bbench02/simple"),("btest02/dynamic","btest02/waves"),
+           ("btest02/dynamic","btest02/direct"))
+
+
+def cohort_source(block):
+    """Bind only the second block to its replacement directory. Keep the frozen V3 learner untouched."""
+    return {1:"roster02",2:CHAIN[0]}[block]
 
 
 def describe(k):
@@ -79,17 +85,18 @@ def design(name,prerequisite,ref=None):
     tasks=dict(admit=grant)
     if name in V3:
         mode=V3[name]
-        v=old.design(2,mode)
+        with patch.object(old,"source",cohort_source):
+            v=old.design(2,mode)
         v[mode]["needs"]=["admit"]
         if mode!="V24":
             v[mode]["reference_plan"]=ref
         tasks.update(v)
         return tasks
-    tasks["compile"]=dict(kind="kernel",needs=["admit"],cpu=True,cohort=2,reference=ref,parent="second02")
+    tasks["compile"]=dict(kind="kernel",needs=["admit"],cpu=True,cohort=2,reference=ref,parent="bwide02")
     roles=TRIALS[name]
     def spec(role,n):
         return dict(kind="train" if n==512 else "pilot",seeds=list(SUBJECTS),updates=n,cohort=2,
-                    config=role,python="py42",layout=role if name=="system02" else "direct",
+                    config=role,python="py42",layout=role if name=="btest02" else "direct",
                     needs=["compile"])
     # Fixed rowcone uses 4.0. Registration cannot know its selection, so dispatch that one arm
     # through a signed wrapper from the outer worker if needed.
@@ -98,13 +105,13 @@ def design(name,prerequisite,ref=None):
             tasks[f"p{i}-{role}"]=spec(role,12)
     for role in roles:
         tasks["gate-"+role]=dict(kind="gate",config=role,cpu=True,needs=[f"p1-{role}",f"p2-{role}"])
-        if name=="system02" and role!="direct":
+        if name=="btest02" and role!="direct":
             tasks["gate-"+role]["needs"].append("p1-direct")
     last=[]
     for role in roles:
         j=spec(role,512)
         j["needs"].append("gate-"+role)
-        if name=="system02" and role!="direct":
+        if name=="btest02" and role!="direct":
             j["needs"].append("direct-report")
         j["after"]=last
         tasks[role]=j
@@ -127,9 +134,10 @@ def jobs(root):
         return h
     name=root.name
     old.v3.validate(root)
-    check(pin("verdict02")==VERDICT,"first benchmark")
-    prior="verdict02" if name=="second02" else CHAIN[CHAIN.index(name)-1]
-    ref=None if name=="second02" else pin("second02")
+    check(pin("recount02")==VERDICT and sha(ROOT/"tools/rf_delivery02.py")==
+          sha(root.parent/"recount02/repo/tools/rf_delivery02.py"),"first benchmark")
+    prior="recount02" if name=="bwide02" else CHAIN[CHAIN.index(name)-1]
+    ref=None if name=="bwide02" else pin("bwide02")
     for batch,paths in {
         "roster02":("tools/rf_anchor02.py",),
         "arena02":("tools/rf_online02.py","robofidelity/roll02.py","robofidelity/credit02.py"),
@@ -145,10 +153,10 @@ def jobs(root):
 def admit(root,j):
     base=root.parent
     prior=base/j["prior"]
-    check(online.iso.binding(prior)==j["fp"] and online.iso.binding(base/"verdict02")==VERDICT,
+    check(online.iso.binding(prior)==j["fp"] and online.iso.binding(base/"recount02")==VERDICT,
           "terminal and plan")
     state=read(prior/"lanes-complete.json")["states"]
-    if root.name=="second02":
+    if root.name=="bwide02":
         if state["report"]!="done":
             return dict(eligible=False,reason="missing first-stage verdict")
         r=receipt(prior,"report")
@@ -157,7 +165,7 @@ def admit(root,j):
         if selection["eligible"] and selection["rule"]["engine"]=="price" and selection["rule"]["selector"]=="priced":
             checked=receipt(base/"price02","cost")
             check(sha(base/"price02/plan.json")==checked["plan"]==
-                  receipt(base/"verdict02","read-price02")["fp"],"calibration identity")
+                  receipt(base/"recount02","read-price02")["fp"],"calibration identity")
             selection["tariff"]=dict(penalty=checked["surcharge"],cost_s=checked["measurement_s"]+
                     checked["collection_s"]+checked["fit_s"],proof=sha(base/"price02/receipts/cost.json"))
         return selection
@@ -166,7 +174,7 @@ def admit(root,j):
     # Check the live process produced usable evidence, never condition on second-block score or speed.
     if j["prior"] in V3 and state[V3[j["prior"]]+"-report"]!="done":
         return dict(eligible=False,reason="missing V3 reproduction")
-    locked=receipt(base/"second02","admit")
+    locked=receipt(base/"bwide02","admit")
     return {k:v for k,v in locked.items() if k not in ("id","job","plan","started","ended","seconds")}
 
 
@@ -175,7 +183,7 @@ def dispatch(root,folder,j,selection):
     if name=="fixed":
         arm=selection["fixed"].split("/")[1]
         return run_fixed(root,folder,j,arm)
-    config=selection["rule"] if root.name=="system02" else describe(selection[name])
+    config=selection["rule"] if root.name=="btest02" else describe(selection[name])
     engine,mode=config["engine"],config["selector"]
     strategy=mode
     guard=nullcontext()
@@ -208,7 +216,7 @@ def dispatch(root,folder,j,selection):
 
 def fixed_worker(root,folder,j,arm):
     from tools import rf_drift29 as drift,rf_origin29 as origin
-    spec=dict(j,config=arm,arm="stock" if arm in ("rowcone","official42") else arm,
+    spec=dict(j,config=arm,python="py40" if arm=="rowcone" else "py42",arm="stock" if arm in ("rowcone","official42") else arm,
               route="official" if arm in ("rowcone","official42") else "seven-small")
     # The pilot id is p1-fixed or p2-fixed. Read only that exact signed receipt
     # and its corresponding trace even when the worker dispatches a named method.
@@ -219,7 +227,6 @@ def fixed_worker(root,folder,j,arm):
         check(row["id"] in ("p1-fixed","p2-fixed") and path.parent==root/"runs" and
               path.name==row["id"].replace("-fixed","-"+arm),"fixed pilot path")
         return tracefile(root/"runs"/row["id"],row)
-    from unittest.mock import patch
     with patch.object(fixed,"receipt",bound_receipt),patch.object(fixed.b.relay,"tracefile",bound_trace):
         if arm=="rowcone":
             with origin.corrections("110") as tags,drift.flags("40",2):
@@ -254,7 +261,7 @@ def outcome(root,j):
     chosen=receipt(root,"admit")
     actual=receipt(root,key)
     r=online.full.report(root,j)
-    if root.name=="system02" and key!="direct":
+    if root.name=="btest02" and key!="direct":
         q=online.match(root,key,root,"direct")
         different=[]
         for u in online.STEPS:
@@ -262,7 +269,7 @@ def outcome(root,j):
             check(a.keys()==b.keys(),"same cases")
             different.extend([u,*v] for v in a if a[v]!=b[v])
         r.update(eligible=r["eligible"] and q["eligible"] and not different,identity=q,different=different)
-    costs=chosen.get("tariff",{}).get("cost_s",0.) if root.name=="system02" else 0.
+    costs=chosen.get("tariff",{}).get("cost_s",0.) if root.name=="btest02" else 0.
     start=actual["started_worker"]-actual["started"]
     elapsed=None if r["t6"] is None else r["t6"]+start
     validation=sum(receipt(root,k)["seconds"] for k in ("compile","p1-"+key,"p2-"+key,"gate-"+key))
@@ -273,6 +280,11 @@ def outcome(root,j):
 
 
 def measure(root,folder,j):
+    with patch.object(old,"source",cohort_source):
+        return measure_bound(root,folder,j)
+
+
+def measure_bound(root,folder,j):
     k=j["kind"]
     if k=="admit":
         return admit(root,j)
@@ -285,7 +297,7 @@ def measure(root,folder,j):
     if k=="gate":
         a,c=j["needs"][:2]
         out=online.b.compare(root/"runs"/a,receipt(root,a),root/"runs"/c,receipt(root,c))
-        if root.name=="system02" and j["config"]!="direct":
+        if root.name=="btest02" and j["config"]!="direct":
             other=online.match(root,a,root,"p1-direct")
             out.update(eligible=out["eligible"] and other["eligible"],peer=other)
         return out

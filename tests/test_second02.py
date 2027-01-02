@@ -2,9 +2,10 @@ from __future__ import annotations
 
 from unittest.mock import patch
 from pathlib import Path
+import tempfile
 import unittest
 
-from tools import rf_second02 as stage,rf_delivery02 as summary
+from tools import rf_second02 as stage,rf_delivery02 as summary,rf_verifyb02 as follow
 
 
 class FollowUp(unittest.TestCase):
@@ -45,11 +46,68 @@ class FollowUp(unittest.TestCase):
                 if j["kind"] in ("train","pilot","v3"):
                     self.assertEqual(j["seeds"],list(stage.SUBJECTS))
                     self.assertIn("admit" if j["kind"]=="v3" else "compile",j["needs"])
-                if cohort=="system02" and j["kind"]=="train" and k!="direct":
+                    if j["kind"]=="v3":
+                        self.assertEqual(j["anchor"],stage.CHAIN[0])
+                if cohort=="btest02" and j["kind"]=="train" and k!="direct":
                     self.assertIn("direct-report",j["needs"])
                 if j["kind"]=="judge":
                     self.assertEqual(j["python"],"py40")
                 earlier.add(k)
+
+    def test_admission_and_separate_terminal_reference(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base=Path(tmp)
+            origin=base/"recount02"
+            stage.write(origin/"plan.json",{"name":"original"})
+            fp=stage.sha(origin/"plan.json")
+            stage.write(origin/"registration.json",dict(plan=fp))
+            stage.write(origin/"lanes-complete.json",dict(plan=fp,states={"report":"done"}))
+            scores,raw=self.table()
+            scores["screens"]["cold"]["methods"]["tempo02/signed"].update(
+                at_least_15pct=True,vs_simple=1.4,time_s=3200.)
+            stage.write(origin/"receipts/report.json",dict(id="report",plan=fp,eligible=True,
+                        summary=scores,all_methods=raw))
+            root=base/stage.CHAIN[0]
+            job=stage.design(root.name,(origin.name,fp))["admit"]
+            with self.assertRaisesRegex(ValueError,"terminal and plan"):
+                stage.measure(root,root/"runs/admit",job)
+            with patch.object(stage,"VERDICT",fp):
+                result=stage.measure(root,root/"runs/admit",job)
+                self.assertTrue(result["eligible"])
+                self.assertEqual(result["chosen"],"tempo02/signed")
+                self.assertEqual(result["origin"],stage.sha(origin/"receipts/report.json"))
+                stage.write(origin/"lanes-complete.json",dict(plan=fp,states={"report":"negative"}))
+                self.assertFalse(stage.measure(root,root/"runs/admit",job)["eligible"])
+            def mock_v3(path,folder,j):
+                self.assertEqual(stage.old.source(2),stage.CHAIN[0])
+                self.assertEqual(stage.online.control.source(2),stage.CHAIN[0])
+                return j["kind"]
+            before=stage.old.source
+            with patch.object(stage.old,"measure",mock_v3):
+                self.assertEqual(stage.measure(root,root/"runs/V24",dict(kind="v3")),"v3")
+            self.assertIs(stage.old.source,before)
+
+    def test_decline_never_produces_a_measurement(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base=Path(tmp)
+            for k in stage.CHAIN:
+                stage.write(base/k/"plan.json",dict(batch=k))
+                fp=stage.sha(base/k/"plan.json")
+                stage.write(base/k/"registration.json",dict(plan=fp))
+                stage.write(base/k/"lanes-complete.json",dict(plan=fp,states={"admit":"negative"}))
+                stage.write(base/k/"receipts/admit.json",dict(plan=fp,reason="missing controls"))
+            reader=base/"beval02"
+            jobs=follow.jobs(reader)
+            stage.write(reader/"plan.json",dict(jobs=jobs))
+            fp=stage.sha(reader/"plan.json")
+            for k,j in jobs.items():
+                result=follow.measure(reader,reader/"runs"/k,j)
+                stage.write(reader/f"receipts/{k}.json",dict(**result,id=k,plan=fp,job=j))
+                stage.write(reader/f"state/{k}.json",dict(state="done" if result["eligible"] else "negative"))
+            self.assertEqual(len(result["skipped"]),len(stage.CHAIN))
+            self.assertEqual(result["methods"],{})
+            self.assertFalse(result["eligible"])
+            self.assertIsNone(result["formal_speedup"])
 
     def test_reuse_routed_families(self):
         for k in summary.METHODS:
