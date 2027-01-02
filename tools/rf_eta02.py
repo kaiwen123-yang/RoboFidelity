@@ -35,6 +35,8 @@ def clocks(base):
 
 def family(name,j):
     k=j["kind"]
+    if k=="matched":
+        return k,j["mode"][-1]
     if name in ("cross02","shadow02"):
         return (k,j["robot"],j.get("arm") if j.get("arm") in ("fixed1","fixed2") else "mixed")
     if k in ("train","pilot"):
@@ -46,6 +48,11 @@ def family(name,j):
 
 def rate(name,j,history,latest):
     k=j["kind"]
+    if k=="matched":
+        prior=j["prior"]
+        base=latest[prior].get(("branch",None))
+        raw=median(base) if base else (695. if prior=="dog02" else 505.)
+        return raw*(1.04 if j["mode"].endswith("1") else 1.16 if prior=="dog02" else 1.24)
     if name in ("cross02","shadow02") and k=="train":
         old=latest["cross02"].get(family("cross02",j))
         v=median(old) if old else (170 if j["robot"]=="g1" else 86)
@@ -143,7 +150,7 @@ def estimate(base,now=None):
                     h=key.split("-")[0][8:]
                     if states.get("gate-"+h,{}).get("state")!="done":
                         cost=0.
-                if j["kind"] in ("pilot","train","v3","judge","branch","render","verify"):
+                if j["kind"] in ("pilot","train","v3","judge","branch","matched","render","verify"):
                     cost*=factor
                 duration[key]=max(0.,cost)+(1.5 if cost>0. else 0.)
             times=states.copy()
