@@ -70,6 +70,8 @@ def rate(name,j,history,latest):
         return 60.
     if k=="clock":
         return 65.
+    if name=="pipeline02" and k=="measure":
+        return history["judge"]*2*.80
     if k=="v3":
         return history[j["layout"]]+5
     if k=="judge":
@@ -152,7 +154,7 @@ def estimate(base,now=None):
                     h=key.split("-")[0][8:]
                     if states.get("gate-"+h,{}).get("state")!="done":
                         cost=0.
-                if j["kind"] in ("pilot","train","v3","judge","branch","matched","render","verify"):
+                if j["kind"] in ("pilot","train","v3","judge","branch","matched","render","verify","measure","clock"):
                     cost*=factor
                 duration[key]=max(0.,cost)+(1.5 if cost>0. else 0.)
             times=states.copy()
