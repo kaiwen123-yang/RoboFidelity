@@ -1,0 +1,51 @@
+{
+  "after_extent_bytes": 1116106752,
+  "all_hashes_equal": true,
+  "all_paths_inodes_links_and_mtimes_equal": true,
+  "before_extent_bytes": 8340443136,
+  "by_batch": {
+    "anchor30": 996,
+    "bridge30": 336,
+    "guard30": 1344,
+    "joint30": 1117,
+    "protect29": 902,
+    "pulse29": 1263,
+    "rank29": 552,
+    "replay29": 576,
+    "rescue29": 564,
+    "timing29": 264,
+    "triage29": 1344,
+    "watch29": 384,
+    "window30": 1485
+  },
+  "created": "2027-01-02T21:21:15.788402+08:00",
+  "duplicate_files": 9638,
+  "files": 11127,
+  "finished": "2027-01-02T21:21:41.011565+08:00",
+  "group_sha256": "4adb3572734567fd4350201891543602ca481c2491065df1efd9fcf29b43c34d",
+  "groups": 1489,
+  "os_result": {
+    "eligible_bytes": 7204192964,
+    "files": 9638
+  },
+  "possible_bytes": 7204192964,
+  "prior_shared_extents": 0,
+  "records": {
+    "anchor30": 978855012,
+    "bridge30": 987489746,
+    "grade30": 986758785,
+    "guard30": 982380503,
+    "joint30": 985375623,
+    "protect29": 977185358,
+    "pulse29": 972194535,
+    "rank29": 968255988,
+    "replay29": 973760880,
+    "rescue29": 965414460,
+    "tier30": 983726129,
+    "timing29": 966636582,
+    "triage29": 975661218,
+    "watch29": 970095193,
+    "window30": 980879030
+  },
+  "saved_extent_bytes": 7224336384
+}

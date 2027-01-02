@@ -1,10 +1,27 @@
 import unittest
+import json
+import tempfile
+from pathlib import Path
 from collections import defaultdict
 
 from tools import rf_eta02 as e
 
 
 class Forecast(unittest.TestCase):
+    def test_worker_exit_race_never_changes_verdict(self):
+        reg=dict(plan="x",jobs={"task":{"kind":"post"}})
+        live=[dict(id="task",same_process=False),dict(id="other",same_process=True)]
+        with tempfile.TemporaryDirectory() as tmp:
+            base=Path(tmp)
+            (base/"receipts").mkdir()
+            f=base/"receipts/task.json"
+            self.assertEqual(e.pending_exit(base,reg,live),([],["task"]))
+            for h in ("wrong","x"):
+                f.write_text(json.dumps(dict(plan=h,job=reg["jobs"]["task"],id="task",eligible=False)))
+                expected=(["task"],[]) if h=="x" else ([],["task"])
+                self.assertEqual(e.pending_exit(base,reg,live),expected)
+            self.assertFalse((base/"state").exists())
+
     def test_calibrators(self):
         recent=defaultdict(dict)
         hist={"B0":37000.,"B1":8100.,"V24":4700.,"judge":275.,"signal":1250.,"dynamic":1520.}

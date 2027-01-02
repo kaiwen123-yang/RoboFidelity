@@ -1,0 +1,978 @@
+{
+  "as_of": "2027-01-02T21:28:00+08:00",
+  "conditional": [
+    "alone02",
+    "challengers02",
+    "repeat02",
+    "second02",
+    "system02",
+    "verifyb02"
+  ],
+  "conditional_decision": null,
+  "forecast_end": {
+    "all_planned": "2027-01-06T03:17:17+08:00",
+    "faster": "2027-01-04T18:13:32+08:00",
+    "main": "2027-01-05T04:06:56+08:00",
+    "no_conditional": "2027-01-05T02:04:21+08:00",
+    "slower": "2027-01-06T20:19:25+08:00"
+  },
+  "historical_seconds": {
+    "B0": 37614.45426104963,
+    "B1": 8075.277024142444,
+    "V24": 4675.096079278737,
+    "dynamic": 1534.505880881101,
+    "judge": 274.64054617797956,
+    "official42": 2546.1334504671395,
+    "periodic": 1133.211559060961,
+    "rowcone": 3885.4338149912655,
+    "signal": 1274.5457391813397
+  },
+  "jobs": 3581,
+  "note": "Beijing time. A scheduling scenario, not a confidence interval or a deadline. Nominal compute assumes successful gates, no lost hosts or transfer stalls. The fast scenario omits optional guard runs. Main excludes the second block unless admitted. All planned includes that conditional block unless declined. Upload completion is separate.",
+  "registrations": {
+    "alone02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 11
+      },
+      "finish": {
+        "all_planned": "2027-01-06T03:16:44+08:00",
+        "faster": "2027-01-04T18:13:32+08:00",
+        "main": "2027-01-05T04:06:56+08:00",
+        "no_conditional": "2027-01-05T02:04:21+08:00",
+        "slower": "2027-01-06T20:18:52+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "0e5e4493992297760bf0231343387a00658be41d9934a1aea170ba2c899383b7",
+      "published": null,
+      "running": [],
+      "tasks": 11,
+      "terminal": null,
+      "waiting_on": [
+        "system02"
+      ]
+    },
+    "arena02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 67
+      },
+      "finish": {
+        "all_planned": "2027-01-03T05:39:05+08:00",
+        "faster": "2027-01-03T04:25:49+08:00",
+        "main": "2027-01-03T05:39:05+08:00",
+        "no_conditional": "2027-01-03T05:39:05+08:00",
+        "slower": "2027-01-03T07:26:34+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "d72eeb094da0afe13716148967dd87599964d80378baf99bb274e233f87c6fc6",
+      "published": null,
+      "running": [],
+      "tasks": 67,
+      "terminal": null,
+      "waiting_on": [
+        "roster02"
+      ]
+    },
+    "challengers02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 42
+      },
+      "finish": {
+        "all_planned": "2027-01-05T12:50:54+08:00",
+        "faster": "2027-01-04T18:13:32+08:00",
+        "main": "2027-01-05T04:06:56+08:00",
+        "no_conditional": "2027-01-05T02:04:21+08:00",
+        "slower": "2027-01-06T02:43:00+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "c0972330ee02c8262f1cdeef86be2c6620704f01c816fc5d883ce201e26a6b12",
+      "published": null,
+      "running": [],
+      "tasks": 42,
+      "terminal": null,
+      "waiting_on": [
+        "repeat02"
+      ]
+    },
+    "compact02": {
+      "alerts": [],
+      "counts": {
+        "done": 1,
+        "waiting": 39
+      },
+      "finish": {
+        "all_planned": "2027-01-03T20:24:05+08:00",
+        "faster": "2027-01-03T15:14:43+08:00",
+        "main": "2027-01-03T20:24:05+08:00",
+        "no_conditional": "2027-01-03T18:21:29+08:00",
+        "slower": "2027-01-04T01:24:51+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {
+        "build/None": {
+          "median": 8.794,
+          "n": 1
+        }
+      },
+      "plan": "ca24b05b56359078230994ce70ff532f5debc951a72fd5afcdcd5d7a3210d1a9",
+      "published": null,
+      "running": [],
+      "tasks": 40,
+      "terminal": null,
+      "waiting_on": [
+        "roster02",
+        "move02"
+      ]
+    },
+    "cross02": {
+      "alerts": [],
+      "counts": {
+        "done": 369,
+        "running": 6,
+        "waiting": 114
+      },
+      "finish": {
+        "all_planned": "2027-01-02T22:05:41+08:00",
+        "faster": "2027-01-02T22:00:02+08:00",
+        "main": "2027-01-02T22:05:41+08:00",
+        "no_conditional": "2027-01-02T22:05:41+08:00",
+        "slower": "2027-01-02T22:14:01+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {
+        "check/g1/mixed": {
+          "median": 7.2,
+          "n": 1
+        },
+        "check/panda/mixed": {
+          "median": 4.73,
+          "n": 1
+        },
+        "control/g1/mixed": {
+          "median": 30.218,
+          "n": 1
+        },
+        "control/panda/mixed": {
+          "median": 5.659,
+          "n": 1
+        },
+        "pair/g1/mixed": {
+          "median": 0.015,
+          "n": 18
+        },
+        "pair/panda/mixed": {
+          "median": 0.011,
+          "n": 18
+        },
+        "summary/g1/mixed": {
+          "median": 0.155,
+          "n": 1
+        },
+        "summary/panda/mixed": {
+          "median": 0.15,
+          "n": 1
+        },
+        "train/g1/fixed1": {
+          "median": 207.472,
+          "n": 18
+        },
+        "train/g1/fixed2": {
+          "median": 146.09,
+          "n": 18
+        },
+        "train/g1/mixed": {
+          "median": 164.371,
+          "n": 127
+        },
+        "train/panda/fixed1": {
+          "median": 96.343,
+          "n": 18
+        },
+        "train/panda/fixed2": {
+          "median": 76.958,
+          "n": 18
+        },
+        "train/panda/mixed": {
+          "median": 84.859,
+          "n": 128
+        }
+      },
+      "plan": "6257538d7618fe5fb2f3a59ab9d21b397fd8899e3451d6fb1c766a5ad82478f5",
+      "published": null,
+      "running": [
+        "train-g1-2739119-reverse",
+        "train-g1-2739119-signed",
+        "train-panda-2739119-signed",
+        "train-g1-2739119-mixed",
+        "train-panda-2739119-mixed",
+        "train-g1-2739119-physical"
+      ],
+      "tasks": 489,
+      "terminal": null,
+      "waiting_on": []
+    },
+    "dog02": {
+      "alerts": [],
+      "counts": {
+        "done": 91,
+        "running": 8,
+        "waiting": 722
+      },
+      "finish": {
+        "all_planned": "2027-01-03T12:22:48+08:00",
+        "faster": "2027-01-03T10:09:38+08:00",
+        "main": "2027-01-03T12:22:48+08:00",
+        "no_conditional": "2027-01-03T12:22:48+08:00",
+        "slower": "2027-01-03T15:38:08+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {
+        "branch/None": {
+          "median": 710.264,
+          "n": 72
+        },
+        "build/None": {
+          "median": 3.093,
+          "n": 1
+        },
+        "check/None": {
+          "median": 35.09,
+          "n": 1
+        },
+        "pair/None": {
+          "median": 0.094,
+          "n": 10
+        },
+        "state/None": {
+          "median": 35.718,
+          "n": 7
+        }
+      },
+      "plan": "da246e181c02b0bdd60f3955049c752cc3a825f63e963f265cff16a8e515eec3",
+      "published": null,
+      "running": [
+        "learning02-go-448-2319030-0-0-reverse",
+        "learning02-go-448-2319030-0-0-signed",
+        "learning02-go-448-2319030-0-0-mixed",
+        "learning02-go-448-2319030-0-0-physical",
+        "learning02-go-448-2319030-0-0-random",
+        "learning02-go-448-2319030-1-1-random",
+        "learning02-go-448-2319030-1-1-physical",
+        "learning02-go-448-2319030-1-1-mixed"
+      ],
+      "tasks": 821,
+      "terminal": null,
+      "waiting_on": []
+    },
+    "dogpair02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 580
+      },
+      "finish": {
+        "all_planned": "2027-01-04T01:40:18+08:00",
+        "faster": "2027-01-03T21:28:27+08:00",
+        "main": "2027-01-04T01:40:18+08:00",
+        "no_conditional": "2027-01-04T01:40:18+08:00",
+        "slower": "2027-01-04T07:49:42+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "066257a354ca42e3628405409a511351e8a5c21429a39ee9473a59925a7468a3",
+      "published": null,
+      "running": [],
+      "tasks": 580,
+      "terminal": null,
+      "waiting_on": [
+        "dog02"
+      ]
+    },
+    "film02": {
+      "alerts": [],
+      "counts": {
+        "done": 8
+      },
+      "finish": {
+        "all_planned": "2027-01-02T20:28:58+08:00",
+        "faster": "2027-01-02T20:28:58+08:00",
+        "main": "2027-01-02T20:28:58+08:00",
+        "no_conditional": "2027-01-02T20:28:58+08:00",
+        "slower": "2027-01-02T20:28:58+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {
+        "build/None": {
+          "median": 3.38,
+          "n": 1
+        },
+        "pair/None": {
+          "median": 70.854,
+          "n": 5
+        },
+        "render/None": {
+          "median": 1362.837,
+          "n": 1
+        },
+        "summary/None": {
+          "median": 0.004,
+          "n": 1
+        }
+      },
+      "plan": "c2b0be3a43f61902b4db15acbe9d6ac5ea2d2d309a4e2e574d526cc7914bb1ec",
+      "published": "2027-01-02T20:29:26+08:00",
+      "running": [],
+      "tasks": 8,
+      "terminal": "2027-01-02T20:28:58+08:00",
+      "waiting_on": []
+    },
+    "fingerpair02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 292
+      },
+      "finish": {
+        "all_planned": "2027-01-03T09:31:45+08:00",
+        "faster": "2027-01-03T07:43:27+08:00",
+        "main": "2027-01-03T09:31:45+08:00",
+        "no_conditional": "2027-01-03T09:31:45+08:00",
+        "slower": "2027-01-03T12:10:34+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "fd39c09117169c967873a7ecfe77a2262a76e9b2e0738452b8e87e5b75494e00",
+      "published": null,
+      "running": [],
+      "tasks": 292,
+      "terminal": null,
+      "waiting_on": [
+        "hand02"
+      ]
+    },
+    "fixed02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 67
+      },
+      "finish": {
+        "all_planned": "2027-01-04T02:55:24+08:00",
+        "faster": "2027-01-03T20:47:43+08:00",
+        "main": "2027-01-04T02:55:24+08:00",
+        "no_conditional": "2027-01-04T00:52:49+08:00",
+        "slower": "2027-01-04T09:21:43+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "7c59dbf8520309f490fef15df9a4896d93f05c2789ad3462ce58c1aecb866dde",
+      "published": null,
+      "running": [],
+      "tasks": 67,
+      "terminal": null,
+      "waiting_on": [
+        "roster02",
+        "compact02"
+      ]
+    },
+    "hand02": {
+      "alerts": [],
+      "counts": {
+        "done": 98,
+        "running": 6,
+        "waiting": 309
+      },
+      "finish": {
+        "all_planned": "2027-01-03T03:12:35+08:00",
+        "faster": "2027-01-03T02:20:44+08:00",
+        "main": "2027-01-03T03:12:35+08:00",
+        "no_conditional": "2027-01-03T03:12:35+08:00",
+        "slower": "2027-01-03T04:28:38+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {
+        "branch/None": {
+          "median": 482.353,
+          "n": 78
+        },
+        "build/None": {
+          "median": 0.156,
+          "n": 1
+        },
+        "check/None": {
+          "median": 32.615,
+          "n": 1
+        },
+        "pair/None": {
+          "median": 0.121,
+          "n": 11
+        },
+        "state/None": {
+          "median": 30.636,
+          "n": 7
+        }
+      },
+      "plan": "b4f719642ece4b7d95e5607f2fd6417ff89053ada1e01d577f598088848b4e6c",
+      "published": null,
+      "running": [
+        "learning02-hand-384-2693206-1-1-physical",
+        "learning02-hand-384-2693206-1-1-mixed",
+        "learning02-hand-384-2693206-1-1-signed",
+        "learning02-hand-384-2693206-1-1-reverse",
+        "learning02-hand-384-2693206-1-1-magnitude",
+        "learning02-hand-384-2693206-1-1-stable"
+      ],
+      "tasks": 413,
+      "terminal": null,
+      "waiting_on": []
+    },
+    "isolate02": {
+      "alerts": [],
+      "counts": {
+        "done": 8
+      },
+      "finish": {
+        "all_planned": "2027-01-02T19:20:08+08:00",
+        "faster": "2027-01-02T19:20:08+08:00",
+        "main": "2027-01-02T19:20:08+08:00",
+        "no_conditional": "2027-01-02T19:20:08+08:00",
+        "slower": "2027-01-02T19:20:08+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {
+        "compare/None": {
+          "median": 0.241,
+          "n": 1
+        },
+        "kernel/None": {
+          "median": 0.013,
+          "n": 1
+        },
+        "record/None": {
+          "median": 15.982,
+          "n": 1
+        },
+        "replay/None": {
+          "median": 8.298,
+          "n": 5
+        }
+      },
+      "plan": "60655e7cbc0cf1a8218be562555b6975c0bf55445351343232b3b3cf6007b3e2",
+      "published": "2027-01-02T19:20:46+08:00",
+      "running": [],
+      "tasks": 8,
+      "terminal": "2027-01-02T19:20:08+08:00",
+      "waiting_on": []
+    },
+    "lean02": {
+      "alerts": [],
+      "counts": {
+        "done": 30,
+        "running": 1,
+        "waiting": 10
+      },
+      "finish": {
+        "all_planned": "2027-01-02T22:32:54+08:00",
+        "faster": "2027-01-02T22:23:08+08:00",
+        "main": "2027-01-02T22:32:54+08:00",
+        "no_conditional": "2027-01-02T22:32:54+08:00",
+        "slower": "2027-01-02T22:47:14+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {
+        "gate/None": {
+          "median": 0.007,
+          "n": 3
+        },
+        "judge": {
+          "median": 273.53,
+          "n": 16
+        },
+        "kernel/None": {
+          "median": 0.011,
+          "n": 1
+        },
+        "outcome/None": {
+          "median": 0.301,
+          "n": 2
+        },
+        "pilot/direct/None": {
+          "median": 30.514,
+          "n": 2
+        },
+        "pilot/dynamic/None": {
+          "median": 32.873,
+          "n": 2
+        },
+        "pilot/waves/None": {
+          "median": 38.01,
+          "n": 2
+        },
+        "train/direct/None": {
+          "median": 1263.064,
+          "n": 1
+        },
+        "train/waves/None": {
+          "median": 1751.595,
+          "n": 1
+        }
+      },
+      "plan": "66292648a797debd222ec04e40d343813882a0a3e819c6c70e1db6637ca28850",
+      "published": null,
+      "running": [
+        "dynamic"
+      ],
+      "tasks": 41,
+      "terminal": null,
+      "waiting_on": []
+    },
+    "move02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 28
+      },
+      "finish": {
+        "all_planned": "2027-01-03T18:08:57+08:00",
+        "faster": "2027-01-03T15:03:56+08:00",
+        "main": "2027-01-03T18:08:57+08:00",
+        "no_conditional": "2027-01-03T18:08:57+08:00",
+        "slower": "2027-01-03T22:40:17+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "c251da230aa957728217b129a465b9d962f31301bcf3d21e16210ba5e1d783df",
+      "published": null,
+      "running": [],
+      "tasks": 28,
+      "terminal": null,
+      "waiting_on": [
+        "roster02",
+        "sign02"
+      ]
+    },
+    "pipeline02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 5
+      },
+      "finish": {
+        "all_planned": "2027-01-05T04:06:56+08:00",
+        "faster": "2027-01-04T18:13:32+08:00",
+        "main": "2027-01-05T04:06:56+08:00",
+        "no_conditional": "2027-01-05T02:04:21+08:00",
+        "slower": "2027-01-05T16:04:18+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "b0a467b07c3a4b0c9d8c5a8e2626e86fdb7b34665d42f34b5b34a35455e9ec13",
+      "published": null,
+      "running": [],
+      "tasks": 5,
+      "terminal": null,
+      "waiting_on": [
+        "repack02"
+      ]
+    },
+    "price02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 70
+      },
+      "finish": {
+        "all_planned": "2027-01-05T01:22:18+08:00",
+        "faster": "2027-01-04T15:53:23+08:00",
+        "main": "2027-01-05T01:22:18+08:00",
+        "no_conditional": "2027-01-04T23:19:42+08:00",
+        "slower": "2027-01-05T12:43:45+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "d5c9a029facbee9fdf008f38268d710591ef7642ac6fbc0c0e62a2d71c2a6842",
+      "published": null,
+      "running": [],
+      "tasks": 70,
+      "terminal": null,
+      "waiting_on": [
+        "twin02"
+      ]
+    },
+    "repack02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 29
+      },
+      "finish": {
+        "all_planned": "2027-01-05T03:37:27+08:00",
+        "faster": "2027-01-04T17:48:26+08:00",
+        "main": "2027-01-05T03:37:27+08:00",
+        "no_conditional": "2027-01-05T01:34:52+08:00",
+        "slower": "2027-01-05T15:28:22+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "f29bb8daa1056a687879ead4e4587b46cedeb1b11c80ff1316522e4a67056f83",
+      "published": null,
+      "running": [],
+      "tasks": 29,
+      "terminal": null,
+      "waiting_on": [
+        "price02"
+      ]
+    },
+    "repeat02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 11
+      },
+      "finish": {
+        "all_planned": "2027-01-05T08:54:10+08:00",
+        "faster": "2027-01-04T18:13:32+08:00",
+        "main": "2027-01-05T04:06:56+08:00",
+        "no_conditional": "2027-01-05T02:04:21+08:00",
+        "slower": "2027-01-05T21:54:33+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "edf38ca30b0401c1a9754e90e990fff876e55cad04b1a4d19f0ab25403a57326",
+      "published": null,
+      "running": [],
+      "tasks": 11,
+      "terminal": null,
+      "waiting_on": [
+        "second02"
+      ]
+    },
+    "roster02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 10
+      },
+      "finish": {
+        "all_planned": "2027-01-03T00:28:06+08:00",
+        "faster": "2027-01-03T00:01:06+08:00",
+        "main": "2027-01-03T00:28:06+08:00",
+        "no_conditional": "2027-01-03T00:28:06+08:00",
+        "slower": "2027-01-03T01:07:41+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "bbe8f79b13fdf415e267ab397430781f7230b6264d0318fb9573f9809720b4da",
+      "published": null,
+      "running": [],
+      "tasks": 10,
+      "terminal": null,
+      "waiting_on": [
+        "lean02"
+      ]
+    },
+    "second02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 11
+      },
+      "finish": {
+        "all_planned": "2027-01-05T06:02:13+08:00",
+        "faster": "2027-01-04T18:13:32+08:00",
+        "main": "2027-01-05T04:06:56+08:00",
+        "no_conditional": "2027-01-05T02:04:21+08:00",
+        "slower": "2027-01-05T18:24:51+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "2078f11059a2072206567df66cf11f89edf1e80826939efedfeaf4ce2a0476bd",
+      "published": null,
+      "running": [],
+      "tasks": 11,
+      "terminal": null,
+      "waiting_on": [
+        "verdict02",
+        "pipeline02"
+      ]
+    },
+    "shadow02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 295
+      },
+      "finish": {
+        "all_planned": "2027-01-02T23:50:45+08:00",
+        "faster": "2027-01-02T23:29:38+08:00",
+        "main": "2027-01-02T23:50:45+08:00",
+        "no_conditional": "2027-01-02T23:50:45+08:00",
+        "slower": "2027-01-03T00:21:44+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "49f19135b39b6d0e7035ceb38a93c16de80edd3dad6552ed68f00cb6bc6032db",
+      "published": null,
+      "running": [],
+      "tasks": 295,
+      "terminal": null,
+      "waiting_on": [
+        "cross02"
+      ]
+    },
+    "shared02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 10
+      },
+      "finish": {
+        "all_planned": "2027-01-03T08:30:57+08:00",
+        "faster": "2027-01-03T06:51:56+08:00",
+        "main": "2027-01-03T08:30:57+08:00",
+        "no_conditional": "2027-01-03T08:30:57+08:00",
+        "slower": "2027-01-03T10:56:09+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "c33de429ff32f38c269468b57345b1a64273fa3cfbd9c86c8efc1cf769460592",
+      "published": null,
+      "running": [],
+      "tasks": 10,
+      "terminal": null,
+      "waiting_on": [
+        "arena02"
+      ]
+    },
+    "sign02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 28
+      },
+      "finish": {
+        "all_planned": "2027-01-03T15:53:53+08:00",
+        "faster": "2027-01-03T13:08:58+08:00",
+        "main": "2027-01-03T15:53:53+08:00",
+        "no_conditional": "2027-01-03T15:53:53+08:00",
+        "slower": "2027-01-03T19:55:45+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "eacb981e92dc4366a7c2375b8a8470f1d9f216eecfbd402b9a4cef3321cd5641",
+      "published": null,
+      "running": [],
+      "tasks": 28,
+      "terminal": null,
+      "waiting_on": [
+        "roster02",
+        "tempo02"
+      ]
+    },
+    "single02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 10
+      },
+      "finish": {
+        "all_planned": "2027-01-04T13:59:35+08:00",
+        "faster": "2027-01-04T06:12:18+08:00",
+        "main": "2027-01-04T13:59:35+08:00",
+        "no_conditional": "2027-01-04T11:56:59+08:00",
+        "slower": "2027-01-04T22:51:57+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "00318d2ecee180202bf933997a0054d116b72afcf8df15e36e54bb723b5a2393",
+      "published": null,
+      "running": [],
+      "tasks": 10,
+      "terminal": null,
+      "waiting_on": [
+        "fixed02"
+      ]
+    },
+    "system02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 42
+      },
+      "finish": {
+        "all_planned": "2027-01-05T16:12:28+08:00",
+        "faster": "2027-01-04T18:13:32+08:00",
+        "main": "2027-01-05T04:06:56+08:00",
+        "no_conditional": "2027-01-05T02:04:21+08:00",
+        "slower": "2027-01-06T06:48:32+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "cab668bda41a714fc5c2fc7f071530d8afecb239a70a1a6f54bf533348e94cb9",
+      "published": null,
+      "running": [],
+      "tasks": 42,
+      "terminal": null,
+      "waiting_on": [
+        "challengers02"
+      ]
+    },
+    "tempo02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 67
+      },
+      "finish": {
+        "all_planned": "2027-01-03T13:49:23+08:00",
+        "faster": "2027-01-03T11:22:58+08:00",
+        "main": "2027-01-03T13:49:23+08:00",
+        "no_conditional": "2027-01-03T13:49:23+08:00",
+        "slower": "2027-01-03T17:24:06+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "00fdbcb98a09e242f795c415f20e6600bc18786d4831c261c03c4836bbb9ef35",
+      "published": null,
+      "running": [],
+      "tasks": 67,
+      "terminal": null,
+      "waiting_on": [
+        "roster02",
+        "shared02"
+      ]
+    },
+    "twin02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 67
+      },
+      "finish": {
+        "all_planned": "2027-01-04T19:31:49+08:00",
+        "faster": "2027-01-04T10:55:05+08:00",
+        "main": "2027-01-04T19:31:49+08:00",
+        "no_conditional": "2027-01-04T17:29:14+08:00",
+        "slower": "2027-01-05T05:36:44+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "cea40fe6ec41db0a021ea4eae0925d95a3ae3f7b4ee07855ee65ba3027d0b854",
+      "published": null,
+      "running": [],
+      "tasks": 67,
+      "terminal": null,
+      "waiting_on": [
+        "roster02",
+        "single02"
+      ]
+    },
+    "verdict02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 13
+      },
+      "finish": {
+        "all_planned": "2027-01-05T03:38:39+08:00",
+        "faster": "2027-01-04T17:49:38+08:00",
+        "main": "2027-01-05T03:38:39+08:00",
+        "no_conditional": "2027-01-05T01:36:03+08:00",
+        "slower": "2027-01-05T15:29:34+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "4bad732871107a49b95e8ed9bb3c1c72ce583cca71d35f038aeab777852c1cdc",
+      "published": null,
+      "running": [],
+      "tasks": 13,
+      "terminal": null,
+      "waiting_on": [
+        "roster02",
+        "arena02",
+        "shared02",
+        "tempo02",
+        "sign02",
+        "move02",
+        "compact02",
+        "fixed02",
+        "single02",
+        "twin02",
+        "price02",
+        "repack02"
+      ]
+    },
+    "verifyb02": {
+      "alerts": [],
+      "counts": {
+        "waiting": 6
+      },
+      "finish": {
+        "all_planned": "2027-01-06T03:17:17+08:00",
+        "faster": "2027-01-04T18:13:32+08:00",
+        "main": "2027-01-05T04:06:56+08:00",
+        "no_conditional": "2027-01-05T02:04:21+08:00",
+        "slower": "2027-01-06T20:19:25+08:00"
+      },
+      "finishing": [],
+      "issues": [],
+      "negative": [],
+      "observed_seconds": {},
+      "plan": "c9e359b3788d2ea6c687d09d2048fb340cb04295de8ba0573e529b464c5dd9ec",
+      "published": null,
+      "running": [],
+      "tasks": 6,
+      "terminal": null,
+      "waiting_on": [
+        "second02",
+        "repeat02",
+        "challengers02",
+        "system02",
+        "alone02"
+      ]
+    }
+  }
+}

@@ -47,6 +47,25 @@ def family(name,j):
     return k,j.get("layout") if k=="v3" else None
 
 
+def pending_exit(base,registration,live):
+    """A child may already have left a final receipt while its parent is updating the task state."""
+    written=[]
+    missing=[]
+    for row in live:
+        if row["same_process"] is not False:
+            continue
+        k=row["id"]
+        f=base/"receipts"/(k+".json")
+        if f.is_file():
+            v=read(f)
+            if v.get("id")==k and v.get("plan")==registration["plan"] and \
+                    v.get("job")==registration["jobs"][k] and type(v.get("eligible")) is bool:
+                written.append(k)
+                continue
+        missing.append(k)
+    return written,missing
+
+
 def rate(name,j,history,latest):
     k=j["kind"]
     if k=="matched":
@@ -117,8 +136,9 @@ def estimate(base,now=None):
         for key,value in s["external"].items():
             if value["status"]!="pending":
                 alerts.append("check "+key)
-        if any(x["same_process"] is False for x in s["live"]):
-            alerts.append("worker changed")
+        closing,absent=pending_exit(d,reg,s["live"])
+        if absent:
+            alerts.append("recheck worker without matching receipt: "+",".join(absent))
         if s["paused"]:
             alerts.append("paused")
         if not s["terminal"] and "rf_"+name not in sessions:
@@ -131,7 +151,7 @@ def estimate(base,now=None):
             alerts.append("inspect terminal exceptions")
         running=[x["id"] for x in s["live"]]
         reports[name]=dict(tasks=reg["task_count"],plan=reg["plan"],counts=s["counts"],
-                           running=running,terminal=s["terminal"],published=pub,alerts=alerts,
+                           running=running,finishing=closing,terminal=s["terminal"],published=pub,alerts=alerts,
                            negative=s["negative"],issues=s["issues"][:10],waiting_on=list(s["external"]))
         states={p.stem:read(p) for p in (d/"state").glob("*.json")}
         for key,v in states.items():
