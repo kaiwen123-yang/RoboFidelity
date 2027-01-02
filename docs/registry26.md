@@ -93,6 +93,11 @@
 | 79 [cross02](online02.md) | G1 和 Franka 各两组新身份，分层随机观测及固定对照 | 489 | trigger27 | 389e023 | [6257538d7618](../data/review02/cross02.json) |
 | 80 [dog02](online02.md) | Go2 两起点固定 128，随机观测与有符号方向，独立原生判分 | 821 | seatdog28 | c197e70 | [da246e181c02](../data/review02/dog02.json) |
 | 81 [hand02](online02.md) | LEAP Hand 两年龄固定 128，验证掉落、转角和握持 | 413 | hand30 | c197e70 | [b4f719642ece](../data/review02/hand02.json) |
+| 82 [arena02](online02.md) | 新区组逐世界随机观测，32 拍五种方案 | 67 | roster02 | 987964a | [d72eeb094da0](../data/review02/arena02.json) |
+| 83 [shared02](online02.md) | 新区组原 V3 三进程各八份 B1 | 10 | arena02 | 987964a | [c33de429ff32](../data/review02/shared02.json) |
+| 84 [tempo02](online02.md) | 同一新区组每 8 拍重选，五种方案 | 67 | shared02 | 987964a | [00fdbcb98a09](../data/review02/tempo02.json) |
+| 85 [sign02](online02.md) | 反序方向与本档幅度消融 | 28 | tempo02 | 987964a | [eacb981e92dc](../data/review02/sign02.json) |
+| 86 [move02](online02.md) | 8 拍选择，固定波次与保存、移出、恢复 | 28 | sign02 | 987964a | [c251da230aa9](../data/review02/move02.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 
