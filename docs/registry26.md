@@ -109,6 +109,7 @@
 | 95 [price02](online02.md) | 等总量，三轮调配与同输入实测价格 | 70 | twin02 | a6b4fbd | [d5c9a029facb](../data/review02/price02.json) |
 | 96 [repack02](online02.md) | 实测价格同算法固定波次和动态恢复 | 29 | price02 | a6b4fbd | [f29bb8daa105](../data/review02/repack02.json) |
 | 97 [verdict02](online02.md) | 逐项验收同名单 GPU 证据、费用与质量，不启动训练 | 13 | repack02 | 2bdfec0 | [4bad73287110](../data/review02/verdict02.json) |
+| 98 [pipeline02](online02.md) | V3 和混合训练两快照，CPU 判分与 GPU 计算交叠 | 5 | repack02 | b19aeb7 | [b0a467b07c3a](../data/review02/pipeline02.json) |
 
 **四种判断分开。** 任务完成要有对应签收。定序、迁移、物理近似和独立控制分别按登记判。上传完成需有资产编号、摘要、远端读回凭据。某项失败后新建补测保留原标识。更正结果不得把旧失败改为成功。
 
